@@ -418,6 +418,11 @@ class Crawler:
         site_dir.mkdir(parents=True, exist_ok=True)
         site = {}
         try:
+            site["dns_public"] = await asyncio.get_running_loop().run_in_executor(
+                None, sitefetch.public_dns, self.session, (urlsplit(url).hostname or ""))
+        except Exception as e:
+            site["dns_public"] = {"error": str(e)[:200]}
+        try:
             origin, robots_rec, allowed, why = await self.site_fetches(url)
             site["robots"] = robots_rec
             site["robots_decision"] = why
@@ -429,6 +434,7 @@ class Crawler:
             self.err(n, url, f"skipped: {why}")
         else:
             meta = None
+            started = dt.datetime.now().astimezone().isoformat(timespec="seconds")
             attempts = 1 + int(self.c.get("retries", 1))
             for attempt in range(1, attempts + 1):
                 try:
@@ -438,7 +444,13 @@ class Crawler:
                 except Exception as e:
                     msg = f"attempt {attempt}: {type(e).__name__}: {str(e).splitlines()[0][:300] if str(e) else ''}"
                     self.err(n, url, msg)
-                    meta = {"n": n, "input_url": url, "ok": False, "error": msg, "attempt": attempt}
+                    meta = {"n": n, "input_url": url, "ok": False, "error": msg, "attempt": attempt, "started": started,
+                            "finished": dt.datetime.now().astimezone().isoformat(timespec="seconds")}
+                    har = site_dir / "har.json"  # a failed attempt leaves its HAR uncompressed
+                    if har.exists():
+                        with open(har, "rb") as src, gzip.open(str(har) + ".gz", "wb", compresslevel=6) as dst:
+                            shutil.copyfileobj(src, dst)
+                        har.unlink()
                     if attempt < attempts:
                         await asyncio.sleep(5)
             try:
@@ -503,6 +515,7 @@ async def main_async(args):
                     "browser": {"name": "chromium (Playwright, headless)", "version": browser.version},
                     "user_agent": cr.ua, "http_user_agent": cr.http_ua,
                     "network_exit": await asyncio.get_running_loop().run_in_executor(None, sitefetch.exit_info, cr.session),
+                    "plain_http": await asyncio.get_running_loop().run_in_executor(None, sitefetch.plain_http_check, cr.session),
                     "list": {"file": str(args.list), "name": list_name, "count": len(urls), **list_meta},
                     "crawl_settings": cfg["crawl"],
                     "license": "Data: CC BY 4.0",
@@ -510,7 +523,8 @@ async def main_async(args):
             if args.resume:  # the list may have been extended with --limit; record the commit of each run
                 survey["list"]["count"] = len(urls)
                 survey.setdefault("resumed", []).append({"at": dt.datetime.now().astimezone().isoformat(timespec="seconds"),
-                                                         "git_commit": git_commit(), "count": len(urls)})
+                                                         "git_commit": git_commit(), "count": len(urls),
+                                                         "plain_http": await asyncio.get_running_loop().run_in_executor(None, sitefetch.plain_http_check, cr.session)})
             (out / "survey.json").write_text(json.dumps(survey, indent=1), encoding="utf-8")
             sem = asyncio.Semaphore(int(cfg["crawl"]["concurrency"]))
 

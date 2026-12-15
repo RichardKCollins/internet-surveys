@@ -1,0 +1,491 @@
+{
+ "domain": "ezviz7.com",
+ "checked": "2026-12-15T19:30:31+00:00",
+ "note": "Probes ran from the survey runner; DNS answers are from public DNS (dns.google), not the runner's resolver. Check plain_http_works: some runners cannot reach port 80 at all.",
+ "plain_http_works": false,
+ "rdap_domain": {
+  "url": "https://rdap.org/domain/ezviz7.com",
+  "status_code": 200,
+  "handle": "1842619258_DOMAIN_COM-VRSN",
+  "name": "EZVIZ7.COM",
+  "country": null,
+  "range": null,
+  "events": [
+   {
+    "eventAction": "registration",
+    "eventDate": "2014-01-13T11:36:28Z"
+   },
+   {
+    "eventAction": "expiration",
+    "eventDate": "2027-01-13T11:36:28Z"
+   },
+   {
+    "eventAction": "last changed",
+    "eventDate": "2025-12-30T01:16:17Z"
+   },
+   {
+    "eventAction": "last update of RDAP database",
+    "eventDate": "2026-12-15T19:30:15Z"
+   }
+  ],
+  "status": [
+   "active"
+  ],
+  "nameservers": [
+   "DNS11.HICHINA.COM",
+   "DNS12.HICHINA.COM"
+  ],
+  "entities": [
+   {
+    "roles": [
+     "registrar"
+    ],
+    "fn": "Alibaba Cloud Computing (Beijing) Co., Ltd.",
+    "org": null,
+    "country": null
+   }
+  ],
+  "remarks": null
+ },
+ "dns": {
+  "ezviz7.com NS": {
+   "status": 0,
+   "answer": [
+    "dns12.hichina.com.",
+    "dns11.hichina.com."
+   ],
+   "authority": []
+  },
+  "ezviz7.com SOA": {
+   "status": 0,
+   "answer": [
+    "dns11.hichina.com. hostmaster.hichina.com. 2026082617 3600 1200 86400 600"
+   ],
+   "authority": []
+  },
+  "ezviz7.com MX": {
+   "status": 0,
+   "answer": [
+    "10 mail.ezviz7.com."
+   ],
+   "authority": []
+  },
+  "ezviz7.com TXT": {
+   "status": 0,
+   "answer": [
+    "EwlhuvnTwEN5ejNciYlbeuAqIYtP140sAlaUAdNJ+mg=",
+    "v=spf1 ip4:115.236.50.29 a:delivery.antispamcloud.com -all"
+   ],
+   "authority": []
+  },
+  "ezviz7.com CAA": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "dns11.hichina.com. hostmaster.hichina.com. 2026082617 3600 1200 86400 600"
+   ]
+  },
+  "ezviz7.com A": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "dns11.hichina.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600"
+   ]
+  },
+  "ezviz7.com AAAA": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "dns11.hichina.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600"
+   ]
+  },
+  "ezviz7.com CNAME": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "dns11.hichina.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600"
+   ]
+  },
+  "www.ezviz7.com A": {
+   "status": 0,
+   "answer": [
+    "us.ezviz7.com.",
+    "ezvizportal-1414028875.us-east-1.elb.amazonaws.com.",
+    "52.86.62.232",
+    "184.192.63.72"
+   ],
+   "authority": []
+  },
+  "www.ezviz7.com AAAA": {
+   "status": 0,
+   "answer": [
+    "us.ezviz7.com.",
+    "ezvizportal-1414028875.us-east-1.elb.amazonaws.com."
+   ],
+   "authority": [
+    "ns-1119.awsdns-11.org. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 60"
+   ]
+  },
+  "www.ezviz7.com CNAME": {
+   "status": 0,
+   "answer": [
+    "us.ezviz7.com."
+   ],
+   "authority": []
+  },
+  "us.ezviz7.com A": {
+   "status": 0,
+   "answer": [
+    "ezvizportal-1414028875.us-east-1.elb.amazonaws.com.",
+    "52.86.62.232",
+    "184.192.63.72"
+   ],
+   "authority": []
+  },
+  "us.ezviz7.com AAAA": {
+   "status": 0,
+   "answer": [
+    "ezvizportal-1414028875.us-east-1.elb.amazonaws.com."
+   ],
+   "authority": [
+    "ns-1119.awsdns-11.org. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 60"
+   ]
+  },
+  "us.ezviz7.com CNAME": {
+   "status": 0,
+   "answer": [
+    "ezvizportal-1414028875.us-east-1.elb.amazonaws.com."
+   ],
+   "authority": []
+  },
+  "www.ezvizlife.com A": {
+   "status": 0,
+   "answer": [
+    "ec2-ext-alb-ovs-mall-807673617.us-east-1.elb.amazonaws.com.",
+    "100.25.7.193",
+    "23.20.111.118"
+   ],
+   "authority": []
+  },
+  "www.ezvizlife.com AAAA": {
+   "status": 0,
+   "answer": [
+    "ec2-ext-alb-ovs-mall-807673617.us-east-1.elb.amazonaws.com."
+   ],
+   "authority": [
+    "ns-1119.awsdns-11.org. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 60"
+   ]
+  },
+  "www.ezvizlife.com CNAME": {
+   "status": 0,
+   "answer": [
+    "ec2-ext-alb-ovs-mall-807673617.us-east-1.elb.amazonaws.com."
+   ],
+   "authority": []
+  }
+ },
+ "ip_rdap": {
+  "100.25.7.193": {
+   "url": "https://rdap.org/ip/100.25.7.193",
+   "status_code": 200,
+   "handle": "NET-100-24-0-0-1",
+   "name": "AMAZON-IAD",
+   "country": null,
+   "range": [
+    "100.24.0.0",
+    "100.31.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2018-04-25T15:03:25-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2018-04-25T15:03:25-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon Data Services Northern Virginia",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "115.236.50.29": {
+   "url": "https://rdap.org/ip/115.236.50.29",
+   "status_code": 200,
+   "handle": "115.236.50.0 - 115.236.50.31",
+   "name": "HZ-DIGITAL",
+   "country": "CN",
+   "range": [
+    "115.236.50.0",
+    "115.236.50.31"
+   ],
+   "events": [
+    {
+     "eventAction": "registration",
+     "eventDate": "2010-12-22T10:28:03Z"
+    },
+    {
+     "eventAction": "last changed",
+     "eventDate": "2021-06-24T07:46:07Z"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "technical"
+     ],
+     "fn": "CHINANET-ZJ Hangzhou",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "administrative"
+     ],
+     "fn": "Wu Guyu",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "abuse"
+     ],
+     "fn": "IRT-CHINANET-ZJ",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": [
+    "Hangzhou Hikvision Digital Technology Co., Ltd. "
+   ]
+  },
+  "184.192.63.72": {
+   "url": "https://rdap.org/ip/184.192.63.72",
+   "status_code": 200,
+   "handle": "NET-184-192-0-0-1",
+   "name": "AMAZO-4",
+   "country": null,
+   "range": [
+    "184.192.0.0",
+    "184.255.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2025-11-25T07:03:52-05:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2025-11-25T07:03:52-05:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon.com, Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "23.20.111.118": {
+   "url": "https://rdap.org/ip/23.20.111.118",
+   "status_code": 200,
+   "handle": "NET-23-20-0-0-2",
+   "name": "AMAZON-IAD",
+   "country": null,
+   "range": [
+    "23.20.0.0",
+    "23.23.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2020-04-16T15:50:28-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2020-04-16T15:50:28-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon Data Services Northern Virginia",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "52.86.62.232": {
+   "url": "https://rdap.arin.net/registry/ip/52.86.62.232",
+   "status_code": 200,
+   "handle": "NET-52-84-0-0-1",
+   "name": "AT-88-Z",
+   "country": null,
+   "range": [
+    "52.84.0.0",
+    "52.95.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2022-03-21T21:36:13-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "1991-12-19T00:00:00-05:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon Technologies Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  }
+ },
+ "certificates": [
+  {
+   "host": "ezviz7.com",
+   "error": "SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)"
+  },
+  {
+   "host": "www.ezviz7.com",
+   "tls": "TLSv1.2",
+   "openssl": [
+    "subject=C=CN, ST=Zhejiang, L=Hangzhou, OU=IT, O=Hangzhou Ezviz Software Co., Ltd., CN=*.ezviz7.com",
+    "issuer=C=BE, O=GlobalSign nv-sa, CN=GlobalSign RSA OV SSL CA 2018",
+    "notBefore=Nov 19 10:07:02 2019 GMT",
+    "notAfter=Nov 11 08:40:30 2020 GMT",
+    "serial=74633FFA94C9B471A7195249",
+    "X509v3 Subject Alternative Name: ",
+    "    DNS:*.ezviz7.com, DNS:ezviz7.com"
+   ]
+  },
+  {
+   "host": "us.ezviz7.com",
+   "tls": "TLSv1.2",
+   "openssl": [
+    "subject=C=CN, ST=Zhejiang, L=Hangzhou, OU=IT, O=Hangzhou Ezviz Software Co., Ltd., CN=*.ezviz7.com",
+    "issuer=C=BE, O=GlobalSign nv-sa, CN=GlobalSign RSA OV SSL CA 2018",
+    "notBefore=Nov 19 10:07:02 2019 GMT",
+    "notAfter=Nov 11 08:40:30 2020 GMT",
+    "serial=74633FFA94C9B471A7195249",
+    "X509v3 Subject Alternative Name: ",
+    "    DNS:*.ezviz7.com, DNS:ezviz7.com"
+   ]
+  },
+  {
+   "host": "www.ezvizlife.com",
+   "tls": "TLSv1.2",
+   "openssl": [
+    "subject=C=CN, ST=浙江, L=杭州, O=Hangzhou Ezviz Network Co., Ltd., CN=*.ezvizlife.com",
+    "issuer=C=BE, O=GlobalSign nv-sa, CN=GlobalSign GCC R46 OV TLS CA 2025",
+    "notBefore=Dec  2 03:12:14 2026 GMT",
+    "notAfter=Jun  3 06:31:08 2027 GMT",
+    "serial=305200059A3CFBC76B838187",
+    "X509v3 Subject Alternative Name: ",
+    "    DNS:*.ezvizlife.com, DNS:ezvizlife.com"
+   ]
+  }
+ ],
+ "http": [
+  {
+   "url": "http://ezviz7.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "url": "https://ezviz7.com/",
+   "error": "SSLError: HTTPSConnectionPool(host='ezviz7.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF o"
+  },
+  {
+   "url": "http://www.ezviz7.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "url": "https://www.ezviz7.com/",
+   "status": 302,
+   "location": "http://www.ezvizlife.com/",
+   "server": "Tengine",
+   "content_type": "text/html",
+   "bytes": 258,
+   "title": "302 Found"
+  },
+  {
+   "url": "http://us.ezviz7.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "url": "https://us.ezviz7.com/",
+   "status": 302,
+   "location": "http://www.ezvizlife.com/",
+   "server": "Tengine",
+   "content_type": "text/html",
+   "bytes": 258,
+   "title": "302 Found"
+  },
+  {
+   "url": "http://www.ezvizlife.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "url": "https://www.ezvizlife.com/",
+   "status": 301,
+   "location": "https://www.ezviz.com/",
+   "server": "Tengine",
+   "content_type": "text/html",
+   "bytes": 278,
+   "title": "301 Moved Permanently"
+  }
+ ],
+ "plain_http_control": [
+  {
+   "url": "http://neverssl.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "url": "http://example.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  }
+ ]
+}

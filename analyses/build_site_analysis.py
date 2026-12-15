@@ -94,7 +94,10 @@ def main():
     if notes.get("gatekeeper"):
         i = [k for k, _ in toc].index("openness") + 1
         toc.insert(i, ("gatekeeper", notes.get("gatekeeper_title", "Gatekeeper role")))
-    toc = [(k, t) for k, t in toc if k in ("method", "files") or notes.get(k)]
+    toc = [(k, t) for k, t in toc if k in ("method", "files") or notes.get(k)
+           or (r["ok"] and k in ("weight", "timing", "cookies", "telemetry", "security", "machine", "tech"))]
+    if not r["ok"]:  # nothing loaded: no measurement sections
+        toc = [(k, t) for k, t in toc if k not in ("weight", "timing", "cookies", "telemetry", "security", "machine", "tech")]
     a("<nav><p>Contents</p><ol>" + "".join(f'<li><a href="#{k}">{e(t)}</a></li>' for k, t in toc) + "</ol></nav>")
     order = [k for k, _ in toc]
     sec = lambda k: a(f'<h2 id="{k}">{order.index(k) + 1}. {e(dict(toc)[k])}</h2>')
@@ -109,7 +112,8 @@ def main():
     hops = " → ".join(f'{e(h["url"])} ({h["status"]})' for h in r["redirect_hops"]) or e(r["input_url"])
     rows = [["Page", hops],
             ["Why this site", f'Rank {rank} on <a href="{e(survey["list"].get("tranco_list_url", ""))}">Tranco list {e(survey["list"].get("tranco_list_id", ""))}</a>' if rank else "From the survey list"],
-            ["When", f'{ct(meta.get("started"))} to {ct(meta.get("finished"))}'],
+            ["When", f'{ct(meta.get("started"))} to {ct(meta.get("finished"))}' if meta.get("started") else
+             "Not recorded in meta.json (failed visit, engine before the fix); public DNS checked " + ct((r.get("dns_public") or {}).get("checked"))],
             ["Browser", f'{e(survey["browser"]["name"])} {e(survey["browser"]["version"])}; fresh profile; 1366×768; locale en-US; no clicks'],
             ["User agent", f'<code>{e(survey["user_agent"])}</code>'],
             ["Network", e(survey["runner"].get("network", "")) + f' Exit address checked at the start of the run with {e(ex.get("service", "?"))}: '
@@ -119,91 +123,92 @@ def main():
             ["Survey data", f'<a href="{rel}compare.html">compare.html</a> · <a href="{rel}results.jsonl">results.jsonl</a> (record n={n})']]
     a(table(["Item", "Value"], rows))
 
-    sec("weight")
-    bt, bb = r["requests_by_type"], r["bytes_by_type"]
-    rows = [[e(k), num(bt[k]), num(bb.get(k, 0))] for k in sorted(bt, key=lambda k: -bb.get(k, 0))]
-    rows.append(["<strong>Total</strong>", num(r["requests"]), num(r["bytes_transfer"])])
-    a(table(["Request class", "Requests", "Transferred bytes"], rows, numeric=(1, 2)))
-    js_share = (100 * r["js_bytes"] / r["bytes_transfer"]) if r["bytes_transfer"] else None
-    a(table(["Measure", "Value"], [
-        ["Transferred (compressed bodies, headers excluded)", num(r["bytes_transfer"], "bytes")],
-        ["Decoded", num(r["bytes_decoded"], "bytes")],
-        ["JavaScript transferred / decoded", f'{num(r["js_bytes"])} / {num(r["js_bytes_decoded"])} bytes' + (f" ({js_share:.1f}% of transferred)" if js_share is not None else "")],
-        ["JavaScript parsed in main frame / never executed", f'{num(r["js_coverage_total_chars"])} chars / {num(r["js_coverage_unused_pct"])}%'],
-        ["Images transferred", num(r["image_bytes"], "bytes")],
-        ["Failed requests", num(r["failed_requests"])],
-        ["Protocols", e(", ".join(f"{k}: {v}" for k, v in r["protocols"].items()))],
-        ["DOM elements / scripts / iframes / images", f'{num(r["elements"])} / {num(r["scripts"])} / {num(r["iframes"])} / {num(r["images"])}'],
-        ["Visible text", f'{num(r["text_chars"])} characters, {num(r["text_words"])} words'],
-        ["Transferred bytes per visible word", num(r["bytes_per_word"])],
-    ]))
-    a(N("weight"))
+    if r["ok"]:
+        sec("weight")
+        bt, bb = r["requests_by_type"], r["bytes_by_type"]
+        rows = [[e(k), num(bt[k]), num(bb.get(k, 0))] for k in sorted(bt, key=lambda k: -bb.get(k, 0))]
+        rows.append(["<strong>Total</strong>", num(r["requests"]), num(r["bytes_transfer"])])
+        a(table(["Request class", "Requests", "Transferred bytes"], rows, numeric=(1, 2)))
+        js_share = (100 * r["js_bytes"] / r["bytes_transfer"]) if r["bytes_transfer"] else None
+        a(table(["Measure", "Value"], [
+            ["Transferred (compressed bodies, headers excluded)", num(r["bytes_transfer"], "bytes")],
+            ["Decoded", num(r["bytes_decoded"], "bytes")],
+            ["JavaScript transferred / decoded", f'{num(r["js_bytes"])} / {num(r["js_bytes_decoded"])} bytes' + (f" ({js_share:.1f}% of transferred)" if js_share is not None else "")],
+            ["JavaScript parsed in main frame / never executed", f'{num(r["js_coverage_total_chars"])} chars / {num(r["js_coverage_unused_pct"])}%'],
+            ["Images transferred", num(r["image_bytes"], "bytes")],
+            ["Failed requests", num(r["failed_requests"])],
+            ["Protocols", e(", ".join(f"{k}: {v}" for k, v in r["protocols"].items()))],
+            ["DOM elements / scripts / iframes / images", f'{num(r["elements"])} / {num(r["scripts"])} / {num(r["iframes"])} / {num(r["images"])}'],
+            ["Visible text", f'{num(r["text_chars"])} characters, {num(r["text_words"])} words'],
+            ["Transferred bytes per visible word", num(r["bytes_per_word"])],
+        ]))
+        a(N("weight"))
 
-    sec("timing")
-    a(table(["Milestone (ms from navigation start)", "ms"], [
-        ["Redirects (HAR time of 3xx responses)", num(r["redirect_ms"])],
-        ["Navigation start to final-document fetch (redirects and setup)", num(r["pre_fetch_ms"])],
-        ["First byte of final document, including redirects", num(r["ttfb_ms"])],
-        ["First byte of final document, from its own fetch start", num(r["ttfb_final_doc_ms"])],
-        ["First contentful paint", num(r["fcp_ms"])],
-        [f'Largest contentful paint (element: {e(str(r["lcp_element"]))})', num(r["lcp_ms"])],
-        ["DOMContentLoaded", num(r["dcl_ms"])], ["Load event", num(r["load_ms"])],
-        ["Long tasks, total", num(r["long_task_ms"])], ["Cumulative layout shift", num(r["cls"])],
-        ["Timeouts", e(", ".join(r["timeouts"]) or "none")]], numeric=(1,)))
-    a(N("timing"))
+        sec("timing")
+        a(table(["Milestone (ms from navigation start)", "ms"], [
+            ["Redirects (HAR time of 3xx responses)", num(r["redirect_ms"])],
+            ["Navigation start to final-document fetch (redirects and setup)", num(r["pre_fetch_ms"])],
+            ["First byte of final document, including redirects", num(r["ttfb_ms"])],
+            ["First byte of final document, from its own fetch start", num(r["ttfb_final_doc_ms"])],
+            ["First contentful paint", num(r["fcp_ms"])],
+            [f'Largest contentful paint (element: {e(str(r["lcp_element"]))})', num(r["lcp_ms"])],
+            ["DOMContentLoaded", num(r["dcl_ms"])], ["Load event", num(r["load_ms"])],
+            ["Long tasks, total", num(r["long_task_ms"])], ["Cumulative layout shift", num(r["cls"])],
+            ["Timeouts", e(", ".join(r["timeouts"]) or "none")]], numeric=(1,)))
+        a(N("timing"))
 
-    sec("cookies")
-    a(f'<p>{num(r["cookies"])} cookies were in the browser after the page settled, before any click: '
-      f'{num(r["cookies"] - r["cookies_third_party"])} first-party and {num(r["cookies_third_party"])} third-party '
-      f'({num(r["cookies_third_party_other_org"])} from other organizations). {num(r["cookies_long_lived"])} live more than 30 days; '
-      f'the longest lives {num(r["cookies_max_days"])} days. {num(r["cookies_not_secure"])} lack the Secure flag; '
-      f'{num(r["cookies_samesite_none"])} are SameSite=None. localStorage keys: {num(r["local_storage_keys"])}. '
-      f'Each row was checked against the Set-Cookie headers in the HAR and the browser cookie store (<a href="{raw}meta.json">meta.json</a>).</p>')
-    if r["cookie_details"]:
-        cd = sorted(r["cookie_details"], key=lambda c: (c["party"] != "first", -(c["lifetime_days"] or 0)))
-        a(table(["Cookie", "Domain", "Party", "Organization", "Lifetime (days)", "Secure", "HttpOnly", "SameSite (as sent)", "Times set"],
-                [[f'<code>{e(c["name"][:48])}</code>', e(c["domain"] or ""), e(c["party"]), e(c["organization"] or "unknown"),
-                  num(c["lifetime_days"]) if c["lifetime_days"] is not None else "session", num(c["secure"]), num(c["http_only"]),
-                  e(str(c["same_site_attribute"] or "not set")), num(c["set_events"])] for c in cd], numeric=(4, 8)))
-    a(N("cookies"))
+        sec("cookies")
+        a(f'<p>{num(r["cookies"])} cookies were in the browser after the page settled, before any click: '
+          f'{num(r["cookies"] - r["cookies_third_party"])} first-party and {num(r["cookies_third_party"])} third-party '
+          f'({num(r["cookies_third_party_other_org"])} from other organizations). {num(r["cookies_long_lived"])} live more than 30 days; '
+          f'the longest lives {num(r["cookies_max_days"])} days. {num(r["cookies_not_secure"])} lack the Secure flag; '
+          f'{num(r["cookies_samesite_none"])} are SameSite=None. localStorage keys: {num(r["local_storage_keys"])}. '
+          f'Each row was checked against the Set-Cookie headers in the HAR and the browser cookie store (<a href="{raw}meta.json">meta.json</a>).</p>')
+        if r["cookie_details"]:
+            cd = sorted(r["cookie_details"], key=lambda c: (c["party"] != "first", -(c["lifetime_days"] or 0)))
+            a(table(["Cookie", "Domain", "Party", "Organization", "Lifetime (days)", "Secure", "HttpOnly", "SameSite (as sent)", "Times set"],
+                    [[f'<code>{e(c["name"][:48])}</code>', e(c["domain"] or ""), e(c["party"]), e(c["organization"] or "unknown"),
+                      num(c["lifetime_days"]) if c["lifetime_days"] is not None else "session", num(c["secure"]), num(c["http_only"]),
+                      e(str(c["same_site_attribute"] or "not set")), num(c["set_events"])] for c in cd], numeric=(4, 8)))
+        a(N("cookies"))
 
-    sec("telemetry")
-    if r["telemetry_endpoints"]:
-        a(f'<p>{num(r["telemetry_requests"])} requests ({num(r["telemetry_bytes"])} bytes) were classed as beacons or telemetry: '
-          'the browser ping type, collector-like paths, or empty 204 replies.</p>')
-        a(table(["Endpoint", "Requests"], [[f'<code>{e(t["endpoint"])}</code>', num(t["count"])] for t in r["telemetry_endpoints"]], numeric=(1,)))
-    else:
-        a("<p>No requests were classed as telemetry.</p>")
-    a(N("telemetry"))
+        sec("telemetry")
+        if r["telemetry_endpoints"]:
+            a(f'<p>{num(r["telemetry_requests"])} requests ({num(r["telemetry_bytes"])} bytes) were classed as beacons or telemetry: '
+              'the browser ping type, collector-like paths, or empty 204 replies.</p>')
+            a(table(["Endpoint", "Requests"], [[f'<code>{e(t["endpoint"])}</code>', num(t["count"])] for t in r["telemetry_endpoints"]], numeric=(1,)))
+        else:
+            a("<p>No requests were classed as telemetry.</p>")
+        a(N("telemetry"))
 
-    sec("security")
-    hp = r["hsts_preload"] or {}
-    a(table(["Item", "Observed"], [
-        ["HTTPS / TLS", e(str(r["tls_protocol"]))],
-        ["Strict-Transport-Security on final document", f'<code>{e(r["hsts"])}</code>' if r["hsts"] else "<strong>absent</strong>"],
-        ["HSTS on redirect responses", e("; ".join(str(x) if x else "absent" for x in r["hsts_on_redirects"])) or "no redirects"],
-        ["Chromium HSTS preload list", (f'preloaded via entry <code>{e(hp["entry"])}</code> (include_subdomains: {num(hp.get("include_subdomains"))})' if hp.get("preloaded")
-                                        else "not preloaded" if hp else "not checked") + (f'; list commit <code>{e(str(hp.get("list_commit"))[:10])}</code>, checked {ct(hp.get("checked"))}' if hp else "")],
-        ["Content-Security-Policy", "enforced" if r["csp_enforced"] else ("report-only" if r["csp_report_only"] else "absent")],
-        ["Security headers present", e(", ".join(r["security_headers"]) or "none")],
-        ["Client hints requested (Accept-CH)", e(", ".join(r["accept_ch"]) or "none")],
-        ["Server header", e(str(r["server"]))]]))
-    a(N("security"))
+        sec("security")
+        hp = r["hsts_preload"] or {}
+        a(table(["Item", "Observed"], [
+            ["HTTPS / TLS", e(str(r["tls_protocol"]))],
+            ["Strict-Transport-Security on final document", f'<code>{e(r["hsts"])}</code>' if r["hsts"] else "<strong>absent</strong>"],
+            ["HSTS on redirect responses", e("; ".join(str(x) if x else "absent" for x in r["hsts_on_redirects"])) or "no redirects"],
+            ["Chromium HSTS preload list", (f'preloaded via entry <code>{e(hp["entry"])}</code> (include_subdomains: {num(hp.get("include_subdomains"))})' if hp.get("preloaded")
+                                            else "not preloaded" if hp else "not checked") + (f'; list commit <code>{e(str(hp.get("list_commit"))[:10])}</code>, checked {ct(hp.get("checked"))}' if hp else "")],
+            ["Content-Security-Policy", "enforced" if r["csp_enforced"] else ("report-only" if r["csp_report_only"] else "absent")],
+            ["Security headers present", e(", ".join(r["security_headers"]) or "none")],
+            ["Client hints requested (Accept-CH)", e(", ".join(r["accept_ch"]) or "none")],
+            ["Server header", e(str(r["server"]))]]))
+        a(N("security"))
 
-    sec("machine")
-    ll = r["legal_links"] or {}
-    a(table(["Item", "Observed"], [
-        ["Title / lang", f'{e(str(r["title"]))} / {e(str(r["lang"]))}'],
-        ["Meta description / canonical", f'{num(r["meta_description"])} / {num(r["canonical"])}'],
-        ["OpenGraph tags / JSON-LD blocks / microdata items", f'{num(r["opengraph"])} / {num(r["jsonld_blocks"])} / {num(r["microdata_items"])}'],
-        ["JSON-LD types", e(", ".join(f"{k} ({v})" for k, v in r["jsonld_types"].items()) or "none")],
-        ["RSS/Atom feeds", num(r["feeds"])],
-        ["robots.txt", f'{num(r["robots_txt"])} ({num(r["robots_sitemaps"])} sitemap lines)'],
-        ["Sitemap", f'{e(str(r["sitemap_kind"]))} (HTTP {e(str(r["sitemap_status"]))}, {num(r["sitemap_entries"])} entries in first 512 KB)'],
-        ["security.txt with Contact", num(r["security_txt"])],
-        ["ads.txt", f'{num(r["ads_txt"])} ({num(r["ads_txt_records"])} records)'],
-        ["Links on the page", e(", ".join(f'{k}: {"yes" if v else "no"}' for k, v in ll.items()))]]))
-    a(N("machine"))
+        sec("machine")
+        ll = r["legal_links"] or {}
+        a(table(["Item", "Observed"], [
+            ["Title / lang", f'{e(str(r["title"]))} / {e(str(r["lang"]))}'],
+            ["Meta description / canonical", f'{num(r["meta_description"])} / {num(r["canonical"])}'],
+            ["OpenGraph tags / JSON-LD blocks / microdata items", f'{num(r["opengraph"])} / {num(r["jsonld_blocks"])} / {num(r["microdata_items"])}'],
+            ["JSON-LD types", e(", ".join(f"{k} ({v})" for k, v in r["jsonld_types"].items()) or "none")],
+            ["RSS/Atom feeds", num(r["feeds"])],
+            ["robots.txt", f'{num(r["robots_txt"])} ({num(r["robots_sitemaps"])} sitemap lines)'],
+            ["Sitemap", f'{e(str(r["sitemap_kind"]))} (HTTP {e(str(r["sitemap_status"]))}, {num(r["sitemap_entries"])} entries in first 512 KB)'],
+            ["security.txt with Contact", num(r["security_txt"])],
+            ["ads.txt", f'{num(r["ads_txt"])} ({num(r["ads_txt_records"])} records)'],
+            ["Links on the page", e(", ".join(f'{k}: {"yes" if v else "no"}' for k, v in ll.items()))]]))
+        a(N("machine"))
 
     sec("openness")
     rows = []
@@ -225,16 +230,17 @@ def main():
         sec("gatekeeper")
         a(N("gatekeeper"))
 
-    sec("tech")
-    if r["technologies"]:
-        a(table(["Technology", "Categories", "Evidence"], [[e(k), e(", ".join(v["cats"])), e("; ".join(v["evidence"]))[:300]] for k, v in r["technologies"].items()]))
-    else:
-        a("<p>No technologies matched the signature set.</p>")
-    a(f'<p>Third parties: {num(r["third_party_domains"])} registrable domains, {num(r["third_party_requests"])} requests, {num(r["third_party_bytes"])} bytes. '
-      f'Same organization as the site: {num(r["third_party_same_org_domains"])} domains ({num(r["third_party_same_org_requests"])} requests). '
-      f'Other or unknown organizations: {num(r["third_party_other_org_domains"])} domains ({num(r["third_party_other_org_requests"])} requests)'
-      + (": " + e(", ".join(r["third_party_other_org_top"])) if r["third_party_other_org_top"] else "") + ".</p>")
-    a(N("tech"))
+    if r["ok"]:
+        sec("tech")
+        if r["technologies"]:
+            a(table(["Technology", "Categories", "Evidence"], [[e(k), e(", ".join(v["cats"])), e("; ".join(v["evidence"]))[:300]] for k, v in r["technologies"].items()]))
+        else:
+            a("<p>No technologies matched the signature set.</p>")
+        a(f'<p>Third parties: {num(r["third_party_domains"])} registrable domains, {num(r["third_party_requests"])} requests, {num(r["third_party_bytes"])} bytes. '
+          f'Same organization as the site: {num(r["third_party_same_org_domains"])} domains ({num(r["third_party_same_org_requests"])} requests). '
+          f'Other or unknown organizations: {num(r["third_party_other_org_domains"])} domains ({num(r["third_party_other_org_requests"])} requests)'
+          + (": " + e(", ".join(r["third_party_other_org_top"])) if r["third_party_other_org_top"] else "") + ".</p>")
+        a(N("tech"))
 
     sec("interpretation")
     a("<p><strong>Interpretation.</strong> The following connects the measurements to the organization's business model. It is reasoning, not measurement.</p>")
@@ -258,7 +264,8 @@ def main():
         [f'<a href="{rel}results.jsonl">results.jsonl</a> · <a href="{rel}results.parquet">results.parquet</a> · <a href="{rel}survey.sqlite">survey.sqlite</a>', "Canonical record and derived tables"],
         [f'<a href="{raw}har.json.gz">raw/{e(r["dir"])}/har.json.gz</a>', "Every request and response header (bodies omitted)"],
         [f'<a href="{raw}meta.json">meta.json</a> · <a href="{raw}site.json">site.json</a>', "Page record; robots.txt, sitemap, security.txt, ads.txt fetches"],
-        [f'<a href="{raw}page.html.gz">page.html.gz</a> · <a href="{raw}text.txt.gz">text.txt.gz</a>', "Rendered HTML and visible text"]]))
+        [f'<a href="{raw}page.html.gz">page.html.gz</a> · <a href="{raw}text.txt.gz">text.txt.gz</a>', "Rendered HTML and visible text"]][: 5 if r["ok"] else 4]
+        + [[f'<a href="{e(f)}">{e(f)}</a>', e(d)] for f, d in notes.get("files_extra", [])]))
     a("<p>The raw/ folder stays on the machine that ran the survey and is not in git, because it holds copies of a third-party page.</p>")
     a('<footer><p>Internet Surveys, The Internet Foundation. Text and data: CC BY 4.0. Code: MIT. The screenshot is a copy of the site\'s page, kept for review; its content belongs to the site.</p></footer>\n</body>\n</html>')
     (adir / "index.html").write_text("\n".join(P), encoding="utf-8")

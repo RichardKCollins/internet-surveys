@@ -176,3 +176,54 @@ def exit_info(session, timeout=15):
         except (requests.RequestException, ValueError) as e:
             out.setdefault("errors", []).append(f"{url}: {type(e).__name__}")
     return out
+
+
+DOH_SERVICES = ["https://dns.google/resolve", "https://cloudflare-dns.com/dns-query"]
+
+
+def public_dns(session, host, timeout=10):
+    """A, AAAA and CNAME answers for a host from a public DNS-over-HTTPS resolver.
+
+    The local resolver of a runner can differ from public DNS (a proxy may invent
+    addresses, or a home router may filter). This records what public DNS says, so a
+    'connection closed' can be told apart from 'the name has no address at all'.
+    """
+    import datetime as dt
+    out = {"host": host, "checked": dt.datetime.now().astimezone().isoformat(timespec="seconds")}
+    for svc in DOH_SERVICES:
+        try:
+            ans, chain = {}, []
+            for t, code in (("A", 1), ("AAAA", 28)):
+                r = session.get(svc, params={"name": host, "type": t}, timeout=timeout, headers={"Accept": "application/dns-json"})
+                r.raise_for_status()
+                j = r.json()
+                ans[t] = [a["data"] for a in j.get("Answer", []) if a.get("type") == code]
+                ans["rcode_" + t] = j.get("Status")
+                chain += [a["data"] for a in j.get("Answer", []) if a.get("type") == 5 and a["data"] not in chain]
+            out.update(resolver=svc, a=ans["A"], aaaa=ans["AAAA"], cname=chain, rcode=ans["rcode_A"],
+                       has_address=bool(ans["A"] or ans["AAAA"]))
+            return out
+        except (requests.RequestException, ValueError, KeyError) as e:
+            out.setdefault("errors", []).append(f"{svc}: {type(e).__name__}")
+    return out
+
+
+PLAIN_HTTP_TESTS = ["http://neverssl.com/", "http://example.com/"]
+
+
+def plain_http_check(session, timeout=15):
+    """Can this runner make unencrypted HTTP (port 80) requests at all?
+
+    Some networks (proxies, corporate or cloud egress) refuse port 80. Then every
+    http:// result would be a runner artifact, not a property of the site.
+    """
+    import datetime as dt
+    out = {"checked": dt.datetime.now().astimezone().isoformat(timespec="seconds"), "tests": []}
+    for url in PLAIN_HTTP_TESTS:
+        try:
+            r = session.get(url, timeout=timeout, allow_redirects=False)
+            out["tests"].append({"url": url, "status": r.status_code})
+        except requests.RequestException as e:
+            out["tests"].append({"url": url, "error": f"{type(e).__name__}: {str(e)[:120]}"})
+    out["works"] = any("status" in t for t in out["tests"])
+    return out

@@ -182,7 +182,7 @@ The telemetry goes to Google (`ccm/collect`, `rmkt/collect`, `g/collect`), The T
 | HTTPS / TLS | TLS 1.3 |
 | Strict-Transport-Security on final document | `max-age=31536000; includeSubDomains` |
 | HSTS on redirect responses | max-age=15780000; includeSubDomains |
-| Chromium HSTS preload list | preloaded via entry `cloudflare.com` (include_subdomains: yes); list commit `1fad90b693`, checked Dec 15, 2026 1:13:16 PM CST |
+| Chromium HSTS preload list | preloaded via entry `cloudflare.com` (include_subdomains: yes); list commit `1fad90b693`, checked Dec 15, 2026 1:27:34 PM CST |
 | Content-Security-Policy | enforced |
 | Security headers present | strict-transport-security, content-security-policy, x-frame-options, x-content-type-options, referrer-policy, permissions-policy, cross-origin-opener-policy, cross-origin-resource-policy |
 | Client hints requested (Accept-CH) | none |

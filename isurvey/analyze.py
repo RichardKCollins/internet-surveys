@@ -208,7 +208,10 @@ def classify_challenge(meta, html, text_chars, techs, n_requests):
     protection = [n for n, v in techs.items() if "Bot protection" in v["cats"]]
     captchas = [n for n, v in techs.items() if "CAPTCHA" in v["cats"]]
     if not meta.get("ok"):
-        return {"value": "not-loaded", "confidence": "high", "evidence": [meta.get("error") or meta.get("skipped") or "no response"],
+        ev = [meta.get("error") or meta.get("skipped") or "no response"]
+        if (meta.get("dns_public") or {}).get("has_address") is False:
+            ev.append("public DNS has no A/AAAA address for the host")
+        return {"value": "not-loaded", "confidence": "high", "evidence": ev,
                 "protection": protection, "captcha_widgets": captchas}
     for name, pat in CHALLENGE_PATTERNS:
         m = re.search(pat, h)
@@ -465,6 +468,7 @@ def analyze_site(d: Path, sigs, orgs, survey_id="", hsts_preload=None):
     from .fields import NAMES, SCHEMA_VERSION
     meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
     site = json.loads((d / "site.json").read_text(encoding="utf-8")) if (d / "site.json").exists() else {}
+    meta.setdefault("dns_public", site.get("dns_public"))
     har = {}
     if (d / "har.json.gz").exists():
         try:
@@ -484,6 +488,9 @@ def analyze_site(d: Path, sigs, orgs, survey_id="", hsts_preload=None):
          "error": meta.get("error") or meta.get("skipped"), "attempt": meta.get("attempt")}
     r["offsite_redirect"] = bool(meta.get("final_url")) and site_of(meta["input_url"]) != first
     r["screenshot"] = f"raw/{d.name}/screenshot.png" if (d / "screenshot.png").exists() else None
+    dns = site.get("dns_public")
+    r["dns_public"] = dns
+    r["dns_public_has_address"] = dns.get("has_address") if dns and "has_address" in dns else None
 
     # ---- redirects
     hops = []
@@ -647,6 +654,15 @@ def analyze_site(d: Path, sigs, orgs, survey_id="", hsts_preload=None):
         for m in re.finditer(r'"@type"\s*:\s*"([^"]+)"', s):
             types[m.group(1)] += 1
     rob, sm = site.get("robots") or {}, site.get("sitemap") or {}
+    # A file that could not be fetched at all (no HTTP status) is unknown, not absent.
+    reached = lambda x: bool(x) and x.get("status") is not None
+    if not reached(rob):
+        rob = {}
+    if not reached(sm):
+        sm = {}
+    sec_txt, ads = site.get("security_txt"), site.get("ads_txt")
+    sec_txt = sec_txt if reached(sec_txt) else None
+    ads = ads if reached(ads) else None
     r.update(meta_description=bool((page.get("meta") or {}).get("description")) if page else None,
              canonical=bool(page.get("canonical")) if page else None,
              hreflang=page.get("hreflang_count"), opengraph=page.get("opengraph_count"),
@@ -655,9 +671,9 @@ def analyze_site(d: Path, sigs, orgs, survey_id="", hsts_preload=None):
              robots_txt=(rob.get("status") == 200 and bool(rob.get("looks_like_robots"))) if rob else None,
              robots_sitemaps=len(rob.get("sitemaps") or []) if rob else None,
              sitemap_status=sm.get("status"), sitemap_kind=sm.get("kind"), sitemap_entries=sm.get("loc_count_in_first_512KB"),
-             security_txt=bool((site.get("security_txt") or {}).get("has_contact")) if site.get("security_txt") else None,
-             ads_txt=bool((site.get("ads_txt") or {}).get("valid")) if site.get("ads_txt") else None,
-             ads_txt_records=(site.get("ads_txt") or {}).get("records"),
+             security_txt=bool(sec_txt.get("has_contact")) if sec_txt else None,
+             ads_txt=bool(ads.get("valid")) if ads else None,
+             ads_txt_records=ads.get("records") if ads else None,
              legal_links={k: bool(v) for k, v in (page.get("legal_links") or {}).items()},
              manifest=bool(page.get("manifest")) if page else None, service_worker=page.get("service_worker_controlled"))
 

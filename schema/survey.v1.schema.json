@@ -54,6 +54,10 @@
    "type": "object",
    "description": "hostname, platform, python, cpus"
   },
+  "plain_http": {
+   "type": "object",
+   "description": "Whether this runner can make plain http:// (port 80) requests at all: tests, works, checked. If works is false, http:// failures are runner artifacts"
+  },
   "network_exit": {
    "type": "object",
    "description": "Exit IP lookup at start: service, ip, country, country_iso, region, city, asn, asn_org, checked"

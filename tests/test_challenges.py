@@ -58,5 +58,12 @@ class ChallengeVendorTests(unittest.TestCase):
         self.assertIsNone(d["challenge_cleared"])
 
 
+    def test_not_loaded_no_public_dns(self):
+        meta = {"ok": False, "error": "net::ERR_CONNECTION_CLOSED", "dns_public": {"has_address": False}}
+        ch = classify_challenge(meta, "", 0, {}, 0)
+        self.assertEqual(ch["value"], "not-loaded")
+        self.assertIn("public DNS has no A/AAAA address for the host", ch["evidence"])
+
+
 if __name__ == "__main__":
     unittest.main()

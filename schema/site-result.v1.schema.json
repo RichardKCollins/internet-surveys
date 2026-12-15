@@ -17,6 +17,8 @@
   "status",
   "error",
   "attempt",
+  "dns_public",
+  "dns_public_has_address",
   "page_kind",
   "offsite_redirect",
   "screenshot",
@@ -230,6 +232,24 @@
    "description": "Attempt number that produced this record (1 = first try)",
    "x-unit": "count",
    "x-evidence": "meta.json: attempt"
+  },
+  "dns_public": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Public DNS-over-HTTPS answers for the input host: resolver, a, aaaa, cname, rcode, has_address, checked",
+   "x-unit": "record",
+   "x-evidence": "site.json: dns_public"
+  },
+  "dns_public_has_address": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "Public DNS returned an A or AAAA address for the input host (null if not checked)",
+   "x-unit": "flag",
+   "x-evidence": "site.json: dns_public.has_address"
   },
   "page_kind": {
    "type": "string",
