@@ -111,6 +111,7 @@ Written analyses that use survey data. Each is an observation to check, not a ve
 - [ezviz7.com: the #3 domain on the Tranco list has no website (Dec 15, 2026)](analyses/2026-12-15-ezviz7-com/index.html) ([Markdown](analyses/2026-12-15-ezviz7-com/index.md)): an EZVIZ (Hikvision group) device-cloud domain
 - [amazonaws.com: Amazon's cloud address space, and the 25 MB sales page a visitor gets (Dec 15, 2026)](analyses/2026-12-15-amazonaws-com/index.html) ([Markdown](analyses/2026-12-15-amazonaws-com/index.md))
 - [facebook.com: closed to this survey by robots.txt, open to 19 named crawlers (Dec 15, 2026)](analyses/2026-12-15-facebook-com/index.html) ([Markdown](analyses/2026-12-15-facebook-com/index.md))
+- [fbcdn.net: Meta's media delivery domain, closed to every crawler by robots.txt (Dec 15, 2026)](analyses/2026-12-15-fbcdn-net/index.html) ([Markdown](analyses/2026-12-15-fbcdn-net/index.md))
 
 ## Known limits
 

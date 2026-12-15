@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare sites: 2026-12-15-grokbot-box-tranco-Q2ZV4-from6</title>
+<style>
+body{font:14px/1.4 sans-serif;margin:1em} table{border-collapse:collapse} th,td{border:1px solid #bbb;padding:2px 6px;white-space:nowrap}
+th{background:#eee;cursor:pointer;position:sticky;top:0} td.num{text-align:right} small{font-weight:normal;color:#555}
+</style></head><body>
+<h1>Compare sites: 2026-12-15-grokbot-box-tranco-Q2ZV4-from6</h1>
+<p>1 sites. Runner: grokbot-box. Exit: United States (CLOUDFLARENET).
+Started Dec 15, 2026 1:54 PM CST (19:54 UTC). Canonical data: <a href="results.jsonl">results.jsonl</a> ·
+<a href="results.parquet">results.parquet</a> · <a href="survey.sqlite">survey.sqlite</a> · <a href="results.csv">results.csv</a>.
+Click a header to sort; click again to reverse.</p>
+<p><label>Filter rows: <input id="f" size="40" placeholder="text in any column"></label> <span id="c"></span></p>
+<table id="t"><thead><tr><th data-i="0" title="n">#</th><th data-i="1" title="site">Site</th><th data-i="2" title="organization">Organization</th><th data-i="3" title="page_kind">Kind</th><th data-i="4" title="status">HTTP</th><th data-i="5" title="redirects">Redirects<br><small>count</small></th><th data-i="6" title="requests">Requests<br><small>count</small></th><th data-i="7" title="bytes_transfer">Transferred<br><small>bytes</small></th><th data-i="8" title="bytes_decoded">Decoded<br><small>bytes</small></th><th data-i="9" title="js_bytes">JS<br><small>bytes</small></th><th data-i="10" title="js_coverage_unused_pct">Unused JS<br><small>%</small></th><th data-i="11" title="text_words">Words<br><small>count</small></th><th data-i="12" title="bytes_per_word">Bytes/word<br><small>bytes</small></th><th data-i="13" title="third_party_domains">3P domains<br><small>count</small></th><th data-i="14" title="third_party_other_org_domains">3P other org<br><small>count</small></th><th data-i="15" title="telemetry_requests">Telemetry<br><small>count</small></th><th data-i="16" title="cookies">Cookies<br><small>count</small></th><th data-i="17" title="cookies_third_party">3P cookies<br><small>count</small></th><th data-i="18" title="cookies_long_lived">Cookies &gt;30d<br><small>count</small></th><th data-i="19" title="cookies_max_days">Max cookie<br><small>days</small></th><th data-i="20" title="cookies_not_secure">Not Secure<br><small>count</small></th><th data-i="21" title="ttfb_ms">TTFB<br><small>ms</small></th><th data-i="22" title="ttfb_final_doc_ms">TTFB final doc<br><small>ms</small></th><th data-i="23" title="fcp_ms">FCP<br><small>ms</small></th><th data-i="24" title="lcp_ms">LCP<br><small>ms</small></th><th data-i="25" title="load_ms">Load<br><small>ms</small></th><th data-i="26" title="hsts">HSTS</th><th data-i="27" title="hsts_preload.preloaded">Preloaded</th><th data-i="28" title="csp_enforced">CSP</th><th data-i="29" title="robots_txt">robots</th><th data-i="30" title="sitemap_kind">Sitemap</th><th data-i="31" title="security_txt">security.txt</th><th data-i="32" title="jsonld_blocks">JSON-LD<br><small>count</small></th><th data-i="33" title="meta_description">Meta desc</th><th data-i="34" title="consent.value">Consent</th><th data-i="35" title="challenge.value">Challenge</th><th data-i="36" title="wall.value">Wall</th><th data-i="37" title="server">Server</th><th data-i="38" title="title">Title</th></tr></thead><tbody></tbody></table>
+<p>Data: CC BY 4.0. Field definitions: schema/site-result.v1.schema.json in the internet-surveys repository.</p>
+<script>
+const COLS = ["n", "site", "organization", "page_kind", "status", "redirects", "requests", "bytes_transfer", "bytes_decoded", "js_bytes", "js_coverage_unused_pct", "text_words", "bytes_per_word", "third_party_domains", "third_party_other_org_domains", "telemetry_requests", "cookies", "cookies_third_party", "cookies_long_lived", "cookies_max_days", "cookies_not_secure", "ttfb_ms", "ttfb_final_doc_ms", "fcp_ms", "lcp_ms", "load_ms", "hsts", "hsts_preload.preloaded", "csp_enforced", "robots_txt", "sitemap_kind", "security_txt", "jsonld_blocks", "meta_description", "consent.value", "challenge.value", "wall.value", "server", "title"];
+const ROWS = [[6, "fbcdn.net", "Meta", "robots-excluded", null, 0, 0, 0, 0, 0, null, null, null, 0, 0, 0, 0, 0, 0, null, 0, null, null, null, null, null, "no", "yes", "no", "yes", null, null, null, null, "n/a", "n/a", "n/a", null, null]];
+let key = 0, dir = 1;
+const tb = document.querySelector('#t tbody'), f = document.getElementById('f'), cnt = document.getElementById('c');
+function cell(v) { return v === null || v === undefined ? '' : (typeof v === 'number' ? v.toLocaleString('en-US') : String(v)); }
+function draw() {
+  const q = f.value.toLowerCase();
+  const rows = ROWS.filter(r => !q || r.some(v => cell(v).toLowerCase().includes(q)));
+  rows.sort((a, b) => {
+    const x = a[key], y = b[key];
+    if (x === y) return 0; if (x === null || x === undefined) return 1; if (y === null || y === undefined) return -1;
+    return (typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y))) * dir;
+  });
+  tb.innerHTML = '';
+  for (const r of rows) {
+    const tr = document.createElement('tr');
+    r.forEach(v => { const td = document.createElement('td'); td.textContent = cell(v); if (typeof v === 'number') td.className = 'num'; tr.appendChild(td); });
+    tb.appendChild(tr);
+  }
+  cnt.textContent = rows.length + ' of ' + ROWS.length + ' rows';
+}
+document.querySelectorAll('th').forEach(th => th.addEventListener('click', () => {
+  const i = +th.dataset.i; dir = (key === i) ? -dir : 1; key = i; draw(); }));
+f.addEventListener('input', draw);
+draw();
+</script>
+</body></html>

@@ -1,0 +1,10 @@
+{
+ "n": 6,
+ "input_url": "https://fbcdn.net/",
+ "ok": false,
+ "skipped": "robots",
+ "reason": "disallowed by robots.txt (Disallow: /)",
+ "checked": "2026-12-15T19:54:21+00:00",
+ "tool_version": "0.1.0",
+ "tool_commit": "1ff808ca73291f294bfb6c6c092ee09666bbfbeb+dirty"
+}

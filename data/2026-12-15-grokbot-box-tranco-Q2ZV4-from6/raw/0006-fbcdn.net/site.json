@@ -1,0 +1,28 @@
+{
+ "dns_public": {
+  "host": "fbcdn.net",
+  "checked": "2026-12-15T19:54:20+00:00",
+  "resolver": "https://dns.google/resolve",
+  "a": [
+   "57.144.180.1"
+  ],
+  "aaaa": [
+   "2a03:2880:f35a:1:face:b00c:0:25de"
+  ],
+  "cname": [],
+  "rcode": 0,
+  "has_address": true
+ },
+ "robots": {
+  "url": "https://fbcdn.net/robots.txt",
+  "status": 200,
+  "final_url": "https://fbcdn.net/robots.txt",
+  "content_type": "text/plain; charset=utf-8",
+  "bytes": 3400,
+  "truncated": false,
+  "sitemaps": [],
+  "lines": 185,
+  "looks_like_robots": true
+ },
+ "robots_decision": "disallowed by robots.txt (Disallow: /)"
+}

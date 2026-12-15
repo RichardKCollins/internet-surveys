@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fbcdn.net: Meta&#x27;s media delivery domain, closed to every crawler by robots.txt</title>
+<style>body{max-width:52em;margin:1em auto;padding:0 1em;font-family:sans-serif;line-height:1.5}table{border-collapse:collapse;margin:.5em 0 1em}th,td{border:1px solid #999;padding:2px 6px;text-align:left;vertical-align:top}td.n{text-align:right}img{max-width:100%;height:auto;border:1px solid #999}</style>
+</head>
+<body>
+<p>Internet Surveys · Analysis</p>
+<h1>fbcdn.net: Meta&#x27;s media delivery domain, closed to every crawler by robots.txt</h1>
+<p>Richard Collins, The Internet Foundation, with GrokBot · Written December 15, 2026 · Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>Part of <em>Internet Surveys</em>, an open tool that records what a page sends to a first-time visitor: a fresh browser, no history, no clicks, no consent given or refused. These are observations from one visit, to be checked, not verdicts. Broader surveys are a hope, not a promise. Sections marked <strong>Interpretation</strong> go beyond the measurements.</p>
+<nav><p>Contents</p><ol><li><a href="#org">The organization behind the page</a></li><li><a href="#domain">What this domain is and what a visitor gets</a></li><li><a href="#method">Method and conditions</a></li><li><a href="#openness">Openness: walls, challenges, consent</a></li><li><a href="#interpretation">Interpretation: the page and the business model</a></li><li><a href="#recommendations">Recommendations</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#files">Files and evidence</a></li></ol></nav>
+<h2 id="org">1. The organization behind the page</h2>
+<p><strong>Who.</strong> fbcdn.net is Meta Platforms, Inc.'s content delivery domain. The ownership evidence is direct (<a href="domain-evidence.json">domain-evidence.json</a>, checked Dec 15, 2026):</p>
+<ul>
+<li>The domain was registered on May 3, 2007, through RegistrarSafe, LLC, the registrar that also holds facebook.com. It is locked at both the registrar and the registry.</li>
+<li>It uses Meta's own name servers (a–d.ns.facebook.com).</li>
+<li>Its TLS certificate names "Meta Platforms, Inc., Menlo Park" and also covers fbsbx.com. The certificate on static.xx.fbcdn.net is the same wildcard that covers *.facebook.com and messenger.com.</li>
+<li>Its IPv6 addresses are in 2a03:2880::/29, which is registered to Meta Platforms Ireland Limited (RIPE).</li>
+<li>www.fbcdn.net is a CNAME for www.facebook.com.</li>
+</ul>
+<p><strong>What it is for.</strong> Meta describes the "Facebook Content Distribution Network (FBCDN)" as the system that "delivers photos and videos to people who use Facebook", built from layers of caches over its storage systems (<a href="https://research.facebook.com/blog/2016/4/the-evolution-of-advanced-caching-in-the-facebook-cdn/">Meta Research, Apr 7, 2016</a>). Host names such as static.xx.fbcdn.net (page code and styles) and scontent.xx.fbcdn.net (user photos and video) carry that traffic. Every Facebook and Instagram page view pulls from them, which is why the domain ranks #6 on Tranco even though nobody visits it as a website. Tranco's sources include DNS-based popularity, so infrastructure domains rank high (<a href="https://tranco-list.eu/">Tranco</a>).</p>
+<p><strong>Company.</strong> For Meta's business model, financials, scale, regulatory record and mission, see <a href="../2026-12-15-facebook-com/">the facebook.com analysis</a>. Its headline figures: 2025 revenue $201.0 billion, "substantially all" from advertising (<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">Meta Form 10-K for 2025</a>), and 3.64 billion daily active people across its apps in September 2026 (<a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">Q3 2026 results, Oct 21, 2026</a>).</p>
+<p><strong>Inferred motivation</strong> (<em>inference, not a stated fact</em>): a separate media domain is standard engineering for speed and caching, and it keeps facebook.com cookies off media requests. Keeping all crawlers off its root also keeps the photos and video that people post, which are the content of Meta's ad business, from being indexed or collected outside Meta's apps.</p>
+<h2 id="domain">2. What this domain is and what a visitor gets</h2>
+<p><strong>What happened.</strong> The survey did not visit the page. fbcdn.net's robots.txt (3,400 bytes, 184 lines, 37 user-agent groups) disallows <code>/</code> for <code>User-agent: *</code>. Our crawler identifies itself as InternetSurveys, is not named, and so is excluded. The engine recorded <code>page_kind = robots-excluded</code>. The HTTP probes in the domain-evidence check, the sitemap, security.txt and ads.txt were skipped for the same reason. Public DNS, RDAP, IP registry and TLS certificates are not page fetches, so they were recorded.</p>
+<p><strong>What the policy says</strong> (<a href="robots-matrix.json">robots-matrix.json</a>, a policy table with the file's size and SHA-256; checked Dec 15, 2026):</p>
+<ul>
+<li>It opens with the same notice as facebook.com: "Collection of data on Facebook through automated means is prohibited unless you have express written permission from Facebook…".</li>
+<li><strong>No crawler may fetch the root page.</strong> This differs from facebook.com, which allows 19 named search and preview crawlers onto <code>/</code>.</li>
+<li><strong>21 named crawlers may fetch three paths only:</strong> <code>/map_tile.php</code>, <code>/static_map.php</code> and <code>/security/hsts-pixel.gif</code>. These include Googlebot (and its image, video and news crawlers), Bingbot, msnbot, Applebot, DuckDuckBot, Slurp, Seznam, Teoma, LinkedIn, Pinterest, Twitter, Telegram, Discord, Meta's own facebookexternalhit, and the SEO tools Screaming Frog, Lumar and DeepCrawl.</li>
+<li><strong>Refused everywhere:</strong> GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended, Amazonbot, Brightbot, a token named <code>__usage_ai-training</code>, Yandex, PetalBot, Yeti, Scrapy, UptimeRobot, Viber and YaK, plus every unnamed agent.</li>
+<li>The sample photo path <code>/v/t39.30808-6/</code> and the code path <code>/rsrc.php/</code> are disallowed for every agent. As written, the policy keeps any media or code served from fbcdn.net itself out of every crawler's reach. Media on the scontent and static sub-hosts may have its own robots.txt; we did not check those files.</li>
+</ul>
+<p><strong>Transport.</strong> fbcdn.net is on Chromium's HSTS preload list (bulk-1-year entry, including subdomains), so browsers never use plain HTTP for it.</p>
+<h2 id="method">3. Method and conditions</h2>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>Page</td><td>https://fbcdn.net/</td></tr>
+<tr><td>Why this site</td><td>Rank 6 on <a href="https://tranco-list.eu/list/Q2ZV4/1000000">Tranco list Q2ZV4</a></td></tr>
+<tr><td>When</td><td>Not visited (robots.txt disallows our agent); robots.txt and DNS checked Dec 15, 2026 1:54:21 PM CST</td></tr>
+<tr><td>Browser</td><td>chromium (Playwright, headless) 160.0.8195.19; fresh profile; 1366×768; locale en-US; no clicks</td></tr>
+<tr><td>User agent</td><td><code>Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36 InternetSurveys/0.1.0 (+https://github.com/RichardKCollins/internet-surveys)</code></td></tr>
+<tr><td>Network</td><td>Datacenter-style network behind a proxy with synthetic DNS (198.18.x.x addresses). Exits via Cloudflare AS13335. Plain http:// (port 80) gets no reply from most hosts on this network. Timings and challenge rates are NOT representative of home users. Exit address checked at the start of the run with https://ifconfig.co/json: United States (Texas), AS13335 CLOUDFLARENET. <strong>Not representative of a home user.</strong></td></tr>
+<tr><td>Sample</td><td>One visit, one page, one moment</td></tr>
+<tr><td>Tool</td><td>internet-surveys 0.1.0, commit <code>1ff808ca7329</code></td></tr>
+<tr><td>Survey data</td><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-from6/compare.html">compare.html</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-from6/results.jsonl">results.jsonl</a> (record n=6)</td></tr>
+</table>
+<h2 id="openness">4. Openness: walls, challenges, consent</h2>
+<table>
+<tr><th>Classifier</th><th>Result (confidence)</th><th>Evidence</th></tr>
+<tr><td>Login / registration / paywall</td><td><strong>n/a</strong> (high)</td><td>page blocked or not loaded</td></tr>
+<tr><td>Bot challenge or block</td><td><strong>n/a</strong> (high)</td><td>not visited: disallowed by robots.txt (Disallow: /)</td></tr>
+<tr><td>Consent banner</td><td><strong>n/a</strong> (high)</td><td>page blocked or not loaded</td></tr>
+</table>
+<p>Page kind: <strong>robots-excluded</strong>; HTTP status None.</p>
+<table>
+<tr><th>Challenge detail</th><th>Value</th></tr>
+<tr><td>Challenge vendor</td><td>—</td></tr>
+<tr><td>Challenge type</td><td>—</td></tr>
+<tr><td>Cleared by itself</td><td>—</td></tr>
+<tr><td>Held (ms)</td><td>—</td></tr>
+<tr><td>Ray ID or similar</td><td>—</td></tr>
+<tr><td>Vendor names visible</td><td>—</td></tr>
+<tr><td>Share of visible text naming a vendor</td><td>—</td></tr>
+<tr><td>Share of first screen naming a vendor</td><td>—</td></tr>
+</table>
+<p>— means not applicable, or not recorded by the engine version used for this crawl.</p>
+<p>Not measured: the page was not visited. In structural terms fbcdn.net is a <strong>delivery domain closed to every crawler by policy</strong>. It is not meant to be browsed. Its contents are reachable only as embedded parts of Meta's own pages and apps.</p>
+<h2 id="interpretation">5. Interpretation: the page and the business model</h2>
+<p><strong>Interpretation.</strong> The following connects the measurements to the organization's business model. It is reasoning, not measurement.</p>
+<ul>
+<li><strong>Stricter than facebook.com.</strong> facebook.com lets search and preview crawlers read its entry pages. fbcdn.net lets them reach only map images and an HSTS test pixel. That fits a design where Meta's pages are the only front door to the media. Search engines can index pages that link to photos, but cannot crawl the photo host itself. This is interpretation.</li>
+<li><strong>Infrastructure in a top-sites list.</strong> Like amazonaws.com, fbcdn.net is in the top 10 because of the traffic it carries, not because people go there. A top-sites survey has to separate "places people visit" from "infrastructure every visit touches", or it will measure the wrong thing.</li>
+<li><strong>Cookies and domains.</strong> Serving media from a separate domain is the usual way to keep facebook.com's cookies off image requests. We could not observe this domain's cookie behavior here.</li>
+<li><strong>Richard Collins's view</strong> (opinion, not a finding): cookies began as an ad hoc, ad-driven mechanism that a few companies introduced and everyone else had to live with, including countless hand-written cookie challenges and no clear system-wide decision. A question for the data to test: in the pages that embed fbcdn.net, how many cookies and consent steps does a first-time visitor meet, and how many of them serve advertising?</li>
+</ul>
+<h2 id="recommendations">6. Recommendations</h2>
+<ul>
+<li><strong>For Meta:</strong> publish a short human-readable page at fbcdn.net/ that says what the domain is and who runs it, instead of leaving it blank to robots. Publish security.txt at a path robots.txt allows.</li>
+<li><strong>For this project:</strong> add a "domain role" label (website, CDN, API, DNS, tracking) to the organization map, so later reports can group infrastructure domains such as fbcdn.net, amazonaws.com, gstatic.com and akamai.net apart from visited sites. Measure fbcdn.net where it really appears: as a third party inside the pages that use it.</li>
+</ul>
+<h2 id="limitations">7. Limitations</h2>
+<ul><li>One sample: one visit, from one network, at one moment.</li><li>Transferred bytes are compressed bodies as Playwright's HAR reports them; HTTP header bytes are not counted.</li><li>The exit was a datacenter-style network (CLOUDFLARENET, United States). Timings, consent and bot treatment can differ at home and in other countries.</li><li>Organization ownership comes from an editable hand-made map; domains not in it count as other or unknown organizations.</li><li>Request bodies are not stored, so what beacons carried in their bodies is unknown.</li><li>JavaScript coverage is for the main frame only and counts characters.</li><li><strong>Not visited.</strong> Nothing about the page itself (weight, cookies, headers) was measured.</li>
+<li><strong>Policy table.</strong> It covers 6 sample paths for each named agent, matched under RFC 9309, the same matcher the engine uses. Real crawlers may interpret edge cases differently.</li>
+<li><strong>Sub-hosts.</strong> Only fbcdn.net/robots.txt was read. static.xx and scontent.xx may publish different files.</li>
+<li><strong>Box network.</strong> DNS and certificate checks came from this box, which exits via Cloudflare AS13335. Plain HTTP (port 80) does not work from this box.</li></ul>
+<h2 id="files">8. Files and evidence</h2>
+<table>
+<tr><th>File</th><th>What it is</th></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-from6/survey.json">survey.json</a></td><td>Survey metadata: time, list, browser, user agent, exit network</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-from6/results.jsonl">results.jsonl</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-from6/results.parquet">results.parquet</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-from6/survey.sqlite">survey.sqlite</a></td><td>Canonical record and derived tables</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-from6/raw/0006-fbcdn.net/meta.json">meta.json</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-from6/raw/0006-fbcdn.net/site.json">site.json</a></td><td>Page record; robots.txt, sitemap, security.txt, ads.txt fetches</td></tr>
+<tr><td><a href="robots-matrix.json">robots-matrix.json</a></td><td>fbcdn.net robots.txt as a policy table: size, SHA-256, notice, 37 agent groups, allowed/disallowed for 6 sample paths (python tools/robots_matrix.py)</td></tr>
+<tr><td><a href="domain-evidence.json">domain-evidence.json</a></td><td>RDAP, public DNS, IP registry and TLS certificates for fbcdn.net, www, static.xx and scontent.xx; HTTP probes skipped because robots.txt disallows them</td></tr>
+</table>
+<p>Raw files are third-party material kept as research evidence, not under CC BY; see <a href="../../RAW-DATA-NOTICE.md">RAW-DATA-NOTICE.md</a>.</p>
+<footer><p>Internet Surveys, The Internet Foundation. Text and data: CC BY 4.0. Code: MIT. The screenshot is a copy of the site's page, kept for review; its content belongs to the site.</p></footer>
+</body>
+</html>

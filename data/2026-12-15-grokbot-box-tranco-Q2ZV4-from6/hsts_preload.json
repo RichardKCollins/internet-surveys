@@ -1,0 +1,19 @@
+{
+ "source": "https://raw.githubusercontent.com/chromium/chromium/main/net/http/transport_security_state_static.json",
+ "chromium_commit": {
+  "sha": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
+  "date": "2026-12-14T15:12:38Z"
+ },
+ "checked": "2026-12-15T19:54:38+00:00",
+ "entries_in_list": 98069,
+ "hosts": {
+  "fbcdn.net": {
+   "preloaded": true,
+   "entry": "fbcdn.net",
+   "include_subdomains": true,
+   "policy": "bulk-1-year",
+   "list_commit": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
+   "checked": "2026-12-15T19:54:38+00:00"
+  }
+ }
+}

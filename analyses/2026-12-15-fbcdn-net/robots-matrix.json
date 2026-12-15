@@ -1,0 +1,325 @@
+{
+ "source": "https://fbcdn.net/robots.txt",
+ "status": 200,
+ "checked": "2026-12-15T19:55:26+00:00",
+ "bytes": 3400,
+ "sha256": "17d601824568141914b8889d631e92c35aa17dec0be3e567c762cb670202d53f",
+ "lines": 184,
+ "groups": 37,
+ "agents": 37,
+ "notice": [
+  "Notice: Collection of data on Facebook through automated means is",
+  "prohibited unless you have express written permission from Facebook",
+  "and may only be conducted for the limited purpose contained in said",
+  "permission.",
+  "All authorized user-agents listed on this page must comply with Meta’s",
+  "Automated Data Collection Terms available at:",
+  "https://www.facebook.com/legal/automated_data_collection_terms"
+ ],
+ "paths": [
+  "/",
+  "/map_tile.php",
+  "/static_map.php",
+  "/security/hsts-pixel.gif",
+  "/rsrc.php/",
+  "/v/t39.30808-6/"
+ ],
+ "allowed": {
+  "__usage_ai-training": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "amazonbot": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "applebot-extended": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "brightbot": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "claudebot": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "google-extended": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "gptbot": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "perplexitybot": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "petalbot": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "scrapy": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "uptimerobot": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "viberbot": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "yak": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "yandex": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "yeti": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "applebot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "bingbot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "deepcrawl": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "discordbot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "duckduckbot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "facebookexternalhit": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "googlebot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "googlebot-image": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "googlebot-video": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "googlebot-news": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "google-inspectiontool": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "lumar": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "linkedinbot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "msnbot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "pinterestbot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "screaming frog seo spider": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "seznambot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "slurp": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "teoma": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "telegrambot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "twitterbot": {
+   "/": false,
+   "/map_tile.php": true,
+   "/static_map.php": true,
+   "/security/hsts-pixel.gif": true,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  },
+  "*": {
+   "/": false,
+   "/map_tile.php": false,
+   "/static_map.php": false,
+   "/security/hsts-pixel.gif": false,
+   "/rsrc.php/": false,
+   "/v/t39.30808-6/": false
+  }
+ }
+}

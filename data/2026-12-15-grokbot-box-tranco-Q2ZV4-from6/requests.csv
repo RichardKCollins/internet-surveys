@@ -1,0 +1,1 @@
+survey_id,n,site,i,url,host,domain,organization,party,method,status,class,resource_type,mime,http_version,transfer_bytes,decoded_bytes,time_ms,started,server_ip,telemetry_reason,redirect_url,set_cookie_count

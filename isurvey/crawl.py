@@ -473,6 +473,9 @@ async def main_async(args):
     urls = read_url_list(args.list)
     if args.limit:
         urls = urls[: args.limit]
+    # --start N: begin at list position N; raw folders keep the list position (e.g. 0006-...)
+    first = max(1, args.start or 1)
+    urls = urls[first - 1:]
     runner = re.sub(r"[^A-Za-z0-9_-]", "-", cfg["runner"]["name"])
     list_name = args.list_name or Path(args.list).stem
     if args.resume:
@@ -517,12 +520,13 @@ async def main_async(args):
                     "user_agent": cr.ua, "http_user_agent": cr.http_ua,
                     "network_exit": await asyncio.get_running_loop().run_in_executor(None, sitefetch.exit_info, cr.session),
                     "plain_http": await asyncio.get_running_loop().run_in_executor(None, sitefetch.plain_http_check, cr.session),
-                    "list": {"file": str(args.list), "name": list_name, "count": len(urls), **list_meta},
+                    "list": {"file": str(args.list), "name": list_name, "count": len(urls), "start": first, **list_meta},
                     "crawl_settings": cfg["crawl"],
                     "license": "Data: CC BY 4.0",
                 }
             if args.resume:  # the list may have been extended with --limit; record the commit of each run
                 survey["list"]["count"] = len(urls)
+                survey["list"]["start"] = first
                 survey.setdefault("resumed", []).append({"at": dt.datetime.now().astimezone().isoformat(timespec="seconds"),
                                                          "git_commit": git_commit(), "count": len(urls),
                                                          "plain_http": await asyncio.get_running_loop().run_in_executor(None, sitefetch.plain_http_check, cr.session)})
@@ -537,7 +541,7 @@ async def main_async(args):
                     except Exception:
                         cr.err(n, u, "unexpected: " + traceback.format_exc().replace("\n", " | ")[:800])
 
-            await asyncio.gather(*(guarded(i + 1, u) for i, u in enumerate(urls)))
+            await asyncio.gather(*(guarded(i + 1, u) for i, u in enumerate(urls, start=first - 1)))
         await browser.close()
     survey["finished"] = dt.datetime.now().astimezone().isoformat(timespec="seconds")
     (out / "survey.json").write_text(json.dumps(survey, indent=1), encoding="utf-8")
@@ -553,6 +557,7 @@ def main():
     ap.add_argument("--data-dir", default="data")
     ap.add_argument("--limit", type=int, help="only the first N URLs")
     ap.add_argument("--concurrency", type=int)
+    ap.add_argument("--start", type=int, help="begin at this list position (1-based); with --limit N the run covers positions start..N")
     ap.add_argument("--resume", help="existing survey directory to continue")
     asyncio.run(main_async(ap.parse_args()))
 
