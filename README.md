@@ -106,7 +106,7 @@ Each returns a value, a confidence (high, medium, low) and the evidence.
 
 Written analyses that use survey data. Each is an observation to check, not a verdict. Each starts with "The organization behind the page": owner, business model, financials, scale, impact and mission, with cited sources and as-of dates. It then ties the page findings to the business model, labeled as interpretation. See the rules in [docs/ANALYSIS-GUIDE.md](docs/ANALYSIS-GUIDE.md).
 
-- [One visit to google.com: what a first-time visitor receives (Dec 15, 2026)](analyses/2026-12-15-google-com/index.html) ([Markdown](analyses/2026-12-15-google-com/index.md))
+- [google.com: what a first-time visitor receives (re-run, Dec 15, 2026)](analyses/2026-12-15-google-com/index.html) ([Markdown](analyses/2026-12-15-google-com/index.md)); the [first visit](analyses/2026-12-15-google-com/first-visit.html) is kept unchanged
 - [One visit to cloudflare.com, and Cloudflare as gatekeeper (Dec 15, 2026)](analyses/2026-12-15-cloudflare-com/index.html) ([Markdown](analyses/2026-12-15-cloudflare-com/index.md))
 - [ezviz7.com: the #3 domain on the Tranco list has no website (Dec 15, 2026)](analyses/2026-12-15-ezviz7-com/index.html) ([Markdown](analyses/2026-12-15-ezviz7-com/index.md)): an EZVIZ (Hikvision group) device-cloud domain
 - [amazonaws.com: Amazon's cloud address space, and the 25 MB sales page a visitor gets (Dec 15, 2026)](analyses/2026-12-15-amazonaws-com/index.html) ([Markdown](analyses/2026-12-15-amazonaws-com/index.md))

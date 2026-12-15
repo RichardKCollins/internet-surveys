@@ -1,0 +1,674 @@
+{
+ "domain": "google.com",
+ "checked": "2026-12-15T19:44:01+00:00",
+ "note": "Probes ran from the survey runner; DNS answers are from public DNS (dns.google), not the runner's resolver. Check plain_http_works: some runners cannot reach port 80 at all.",
+ "plain_http_works": false,
+ "rdap_domain": {
+  "url": "https://rdap.org/domain/google.com",
+  "status_code": 200,
+  "handle": "2138514_DOMAIN_COM-VRSN",
+  "name": "GOOGLE.COM",
+  "country": null,
+  "range": null,
+  "events": [
+   {
+    "eventAction": "registration",
+    "eventDate": "1997-09-15T04:00:00Z"
+   },
+   {
+    "eventAction": "expiration",
+    "eventDate": "2028-09-14T04:00:00Z"
+   },
+   {
+    "eventAction": "last changed",
+    "eventDate": "2019-09-09T15:39:04Z"
+   },
+   {
+    "eventAction": "last update of RDAP database",
+    "eventDate": "2026-12-15T19:43:45Z"
+   }
+  ],
+  "status": [
+   "client delete prohibited",
+   "client transfer prohibited",
+   "client update prohibited",
+   "server delete prohibited",
+   "server transfer prohibited",
+   "server update prohibited"
+  ],
+  "nameservers": [
+   "NS1.GOOGLE.COM",
+   "NS2.GOOGLE.COM",
+   "NS3.GOOGLE.COM",
+   "NS4.GOOGLE.COM"
+  ],
+  "entities": [
+   {
+    "roles": [
+     "registrar"
+    ],
+    "fn": "MarkMonitor Inc.",
+    "org": null,
+    "country": null
+   }
+  ],
+  "remarks": null
+ },
+ "dns": {
+  "google.com NS": {
+   "status": 0,
+   "answer": [
+    "ns1.google.com.",
+    "ns2.google.com.",
+    "ns3.google.com.",
+    "ns4.google.com."
+   ],
+   "authority": []
+  },
+  "google.com SOA": {
+   "status": 0,
+   "answer": [
+    "ns1.google.com. dns-admin.google.com. 1043926239 900 900 1800 60"
+   ],
+   "authority": []
+  },
+  "google.com MX": {
+   "status": 0,
+   "answer": [
+    "10 smtp.google.com."
+   ],
+   "authority": []
+  },
+  "google.com TXT": {
+   "status": 0,
+   "answer": [
+    "arcules-domain-verification=2R4t5G7nI6tRCo61lpxxbLksPYstxhGmtV75cpr8x9K",
+    "atlassian-domain-verification=qHNgCEzbaPYwr8eufOCc6Uv/U/LU9BegUrQIKi7o3ixJb59FtxML7HPtQLk/WoI/",
+    "onetrust-domain-verification=6d685f1d41a94696ad7ef771f68993e0",
+    "onetrust-domain-verification=0d477fe608074e6f9c12bca7826035cc",
+    "google-site-verification=4ibFUgB-wXLQ_S7vsXVomSTVamuOXBiVAzpR5IZ87D0",
+    "v=spf1 include:_spf.google.com ~all",
+    "MS=E4A68B9AB2BB9670BCE15412F62916164C0B20BB",
+    "globalsign-smime-dv=CDYX+XFHUw2wml6/Gb8+59BsH31KzUr6c1l2BPvqKX8=",
+    "Z29vZ2xl",
+    "work-accounts-domain-verification=Tcj6JjIMZOw2KsSEw2Nt2rLae89tN6",
+    "apple-domain-verification=30afIBcvSuDV2PLX",
+    "docusign=05958488-4752-4ef2-95eb-aa7ba8a3bd0e",
+    "facebook-domain-verification=22rm551cu4k0ab0bxsw536tlds4h95",
+    "cisco-ci-domain-verification=47c38bc8c4b74b7233e9053220c1bbe76bcc1cd33c7acf7acd36cd6a5332004b"
+   ],
+   "authority": []
+  },
+  "google.com CAA": {
+   "status": 0,
+   "answer": [
+    "0 issue \"pki.goog\""
+   ],
+   "authority": []
+  },
+  "google.com A": {
+   "status": 0,
+   "answer": [
+    "142.251.167.102",
+    "142.251.167.138",
+    "142.251.167.101",
+    "142.251.167.100",
+    "142.251.167.113",
+    "142.251.167.139"
+   ],
+   "authority": []
+  },
+  "google.com AAAA": {
+   "status": 0,
+   "answer": [
+    "2607:f8b0:4004:c1d::8b",
+    "2607:f8b0:4004:c1d::65",
+    "2607:f8b0:4004:c1d::64",
+    "2607:f8b0:4004:c1d::8a"
+   ],
+   "authority": []
+  },
+  "google.com CNAME": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "ns1.google.com. dns-admin.google.com. 1043926239 900 900 1800 60"
+   ]
+  },
+  "www.google.com A": {
+   "status": 0,
+   "answer": [
+    "142.251.157.119",
+    "142.251.151.119",
+    "142.251.152.119",
+    "142.251.154.119",
+    "142.251.150.119",
+    "142.251.155.119",
+    "142.251.153.119",
+    "142.251.156.119"
+   ],
+   "authority": []
+  },
+  "www.google.com AAAA": {
+   "status": 0,
+   "answer": [
+    "2001:4860:4827:7700::",
+    "2001:4860:482a:7700::",
+    "2001:4860:4826:7700::",
+    "2001:4860:4829:7700::",
+    "2001:4860:482b:7700::",
+    "2001:4860:482c:7700::",
+    "2001:4860:482d:7700::",
+    "2001:4860:4828:7700::"
+   ],
+   "authority": []
+  },
+  "www.google.com CNAME": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "ns1.google.com. dns-admin.google.com. 1044926163 900 900 1800 60"
+   ]
+  }
+ },
+ "ip_rdap": {
+  "142.251.150.119": {
+   "url": "https://rdap.org/ip/142.251.150.119",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.151.119": {
+   "url": "https://rdap.org/ip/142.251.151.119",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.152.119": {
+   "url": "https://rdap.org/ip/142.251.152.119",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.153.119": {
+   "url": "https://rdap.org/ip/142.251.153.119",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.154.119": {
+   "url": "https://rdap.arin.net/registry/ip/142.251.154.119",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.155.119": {
+   "url": "https://rdap.arin.net/registry/ip/142.251.155.119",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.156.119": {
+   "url": "https://rdap.arin.net/registry/ip/142.251.156.119",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.157.119": {
+   "url": "https://rdap.arin.net/registry/ip/142.251.157.119",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.167.100": {
+   "url": "https://rdap.arin.net/registry/ip/142.251.167.100",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.167.101": {
+   "url": "https://rdap.arin.net/registry/ip/142.251.167.101",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.167.102": {
+   "url": "https://rdap.arin.net/registry/ip/142.251.167.102",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "142.251.167.113": {
+   "url": "https://rdap.arin.net/registry/ip/142.251.167.113",
+   "status_code": 200,
+   "handle": "NET-142-250-0-0-1",
+   "name": "GOOGLE",
+   "country": null,
+   "range": [
+    "142.250.0.0",
+    "142.251.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-05-24T11:40:55-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Google LLC",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  }
+ },
+ "certificates": [
+  {
+   "host": "google.com",
+   "tls": "TLSv1.3",
+   "openssl": [
+    "subject=CN=*.google.com",
+    "issuer=C=US, O=Google Trust Services, CN=WR2",
+    "notBefore=Nov 30 08:34:09 2026 GMT",
+    "notAfter=Feb 22 08:34:08 2027 GMT",
+    "serial=E2201C38C0FF99F510EDE27DD0585F03",
+    "X509v3 Subject Alternative Name: ",
+    "    DNS:*.google.com, DNS:*.admin.google.com, DNS:*.appengine.google.com, DNS:*.bdn.dev, DNS:*.origin-test.bdn.dev, DNS:*.cloud.google.com, DNS:*.crowdsource.google.com, DNS:*.datacompute.google.com, DNS:*.google.ca, DNS:*.google.cl, DNS:*.google.co.in, DNS:*.google.co.jp, DNS:*.google.co.uk, DNS:*.google.com.ar, DNS:*.google.com.au, DNS:*.google.com.br, DNS:*.google.com.co, DNS:*.google.com.mx, DNS:*.google.com.tr, DNS:*.google.com.vn, DNS:*.google.de, DNS:*.google.es, DNS:*.google.fr, DNS:*.google.hu, DNS:*.google.it, DNS:*.google.nl, DNS:*.google.pl, DNS:*.google.pt, DNS:*.gemini.cloud.google.com, DNS:*.gstatic.com, DNS:*.metric.gstatic.com, DNS:*.gvt1.com, DNS:*.gcpcdn.gvt1.com, DNS:*.gvt2.com, DNS:*.gcp.gvt2.com, DNS:*.url.google.com, DNS:*.youtube-nocookie.com, DNS:*.ytimg.com, DNS:ai.android, DNS:android.com, DNS:*.android.com, DNS:*.flash.android.com, DNS:g.co, DNS:*.g.co, DNS:goo.gl, DNS:www.goo.gl, DNS:google-analytics.com, DNS:*.google-analytics.com, DNS:google.com, DNS:googlecommerce.com, DNS:*.googlecommerce.com, DNS:urchin.com, DNS:*.urchin.com, DNS:youtu.be, DNS:youtube.com, DNS:*.youtube.com, DNS:music.youtube.com, DNS:*.music.youtube.com, DNS:youtubeeducation.com, DNS:*.youtubeeducation.com, DNS:youtubekids.com, DNS:*.youtubekids.com, DNS:yt.be, DNS:*.yt.be, DNS:android.clients.google.com, DNS:*.aistudio.google.com, DNS:*.labs.google.com"
+   ]
+  },
+  {
+   "host": "www.google.com",
+   "tls": "TLSv1.3",
+   "openssl": [
+    "subject=CN=www.google.com",
+    "issuer=C=US, O=Google Trust Services, CN=WR2",
+    "notBefore=Nov 30 08:37:04 2026 GMT",
+    "notAfter=Feb 22 08:37:03 2027 GMT",
+    "serial=FB3A17E4DCC74B6810C9B065269B22B4",
+    "X509v3 Subject Alternative Name: ",
+    "    DNS:www.google.com"
+   ]
+  }
+ ],
+ "http": [
+  {
+   "url": "http://google.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "url": "https://google.com/",
+   "status": 301,
+   "location": "https://www.google.com/",
+   "server": "gws",
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 220,
+   "title": "301 Moved"
+  },
+  {
+   "url": "http://www.google.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "url": "https://www.google.com/",
+   "status": 200,
+   "location": null,
+   "server": "gws",
+   "content_type": "text/html; charset=ISO-8859-1",
+   "bytes": 90273,
+   "title": "Google"
+  }
+ ],
+ "plain_http_control": [
+  {
+   "url": "http://neverssl.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "url": "http://example.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  }
+ ]
+}
