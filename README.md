@@ -93,14 +93,21 @@ Each returns a value, a confidence (high, medium, low) and the evidence.
 
 - **Technologies**: matched against \`isurvey/signatures/technologies.json\`, a small signature set in a subset of the Wappalyzer format (request URLs, headers, cookie names, window globals, meta tags, HTML). The larger community Wappalyzer fork (enthec/webappanalyzer) is GPL-3.0, so it is not bundled; you may place its JSON files in \`isurvey/signatures/external/\` and they will be loaded too.
 - **Consent banner**: known consent platforms plus banner phrases in the page text. A platform that loads without visible banner text is marked "unclear" for review (banners can be region-dependent or inside iframes and shadow DOM).
-- **Bot challenge / block**: Cloudflare, DataDome, HUMAN/PerimeterX, Akamai, Imperva, AWS WAF, Kasada, generic captcha pages, unexplained 401/403/429/503, and nearly empty pages.
+- **Bot challenge / block**: Cloudflare, DataDome, HUMAN/PerimeterX, Akamai, Imperva, AWS WAF, Kasada, generic captcha pages, unexplained 401/403/429/503, and nearly empty pages. The engine also records:
+  - the vendor and challenge type (for example, Cloudflare "Just a moment" interstitial, Turnstile, or error 1020 block page);
+  - whether the screen cleared by itself, and how long it held the visitor. When it detects a challenge, the crawler waits up to `challenge_wait_s` (no clicks) and saves `challenge.html.gz` and `challenge.png`;
+  - the Ray ID or similar request id;
+  - how much of the visible text and of the first screen names the vendor.
+
+  Fixture tests are in `tests/test_challenges.py`.
 - **Login, registration and paywalls**: login redirects, visible password fields on thin pages, wall phrases, JSON-LD \`isAccessibleForFree: false\`, known paywall vendors.
 
 ## Analyses
 
-Written analyses that use survey data. Each is an observation to check, not a verdict.
+Written analyses that use survey data. Each is an observation to check, not a verdict. Each starts with "The organization behind the page": owner, business model, financials, scale, impact and mission, with cited sources and as-of dates. It then ties the page findings to the business model, labeled as interpretation. See the rules in [docs/ANALYSIS-GUIDE.md](docs/ANALYSIS-GUIDE.md).
 
 - [One visit to google.com: what a first-time visitor receives (Dec 15, 2026)](analyses/2026-12-15-google-com/index.html) ([Markdown](analyses/2026-12-15-google-com/index.md))
+- [One visit to cloudflare.com, and Cloudflare as gatekeeper (Dec 15, 2026)](analyses/2026-12-15-cloudflare-com/index.html) ([Markdown](analyses/2026-12-15-cloudflare-com/index.md))
 
 ## Known limits
 

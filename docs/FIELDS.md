@@ -126,5 +126,14 @@ Generated from isurvey/fields.py by python -m isurvey.export --write-schema. Eve
 | technologies | object | record | Detected technologies: name -> {cats, confidence, evidence} | signatures/technologies.json applied to HAR, headers, cookies, globals, meta, HTML |
 | tech_categories | array | list | Categories of detected technologies | derived by isurvey/analyze.py |
 | challenge | object | record | Bot challenge / block classifier: value, confidence, evidence, protection, captcha_widgets | page.html.gz, meta.json |
+| challenge_vendor | string | text | Vendor of a bot challenge or block page (Cloudflare, Akamai, DataDome, HUMAN (PerimeterX), Imperva, AWS WAF, Kasada); null if none | page.html.gz, challenge.html.gz, meta.json: challenge_watch, main_headers.server |
+| challenge_type | string | text | Kind of challenge, e.g. interstitial (Just a moment), block-page (error 1020), captcha interstitial, press-and-hold captcha | page.html.gz, challenge.html.gz |
+| challenge_cleared | boolean | flag | Whether the challenge went away by itself within challenge_wait_s with no clicks (null if no challenge) | meta.json: challenge_watch.cleared_s |
+| challenge_held_ms | number | ms | Navigation start until the challenge cleared by itself (null if it never cleared or there was none) | meta.json: challenge_watch |
+| challenge_ray_id | object | record | Vendor request id shown or sent: {id, evidence} (Cloudflare Ray ID, Akamai Reference #, DataDome cid, Imperva Incident ID) | page text/HTML, cf-ray header |
+| vendor_branding_visible | boolean | flag | Visible elements on the final page name a security/CDN/captcha vendor (includes a vendor's own site) | meta.json: page.branding |
+| vendor_branding_vendors | array | list | Vendor names found in visible elements | meta.json: page.branding |
+| vendor_branding_text_share | number | ratio | Share of visible text characters on lines that name a vendor | text.txt.gz |
+| vendor_branding_area_share | number | ratio | Share of the first viewport covered by visible elements naming a vendor (boxes summed, capped at 1) | meta.json: page.branding, viewport |
 | consent | object | record | Consent banner classifier: value (banner/unclear/none/n/a), confidence, evidence, vendors | text.txt.gz, technologies |
 | wall | object | record | Login / registration / paywall classifier: value, confidence, evidence | text.txt.gz, meta.json |

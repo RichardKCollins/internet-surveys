@@ -127,6 +127,15 @@
   "technologies",
   "tech_categories",
   "challenge",
+  "challenge_vendor",
+  "challenge_type",
+  "challenge_cleared",
+  "challenge_held_ms",
+  "challenge_ray_id",
+  "vendor_branding_visible",
+  "vendor_branding_vendors",
+  "vendor_branding_text_share",
+  "vendor_branding_area_share",
   "consent",
   "wall"
  ],
@@ -1208,6 +1217,87 @@
    "description": "Bot challenge / block classifier: value, confidence, evidence, protection, captcha_widgets",
    "x-unit": "record",
    "x-evidence": "page.html.gz, meta.json"
+  },
+  "challenge_vendor": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Vendor of a bot challenge or block page (Cloudflare, Akamai, DataDome, HUMAN (PerimeterX), Imperva, AWS WAF, Kasada); null if none",
+   "x-unit": "text",
+   "x-evidence": "page.html.gz, challenge.html.gz, meta.json: challenge_watch, main_headers.server"
+  },
+  "challenge_type": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Kind of challenge, e.g. interstitial (Just a moment), block-page (error 1020), captcha interstitial, press-and-hold captcha",
+   "x-unit": "text",
+   "x-evidence": "page.html.gz, challenge.html.gz"
+  },
+  "challenge_cleared": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "Whether the challenge went away by itself within challenge_wait_s with no clicks (null if no challenge)",
+   "x-unit": "flag",
+   "x-evidence": "meta.json: challenge_watch.cleared_s"
+  },
+  "challenge_held_ms": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Navigation start until the challenge cleared by itself (null if it never cleared or there was none)",
+   "x-unit": "ms",
+   "x-evidence": "meta.json: challenge_watch"
+  },
+  "challenge_ray_id": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Vendor request id shown or sent: {id, evidence} (Cloudflare Ray ID, Akamai Reference #, DataDome cid, Imperva Incident ID)",
+   "x-unit": "record",
+   "x-evidence": "page text/HTML, cf-ray header"
+  },
+  "vendor_branding_visible": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "Visible elements on the final page name a security/CDN/captcha vendor (includes a vendor's own site)",
+   "x-unit": "flag",
+   "x-evidence": "meta.json: page.branding"
+  },
+  "vendor_branding_vendors": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Vendor names found in visible elements",
+   "x-unit": "list",
+   "x-evidence": "meta.json: page.branding"
+  },
+  "vendor_branding_text_share": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Share of visible text characters on lines that name a vendor",
+   "x-unit": "ratio",
+   "x-evidence": "text.txt.gz"
+  },
+  "vendor_branding_area_share": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Share of the first viewport covered by visible elements naming a vendor (boxes summed, capped at 1)",
+   "x-unit": "ratio",
+   "x-evidence": "meta.json: page.branding, viewport"
   },
   "consent": {
    "type": [

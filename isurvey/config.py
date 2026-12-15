@@ -26,6 +26,7 @@ DEFAULTS = {
         "save_text": True,
         "save_screenshot": True,
         "js_coverage": True,
+        "challenge_wait_s": 20,
     },
 }
 

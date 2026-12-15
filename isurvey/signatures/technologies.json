@@ -908,16 +908,6 @@
     "optimizely"
    ]
   },
-  "Google Optimize/Ads conversion": {
-   "cats": [
-    "Advertising"
-   ],
-   "url": [
-    "googleadservices\\.com",
-    "google\\.com/pagead",
-    "/pagead/"
-   ]
-  },
   "Google Ad Manager (GPT)": {
    "cats": [
     "Advertising"
@@ -1705,6 +1695,155 @@
    "js": [
     "SWG",
     "SWG_BASIC"
+   ]
+  },
+  "Google Ads conversion": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "googleadservices\\.com",
+    "google\\.com/pagead",
+    "/pagead/"
+   ]
+  },
+  "Cloudflare Zaraz": {
+   "cats": [
+    "Tag manager"
+   ],
+   "url": [
+    "/cdn-cgi/zaraz/"
+   ],
+   "cookies": [
+    "^cfz_",
+    "^cfzs_",
+    "^zaraz-consent$"
+   ],
+   "js": [
+    "zaraz"
+   ]
+  },
+  "Cloudflare Web Analytics": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "static\\.cloudflareinsights\\.com/beacon",
+    "/cdn-cgi/rum"
+   ]
+  },
+  "Adobe Experience Platform Web SDK": {
+   "cats": [
+    "Analytics",
+    "Customer data platform"
+   ],
+   "cookies": [
+    "^kndctr_"
+   ],
+   "url": [
+    "\\.adobedc\\.net",
+    "edge\\.adobedc\\.net"
+   ],
+   "js": [
+    "alloy"
+   ]
+  },
+  "Marketo": {
+   "cats": [
+    "Marketing automation"
+   ],
+   "url": [
+    "munchkin\\.marketo\\.net",
+    "\\.mktoresp\\.com"
+   ],
+   "cookies": [
+    "^_mkto_trk$"
+   ],
+   "js": [
+    "Munchkin"
+   ]
+  },
+  "Demandbase": {
+   "cats": [
+    "Advertising",
+    "Account-based marketing"
+   ],
+   "url": [
+    "\\.demandbase\\.com",
+    "company-target\\.com"
+   ],
+   "cookies": [
+    "^tuuid$"
+   ]
+  },
+  "Reddit Pixel": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "alb\\.reddit\\.com",
+    "pixel-config\\.reddit\\.com",
+    "redditstatic\\.com/ads"
+   ],
+   "js": [
+    "rdt"
+   ]
+  },
+  "LiveRamp": {
+   "cats": [
+    "Advertising",
+    "Identity resolution"
+   ],
+   "url": [
+    "rlcdn\\.com"
+   ],
+   "cookies": [
+    "^rlas3$",
+    "^pxrc$"
+   ]
+  },
+  "Index Exchange": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "casalemedia\\.com"
+   ],
+   "cookies": [
+    "^CMID$"
+   ]
+  },
+  "Magnite (Rubicon Project)": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "rubiconproject\\.com"
+   ],
+   "cookies": [
+    "^khaos$"
+   ]
+  },
+  "PubMatic": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "pubmatic\\.com"
+   ],
+   "cookies": [
+    "^KRTBCOOKIE_"
+   ]
+  },
+  "Tremor / Unruly": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "tremorhub\\.com"
+   ],
+   "cookies": [
+    "^tvid$"
    ]
   }
  }

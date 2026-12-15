@@ -125,7 +125,41 @@ PAGE_JS = r"""
     local_storage_keys: ls, session_storage_keys: ss,
     service_worker_controlled: !!(navigator.serviceWorker && navigator.serviceWorker.controller),
     window_globals: Object.keys(window).slice(0, 5000),
+    branding: (() => {
+      const re = /cloudflare|akamai|datadome|perimeterx|human security|imperva|incapsula|aws waf|kasada|hcaptcha|recaptcha/i;
+      const out = [];
+      for (const el of all) {
+        if (out.length >= 30) break;
+        const own = Array.from(el.childNodes).filter(n => n.nodeType === 3).map(n => n.textContent).join(' ');
+        const href = el.tagName === 'A' ? (el.getAttribute('href') || '') : '';
+        const alt = el.getAttribute('alt') || el.getAttribute('aria-label') || '';
+        const hit = (own.match(re) || href.match(re) || alt.match(re));
+        if (!hit) continue;
+        const r = el.getBoundingClientRect(); const cs = getComputedStyle(el);
+        if (r.width <= 0 || r.height <= 0 || cs.visibility === 'hidden' || cs.display === 'none') continue;
+        out.push({vendor: hit[0].toLowerCase(), tag: el.tagName, text: (own || alt || href).trim().replace(/\s+/g, ' ').slice(0, 120),
+                  x: Math.round(r.left), y: Math.round(r.top + window.scrollY), w: Math.round(r.width), h: Math.round(r.height)});
+      }
+      return out;
+    })(),
+    viewport: {w: window.innerWidth, h: window.innerHeight},
   };
+}
+"""
+
+CHALLENGE_JS = r"""
+() => {
+  const h = document.documentElement ? document.documentElement.outerHTML.slice(0, 400000).toLowerCase() : '';
+  const t = (document.title || '').toLowerCase();
+  const marks = [];
+  if (/just a moment|attention required|un instant|einen moment/.test(t) || /_cf_chl_opt|cf-chl-|challenge-platform\/h\//.test(h)) marks.push('cloudflare');
+  if (/captcha-delivery\.com/.test(h)) marks.push('datadome');
+  if (/px-captcha|press (&amp;|&) hold/.test(h)) marks.push('perimeterx');
+  if (/access denied/.test(t) && /reference\s*#/.test(h)) marks.push('akamai');
+  if (/_incapsula_resource|incapsula incident/.test(h)) marks.push('imperva');
+  if (/awswaf|gokuprops/.test(h)) marks.push('aws-waf');
+  if (/verify you are human|are you a robot|checking your browser|checking if the site connection is secure/.test(h)) marks.push('generic');
+  return marks;
 }
 """
 
@@ -269,6 +303,36 @@ class Crawler:
                 except PWTimeout:
                     meta[f"{state}_timeout"] = True
             await page.wait_for_timeout(int(c["settle_s"] * 1000))
+            # Challenge watch: if an interstitial is showing, keep polling (no clicks) to see
+            # whether it clears by itself, and how long it holds the visitor.
+            try:
+                marks = await page.evaluate(CHALLENGE_JS)
+            except PWError:
+                marks = []
+            if marks:
+                watch = {"first_seen_s": round(time.monotonic() - t0, 3), "markers": marks, "cleared_s": None, "polls": 0}
+                try:
+                    gz_write(site_dir / "challenge.html.gz", await page.content())
+                    await page.screenshot(path=str(site_dir / "challenge.png"), timeout=15000)
+                except PWError:
+                    pass
+                limit = time.monotonic() + float(c.get("challenge_wait_s", 20))
+                while time.monotonic() < limit:
+                    await page.wait_for_timeout(1000)
+                    watch["polls"] += 1
+                    try:
+                        still = await page.evaluate(CHALLENGE_JS)
+                    except PWError:
+                        still = marks  # navigation in progress
+                    if not still:
+                        watch["cleared_s"] = round(time.monotonic() - t0, 3)
+                        try:
+                            await page.wait_for_load_state("load", timeout=c["load_timeout_s"] * 1000)
+                        except PWTimeout:
+                            pass
+                        await page.wait_for_timeout(int(c["settle_s"] * 1000))
+                        break
+                meta["challenge_watch"] = watch
             timings["total_wall_s"] = round(time.monotonic() - t0, 3)
             meta["wall_timings"] = timings
 
@@ -382,6 +446,7 @@ class Crawler:
             except Exception as e:
                 site["error"] = str(e)[:300]
         (site_dir / "site.json").write_text(json.dumps(site, indent=1, default=str), encoding="utf-8")
+        meta["tool_version"], meta["tool_commit"] = __version__, git_commit()
         done.write_text(json.dumps(meta, indent=1, default=str), encoding="utf-8")
         log.info("%04d %s -> %s %s", n, url, meta.get("status", "-"), "ok" if meta.get("ok") else meta.get("error", meta.get("skipped", "fail")))
 
@@ -442,6 +507,10 @@ async def main_async(args):
                     "crawl_settings": cfg["crawl"],
                     "license": "Data: CC BY 4.0",
                 }
+            if args.resume:  # the list may have been extended with --limit; record the commit of each run
+                survey["list"]["count"] = len(urls)
+                survey.setdefault("resumed", []).append({"at": dt.datetime.now().astimezone().isoformat(timespec="seconds"),
+                                                         "git_commit": git_commit(), "count": len(urls)})
             (out / "survey.json").write_text(json.dumps(survey, indent=1), encoding="utf-8")
             sem = asyncio.Semaphore(int(cfg["crawl"]["concurrency"]))
 

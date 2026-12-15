@@ -1,0 +1,49 @@
+survey_id,n,site,name,domain,party,organization,lifetime_days,secure,http_only,same_site,same_site_attribute,set_events
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,1,google.com,AEC,.google.com,first,Google (Alphabet),180.0,True,True,Lax,lax,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,1,google.com,NID,.google.com,first,Google (Alphabet),183.0,False,True,Lax,,3
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,1,google.com,__Secure-STRP,.google.com,first,Google (Alphabet),0.003,True,True,Strict,strict,7
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,__cf_bm,.cloudflare.com,first,Cloudflare,0.021,True,True,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,_cf_c,www.cloudflare.com,first,Cloudflare,390.0,True,True,Lax,Lax,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,_ga,www.cloudflare.com,first,Cloudflare,396.0,False,False,Lax,,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,cfz_google-analytics_v4,www.cloudflare.com,first,Cloudflare,396.0,True,True,Lax,Lax,7
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,cfz_adobe,www.cloudflare.com,first,Cloudflare,395.0,True,True,Lax,Lax,7
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,kndctr_8AD56F28618A50850A495FB6_AdobeOrg_identity,www.cloudflare.com,first,Cloudflare,395.0,True,False,Lax,Lax,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,OTGPPConsent,.cloudflare.com,first,Cloudflare,365.0,False,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,OptanonConsent,.cloudflare.com,first,Cloudflare,365.0,False,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,cfz_adobe,.www.cloudflare.com,first,Cloudflare,365.0,True,True,Lax,Lax,7
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,zaraz-consent,.www.cloudflare.com,first,Cloudflare,365.0,False,False,Strict,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,cfz_facebook-pixel,.www.cloudflare.com,first,Cloudflare,365.0,True,True,Lax,Lax,3
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,cfzs_google-analytics_v4,.www.cloudflare.com,first,Cloudflare,,True,True,Lax,Lax,3
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,cfz_reddit,.www.cloudflare.com,first,Cloudflare,365.0,True,True,Lax,Lax,4
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,_gcl_au,.cloudflare.com,first,Cloudflare,90.0,True,False,None,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,rbu,.reddit.com,third-other-org,,390.0,True,True,None,None,3
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,_twpid,.cloudflare.com,first,Cloudflare,390.0,True,False,Strict,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,_twsid,.cloudflare.com,first,Cloudflare,390.0,True,False,Strict,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,cfz_google-analytics_v4,.www.cloudflare.com,first,Cloudflare,365.0,True,True,Lax,Lax,7
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,IDE,.doubleclick.net,third-other-org,Google (Alphabet),400.0,True,True,None,none,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,muc_ads,.t.co,third-other-org,X Corp,400.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,__cf_bm,.t.co,third-other-org,X Corp,0.021,True,True,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,guest_id_marketing,.twitter.com,third-other-org,X Corp,400.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,guest_id_ads,.twitter.com,third-other-org,X Corp,400.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,personalization_id,.twitter.com,third-other-org,X Corp,400.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,guest_id,.twitter.com,third-other-org,X Corp,400.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,__cf_bm,.twitter.com,third-other-org,X Corp,0.021,True,True,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,_mkto_trk,.cloudflare.com,first,Cloudflare,400.0,False,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,tuuid,.company-target.com,third-other-org,,396.0,True,True,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,tuuid_lu,.company-target.com,third-other-org,,396.0,True,True,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,rlas3,.rlcdn.com,third-other-org,,365.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,cfz_zaraz-analytics,.www.cloudflare.com,first,Cloudflare,365.0,True,True,Lax,Lax,5
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,__cf_bm,.www.cloudflare.com,first,Cloudflare,0.021,True,True,None,None,147
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,tvid,.tremorhub.com,third-other-org,,365.242,True,False,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,tv_UIDM,.tremorhub.com,third-other-org,,400.0,True,False,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,CMID,.casalemedia.com,third-other-org,,365.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,CMPS,.casalemedia.com,third-other-org,,90.0,True,False,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,CMPRO,.casalemedia.com,third-other-org,,90.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,pxrc,.rlcdn.com,third-other-org,,60.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,audit_p,.rubiconproject.com,third-other-org,,365.0,True,False,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,khaos,.rubiconproject.com,third-other-org,,365.0,True,False,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,khaos_p,.rubiconproject.com,third-other-org,,365.0,True,False,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,audit,.rubiconproject.com,third-other-org,,365.0,True,False,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,receive-cookie-deprecation,.rubiconproject.com,third-other-org,,90.0,True,True,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,KRTBCOOKIE_1571,.pubmatic.com,third-other-org,,30.0,True,False,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,PugT,.pubmatic.com,third-other-org,,30.0,True,False,None,None,1

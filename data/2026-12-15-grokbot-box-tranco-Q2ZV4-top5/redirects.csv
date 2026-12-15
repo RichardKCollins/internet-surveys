@@ -1,0 +1,5 @@
+survey_id,n,site,hop,url,method,status,location,started,response_start_ms
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,1,google.com,0,https://google.com/,GET,301,https://www.google.com/,1797361974370.424,63
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,1,google.com,1,https://www.google.com/,GET,200,,1797361974496.253,147
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,0,https://cloudflare.com/,GET,301,https://www.cloudflare.com/,1797361987909.9028,34
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,1,https://www.cloudflare.com/,GET,200,,1797361987945.462,63

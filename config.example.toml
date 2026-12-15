@@ -24,3 +24,4 @@ save_html = true
 save_text = true
 save_screenshot = true
 js_coverage = true
+challenge_wait_s = 20      # if a bot challenge shows, wait up to this long (no clicks) to see if it clears

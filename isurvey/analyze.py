@@ -289,6 +289,103 @@ def classify_wall(meta, text, techs, blocked):
             "paywall_vendor_present": pay_vendors}
 
 
+
+# ---------------------------------------------------------------- challenge details (vendor-aware)
+VENDOR_OF = {"cloudflare-challenge": "Cloudflare", "datadome-captcha": "DataDome", "perimeterx-captcha": "HUMAN (PerimeterX)",
+             "akamai-block": "Akamai", "imperva-block": "Imperva", "aws-waf-challenge": "AWS WAF", "kasada": "Kasada"}
+WATCH_VENDOR = {"cloudflare": "Cloudflare", "datadome": "DataDome", "perimeterx": "HUMAN (PerimeterX)", "akamai": "Akamai",
+                "imperva": "Imperva", "aws-waf": "AWS WAF", "generic": None}
+BRAND_RE = re.compile(r"cloudflare|akamai|datadome|perimeterx|human security|imperva|incapsula|aws waf|kasada|hcaptcha|recaptcha", re.I)
+
+
+def challenge_type(vendor, html, text):
+    h, t = html.lower(), text.lower()
+    if vendor == "Cloudflare":
+        m = re.search(r"error(?: code)?:?\s*(10\d\d)", t) or re.search(r"error(?: code)?:?\s*(10\d\d)", h)
+        if m or "attention required" in h[:3000] or "sorry, you have been blocked" in t:
+            return "block-page" + (f" (error {m.group(1)})" if m else "")
+        kind = "interstitial (Just a moment / managed or JS challenge)"
+        if "challenges.cloudflare.com/turnstile" in h or "cf-turnstile" in h:
+            kind += " + Turnstile widget"
+        return kind
+    if vendor == "DataDome":
+        return "captcha interstitial"
+    if vendor == "HUMAN (PerimeterX)":
+        return "press-and-hold captcha" if "hold" in h else "captcha"
+    if vendor == "Akamai":
+        return "access-denied block page"
+    if vendor == "Imperva":
+        return "block or challenge page"
+    if vendor == "AWS WAF":
+        return "challenge or captcha"
+    return None
+
+
+def ray_id(vendor, headers, html, text):
+    if vendor == "Cloudflare":
+        m = re.search(r"ray id:?\s*([0-9a-f]{16})", text, re.I) or re.search(r"ray id:?\s*(?:<[^>]+>\s*)*([0-9a-f]{16})", html, re.I)
+        if m:
+            return {"id": m.group(1), "evidence": "Ray ID in page"}
+        if headers.get("cf-ray"):
+            return {"id": headers["cf-ray"], "evidence": "cf-ray header"}
+    if vendor == "Akamai":
+        m = re.search(r"reference\s*#\s*([0-9a-f.]+)", html, re.I)
+        if m:
+            return {"id": m.group(1), "evidence": "Reference # in page"}
+    if vendor == "DataDome":
+        m = re.search(r"'cid'\s*:\s*'([^']+)'", html)
+        if m:
+            return {"id": m.group(1)[:80], "evidence": "dd.cid in page"}
+    if vendor == "Imperva":
+        m = re.search(r"incident id:?\s*([0-9-]+)", html, re.I)
+        if m:
+            return {"id": m.group(1), "evidence": "Incident ID in page"}
+    return None
+
+
+def challenge_details(meta, html, text, ch, headers, challenge_html=""):
+    """Vendor, type, hold time, Ray ID and vendor branding for bot challenges."""
+    watch = meta.get("challenge_watch")
+    vendor, src_html = VENDOR_OF.get(ch["value"]), html
+    if not vendor and ch["value"] == "blocked-unknown":
+        srv = (headers.get("server") or "").lower()
+        vendor = "Cloudflare" if "cloudflare" in srv else "Akamai" if "akamai" in srv else None
+    if watch and not vendor:
+        vendor = next((WATCH_VENDOR[m] for m in watch.get("markers", []) if WATCH_VENDOR.get(m)), None)
+    if watch and challenge_html:
+        src_html = challenge_html
+    challenged = ch["value"] not in ("none", "not-loaded", "unclear-empty-page", "captcha-widget") or bool(watch)
+    out = {"challenge_vendor": vendor if challenged else None,
+           "challenge_type": (challenge_type(vendor, src_html, text) or ch["value"]) if challenged else None,
+           "challenge_cleared": None, "challenge_held_ms": None,
+           "challenge_ray_id": None}
+    if watch:
+        out["challenge_cleared"] = watch.get("cleared_s") is not None
+        out["challenge_held_ms"] = round(watch["cleared_s"] * 1000) if watch.get("cleared_s") is not None else None
+    elif challenged:
+        out["challenge_cleared"] = False
+    if challenged:
+        out["challenge_ray_id"] = ray_id(vendor, headers, src_html, text)
+    # vendor branding visible on the final page (text share from visible text, area from element boxes)
+    page = meta.get("page") or {}
+    brands = page.get("branding") or []
+    vp = page.get("viewport") or {"w": 1366, "h": 768}
+    area = 0
+    for b in brands:
+        x0, y0 = max(b["x"], 0), max(b["y"], 0)
+        x1, y1 = min(b["x"] + b["w"], vp["w"]), min(b["y"] + b["h"], vp["h"])
+        if x1 > x0 and y1 > y0:
+            area += (x1 - x0) * (y1 - y0)
+    lines = [l for l in text.splitlines() if l.strip()]
+    brand_chars = sum(len(l) for l in lines if BRAND_RE.search(l))
+    have = "branding" in page  # crawls before engine 0.1.0+challenge-watch did not record it
+    out.update(vendor_branding_visible=bool(brands) if have else None,
+               vendor_branding_vendors=sorted({b["vendor"] for b in brands}) if have else None,
+               vendor_branding_text_share=round(brand_chars / max(len(text), 1), 4) if text else None,
+               vendor_branding_area_share=round(min(area / (vp["w"] * vp["h"]), 1.0), 4) if have else None)
+    return out
+
+
 # ---------------------------------------------------------------- organizations and request classes
 def load_organizations():
     raw = json.loads((SIG_DIR / "organizations.json").read_text(encoding="utf-8"))["organizations"]
@@ -469,8 +566,8 @@ def analyze_site(d: Path, sigs, orgs, survey_id="", hsts_preload=None):
                 for line in h["value"].split("\n"):
                     name, attrs = parse_set_cookie(line)
                     dom = (attrs.get("domain") or host_of(e["request"]["url"])).lstrip(".").lower()
-                    set_events[(name, registrable(dom))] += 1
-                    sent_attrs[(name, registrable(dom))] = attrs
+                    set_events[(name, dom)] += 1
+                    sent_attrs[(name, dom)] = attrs
     details = []
     for c in cks:
         cd = (c.get("domain") or "").lstrip(".").lower()
@@ -479,12 +576,12 @@ def analyze_site(d: Path, sigs, orgs, survey_id="", hsts_preload=None):
         party = "first" if reg == first else ("third-same-org" if first_org and org == first_org else "third-other-org")
         exp = c.get("expires")
         life = round((exp - now) / 86400, 3) if (now and isinstance(exp, (int, float)) and exp > 0) else None
-        sa = sent_attrs.get((c.get("name"), reg))
+        sa = sent_attrs.get((c.get("name"), cd))
         details.append({"name": c.get("name"), "domain": c.get("domain"), "party": party, "organization": org,
                         "lifetime_days": life, "secure": c.get("secure"), "http_only": c.get("httpOnly"),
                         "same_site": c.get("sameSite"),
                         "same_site_attribute": (sa.get("samesite") if sa and "samesite" in sa else None),
-                        "set_events": set_events.get((c.get("name"), reg), 0)})
+                        "set_events": set_events.get((c.get("name"), cd), 0)})
     lives = [x["lifetime_days"] for x in details if x["lifetime_days"] is not None]
     r.update(cookies=len(cks), cookies_third_party=sum(1 for x in details if x["party"] != "first"),
              cookies_third_party_other_org=sum(1 for x in details if x["party"] == "third-other-org"),
@@ -574,6 +671,7 @@ def analyze_site(d: Path, sigs, orgs, survey_id="", hsts_preload=None):
     ch = classify_challenge(meta, html, page.get("text_chars") or 0, techs, r["requests"])
     blocked = (ch["value"] != "none" and ch["confidence"] != "low") or not meta.get("ok")
     r["challenge"] = ch
+    r.update(challenge_details(meta, html, text, ch, hdr, jl(d / "challenge.html.gz") if (d / "challenge.html.gz").exists() else ""))
     r["consent"] = classify_consent(text, techs, blocked)
     r["wall"] = classify_wall(meta, text, techs, blocked)
     r["page_kind"] = ("not-loaded" if not meta.get("ok") else "challenge" if ch["value"] not in ("none", "unclear-empty-page", "captcha-widget")

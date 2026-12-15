@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One visit to cloudflare.com: what a first-time visitor receives (Dec 15, 2026)</title>
+<style>body{max-width:52em;margin:1em auto;padding:0 1em;font-family:sans-serif;line-height:1.5}table{border-collapse:collapse;margin:.5em 0 1em}th,td{border:1px solid #999;padding:2px 6px;text-align:left;vertical-align:top}td.n{text-align:right}img{max-width:100%;height:auto;border:1px solid #999}</style>
+</head>
+<body>
+<p>Internet Surveys · Analysis</p>
+<h1>One visit to cloudflare.com: what a first-time visitor receives (Dec 15, 2026)</h1>
+<p>Richard Collins, The Internet Foundation, with GrokBot · Written December 15, 2026 · Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>Part of <em>Internet Surveys</em>, an open tool that records what a page sends to a first-time visitor: a fresh browser, no history, no clicks, no consent given or refused. These are observations from one visit, to be checked, not verdicts. Broader surveys are a hope, not a promise. Sections marked <strong>Interpretation</strong> go beyond the measurements.</p>
+<nav><p>Contents</p><ol><li><a href="#org">The organization behind the page</a></li><li><a href="#domain">What this domain is and what a visitor gets</a></li><li><a href="#method">Method and conditions</a></li><li><a href="#weight">Weight and composition</a></li><li><a href="#timing">Timing</a></li><li><a href="#cookies">Cookies before any choice</a></li><li><a href="#telemetry">Telemetry requests</a></li><li><a href="#security">Security headers and HSTS</a></li><li><a href="#machine">Machine-readability</a></li><li><a href="#openness">Openness: walls, challenges, consent</a></li><li><a href="#gatekeeper">Cloudflare as gatekeeper: challenge screens and Internet-wide defaults</a></li><li><a href="#tech">Technologies and third parties</a></li><li><a href="#interpretation">Interpretation: the page and the business model</a></li><li><a href="#recommendations">Recommendations</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#files">Files and evidence</a></li></ol></nav>
+<h2 id="org">1. The organization behind the page</h2>
+<p><strong>Who.</strong> cloudflare.com is run by Cloudflare, Inc. (NYSE: NET). The company was incorporated in Delaware in July 2009 and is headquartered in San Francisco (<a href="https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm">Form 10-K for 2025</a>, filed February 2026).</p>
+<p><strong>Business model.</strong> Cloudflare sells network services by subscription: content delivery, DDoS and bot protection, DNS, Zero Trust access, and a developer platform (Workers). Small customers sign up through self-serve plans, and large ones through enterprise contracts. A free plan brings in many sites, and the 10-K lists "convert free customers to paying customers" among its business goals (<a href="https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm">10-K, 2025</a>).</p>
+<p><strong>Financials.</strong></p>
+<ul>
+<li>Fiscal 2025 revenue was $2,167.9 million, up 29.8%. The GAAP loss from operations was $207.2 million and the GAAP net loss $102.3 million; non-GAAP net income was $342.9 million (<a href="https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-fourth-quarter-and-fiscal-year-2025-financial-results/">results release, Feb 10, 2026</a>).</li>
+<li>Third quarter 2026 (ended Sep 30, 2026): revenue $782.5 million, up 39% year over year, with a GAAP net loss of $34.1 million. The company guided full-year 2026 revenue to $2,963–2,964 million (<a href="https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-third-quarter-2026-financial-results/">Q3 2026 results release</a>).</li>
+<li>5,156 full-time employees as of Dec 31, 2025 (<a href="https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm">10-K</a>).</li>
+<li>Market capitalization about $124.3 billion in December 2026, per a secondary aggregator (<a href="https://companiesmarketcap.com/cloudflare/marketcap/">companiesmarketcap.com</a>, read Dec 15, 2026).</li>
+</ul>
+<p><strong>Scale and reach.</strong> About 332,000 paying customers in more than 190 countries. The network spans more than 330 cities in over 125 countries and interconnects with over 13,000 networks (<a href="https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm">10-K, as of Dec 31, 2025</a>). W3Techs reports Cloudflare as the reverse proxy for 31.3% of all websites, and 87.1% of those whose reverse proxy it knows (<a href="https://w3techs.com/technologies/details/cn-cloudflare/">W3Techs</a>, December 2026, read Dec 15, 2026). The home page itself claims "powering 20% of the Internet."</p>
+<p><strong>Impact, positive and contested.</strong></p>
+<ul>
+<li>Positive: free DDoS protection and TLS for millions of small sites, and public services such as the 1.1.1.1 resolver.</li>
+<li>Outage: its size means its failures spread. On Nov 18, 2025 a bad configuration file in its bot-management system caused widespread errors for its customers' sites (<a href="https://blog.cloudflare.com/18-november-2025-outage/">Cloudflare post-mortem, Nov 18, 2025</a>).</li>
+<li>Regulation: Italy's AGCOM fined it €14.2 million for refusing to block pirate sites on 1.1.1.1 under the Piracy Shield law. Cloudflare said it would contest the fine (<a href="https://arstechnica.com/tech-policy/2026/01/cloudflare-may-pull-servers-out-of-italy-over-order-that-it-block-pirate-sites/">Ars Technica, Jan 9, 2026</a>).</li>
+<li>Content decisions: its role in deciding which sites stay reachable has been debated for years, as when it ended service to Kiwi Farms (<a href="https://blog.cloudflare.com/kiwifarms-blocked/">Cloudflare blog, Sep 3, 2022</a>).</li>
+</ul>
+<p><strong>Mission and motivations.</strong> Its stated mission is "to help build a better Internet" (<a href="https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm">10-K</a>). <em>Inference, not a stated fact:</em> a company that grows by turning free users into paying enterprise customers needs its public web site to generate and qualify sales leads. Its marketing site has reason to measure visitors closely, and its products have reason to be shown off on its own pages.</p>
+<h2 id="domain">2. What this domain is and what a visitor gets</h2>
+<p>cloudflare.com is the company's main public web site: marketing, product pages, documentation links, sign-up and login. A visitor to <code>https://cloudflare.com/</code> is redirected (301) to <code>https://www.cloudflare.com/</code>. It gets a full marketing home page headed "Everything we learned from powering 20% of the Internet—yours by default", with a large background video and a cookie banner along the bottom.</p>
+<figure><img src="screenshot.png" width="1366" height="768" alt="Screenshot of the cloudflare.com home page: orange hero reading &#x27;Everything we learned from powering 20% of the Internet&#x27;, with a cookie banner at the bottom offering Your Privacy Choices, Reject All and Accept Cookies."><figcaption>What the survey browser saw at 1366×768 after the page settled. Copy of <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/screenshot.png">raw/0002-cloudflare.com/screenshot.png</a>.</figcaption></figure>
+<h2 id="method">3. Method and conditions</h2>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>Page</td><td>https://cloudflare.com/ (301) → https://www.cloudflare.com/ (200)</td></tr>
+<tr><td>Why this site</td><td>Rank 2 on <a href="https://tranco-list.eu/list/Q2ZV4/1000000">Tranco list Q2ZV4</a></td></tr>
+<tr><td>When</td><td>Dec 15, 2026 1:13:07 PM CST to Dec 15, 2026 1:13:14 PM CST</td></tr>
+<tr><td>Browser</td><td>chromium (Playwright, headless) 160.0.8195.19; fresh profile; 1366×768; locale en-US; no clicks</td></tr>
+<tr><td>User agent</td><td><code>Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36 InternetSurveys/0.1.0 (+https://github.com/RichardKCollins/internet-surveys)</code></td></tr>
+<tr><td>Network</td><td>Datacenter-style network, likely behind a proxy with synthetic DNS (198.18.x.x addresses). Timings and challenge rates are NOT representative of home users. Exit address checked at the start of the run with https://ifconfig.co/json: United States (Texas), AS13335 CLOUDFLARENET. <strong>Not representative of a home user.</strong></td></tr>
+<tr><td>Sample</td><td>One visit, one page, one moment</td></tr>
+<tr><td>Tool</td><td>internet-surveys 0.1.0, commit <code>b542b10502cb</code></td></tr>
+<tr><td>Survey data</td><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/compare.html">compare.html</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.jsonl">results.jsonl</a> (record n=2)</td></tr>
+</table>
+<h2 id="weight">4. Weight and composition</h2>
+<table>
+<tr><th>Request class</th><th>Requests</th><th>Transferred bytes</th></tr>
+<tr><td>media</td><td class=n>1</td><td class=n>5,093,246</td></tr>
+<tr><td>script</td><td class=n>103</td><td class=n>1,893,871</td></tr>
+<tr><td>image</td><td class=n>48</td><td class=n>437,215</td></tr>
+<tr><td>document</td><td class=n>3</td><td class=n>163,012</td></tr>
+<tr><td>stylesheet</td><td class=n>4</td><td class=n>100,426</td></tr>
+<tr><td>fetch/xhr</td><td class=n>20</td><td class=n>62,077</td></tr>
+<tr><td>font</td><td class=n>5</td><td class=n>50,790</td></tr>
+<tr><td>beacon</td><td class=n>13</td><td class=n>2,937</td></tr>
+<tr><td><strong>Total</strong></td><td class=n>197</td><td class=n>7,803,574</td></tr>
+</table>
+<table>
+<tr><th>Measure</th><th>Value</th></tr>
+<tr><td>Transferred (compressed bodies, headers excluded)</td><td>7,803,574 bytes</td></tr>
+<tr><td>Decoded</td><td>14,209,923 bytes</td></tr>
+<tr><td>JavaScript transferred / decoded</td><td>1,893,871 / 5,210,437 bytes (24.3% of transferred)</td></tr>
+<tr><td>JavaScript parsed in main frame / never executed</td><td>5,294,072 chars / 63.8%</td></tr>
+<tr><td>Images transferred</td><td>437,215 bytes</td></tr>
+<tr><td>Failed requests</td><td>0</td></tr>
+<tr><td>Protocols</td><td>http/2.0: 192, http/1.1: 5</td></tr>
+<tr><td>DOM elements / scripts / iframes / images</td><td>3,188 / 57 / 2 / 73</td></tr>
+<tr><td>Visible text</td><td>10,025 characters, 1,580 words</td></tr>
+<tr><td>Transferred bytes per visible word</td><td>4,939</td></tr>
+</table>
+<p>One file dominates the weight. The hero background video <code>/static/hero-background-video.mp4</code> (HTTP 206, video/mp4) is 5,093,246 bytes, about 65% of everything transferred, and it plays behind the headline. JavaScript is the next largest at 1,893,871 bytes transferred, and 63.8% of the parsed main-frame JavaScript never ran during the visit.</p>
+<h2 id="timing">5. Timing</h2>
+<table>
+<tr><th>Milestone (ms from navigation start)</th><th>ms</th></tr>
+<tr><td>Redirects (HAR time of 3xx responses)</td><td class=n>57</td></tr>
+<tr><td>Navigation start to final-document fetch (redirects and setup)</td><td class=n>36</td></tr>
+<tr><td>First byte of final document, including redirects</td><td class=n>61</td></tr>
+<tr><td>First byte of final document, from its own fetch start</td><td class=n>25</td></tr>
+<tr><td>First contentful paint</td><td class=n>244</td></tr>
+<tr><td>Largest contentful paint (element: IMG)</td><td class=n>464</td></tr>
+<tr><td>DOMContentLoaded</td><td class=n>663</td></tr>
+<tr><td>Load event</td><td class=n>1,117</td></tr>
+<tr><td>Long tasks, total</td><td class=n>553</td></tr>
+<tr><td>Cumulative layout shift</td><td class=n>0.0</td></tr>
+<tr><td>Timeouts</td><td class=n>none</td></tr>
+</table>
+<p>The page responded very quickly. The final document's first byte came 25 ms after its own fetch started, which fits a site served from the company's own edge network. Content painted at 244 ms.</p>
+<h2 id="cookies">6. Cookies before any choice</h2>
+<p>45 cookies were in the browser after the page settled, before any click: 20 first-party and 25 third-party (25 from other organizations). 38 live more than 30 days; the longest lives 400 days. 5 lack the Secure flag; 28 are SameSite=None. localStorage keys: 2. Each row was checked against the Set-Cookie headers in the HAR and the browser cookie store (<a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/meta.json">meta.json</a>).</p>
+<table>
+<tr><th>Cookie</th><th>Domain</th><th>Party</th><th>Organization</th><th>Lifetime (days)</th><th>Secure</th><th>HttpOnly</th><th>SameSite (as sent)</th><th>Times set</th></tr>
+<tr><td><code>_mkto_trk</code></td><td>.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>400</td><td>no</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>_ga</code></td><td>www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>396</td><td>no</td><td>no</td><td>not set</td><td class=n>1</td></tr>
+<tr><td><code>cfz_google-analytics_v4</code></td><td>www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>396</td><td>yes</td><td>yes</td><td>Lax</td><td class=n>7</td></tr>
+<tr><td><code>cfz_adobe</code></td><td>www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>395</td><td>yes</td><td>yes</td><td>Lax</td><td class=n>7</td></tr>
+<tr><td><code>kndctr_8AD56F28618A50850A495FB6_AdobeOrg_identit</code></td><td>www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>395</td><td>yes</td><td>no</td><td>Lax</td><td class=n>1</td></tr>
+<tr><td><code>_cf_c</code></td><td>www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>390</td><td>yes</td><td>yes</td><td>Lax</td><td class=n>1</td></tr>
+<tr><td><code>_twpid</code></td><td>.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>390</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>_twsid</code></td><td>.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>390</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>OTGPPConsent</code></td><td>.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>365</td><td>no</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>OptanonConsent</code></td><td>.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>365</td><td>no</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>cfz_adobe</code></td><td>.www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>365</td><td>yes</td><td>yes</td><td>Lax</td><td class=n>7</td></tr>
+<tr><td><code>zaraz-consent</code></td><td>.www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>365</td><td>no</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>cfz_facebook-pixel</code></td><td>.www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>365</td><td>yes</td><td>yes</td><td>Lax</td><td class=n>3</td></tr>
+<tr><td><code>cfz_reddit</code></td><td>.www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>365</td><td>yes</td><td>yes</td><td>Lax</td><td class=n>4</td></tr>
+<tr><td><code>cfz_google-analytics_v4</code></td><td>.www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>365</td><td>yes</td><td>yes</td><td>Lax</td><td class=n>7</td></tr>
+<tr><td><code>cfz_zaraz-analytics</code></td><td>.www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>365</td><td>yes</td><td>yes</td><td>Lax</td><td class=n>5</td></tr>
+<tr><td><code>_gcl_au</code></td><td>.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>90</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>__cf_bm</code></td><td>.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>0.0</td><td>yes</td><td>yes</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>__cf_bm</code></td><td>.www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>0.0</td><td>yes</td><td>yes</td><td>None</td><td class=n>147</td></tr>
+<tr><td><code>cfzs_google-analytics_v4</code></td><td>.www.cloudflare.com</td><td>first</td><td>Cloudflare</td><td class=n>session</td><td>yes</td><td>yes</td><td>Lax</td><td class=n>3</td></tr>
+<tr><td><code>IDE</code></td><td>.doubleclick.net</td><td>third-other-org</td><td>Google (Alphabet)</td><td class=n>400</td><td>yes</td><td>yes</td><td>none</td><td class=n>1</td></tr>
+<tr><td><code>muc_ads</code></td><td>.t.co</td><td>third-other-org</td><td>X Corp</td><td class=n>400</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>guest_id_marketing</code></td><td>.twitter.com</td><td>third-other-org</td><td>X Corp</td><td class=n>400</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>guest_id_ads</code></td><td>.twitter.com</td><td>third-other-org</td><td>X Corp</td><td class=n>400</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>personalization_id</code></td><td>.twitter.com</td><td>third-other-org</td><td>X Corp</td><td class=n>400</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>guest_id</code></td><td>.twitter.com</td><td>third-other-org</td><td>X Corp</td><td class=n>400</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>tv_UIDM</code></td><td>.tremorhub.com</td><td>third-other-org</td><td>unknown</td><td class=n>400</td><td>yes</td><td>no</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>tuuid</code></td><td>.company-target.com</td><td>third-other-org</td><td>unknown</td><td class=n>396</td><td>yes</td><td>yes</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>tuuid_lu</code></td><td>.company-target.com</td><td>third-other-org</td><td>unknown</td><td class=n>396</td><td>yes</td><td>yes</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>rbu</code></td><td>.reddit.com</td><td>third-other-org</td><td>unknown</td><td class=n>390</td><td>yes</td><td>yes</td><td>None</td><td class=n>3</td></tr>
+<tr><td><code>tvid</code></td><td>.tremorhub.com</td><td>third-other-org</td><td>unknown</td><td class=n>365.2</td><td>yes</td><td>no</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>rlas3</code></td><td>.rlcdn.com</td><td>third-other-org</td><td>unknown</td><td class=n>365</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>CMID</code></td><td>.casalemedia.com</td><td>third-other-org</td><td>unknown</td><td class=n>365</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>audit_p</code></td><td>.rubiconproject.com</td><td>third-other-org</td><td>unknown</td><td class=n>365</td><td>yes</td><td>no</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>khaos</code></td><td>.rubiconproject.com</td><td>third-other-org</td><td>unknown</td><td class=n>365</td><td>yes</td><td>no</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>khaos_p</code></td><td>.rubiconproject.com</td><td>third-other-org</td><td>unknown</td><td class=n>365</td><td>yes</td><td>no</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>audit</code></td><td>.rubiconproject.com</td><td>third-other-org</td><td>unknown</td><td class=n>365</td><td>yes</td><td>no</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>CMPS</code></td><td>.casalemedia.com</td><td>third-other-org</td><td>unknown</td><td class=n>90</td><td>yes</td><td>no</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>CMPRO</code></td><td>.casalemedia.com</td><td>third-other-org</td><td>unknown</td><td class=n>90</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>receive-cookie-deprecation</code></td><td>.rubiconproject.com</td><td>third-other-org</td><td>unknown</td><td class=n>90</td><td>yes</td><td>yes</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>pxrc</code></td><td>.rlcdn.com</td><td>third-other-org</td><td>unknown</td><td class=n>60</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>KRTBCOOKIE_1571</code></td><td>.pubmatic.com</td><td>third-other-org</td><td>unknown</td><td class=n>30</td><td>yes</td><td>no</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>PugT</code></td><td>.pubmatic.com</td><td>third-other-org</td><td>unknown</td><td class=n>30</td><td>yes</td><td>no</td><td>None</td><td class=n>1</td></tr>
+<tr><td><code>__cf_bm</code></td><td>.t.co</td><td>third-other-org</td><td>X Corp</td><td class=n>0.0</td><td>yes</td><td>yes</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>__cf_bm</code></td><td>.twitter.com</td><td>third-other-org</td><td>X Corp</td><td class=n>0.0</td><td>yes</td><td>yes</td><td>None</td><td class=n>2</td></tr>
+</table>
+<p>The cookie banner was on screen, with "Reject All" and "Accept Cookies" buttons, and no choice had been made. Even so, 45 cookies were already set. 25 of them are third-party cookies from advertising and identity companies: Google DoubleClick (<code>IDE</code>, 400 days), X/Twitter (<code>guest_id_ads</code>, <code>personalization_id</code> and others, 400 days), Index Exchange (casalemedia.com), Magnite (rubiconproject.com), PubMatic, Tremor (tremorhub.com), LiveRamp (rlcdn.com), Demandbase (company-target.com) and Reddit.</p>
+<p>Several first-party cookies are set by the site's own server for outside services: <code>cfz_google-analytics_v4</code>, <code>cfz_adobe</code>, <code>cfz_facebook-pixel</code> and <code>cfz_reddit</code>, each living about a year. These names fit Cloudflare's own server-side tag manager, Zaraz. The bot-management cookie <code>__cf_bm</code> (30 minutes) was set again on almost every response, about 150 times in one visit.</p>
+<p>The banner text says "If we have detected an opt-out preference signal then it will be honored." The survey browser sent no such signal (no Global Privacy Control), so this visit cannot test that promise. The exit was in the United States, where opt-out rules generally apply rather than opt-in.</p>
+<h2 id="telemetry">7. Telemetry requests</h2>
+<p>13 requests (2,937 bytes) were classed as beacons or telemetry: the browser ping type, collector-like paths, or empty 204 replies.</p>
+<table>
+<tr><th>Endpoint</th><th>Requests</th></tr>
+<tr><td><code>www.google.com/ccm/collect</code></td><td class=n>3</td></tr>
+<tr><td><code>insight.adsrvr.org/track/realtimeconversion</code></td><td class=n>2</td></tr>
+<tr><td><code>dsum-sec.casalemedia.com/rum</code></td><td class=n>2</td></tr>
+<tr><td><code>www.cloudflare.com/cdn-cgi/rum</code></td><td class=n>1</td></tr>
+<tr><td><code>ad.doubleclick.net/ccm/s/collect</code></td><td class=n>1</td></tr>
+<tr><td><code>www.google.com/rmkt/collect/972248548/</code></td><td class=n>1</td></tr>
+<tr><td><code>stats.g.doubleclick.net/g/collect</code></td><td class=n>1</td></tr>
+<tr><td><code>713-xsc-918.mktoresp.com/webevents/visitWebPage</code></td><td class=n>1</td></tr>
+<tr><td><code>segments.company-target.com/log</code></td><td class=n>1</td></tr>
+</table>
+<p>The telemetry goes to Google (<code>ccm/collect</code>, <code>rmkt/collect</code>, <code>g/collect</code>), The Trade Desk (<code>insight.adsrvr.org/track</code>), Index Exchange, Marketo (<code>mktoresp.com/webevents/visitWebPage</code>), Demandbase and Cloudflare's own Web Analytics endpoint (<code>/cdn-cgi/rum</code>).</p>
+<h2 id="security">8. Security headers and HSTS</h2>
+<table>
+<tr><th>Item</th><th>Observed</th></tr>
+<tr><td>HTTPS / TLS</td><td>TLS 1.3</td></tr>
+<tr><td>Strict-Transport-Security on final document</td><td><code>max-age=31536000; includeSubDomains</code></td></tr>
+<tr><td>HSTS on redirect responses</td><td>max-age=15780000; includeSubDomains</td></tr>
+<tr><td>Chromium HSTS preload list</td><td>preloaded via entry <code>cloudflare.com</code> (include_subdomains: yes); list commit <code>1fad90b693</code>, checked Dec 15, 2026 1:13:16 PM CST</td></tr>
+<tr><td>Content-Security-Policy</td><td>enforced</td></tr>
+<tr><td>Security headers present</td><td>strict-transport-security, content-security-policy, x-frame-options, x-content-type-options, referrer-policy, permissions-policy, cross-origin-opener-policy, cross-origin-resource-policy</td></tr>
+<tr><td>Client hints requested (Accept-CH)</td><td>none</td></tr>
+<tr><td>Server header</td><td>cloudflare</td></tr>
+</table>
+<p>This is the most complete security-header set among the sites surveyed so far. HSTS is sent on both the redirect and the page, the domain is in Chromium's preload list with subdomains included, an enforced Content-Security-Policy is present, and nosniff, Referrer-Policy, Permissions-Policy, COOP and CORP are all set.</p>
+<h2 id="machine">9. Machine-readability</h2>
+<table>
+<tr><th>Item</th><th>Observed</th></tr>
+<tr><td>Title / lang</td><td>Cloudflare: Build for the agent era / en</td></tr>
+<tr><td>Meta description / canonical</td><td>yes / yes</td></tr>
+<tr><td>OpenGraph tags / JSON-LD blocks / microdata items</td><td>5 / 3 / 0</td></tr>
+<tr><td>JSON-LD types</td><td>Organization (1), WebSite (1), SearchAction (1), WebPage (1)</td></tr>
+<tr><td>RSS/Atom feeds</td><td>0</td></tr>
+<tr><td>robots.txt</td><td>yes (1 sitemap lines)</td></tr>
+<tr><td>Sitemap</td><td>sitemapindex (HTTP 200, 8 entries in first 512 KB)</td></tr>
+<tr><td>security.txt with Contact</td><td>yes</td></tr>
+<tr><td>ads.txt</td><td>no (0 records)</td></tr>
+<tr><td>Links on the page</td><td>privacy: yes, terms: yes, license: no, cookies: yes, contact: yes, about: yes, accessibility: no, api: yes</td></tr>
+</table>
+<p>The page is well described for machines. It has a meta description, a canonical link, 5 OpenGraph tags, and JSON-LD for Organization, WebSite with a SearchAction, and WebPage. A sitemap index is linked from robots.txt, and a security.txt is present. There is no ads.txt, which is expected for a site that buys advertising rather than selling it.</p>
+<h2 id="openness">10. Openness: walls, challenges, consent</h2>
+<table>
+<tr><th>Classifier</th><th>Result (confidence)</th><th>Evidence</th></tr>
+<tr><td>Login / registration / paywall</td><td><strong>open</strong> (high)</td><td>no login redirect, password field, wall text or paywall marker</td></tr>
+<tr><td>Bot challenge or block</td><td><strong>none</strong> (high)</td><td>HTTP 200; text chars 10025; protection present: Cloudflare Bot Management</td></tr>
+<tr><td>Consent banner</td><td><strong>banner</strong> (high)</td><td>text: reject all; text: (site|website) uses cookies; text: accept cookies; weak text: cookie (settings|preferences|policy|notice); weak text: your privacy choices; vendor: OneTrust; vendor: GPP API (IAB)</td></tr>
+</table>
+<p>Page kind: <strong>content</strong>; HTTP status 200.</p>
+<table>
+<tr><th>Challenge detail</th><th>Value</th></tr>
+<tr><td>Challenge vendor</td><td>—</td></tr>
+<tr><td>Challenge type</td><td>—</td></tr>
+<tr><td>Cleared by itself</td><td>—</td></tr>
+<tr><td>Held (ms)</td><td>—</td></tr>
+<tr><td>Ray ID or similar</td><td>—</td></tr>
+<tr><td>Vendor names visible</td><td>—</td></tr>
+<tr><td>Share of visible text naming a vendor</td><td>0.0801</td></tr>
+<tr><td>Share of first screen naming a vendor</td><td>—</td></tr>
+</table>
+<p>— means not applicable, or not recorded by the engine version used for this crawl.</p>
+<p>The page is open: no login, no wall, and no challenge. That holds even though Cloudflare's own bot management is active on the page and the survey announced itself as automated. The one console error came from the consent script ("Refused to get unsafe header X-OneTrust-IsBot").</p>
+<h2 id="gatekeeper">11. Cloudflare as gatekeeper: challenge screens and Internet-wide defaults</h2>
+<p>Cloudflare sits in front of about a third of all websites (W3Techs, section 1). When it decides how to treat a visitor or a crawler, that decision reaches every customer site that keeps the default. This section sets out what those screens and policies are, what Richard Collins thinks of them, what the other side says, and what this survey can measure.</p>
+<p><strong>What a visitor can meet.</strong></p>
+<ul>
+<li><strong>Challenges.</strong> Cloudflare describes its challenges as checks that "verify whether a visitor to your site is a real human and not a bot." They evaluate signals from the browser, or ask for "minimal action such as checking a box." It says "most visitors will pass Challenges automatically" and that it no longer uses picture or text puzzles (<a href="https://developers.cloudflare.com/cloudflare-challenges/">Cloudflare docs, Challenges</a>, read Dec 15, 2026). The full-page version is the interstitial titled "Just a moment...", which often shows "Verify you are human", the site name, a Ray ID, and "Performance &amp; security by Cloudflare." Site owners choose a Managed Challenge, a JS Challenge or an Interactive Challenge in their rules, and Cloudflare's bot products can also issue one.</li>
+<li><strong>Turnstile.</strong> Turnstile is a widget a site can place on its own forms, and it works without the site using Cloudflare's network. It was announced on Sep 28, 2022 as a "privacy-preserving alternative to CAPTCHA" (<a href="https://blog.cloudflare.com/turnstile-private-captcha-alternative/">Cloudflare blog, Sep 28, 2022</a>).</li>
+<li><strong>Block pages.</strong> Error 1020 ("Access denied") means "a security rule with a Block action matched the request." Cloudflare tells the visitor to send the site owner a screenshot showing the Ray ID (<a href="https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1020/">Cloudflare docs, Error 1020</a>, read Dec 15, 2026).</li>
+<li><strong>Single point of failure.</strong> In the Nov 18, 2025 outage, Turnstile "failed to load," and most customers could not log in to Cloudflare's own dashboard because it depends on Turnstile (<a href="https://blog.cloudflare.com/18-november-2025-outage/">post-mortem, Nov 18, 2025</a>).</li>
+</ul>
+<p><strong>Policies applied across customer sites.</strong></p>
+<ul>
+<li><strong>One-click block for AI bots.</strong> On Jul 3, 2024 Cloudflare added a one-click "block AI bots" setting for all customers, free ones included (<a href="https://blog.cloudflare.com/declaring-your-aindependence-block-ai-bots-scrapers-and-crawlers-with-a-single-click/">Cloudflare blog, Jul 3, 2024</a>). Its press release says more than one million customers had turned it on by July 2025.</li>
+<li><strong>AI crawlers blocked by default, from Jul 1, 2025.</strong> Every new domain is "asked if they want to allow AI crawlers" at sign-up, and starts from "the default of control" (<a href="https://www.cloudflare.com/press/press-releases/2025/cloudflare-just-changed-how-ai-crawlers-scrape-the-internet-at-large/">Cloudflare press release, Jul 1, 2025</a>). The CEO called the day "Content Independence Day" and said the default would block AI crawlers "unless they pay creators for their content" (<a href="https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/">Matthew Prince, Jul 1, 2025</a>). The change was covered by <a href="https://www.wired.com/story/cloudflare-blocks-ai-crawlers-default/">Wired</a> and <a href="https://www.theverge.com/news/695501/cloudflare-block-ai-crawlers-default">The Verge</a> (both Jul 1, 2025).</li>
+<li><strong>Pay per crawl.</strong> Pay per crawl, in private beta, revives HTTP status 402 (Payment Required). A crawler either shows intent to pay through request headers or gets a 402 with a price (<a href="https://blog.cloudflare.com/introducing-pay-per-crawl/">Cloudflare blog, Jul 1, 2025</a>). Cloudflare would stand between publishers and AI companies as the party that handles the payments.</li>
+<li><strong>Deciding which bots are legitimate.</strong> On Aug 4, 2025 Cloudflare accused Perplexity of "stealth, undeclared crawlers." It removed Perplexity from its verified bots and added rules against it for all customers (<a href="https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/">Cloudflare blog, Aug 4, 2025</a>). A Perplexity spokesperson called the report a "publicity stunt" and said Cloudflare had confused bots with user-driven requests (<a href="https://www.theverge.com/news/718319/perplexity-stealth-crawling-cloudflare-ai-bots-report">The Verge, Aug 2025</a>).</li>
+<li><strong>Older dispute.</strong> In 2016 the Tor Project wrote that Cloudflare's IP-reputation system made "millions of people" face CAPTCHAs or blocks, and cited research finding at least 80% of Tor addresses blocked (<a href="https://blog.torproject.org/trouble-cloudflare/">Tor Project, Apr 1, 2016</a>).</li>
+</ul>
+<p><strong>Richard Collins's view</strong> (his opinion, not a finding of this survey). He often meets Cloudflare challenge screens, and they look and behave differently from site to site. In his view, Cloudflare made Internet-wide policies on its own and applied them without asking the people affected. He finds the screens intrusive and self-promoting: they stop the visitor completely while Cloudflare's name is on the screen.</p>
+<p><strong>The other side, fairly stated.</strong></p>
+<ul>
+<li>Sites face real floods of abuse, DDoS and scraping, and many could not afford protection without a shared service. Cloudflare's free plan gives that protection to millions of small sites.</li>
+<li>The site owner, not Cloudflare, usually chooses whether to challenge or block, and with what rule. The AI-crawler default is a question at sign-up that the owner can change.</li>
+<li>Cloudflare argues that AI answer engines take content without sending visitors back, and that a default block gives creators bargaining power they lacked.</li>
+<li>Showing a Ray ID and the vendor's name tells the visitor who stopped them and gives the owner a way to trace the block.</li>
+</ul>
+<p><strong>Questions for the data to test.</strong> The engine now records these for every site, starting with this release:</p>
+<ul>
+<li>Vendor (<code>challenge_vendor</code>) and type (<code>challenge_type</code>).</li>
+<li>Whether the screen cleared by itself, and after how long (<code>challenge_cleared</code>, <code>challenge_held_ms</code>).</li>
+<li>Any Ray ID or similar request id (<code>challenge_ray_id</code>).</li>
+<li>How much of the visible text and first screen names the vendor (<code>vendor_branding_text_share</code>, <code>vendor_branding_area_share</code>).</li>
+</ul>
+<p>Across a sample, these can answer:</p>
+<ul>
+<li>What share of sites stop a first-time browser, and which vendors do it?</li>
+<li>How long are visitors held, and how many are never let through?</li>
+<li>How different are the screens from one site to the next?</li>
+<li>How prominent is the vendor's name compared with the site's own?</li>
+<li>Do results change between a home connection and a data-center exit?</li>
+</ul>
+<p><strong>What this visit showed.</strong> cloudflare.com itself showed no challenge. It did run its own Bot Management, though: the <code>__cf_bm</code> cookie was re-issued about 150 times during one page load (section 6). This box reaches the Internet through Cloudflare's own network (AS13335), so it is not a neutral vantage point for measuring Cloudflare's challenges (section 3).</p>
+<h2 id="tech">12. Technologies and third parties</h2>
+<table>
+<tr><th>Technology</th><th>Categories</th><th>Evidence</th></tr>
+<tr><td>Adobe Experience Platform Web SDK</td><td>Analytics, Customer data platform</td><td>cookie kndctr_8AD56F28618A50850A495FB6_AdobeOrg_identity</td></tr>
+<tr><td>Astro</td><td>Static site generator</td><td>meta generator=Astro v6.3.7</td></tr>
+<tr><td>Cloudflare</td><td>CDN</td><td>header server: cloudflare; cookie __cf_bm</td></tr>
+<tr><td>Cloudflare Bot Management</td><td>Bot protection</td><td>cookie __cf_bm</td></tr>
+<tr><td>Cloudflare Web Analytics</td><td>Analytics</td><td>request https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092</td></tr>
+<tr><td>Cloudflare Zaraz</td><td>Tag manager</td><td>cookie cfz_google-analytics_v4; global zaraz</td></tr>
+<tr><td>Demandbase</td><td>Advertising, Account-based marketing</td><td>request https://tag.demandbase.com/1be41a80498a5b73.min.js; cookie tuuid</td></tr>
+<tr><td>GPP API (IAB)</td><td>Consent management</td><td>global __gpp</td></tr>
+<tr><td>Google Ads conversion</td><td>Advertising</td><td>request https://googleads.g.doubleclick.net/pagead/viewthroughconversion/972248548/?random=1797361989956&amp;cv=11&amp;fst=1797361989956</td></tr>
+<tr><td>Google Analytics</td><td>Analytics</td><td>cookie _ga; global gtag</td></tr>
+<tr><td>Google DoubleClick</td><td>Advertising</td><td>request https://ad.doubleclick.net/activity;src=9309168;type=a_pag0;cat=3_page;ord=2578951547932;u1=page_load;u2=www.cloudflare.; cookie IDE</td></tr>
+<tr><td>Google Tag Manager</td><td>Tag manager</td><td>request https://www.googletagmanager.com/gtm.js?id=GTM-NDGPDFZ&amp;gtg_health=1; global google_tag_manager</td></tr>
+<tr><td>Index Exchange</td><td>Advertising</td><td>request https://dsum-sec.casalemedia.com/rum?cm_dsp_id=18&amp;expiry=1813086790&amp;external_user_id=e8d24eab-062c-4cf5-827f-aea6b06f6f0; cookie CMID</td></tr>
+<tr><td>LiveRamp</td><td>Advertising, Identity resolution</td><td>request https://id.rlcdn.com/464526.gif; cookie rlas3</td></tr>
+<tr><td>Magnite (Rubicon Project)</td><td>Advertising</td><td>request https://pixel.rubiconproject.com/tap.php?v=1181926&amp;nid=5578&amp;put=e8d24eab-062c-4cf5-827f-aea6b06f6f01; cookie khaos</td></tr>
+<tr><td>Marketo</td><td>Marketing automation</td><td>request https://munchkin.marketo.net/munchkin-beta.js; cookie _mkto_trk; global Munchkin</td></tr>
+<tr><td>Microsoft Advertising (Bing UET)</td><td>Advertising</td><td>global uetq</td></tr>
+<tr><td>OneTrust</td><td>Consent management</td><td>request https://cdn.cookielaw.org/logos/static/ot_close.svg; cookie OptanonConsent; global OneTrust,Optanon,OptanonWrapper</td></tr>
+<tr><td>PubMatic</td><td>Advertising</td><td>request https://image2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZjb2RlPTQyODQmdGw9NDMyMDA=&amp;piggybackCookie=e8d24eab-062c-4c; cookie KRTBCOOKIE_1571</td></tr>
+<tr><td>Reddit Pixel</td><td>Advertising</td><td>request https://alb.reddit.com/rp.gif?event=PageVisit&amp;id=t2_1upmecjq&amp;ts=1797361989359&amp;uuid=efb50755-c325-4943-9642-6156172aa6ef&amp;</td></tr>
+<tr><td>Tailwind CSS</td><td>UI framework</td><td>html …class=&quot;flex items-center justify-between gap-2 rounded-sm px…</td></tr>
+<tr><td>The Trade Desk</td><td>Advertising</td><td>request https://js.adsrvr.org/up_loader.1.1.0.js</td></tr>
+<tr><td>Tremor / Unruly</td><td>Advertising</td><td>request https://partners.tremorhub.com/sync?UIDM=e8d24eab-062c-4cf5-827f-aea6b06f6f01; cookie tvid</td></tr>
+<tr><td>X (Twitter) Pixel</td><td>Advertising</td><td>request https://static.ads-twitter.com/uwt.js; global twq</td></tr>
+</table>
+<p>Third parties: 19 registrable domains, 45 requests, 141,492 bytes. Same organization as the site: 1 domains (1 requests). Other or unknown organizations: 18 domains (44 requests): google.com, doubleclick.net, adsrvr.org, reddit.com, company-target.com, demandbase.com, marketo.net, t.co, twitter.com, rlcdn.com, casalemedia.com, googletagmanager.com, cookielaw.org, ads-twitter.com, mktoresp.com.</p>
+<p>The site is built with Astro and served by Cloudflare. The third-party list is mostly business-to-business marketing and advertising technology: account-based marketing (Demandbase), identity resolution (LiveRamp), marketing automation (Marketo), ad exchanges (Index Exchange, Magnite, PubMatic, Tremor) and ad pixels (Google, Microsoft, X, Reddit, The Trade Desk).</p>
+<h2 id="interpretation">13. Interpretation: the page and the business model</h2>
+<p><strong>Interpretation.</strong> The following connects the measurements to the organization's business model. It is reasoning, not measurement.</p>
+<p>The page fits a company whose revenue depends on finding and converting business buyers.</p>
+<ul>
+<li><strong>Lead generation.</strong> The account-based-marketing, identity-resolution and marketing-automation tools identify which organization a visitor belongs to and feed that into a sales pipeline. This matches the 10-K's stated aim of converting free users and attracting large customers.</li>
+<li><strong>Showing its own products.</strong> Zaraz, Cloudflare's tag manager, runs some vendor tags from the site's own server. Bot Management and Web Analytics are also on the page, which suggests the home page doubles as a showcase.</li>
+<li><strong>Security as a product.</strong> A security company is expected to model good security, and its headers and HSTS preload do.</li>
+<li><strong>Tension.</strong> The same page sets 25 third-party advertising cookies before the visitor answers its own banner. That fits marketing needs better than the "privacy choices" the banner offers, and it is worth asking the company about. A US exit may explain why no opt-in was required.</li>
+</ul>
+<h2 id="recommendations">14. Recommendations</h2>
+<ul>
+<li><strong>Hold third-party advertising and identity cookies until the visitor chooses</strong>, or until a clear notice period has passed. The banner offers "Reject All", but 25 third-party cookies are already set. Evidence: <a href="#cookies">section 6</a>.</li>
+<li><strong>Don't download a 5 MB background video on the first view</strong>, or offer a still image to slow or metered connections. Evidence: <a href="#weight">section 4</a>.</li>
+<li><strong>Set <code>__cf_bm</code> once per visit rather than on about 150 responses.</strong> Evidence: <a href="#cookies">section 6</a>.</li>
+<li><strong>Publish a plain list of the trackers and data partners</strong> that the banner calls "social media, advertising and analytics partners." Evidence: <a href="#tech">section 11</a>.</li>
+</ul>
+<h3>What is already good</h3><ul><li>A complete, enforced set of security headers, with HSTS preloaded including subdomains.</li><li>Structured data, a canonical link, a sitemap index and a security.txt.</li><li>A very fast first byte and paint, and no wall or challenge for an openly automated visitor.</li><li>A visible banner with an equally prominent "Reject All" button.</li></ul>
+<h2 id="limitations">15. Limitations</h2>
+<ul><li>One sample: one visit, from one network, at one moment.</li><li>Transferred bytes are compressed bodies as Playwright's HAR reports them; HTTP header bytes are not counted.</li><li>The exit was a datacenter-style network (CLOUDFLARENET, United States). Timings, consent and bot treatment can differ at home and in other countries.</li><li>Organization ownership comes from an editable hand-made map; domains not in it count as other or unknown organizations.</li><li>Request bodies are not stored, so what beacons carried in their bodies is unknown.</li><li>JavaScript coverage is for the main frame only and counts characters.</li><li><strong>Vantage point bias.</strong> This box exits through Cloudflare's own network, AS13335 (Cloudflare, Inc.). Requests to a Cloudflare-fronted site from inside Cloudflare may be routed, scored and challenged differently from those of a home user. This visit is not evidence of how Cloudflare treats ordinary visitors. The planned home-network runs on Debian servers will test that.</li><li>This crawl predates the vendor-aware challenge fields. Hold time and vendor branding share are blank here and will be filled on the next crawl.</li><li>The financial and market figures come from the cited sources, retrieved Dec 15, 2026. The market capitalization comes from a secondary aggregator and changes daily.</li><li>The survey sent no Global Privacy Control signal, so the banner's promise to honor one was not tested.</li><li>Cookies in the cfz_ family are attributed to Zaraz by name pattern only.</li></ul>
+<h2 id="files">16. Files and evidence</h2>
+<table>
+<tr><th>File</th><th>What it is</th></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/survey.json">survey.json</a></td><td>Survey metadata: time, list, browser, user agent, exit network</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.jsonl">results.jsonl</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.parquet">results.parquet</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/survey.sqlite">survey.sqlite</a></td><td>Canonical record and derived tables</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/har.json.gz">raw/0002-cloudflare.com/har.json.gz</a></td><td>Every request and response header (bodies omitted)</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/meta.json">meta.json</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/site.json">site.json</a></td><td>Page record; robots.txt, sitemap, security.txt, ads.txt fetches</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/page.html.gz">page.html.gz</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/text.txt.gz">text.txt.gz</a></td><td>Rendered HTML and visible text</td></tr>
+</table>
+<p>The raw/ folder stays on the machine that ran the survey and is not in git, because it holds copies of a third-party page.</p>
+<footer><p>Internet Surveys, The Internet Foundation. Text and data: CC BY 4.0. Code: MIT. The screenshot is a copy of the site's page, kept for review; its content belongs to the site.</p></footer>
+</body>
+</html>
