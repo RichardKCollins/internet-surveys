@@ -1,0 +1,26 @@
+# Copy to config.toml and describe YOUR machine and network.
+# These words go into survey.json so readers can compare runs from different places.
+
+[runner]
+name = "my-debian-box"            # short, no spaces; part of the survey id
+machine = "Dell i7 4-core, 32 GB RAM, Debian 12"
+network = "Home gigabit ethernet, residential ISP"
+location = "City, Region, Country"
+notes = ""
+
+[crawl]
+concurrency = 2          # pages loaded at the same time (each URL is a different site)
+nav_timeout_s = 30       # wait for DOMContentLoaded
+load_timeout_s = 20      # then wait for the load event
+idle_timeout_s = 10      # then for network idle (500 ms with no requests)
+settle_s = 2             # then a short pause before measuring
+viewport_width = 1366
+viewport_height = 768
+retries = 1              # retry once on browser errors (not on HTTP errors)
+respect_robots = true    # skip URLs robots.txt disallows for "InternetSurveys"
+robots_unreachable = "allow"   # if robots.txt gives 5xx or no answer: "allow" (recorded) or "disallow"
+# user_agent_suffix = "InternetSurveys/0.1 (+https://example.org/your-contact-page)"
+save_html = true
+save_text = true
+save_screenshot = true
+js_coverage = true

@@ -1,0 +1,98 @@
+# internet-surveys
+
+An open, plain-program web survey engine from The Internet Foundation.
+
+Give it a list of URLs. For each one it opens a fresh headless Chromium browser,
+loads the page the way a first-time visitor would (no clicks, no consent, no
+login), and saves the evidence: every network request (HAR), the main document's
+headers, cookies set before any interaction, performance timings, page structure,
+the visible text, and a screenshot. A separate step classifies that saved
+evidence with ordinary rules, so the rules can be improved and re-run without
+visiting the sites again.
+
+The aim is to gather evidence of how organizations put knowledge online: open or
+closed, machine-readable or not, complete or not, and what it costs a visitor to
+get to it. Analyses built on these surveys (for example "State of Internet Pages"
+and "My View Of The Internet") are planned as separate projects. All of this is a
+plan and a hope, not a promise; it is early work.
+
+There are no AI or LLM calls anywhere in the pipeline. Unclear cases are written
+to \`review.csv\` for a person to decide.
+
+## Install on Debian (12 or 13) or Ubuntu
+
+    git clone <repo-url> internet-surveys
+    cd internet-surveys
+    ./install-debian.sh          # apt packages, ./.venv, Chromium, runs unit tests
+    nano config.toml             # describe your machine, network and location
+
+## Run a survey
+
+    . .venv/bin/activate
+
+    # Option A: the current Tranco top sites list (records the list ID)
+    python lists/tranco.py --top 100
+    python -m isurvey.crawl --list lists/tranco-<ID>-top100.txt --config config.toml
+
+    # Option B: your own list, one URL or domain per line, # for comments
+    python -m isurvey.crawl --list mysites.txt --config config.toml
+
+    # then, any number of times:
+    python -m isurvey.analyze data/<survey-id>
+    python -m isurvey.report  data/<survey-id>     # writes report.md and report.html
+
+Useful flags for \`crawl\`: \`--limit N\` (first N URLs), \`--concurrency N\`,
+\`--runner NAME\`, \`--resume data/<survey-id>\` (continue an interrupted run;
+finished sites are skipped).
+
+Tests: \`python -m unittest discover -s tests\` (offline) and \`tests/smoke.sh\` (3 live sites).
+
+## What gets saved
+
+    data/<date>-<runner>-<list>/
+      survey.json      when, which list (and Tranco ID), runner machine/network/location, browser, user agent, settings
+      urls.txt         the exact list used
+      crawl.log        progress log
+      errors.log       every failure, retry and skip (tab-separated)
+      results.jsonl    one JSON record per site with all derived fields and classifier outputs
+      results.csv      the same, flattened
+      review.csv       low-confidence or unclear classifications, with screenshot path, for a person
+      report.md/.html  factual summary tables
+      raw/<nnnn>-<host>/
+        meta.json      page-level record: status, redirect chain, main headers, TLS, cookies, timings, DOM stats, JSON-LD, globals, JS coverage
+        site.json      robots.txt, sitemap, security.txt, ads.txt fetches
+        har.json.gz    full network log (bodies omitted)
+        page.html.gz   rendered HTML after load
+        text.txt.gz    visible text (innerText)
+        screenshot.png viewport screenshot (1366x768)
+
+The survey id contains the date and the runner name, so surveys of the same list
+from different machines and networks can be compared side by side.
+
+## How it behaves (politeness)
+
+- One page per site. Default concurrency 2, so at most two different sites at a time.
+- Checks robots.txt for the token \`InternetSurveys\` before loading; disallowed URLs are skipped and logged.
+- The user agent is Chromium's own headless string plus \`InternetSurveys/<version> (+project URL)\`. Set your own contact URL in config.toml.
+- Timeouts: 30 s to DOMContentLoaded, 20 s more for load, 10 s for network idle, then 2 s settle. One retry on browser errors.
+
+## Classifiers (isurvey/analyze.py)
+
+Each returns a value, a confidence (high, medium, low) and the evidence.
+
+- **Technologies**: matched against \`isurvey/signatures/technologies.json\`, a small signature set in a subset of the Wappalyzer format (request URLs, headers, cookie names, window globals, meta tags, HTML). The larger community Wappalyzer fork (enthec/webappanalyzer) is GPL-3.0, so it is not bundled; you may place its JSON files in \`isurvey/signatures/external/\` and they will be loaded too.
+- **Consent banner**: known consent platforms plus banner phrases in the page text. A platform that loads without visible banner text is marked "unclear" for review (banners can be region-dependent or inside iframes and shadow DOM).
+- **Bot challenge / block**: Cloudflare, DataDome, HUMAN/PerimeterX, Akamai, Imperva, AWS WAF, Kasada, generic captcha pages, unexplained 401/403/429/503, and nearly empty pages.
+- **Login, registration and paywalls**: login redirects, visible password fields on thin pages, wall phrases, JSON-LD \`isAccessibleForFree: false\`, known paywall vendors.
+
+## Known limits
+
+- Timings depend on the machine and network. A datacenter network is not a home connection, and sites challenge datacenter addresses more often. Each survey records where it ran.
+- Third-party means a different registrable domain (Public Suffix List). Companies that use several domains (for example bbc.co.uk and bbci.co.uk) count their own CDN as third-party.
+- JS coverage is for the main frame only and counts characters, not bytes.
+- Text rules are mostly English; other languages will need more phrases.
+- Home pages are not articles; paywalls mostly show on article pages.
+
+## License
+
+Code: MIT (LICENSE). Data, signatures and documentation: CC BY 4.0 (LICENSE-DATA.md).

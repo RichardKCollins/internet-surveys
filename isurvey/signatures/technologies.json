@@ -1,0 +1,1711 @@
+{
+ "_about": "Own signature set for internet-surveys (CC BY 4.0). Format is a small subset of the Wappalyzer technology format: url = regexes on any request URL; headers = main-document header regexes ('' = present); cookies = cookie-name regexes; html = regexes on the rendered HTML; js = window globals created by the page; meta = <meta name> regexes. All regexes are case-insensitive. Optional: put Wappalyzer-format JSON files (e.g. from the GPL-3.0 enthec/webappanalyzer project) in isurvey/signatures/external/ and they are loaded too; they are not shipped with this MIT repo.",
+ "technologies": {
+  "WordPress": {
+   "cats": [
+    "CMS"
+   ],
+   "url": [
+    "/wp-content/",
+    "/wp-includes/"
+   ],
+   "html": [
+    "<link[^>]+/wp-content/",
+    "wp-json"
+   ],
+   "meta": {
+    "generator": "^WordPress"
+   },
+   "js": [
+    "wp",
+    "wpApiSettings"
+   ]
+  },
+  "Drupal": {
+   "cats": [
+    "CMS"
+   ],
+   "headers": {
+    "x-drupal-cache": "",
+    "x-generator": "Drupal"
+   },
+   "js": [
+    "Drupal"
+   ],
+   "meta": {
+    "generator": "^Drupal"
+   }
+  },
+  "Joomla": {
+   "cats": [
+    "CMS"
+   ],
+   "meta": {
+    "generator": "Joomla"
+   },
+   "js": [
+    "Joomla"
+   ]
+  },
+  "Adobe Experience Manager": {
+   "cats": [
+    "CMS"
+   ],
+   "url": [
+    "/etc\\.clientlibs/",
+    "/content/dam/"
+   ],
+   "html": [
+    "/etc\\.clientlibs/"
+   ]
+  },
+  "Sitecore": {
+   "cats": [
+    "CMS"
+   ],
+   "cookies": [
+    "^SC_ANALYTICS_GLOBAL_COOKIE$",
+    "^sxa_site$"
+   ],
+   "html": [
+    "/-/media/"
+   ]
+  },
+  "Contentful": {
+   "cats": [
+    "CMS"
+   ],
+   "url": [
+    "images\\.ctfassets\\.net",
+    "cdn\\.contentful\\.com"
+   ]
+  },
+  "Sanity": {
+   "cats": [
+    "CMS"
+   ],
+   "url": [
+    "cdn\\.sanity\\.io"
+   ]
+  },
+  "Shopify": {
+   "cats": [
+    "Ecommerce"
+   ],
+   "url": [
+    "cdn\\.shopify\\.com"
+   ],
+   "js": [
+    "Shopify"
+   ],
+   "headers": {
+    "x-shopid": ""
+   }
+  },
+  "Magento": {
+   "cats": [
+    "Ecommerce"
+   ],
+   "js": [
+    "Mage"
+   ],
+   "cookies": [
+    "^mage-"
+   ]
+  },
+  "Salesforce Commerce Cloud": {
+   "cats": [
+    "Ecommerce"
+   ],
+   "url": [
+    "demandware\\.static",
+    "/on/demandware\\.store/"
+   ],
+   "cookies": [
+    "^dwsid$"
+   ]
+  },
+  "Wix": {
+   "cats": [
+    "CMS"
+   ],
+   "url": [
+    "static\\.wixstatic\\.com",
+    "static\\.parastorage\\.com"
+   ],
+   "headers": {
+    "x-wix-request-id": ""
+   }
+  },
+  "Squarespace": {
+   "cats": [
+    "CMS"
+   ],
+   "url": [
+    "static1\\.squarespace\\.com"
+   ],
+   "js": [
+    "Squarespace"
+   ]
+  },
+  "Ghost": {
+   "cats": [
+    "CMS"
+   ],
+   "meta": {
+    "generator": "^Ghost"
+   }
+  },
+  "MediaWiki": {
+   "cats": [
+    "CMS",
+    "Wiki"
+   ],
+   "meta": {
+    "generator": "^MediaWiki"
+   },
+   "js": [
+    "mw",
+    "mediaWiki"
+   ]
+  },
+  "Arc XP": {
+   "cats": [
+    "CMS"
+   ],
+   "url": [
+    "arcpublishing\\.com",
+    "/pf/resources/"
+   ],
+   "js": [
+    "Fusion"
+   ]
+  },
+  "HubSpot CMS": {
+   "cats": [
+    "CMS"
+   ],
+   "headers": {
+    "x-hs-hub-id": ""
+   },
+   "url": [
+    "hs-sites\\.com",
+    "hubspotusercontent"
+   ]
+  },
+  "Webflow": {
+   "cats": [
+    "CMS"
+   ],
+   "url": [
+    "assets\\.website-files\\.com",
+    "cdn\\.prod\\.website-files\\.com"
+   ],
+   "html": [
+    "data-wf-site"
+   ]
+  },
+  "React": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "js": [
+    "React",
+    "__REACT_DEVTOOLS_GLOBAL_HOOK__",
+    "__reactContainer"
+   ],
+   "html": [
+    "data-reactroot",
+    "data-reactid"
+   ]
+  },
+  "Next.js": {
+   "cats": [
+    "JavaScript framework",
+    "Web framework"
+   ],
+   "js": [
+    "__NEXT_DATA__",
+    "__next_f",
+    "__NEXT_P"
+   ],
+   "url": [
+    "/_next/static/"
+   ],
+   "headers": {
+    "x-powered-by": "Next\\.js"
+   }
+  },
+  "Vue.js": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "js": [
+    "Vue",
+    "__VUE__",
+    "__VUE_DEVTOOLS_GLOBAL_HOOK__"
+   ],
+   "html": [
+    "data-v-[0-9a-f]{8}"
+   ]
+  },
+  "Nuxt": {
+   "cats": [
+    "JavaScript framework",
+    "Web framework"
+   ],
+   "js": [
+    "__NUXT__",
+    "$nuxt",
+    "useNuxtApp"
+   ],
+   "url": [
+    "/_nuxt/"
+   ]
+  },
+  "Angular": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "js": [
+    "getAllAngularRootElements"
+   ],
+   "html": [
+    "ng-version=\"",
+    "_nghost-",
+    "ng-app"
+   ]
+  },
+  "AngularJS (1.x)": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "js": [
+    "angular"
+   ]
+  },
+  "Svelte/SvelteKit": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "js": [
+    "__sveltekit_dev",
+    "__SVELTEKIT_PAYLOAD__"
+   ],
+   "html": [
+    "svelte-[a-z0-9]{6}",
+    "__sveltekit_"
+   ]
+  },
+  "Ember.js": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "js": [
+    "Ember",
+    "EmberENV"
+   ]
+  },
+  "Preact": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "js": [
+    "__PREACT_DEVTOOLS__"
+   ]
+  },
+  "Gatsby": {
+   "cats": [
+    "Static site generator"
+   ],
+   "js": [
+    "___gatsby",
+    "___loader"
+   ],
+   "html": [
+    "id=\"___gatsby\""
+   ]
+  },
+  "Astro": {
+   "cats": [
+    "Static site generator"
+   ],
+   "html": [
+    "<astro-island",
+    "astro-[a-z0-9]{8}"
+   ],
+   "meta": {
+    "generator": "^Astro"
+   }
+  },
+  "Remix": {
+   "cats": [
+    "Web framework"
+   ],
+   "js": [
+    "__remixContext",
+    "__remixManifest"
+   ]
+  },
+  "Qwik": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "html": [
+    "q:container"
+   ]
+  },
+  "Lit/Web Components": {
+   "cats": [
+    "JavaScript library"
+   ],
+   "js": [
+    "litElementVersions",
+    "litHtmlVersions"
+   ]
+  },
+  "jQuery": {
+   "cats": [
+    "JavaScript library"
+   ],
+   "js": [
+    "jQuery"
+   ],
+   "url": [
+    "jquery[.-][0-9.]*(min\\.)?js"
+   ]
+  },
+  "Bootstrap": {
+   "cats": [
+    "UI framework"
+   ],
+   "url": [
+    "bootstrap(\\.min)?\\.(css|js)"
+   ]
+  },
+  "Tailwind CSS": {
+   "cats": [
+    "UI framework"
+   ],
+   "html": [
+    "class=\"[^\"]*\\b(?:flex|grid) [^\"]*\\b(?:px|py|mt|mb)-[0-9]+[^\"]*\\btext-(?:sm|lg|xl)\\b"
+   ]
+  },
+  "Webpack": {
+   "cats": [
+    "Build tool"
+   ],
+   "js": [
+    "webpackJsonp",
+    "webpackChunk",
+    "__webpack_require__",
+    "__webpack_hash__"
+   ],
+   "html": [
+    "webpackChunk"
+   ]
+  },
+  "Turbopack": {
+   "cats": [
+    "Build tool"
+   ],
+   "js": [
+    "TURBOPACK"
+   ]
+  },
+  "Vite": {
+   "cats": [
+    "Build tool"
+   ],
+   "html": [
+    "/@vite/client",
+    "type=\"module\" crossorigin src=\"/assets/index-"
+   ]
+  },
+  "Polymer": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "js": [
+    "Polymer"
+   ]
+  },
+  "Google Closure / Wiz": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "js": [
+    "WIZ_global_data",
+    "_F_toggles"
+   ]
+  },
+  "Facebook Comet/Relay": {
+   "cats": [
+    "JavaScript framework"
+   ],
+   "js": [
+    "requireLazy",
+    "__bigPipe"
+   ]
+  },
+  "nginx": {
+   "cats": [
+    "Web server"
+   ],
+   "headers": {
+    "server": "^nginx"
+   }
+  },
+  "Apache": {
+   "cats": [
+    "Web server"
+   ],
+   "headers": {
+    "server": "^Apache"
+   }
+  },
+  "Microsoft IIS": {
+   "cats": [
+    "Web server"
+   ],
+   "headers": {
+    "server": "Microsoft-IIS"
+   }
+  },
+  "Envoy": {
+   "cats": [
+    "Web server"
+   ],
+   "headers": {
+    "server": "^envoy",
+    "x-envoy-upstream-service-time": ""
+   }
+  },
+  "Google Front End": {
+   "cats": [
+    "Web server",
+    "CDN"
+   ],
+   "headers": {
+    "server": "^(gws|GSE|ESF|sffe|Google Frontend)"
+   }
+  },
+  "PHP": {
+   "cats": [
+    "Programming language"
+   ],
+   "headers": {
+    "x-powered-by": "PHP"
+   },
+   "cookies": [
+    "^PHPSESSID$"
+   ]
+  },
+  "ASP.NET": {
+   "cats": [
+    "Web framework"
+   ],
+   "headers": {
+    "x-aspnet-version": "",
+    "x-powered-by": "ASP\\.NET"
+   },
+   "cookies": [
+    "^ASP\\.NET_SessionId$",
+    "^\\.AspNetCore\\."
+   ]
+  },
+  "Java (servlet)": {
+   "cats": [
+    "Programming language"
+   ],
+   "cookies": [
+    "^JSESSIONID$"
+   ]
+  },
+  "Express": {
+   "cats": [
+    "Web framework"
+   ],
+   "headers": {
+    "x-powered-by": "^Express"
+   }
+  },
+  "Cloudflare": {
+   "cats": [
+    "CDN"
+   ],
+   "headers": {
+    "server": "^cloudflare",
+    "cf-ray": ""
+   },
+   "cookies": [
+    "^__cf_bm$",
+    "^_cfuvid$"
+   ]
+  },
+  "Akamai": {
+   "cats": [
+    "CDN"
+   ],
+   "headers": {
+    "server": "AkamaiGHost|AkamaiNetStorage",
+    "x-akamai-transformed": "",
+    "akamai-grn": "",
+    "x-akamai-request-id": ""
+   }
+  },
+  "Fastly": {
+   "cats": [
+    "CDN"
+   ],
+   "headers": {
+    "x-served-by": "cache-",
+    "fastly-debug-digest": "",
+    "x-fastly-request-id": ""
+   }
+  },
+  "Amazon CloudFront": {
+   "cats": [
+    "CDN"
+   ],
+   "headers": {
+    "x-amz-cf-id": "",
+    "via": "CloudFront"
+   }
+  },
+  "Amazon S3": {
+   "cats": [
+    "Hosting"
+   ],
+   "headers": {
+    "server": "AmazonS3"
+   }
+  },
+  "AWS Load Balancer": {
+   "cats": [
+    "Hosting"
+   ],
+   "cookies": [
+    "^AWSALB",
+    "^AWSELB$"
+   ]
+  },
+  "Microsoft Azure": {
+   "cats": [
+    "Hosting",
+    "CDN"
+   ],
+   "headers": {
+    "x-azure-ref": "",
+    "x-msedge-ref": ""
+   }
+  },
+  "Vercel": {
+   "cats": [
+    "Hosting"
+   ],
+   "headers": {
+    "server": "^Vercel",
+    "x-vercel-id": ""
+   }
+  },
+  "Netlify": {
+   "cats": [
+    "Hosting"
+   ],
+   "headers": {
+    "server": "^Netlify",
+    "x-nf-request-id": ""
+   }
+  },
+  "GitHub Pages": {
+   "cats": [
+    "Hosting"
+   ],
+   "headers": {
+    "server": "^GitHub\\.com"
+   }
+  },
+  "Varnish": {
+   "cats": [
+    "Cache"
+   ],
+   "headers": {
+    "x-varnish": "",
+    "via": "varnish"
+   }
+  },
+  "Apache Traffic Server": {
+   "cats": [
+    "Cache"
+   ],
+   "headers": {
+    "server": "^ATS/"
+   }
+  },
+  "Bunny CDN": {
+   "cats": [
+    "CDN"
+   ],
+   "headers": {
+    "server": "^BunnyCDN"
+   }
+  },
+  "Google Analytics": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "google-analytics\\.com/(g/)?collect",
+    "googletagmanager\\.com/gtag/js",
+    "google-analytics\\.com/analytics\\.js"
+   ],
+   "js": [
+    "gtag",
+    "GoogleAnalyticsObject"
+   ],
+   "cookies": [
+    "^_ga$",
+    "^_ga_"
+   ]
+  },
+  "Google Tag Manager": {
+   "cats": [
+    "Tag manager"
+   ],
+   "url": [
+    "googletagmanager\\.com/gtm\\.js"
+   ],
+   "js": [
+    "google_tag_manager"
+   ]
+  },
+  "Adobe Analytics": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "\\.omtrdc\\.net/",
+    "/b/ss/",
+    "assets\\.adobedtm\\.com"
+   ],
+   "js": [
+    "s_c_il",
+    "AppMeasurement"
+   ],
+   "cookies": [
+    "^s_cc$",
+    "^s_sq$",
+    "^AMCV_"
+   ]
+  },
+  "Adobe Launch/DTM": {
+   "cats": [
+    "Tag manager"
+   ],
+   "url": [
+    "assets\\.adobedtm\\.com"
+   ],
+   "js": [
+    "_satellite"
+   ]
+  },
+  "Tealium": {
+   "cats": [
+    "Tag manager"
+   ],
+   "url": [
+    "tags\\.tiqcdn\\.com"
+   ],
+   "js": [
+    "utag",
+    "utag_data"
+   ]
+  },
+  "Segment": {
+   "cats": [
+    "Customer data platform"
+   ],
+   "url": [
+    "cdn\\.segment\\.com",
+    "api\\.segment\\.io"
+   ]
+  },
+  "Microsoft Clarity": {
+   "cats": [
+    "Session replay"
+   ],
+   "url": [
+    "clarity\\.ms/"
+   ],
+   "js": [
+    "clarity"
+   ]
+  },
+  "Hotjar": {
+   "cats": [
+    "Session replay"
+   ],
+   "url": [
+    "static\\.hotjar\\.com",
+    "script\\.hotjar\\.com"
+   ],
+   "js": [
+    "hjSiteSettings"
+   ]
+  },
+  "FullStory": {
+   "cats": [
+    "Session replay"
+   ],
+   "url": [
+    "fullstory\\.com/s/fs\\.js",
+    "edge\\.fullstory\\.com"
+   ],
+   "js": [
+    "_fs_namespace"
+   ]
+  },
+  "Quantum Metric": {
+   "cats": [
+    "Session replay"
+   ],
+   "url": [
+    "quantummetric\\.com"
+   ],
+   "js": [
+    "QuantumMetricAPI"
+   ]
+  },
+  "ContentSquare": {
+   "cats": [
+    "Session replay"
+   ],
+   "url": [
+    "contentsquare\\.net"
+   ],
+   "js": [
+    "CS_CONF"
+   ]
+  },
+  "Mixpanel": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "cdn\\.mxpnl\\.com",
+    "api-js\\.mixpanel\\.com"
+   ],
+   "js": [
+    "mixpanel"
+   ]
+  },
+  "Amplitude": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "cdn\\.amplitude\\.com",
+    "api2\\.amplitude\\.com"
+   ],
+   "js": [
+    "amplitude"
+   ]
+  },
+  "Heap": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "heapanalytics\\.com"
+   ]
+  },
+  "Chartbeat": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "static\\.chartbeat\\.com",
+    "ping\\.chartbeat\\.net"
+   ],
+   "js": [
+    "pSUPERFLY",
+    "_sf_async_config"
+   ]
+  },
+  "comScore": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "scorecardresearch\\.com",
+    "sb\\.scorecardresearch\\.com"
+   ],
+   "js": [
+    "COMSCORE"
+   ]
+  },
+  "New Relic": {
+   "cats": [
+    "Performance monitoring"
+   ],
+   "url": [
+    "js-agent\\.newrelic\\.com",
+    "bam\\.nr-data\\.net",
+    "bam-cell\\.nr-data\\.net"
+   ],
+   "js": [
+    "NREUM",
+    "newrelic"
+   ]
+  },
+  "Datadog RUM": {
+   "cats": [
+    "Performance monitoring"
+   ],
+   "url": [
+    "browser-intake-datadoghq\\.com",
+    "datadoghq-browser-agent\\.com"
+   ],
+   "js": [
+    "DD_RUM",
+    "DD_LOGS"
+   ]
+  },
+  "Sentry": {
+   "cats": [
+    "Error monitoring"
+   ],
+   "url": [
+    "\\.ingest\\.sentry\\.io",
+    "browser\\.sentry-cdn\\.com",
+    "\\.ingest\\.(us|de)\\.sentry\\.io"
+   ],
+   "js": [
+    "__SENTRY__",
+    "Sentry"
+   ]
+  },
+  "Akamai mPulse": {
+   "cats": [
+    "Performance monitoring"
+   ],
+   "url": [
+    "c\\.go-mpulse\\.net"
+   ],
+   "js": [
+    "BOOMR"
+   ]
+  },
+  "Optimizely": {
+   "cats": [
+    "A/B testing"
+   ],
+   "url": [
+    "cdn\\.optimizely\\.com"
+   ],
+   "js": [
+    "optimizely"
+   ]
+  },
+  "Google Optimize/Ads conversion": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "googleadservices\\.com",
+    "google\\.com/pagead",
+    "/pagead/"
+   ]
+  },
+  "Google Ad Manager (GPT)": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "securepubads\\.g\\.doubleclick\\.net",
+    "googletagservices\\.com"
+   ],
+   "js": [
+    "googletag"
+   ]
+  },
+  "Google DoubleClick": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "doubleclick\\.net"
+   ],
+   "cookies": [
+    "^IDE$",
+    "^test_cookie$"
+   ]
+  },
+  "Google AdSense": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "pagead2\\.googlesyndication\\.com"
+   ],
+   "js": [
+    "adsbygoogle"
+   ]
+  },
+  "Prebid.js": {
+   "cats": [
+    "Advertising"
+   ],
+   "js": [
+    "pbjs",
+    "_pbjsGlobals"
+   ]
+  },
+  "Amazon Ads": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "amazon-adsystem\\.com"
+   ],
+   "js": [
+    "apstag"
+   ]
+  },
+  "Meta Pixel": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "connect\\.facebook\\.net/[^/]+/fbevents\\.js",
+    "facebook\\.com/tr"
+   ],
+   "js": [
+    "fbq",
+    "_fbq"
+   ]
+  },
+  "LinkedIn Insight": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "snap\\.licdn\\.com",
+    "px\\.ads\\.linkedin\\.com"
+   ],
+   "js": [
+    "_linkedin_partner_id"
+   ]
+  },
+  "X (Twitter) Pixel": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "static\\.ads-twitter\\.com",
+    "analytics\\.twitter\\.com",
+    "ads-api\\.x\\.com"
+   ],
+   "js": [
+    "twq"
+   ]
+  },
+  "TikTok Pixel": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "analytics\\.tiktok\\.com"
+   ],
+   "js": [
+    "ttq"
+   ]
+  },
+  "Microsoft Advertising (Bing UET)": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "bat\\.bing\\.com"
+   ],
+   "js": [
+    "UET",
+    "uetq"
+   ]
+  },
+  "Criteo": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "criteo\\.(com|net)"
+   ],
+   "js": [
+    "criteo_q",
+    "Criteo"
+   ]
+  },
+  "The Trade Desk": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "adsrvr\\.org"
+   ]
+  },
+  "Taboola": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "taboola\\.com"
+   ],
+   "js": [
+    "_taboola"
+   ]
+  },
+  "Outbrain": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "outbrain\\.com"
+   ],
+   "js": [
+    "OBR"
+   ]
+  },
+  "Yandex Metrica": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "mc\\.yandex\\.(ru|com)"
+   ]
+  },
+  "Baidu Analytics": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "hm\\.baidu\\.com"
+   ],
+   "js": [
+    "_hmt"
+   ]
+  },
+  "OneSignal": {
+   "cats": [
+    "Push notifications"
+   ],
+   "url": [
+    "cdn\\.onesignal\\.com"
+   ],
+   "js": [
+    "OneSignal"
+   ]
+  },
+  "Braze": {
+   "cats": [
+    "Customer engagement"
+   ],
+   "url": [
+    "js\\.appboycdn\\.com",
+    "sdk\\.iad-\\d+\\.braze\\.com"
+   ],
+   "js": [
+    "braze",
+    "appboy"
+   ]
+  },
+  "Salesforce Interaction Studio": {
+   "cats": [
+    "Customer data platform"
+   ],
+   "url": [
+    "evergage\\.com",
+    "cdn\\.evgnet\\.com"
+   ],
+   "js": [
+    "Evergage"
+   ]
+  },
+  "Intercom": {
+   "cats": [
+    "Live chat"
+   ],
+   "url": [
+    "widget\\.intercom\\.io",
+    "js\\.intercomcdn\\.com"
+   ],
+   "js": [
+    "Intercom"
+   ]
+  },
+  "Zendesk": {
+   "cats": [
+    "Live chat"
+   ],
+   "url": [
+    "static\\.zdassets\\.com"
+   ],
+   "js": [
+    "zE"
+   ]
+  },
+  "Drift": {
+   "cats": [
+    "Live chat"
+   ],
+   "url": [
+    "js\\.driftt\\.com"
+   ]
+  },
+  "Google Fonts": {
+   "cats": [
+    "Fonts"
+   ],
+   "url": [
+    "fonts\\.googleapis\\.com",
+    "fonts\\.gstatic\\.com"
+   ]
+  },
+  "Adobe Fonts (Typekit)": {
+   "cats": [
+    "Fonts"
+   ],
+   "url": [
+    "use\\.typekit\\.net",
+    "p\\.typekit\\.net"
+   ]
+  },
+  "Font Awesome": {
+   "cats": [
+    "Fonts"
+   ],
+   "url": [
+    "fontawesome",
+    "use\\.fontawesome\\.com"
+   ]
+  },
+  "YouTube embed": {
+   "cats": [
+    "Video"
+   ],
+   "url": [
+    "youtube\\.com/embed/",
+    "youtube-nocookie\\.com/embed"
+   ]
+  },
+  "Vimeo embed": {
+   "cats": [
+    "Video"
+   ],
+   "url": [
+    "player\\.vimeo\\.com"
+   ]
+  },
+  "JW Player": {
+   "cats": [
+    "Video"
+   ],
+   "url": [
+    "jwplayer\\.com",
+    "jwpcdn\\.com"
+   ],
+   "js": [
+    "jwplayer"
+   ]
+  },
+  "Brightcove": {
+   "cats": [
+    "Video"
+   ],
+   "url": [
+    "players\\.brightcove\\.net"
+   ],
+   "js": [
+    "videojs"
+   ]
+  },
+  "Google Maps": {
+   "cats": [
+    "Maps"
+   ],
+   "url": [
+    "maps\\.googleapis\\.com",
+    "maps\\.gstatic\\.com"
+   ]
+  },
+  "Google Sign-In": {
+   "cats": [
+    "Authentication"
+   ],
+   "url": [
+    "accounts\\.google\\.com/gsi/client"
+   ]
+  },
+  "Apple Sign-In": {
+   "cats": [
+    "Authentication"
+   ],
+   "url": [
+    "appleid\\.cdn-apple\\.com"
+   ]
+  },
+  "Auth0/Okta": {
+   "cats": [
+    "Authentication"
+   ],
+   "url": [
+    "\\.auth0\\.com",
+    "\\.okta\\.com",
+    "cdn\\.auth0\\.com"
+   ]
+  },
+  "Service Worker": {
+   "cats": [
+    "PWA"
+   ],
+   "html": [
+    "serviceWorker\\.register"
+   ]
+  },
+  "OneTrust": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "cdn\\.cookielaw\\.org",
+    "optanon",
+    "onetrust\\.com",
+    "cookie-cdn\\.cookiepro\\.com"
+   ],
+   "js": [
+    "OneTrust",
+    "OptanonWrapper",
+    "Optanon"
+   ],
+   "cookies": [
+    "^OptanonConsent$",
+    "^OptanonAlertBoxClosed$"
+   ],
+   "html": [
+    "id=\"onetrust-banner-sdk\"",
+    "otSDKStub"
+   ]
+  },
+  "Cookiebot": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "consent\\.cookiebot\\.(com|eu)",
+    "consentcdn\\.cookiebot\\.com"
+   ],
+   "js": [
+    "Cookiebot",
+    "CookieConsent"
+   ],
+   "cookies": [
+    "^CookieConsent$"
+   ]
+  },
+  "Didomi": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "sdk\\.privacy-center\\.org",
+    "api\\.privacy-center\\.org"
+   ],
+   "js": [
+    "Didomi",
+    "didomiOnReady"
+   ],
+   "cookies": [
+    "^didomi_token$"
+   ]
+  },
+  "Quantcast Choice": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "cmp\\.quantcast\\.com",
+    "quantcast\\.mgr\\.consensu\\.org"
+   ],
+   "js": [
+    "__qc"
+   ]
+  },
+  "TrustArc": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "consent\\.trustarc\\.com",
+    "consent-pref\\.trustarc\\.com",
+    "trustarc\\.mgr\\.consensu"
+   ],
+   "js": [
+    "truste"
+   ],
+   "cookies": [
+    "^notice_behavior$",
+    "^TAconsentID$"
+   ]
+  },
+  "Usercentrics": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "app\\.usercentrics\\.eu",
+    "web\\.cmp\\.usercentrics\\.eu",
+    "privacy-proxy\\.usercentrics\\.eu"
+   ],
+   "js": [
+    "UC_UI",
+    "usercentrics"
+   ]
+  },
+  "Sourcepoint": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "cdn\\.privacy-mgmt\\.com",
+    "sourcepoint\\.mgr\\.consensu",
+    "sp-prod\\.net"
+   ],
+   "js": [
+    "_sp_",
+    "__tcfapi_sp"
+   ]
+  },
+  "Osano": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "cmp\\.osano\\.com"
+   ],
+   "js": [
+    "Osano"
+   ]
+  },
+  "CookieYes": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "cdn-cookieyes\\.com"
+   ],
+   "cookies": [
+    "^cookieyes-consent$"
+   ]
+  },
+  "Termly": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "app\\.termly\\.io"
+   ]
+  },
+  "iubenda": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "cdn\\.iubenda\\.com"
+   ],
+   "js": [
+    "_iub"
+   ]
+  },
+  "Ketch": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "global\\.ketchcdn\\.com"
+   ]
+  },
+  "Axeptio": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "static\\.axept\\.io"
+   ],
+   "js": [
+    "axeptioSDK"
+   ]
+  },
+  "Google Funding Choices": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "fundingchoicesmessages\\.google\\.com"
+   ],
+   "js": [
+    "googlefc"
+   ]
+  },
+  "Complianz": {
+   "cats": [
+    "Consent management"
+   ],
+   "cookies": [
+    "^cmplz_"
+   ],
+   "url": [
+    "complianz"
+   ]
+  },
+  "Consentmanager.net": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "consentmanager\\.net",
+    "delivery\\.consentmanager"
+   ]
+  },
+  "TCF API (IAB)": {
+   "cats": [
+    "Consent management"
+   ],
+   "js": [
+    "__tcfapi"
+   ]
+  },
+  "GPP API (IAB)": {
+   "cats": [
+    "Consent management"
+   ],
+   "js": [
+    "__gpp"
+   ]
+  },
+  "Cloudflare Bot Management": {
+   "cats": [
+    "Bot protection"
+   ],
+   "url": [
+    "/cdn-cgi/challenge-platform/"
+   ],
+   "cookies": [
+    "^__cf_bm$",
+    "^cf_clearance$"
+   ]
+  },
+  "Cloudflare Turnstile": {
+   "cats": [
+    "Bot protection",
+    "CAPTCHA"
+   ],
+   "url": [
+    "challenges\\.cloudflare\\.com/turnstile"
+   ]
+  },
+  "Akamai Bot Manager": {
+   "cats": [
+    "Bot protection"
+   ],
+   "cookies": [
+    "^_abck$",
+    "^bm_sz$",
+    "^ak_bmsc$",
+    "^bm_sv$"
+   ]
+  },
+  "HUMAN (PerimeterX)": {
+   "cats": [
+    "Bot protection"
+   ],
+   "url": [
+    "perimeterx\\.net",
+    "px-cdn\\.net",
+    "px-cloud\\.net",
+    "/px/client/main\\.min\\.js"
+   ],
+   "cookies": [
+    "^_px[23]?$",
+    "^_pxhd$",
+    "^_pxvid$"
+   ],
+   "js": [
+    "_pxAppId",
+    "_pxUuid"
+   ]
+  },
+  "DataDome": {
+   "cats": [
+    "Bot protection"
+   ],
+   "url": [
+    "js\\.datadome\\.co",
+    "captcha-delivery\\.com",
+    "api-js\\.datadome\\.co"
+   ],
+   "cookies": [
+    "^datadome$"
+   ],
+   "headers": {
+    "x-datadome": "",
+    "server": "DataDome"
+   }
+  },
+  "Imperva Incapsula": {
+   "cats": [
+    "Bot protection"
+   ],
+   "cookies": [
+    "^incap_ses_",
+    "^visid_incap_",
+    "^nlbi_"
+   ],
+   "html": [
+    "_Incapsula_Resource"
+   ]
+  },
+  "AWS WAF": {
+   "cats": [
+    "Bot protection"
+   ],
+   "url": [
+    "awswaf\\.com",
+    "token\\.awswaf\\.com"
+   ],
+   "headers": {
+    "x-amzn-waf-action": ""
+   },
+   "cookies": [
+    "^aws-waf-token$"
+   ]
+  },
+  "Kasada": {
+   "cats": [
+    "Bot protection"
+   ],
+   "headers": {
+    "x-kpsdk-ct": "",
+    "x-kpsdk-r": ""
+   },
+   "js": [
+    "KPSDK"
+   ]
+  },
+  "Shape/F5": {
+   "cats": [
+    "Bot protection"
+   ],
+   "js": [
+    "_imp_apg_r_"
+   ]
+  },
+  "reCAPTCHA": {
+   "cats": [
+    "CAPTCHA"
+   ],
+   "url": [
+    "google\\.com/recaptcha",
+    "recaptcha\\.net/recaptcha",
+    "gstatic\\.com/recaptcha"
+   ],
+   "js": [
+    "grecaptcha"
+   ]
+  },
+  "hCaptcha": {
+   "cats": [
+    "CAPTCHA"
+   ],
+   "url": [
+    "hcaptcha\\.com/1/api\\.js",
+    "js\\.hcaptcha\\.com"
+   ],
+   "js": [
+    "hcaptcha"
+   ]
+  },
+  "Arkose Labs": {
+   "cats": [
+    "CAPTCHA"
+   ],
+   "url": [
+    "arkoselabs\\.com",
+    "funcaptcha\\.com"
+   ]
+  },
+  "Piano": {
+   "cats": [
+    "Paywall"
+   ],
+   "url": [
+    "cdn\\.tinypass\\.com",
+    "experience\\.tinypass\\.com",
+    "\\.piano\\.io",
+    "buy\\.tinypass\\.com"
+   ]
+  },
+  "Zephr": {
+   "cats": [
+    "Paywall"
+   ],
+   "url": [
+    "zephr\\.com",
+    "/zephr/"
+   ],
+   "js": [
+    "zephrBrowser"
+   ]
+  },
+  "Poool": {
+   "cats": [
+    "Paywall"
+   ],
+   "url": [
+    "poool\\.fr",
+    "assets\\.poool"
+   ]
+  },
+  "Pelcro": {
+   "cats": [
+    "Paywall"
+   ],
+   "url": [
+    "js\\.pelcro\\.com"
+   ],
+   "js": [
+    "Pelcro"
+   ]
+  },
+  "Laterpay": {
+   "cats": [
+    "Paywall"
+   ],
+   "url": [
+    "laterpay\\.net"
+   ]
+  },
+  "Google Reader Revenue (Subscribe with Google)": {
+   "cats": [
+    "Paywall"
+   ],
+   "url": [
+    "news\\.google\\.com/swg/js",
+    "swg/js/v1/swg"
+   ],
+   "js": [
+    "SWG",
+    "SWG_BASIC"
+   ]
+  }
+ }
+}
