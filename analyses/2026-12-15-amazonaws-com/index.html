@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>amazonaws.com: Amazon&#x27;s cloud address space, and the 25 MB sales page a visitor gets</title>
+<style>body{max-width:52em;margin:1em auto;padding:0 1em;font-family:sans-serif;line-height:1.5}table{border-collapse:collapse;margin:.5em 0 1em}th,td{border:1px solid #999;padding:2px 6px;text-align:left;vertical-align:top}td.n{text-align:right}img{max-width:100%;height:auto;border:1px solid #999}</style>
+</head>
+<body>
+<p>Internet Surveys · Analysis</p>
+<h1>amazonaws.com: Amazon&#x27;s cloud address space, and the 25 MB sales page a visitor gets</h1>
+<p>Richard Collins, The Internet Foundation, with GrokBot · Written December 15, 2026 · Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>Part of <em>Internet Surveys</em>, an open tool that records what a page sends to a first-time visitor: a fresh browser, no history, no clicks, no consent given or refused. These are observations from one visit, to be checked, not verdicts. Broader surveys are a hope, not a promise. Sections marked <strong>Interpretation</strong> go beyond the measurements.</p>
+<nav><p>Contents</p><ol><li><a href="#org">The organization behind the page</a></li><li><a href="#domain">What this domain is and what a visitor gets</a></li><li><a href="#method">Method and conditions</a></li><li><a href="#weight">Weight and composition</a></li><li><a href="#timing">Timing</a></li><li><a href="#cookies">Cookies before any choice</a></li><li><a href="#telemetry">Telemetry requests</a></li><li><a href="#security">Security headers and HSTS</a></li><li><a href="#machine">Machine-readability</a></li><li><a href="#openness">Openness: walls, challenges, consent</a></li><li><a href="#tech">Technologies and third parties</a></li><li><a href="#interpretation">Interpretation: the page and the business model</a></li><li><a href="#recommendations">Recommendations</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#files">Files and evidence</a></li></ol></nav>
+<h2 id="org">1. The organization behind the page</h2>
+<p><strong>Who.</strong> amazonaws.com belongs to Amazon.com, Inc. (Nasdaq: AMZN), through its cloud business, Amazon Web Services (AWS). The ownership evidence is direct (<a href="domain-evidence.json">domain-evidence.json</a>, checked Dec 15, 2026):</p>
+<ul>
+<li>The domain was registered in 2005 and is locked at both the registrar and the registry.</li>
+<li>It uses AWS's own name servers (awsdns), and its DNS zone names hostmaster.amazon.com as the contact.</li>
+<li>Its certificate is issued by Amazon's own certificate authority.</li>
+<li>All of its addresses are registered to Amazon.</li>
+</ul>
+<p><strong>Business model.</strong> Amazon has three segments: North America, International (retail, subscriptions and advertising) and AWS. AWS rents "compute, storage, database, and other services" to start-ups, enterprises, government agencies and academic institutions, mostly paid by use (<a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm">Amazon Form 10-K for 2025</a>, filed Feb 2026).</p>
+<p><strong>Financials.</strong></p>
+<ul>
+<li><strong>2025:</strong> Amazon's net sales were $716.9 billion and net income $77.7 billion. AWS had sales of $128.7 billion (up 20%) and operating income of $45.6 billion. That is 18% of Amazon's sales but 57% of its $80.0 billion operating income (<a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/default.aspx">Q4 and full-year 2025 results release</a>).</li>
+<li><strong>Third quarter of 2026:</strong> AWS sales grew 39% to $46.0 billion, with $17.8 billion in operating income (<a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Q3 2026 results, Oct 29, 2026</a>).</li>
+<li><strong>Employees:</strong> about 1,576,000 at the end of 2025, for all of Amazon (<a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm">Amazon Form 10-K for 2025</a>, filed Feb 2026).</li>
+<li><strong>Market capitalization:</strong> about $2.75 trillion (<a href="https://companiesmarketcap.com/amazon/marketcap/">companiesmarketcap.com</a>, a secondary source, December 2026, read Dec 15, 2026).</li>
+</ul>
+<p><strong>Scale.</strong> Synergy Research puts AWS's share of the worldwide cloud infrastructure market at 26% in Q3 2026, ahead of Microsoft at 19% and Google at 16% (<a href="https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion">Synergy Research, Oct 29, 2026</a>). Names under amazonaws.com, such as storage buckets (s3.amazonaws.com), server hostnames and service endpoints, are what customers' software looks up. That is why the domain ranks near the top of DNS-based lists.</p>
+<p><strong>Impact, positive and contested.</strong></p>
+<ul>
+<li><strong>Positive:</strong> rented infrastructure lowered the cost of starting and scaling online services, from small start-ups to governments.</li>
+<li><strong>Concentration risk:</strong> on Oct 19–20, 2025, an empty DNS record for DynamoDB's us-east-1 endpoint, caused by a "latent race condition" in automation, set off failures across many customers' services for about 14 hours (<a href="https://aws.amazon.com/message/101925/">AWS post-event summary</a>).</li>
+<li><strong>Market power:</strong> the UK Competition and Markets Authority found the infrastructure-as-a-service market "highly concentrated," with AWS and Microsoft each at 30–40% of UK supply in 2024. It recommended investigating both for "strategic market status" (<a href="https://assets.publishing.service.gov.uk/media/688b20e6ff8c05468cb7b120/summary_of_final_decision.pdf">CMA final decision, Jul 31, 2025</a>).</li>
+<li><strong>Consumer practices:</strong> at the parent level, Amazon agreed in September 2025 to pay $2.5 billion to settle FTC claims that it enrolled customers in Prime without clear consent and made cancelling hard. It did not admit wrongdoing (<a href="https://www.reuters.com/world/amazon-pay-25-billion-settle-prime-deception-allegations-2025-09-25/">Reuters, Sep 25, 2025</a>).</li>
+</ul>
+<p><strong>Mission and inferred motivation.</strong> The 10-K says Amazon seeks "to be Earth's most customer-centric company." <em>Inference, not a stated fact:</em> AWS earns most of Amazon's operating profit, and cloud customers tend to stay once their systems are built on it. The public AWS site therefore has strong reasons to win new sign-ups ("Start free with AWS") and to identify the companies whose staff are browsing it.</p>
+<h2 id="domain">2. What this domain is and what a visitor gets</h2>
+<p><strong>What this domain is.</strong> amazonaws.com is the namespace of AWS's services, not a website. Customers' software reaches buckets, servers and APIs under names such as s3.amazonaws.com and dynamodb.us-east-1.amazonaws.com. Like ezviz7.com, its Tranco rank reflects machine lookups counted by DNS-based sources. That is interpretation, based on the <a href="https://tranco-list.eu/methodology">Tranco methodology</a>.</p>
+<p><strong>What a visitor gets.</strong> Typing amazonaws.com gives an immediate 301 redirect from an AWS load balancer (<code>awselb/2.0</code>) to <code>https://aws.amazon.com/</code>, the AWS sales and marketing home page. So the survey measured the AWS home page. s3.amazonaws.com likewise redirects to the S3 product page (<a href="domain-evidence.json">domain-evidence.json</a>). The amazonaws.com redirect itself sends no HSTS header.</p>
+<figure><img src="screenshot.png" width="1366" height="768" alt="Screenshot of the AWS home page at aws.amazon.com: navigation bar, the headline &#x27;Scale with the largest, most extensive global infrastructure&#x27;, and colored geometric shapes; no cookie banner"><figcaption>What the survey browser saw at 1366×768 after the page settled. Copy of <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0004-amazonaws.com/screenshot.png">raw/0004-amazonaws.com/screenshot.png</a>.</figcaption></figure>
+<h2 id="method">3. Method and conditions</h2>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>Page</td><td>https://amazonaws.com/ (301) → https://aws.amazon.com/ (200)</td></tr>
+<tr><td>Why this site</td><td>Rank 4 on <a href="https://tranco-list.eu/list/Q2ZV4/1000000">Tranco list Q2ZV4</a></td></tr>
+<tr><td>When</td><td>Dec 15, 2026 1:34:28 PM CST to Dec 15, 2026 1:34:39 PM CST</td></tr>
+<tr><td>Browser</td><td>chromium (Playwright, headless) 160.0.8195.19; fresh profile; 1366×768; locale en-US; no clicks</td></tr>
+<tr><td>User agent</td><td><code>Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36 InternetSurveys/0.1.0 (+https://github.com/RichardKCollins/internet-surveys)</code></td></tr>
+<tr><td>Network</td><td>Datacenter-style network, likely behind a proxy with synthetic DNS (198.18.x.x addresses). Timings and challenge rates are NOT representative of home users. Exit address checked at the start of the run with https://ifconfig.co/json: United States (Texas), AS13335 CLOUDFLARENET. <strong>Not representative of a home user.</strong></td></tr>
+<tr><td>Sample</td><td>One visit, one page, one moment</td></tr>
+<tr><td>Tool</td><td>internet-surveys 0.1.0, commit <code>d89881ce7493</code></td></tr>
+<tr><td>Survey data</td><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/compare.html">compare.html</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.jsonl">results.jsonl</a> (record n=4)</td></tr>
+</table>
+<h2 id="weight">4. Weight and composition</h2>
+<table>
+<tr><th>Request class</th><th>Requests</th><th>Transferred bytes</th></tr>
+<tr><td>image</td><td class=n>53</td><td class=n>15,065,544</td></tr>
+<tr><td>script</td><td class=n>55</td><td class=n>6,031,666</td></tr>
+<tr><td>fetch/xhr</td><td class=n>98</td><td class=n>3,038,567</td></tr>
+<tr><td>other</td><td class=n>2</td><td class=n>903,945</td></tr>
+<tr><td>stylesheet</td><td class=n>14</td><td class=n>341,415</td></tr>
+<tr><td>font</td><td class=n>4</td><td class=n>284,771</td></tr>
+<tr><td>document</td><td class=n>3</td><td class=n>73,290</td></tr>
+<tr><td>beacon</td><td class=n>61</td><td class=n>19,681</td></tr>
+<tr><td><strong>Total</strong></td><td class=n>290</td><td class=n>25,758,879</td></tr>
+</table>
+<table>
+<tr><th>Measure</th><th>Value</th></tr>
+<tr><td>Transferred (compressed bodies, headers excluded)</td><td>25,758,879 bytes</td></tr>
+<tr><td>Decoded</td><td>53,903,344 bytes</td></tr>
+<tr><td>JavaScript transferred / decoded</td><td>6,031,932 / 26,241,519 bytes (23.4% of transferred)</td></tr>
+<tr><td>JavaScript parsed in main frame / never executed</td><td>26,184,697 chars / 43.6%</td></tr>
+<tr><td>Images transferred</td><td>15,065,544 bytes</td></tr>
+<tr><td>Failed requests</td><td>1</td></tr>
+<tr><td>Protocols</td><td>http/2.0: 263, blob: 21, http/1.1: 6</td></tr>
+<tr><td>DOM elements / scripts / iframes / images</td><td>2,319 / 34 / 1 / 33</td></tr>
+<tr><td>Visible text</td><td>5,463 characters, 836 words</td></tr>
+<tr><td>Transferred bytes per visible word</td><td>30,812.1</td></tr>
+</table>
+<p>This was the heaviest page so far: 290 requests, 25.8 MB transferred and 53.9 MB after decompression, for 836 words of visible text. That is about 31 KB per word.</p>
+<ul>
+<li><strong>Images:</strong> 15.1 MB. PNG responses alone total 14.2 MB, the largest 1.0–1.8 MB each, from d1.awsstatic.com (re:Invent cards, "compass" customer stories, navigation promos).</li>
+<li><strong>Scripts:</strong> 6.0 MB transferred (26.2 MB decoded). Two builds of the same "hero-image" template script, with different hashes, were both loaded, at about 1.2 MB each.</li>
+<li><strong>Animation:</strong> a 2.0 MB interactive animation file (Rive format).</li>
+</ul>
+<p>Nearly all bytes come from Amazon's own other domains (awsstatic.com and others), which count as third-party by registrable domain but same organization.</p>
+<h2 id="timing">5. Timing</h2>
+<table>
+<tr><th>Milestone (ms from navigation start)</th><th>ms</th></tr>
+<tr><td>Redirects (HAR time of 3xx responses)</td><td class=n>140</td></tr>
+<tr><td>Navigation start to final-document fetch (redirects and setup)</td><td class=n>80</td></tr>
+<tr><td>First byte of final document, including redirects</td><td class=n>752</td></tr>
+<tr><td>First byte of final document, from its own fetch start</td><td class=n>672</td></tr>
+<tr><td>First contentful paint</td><td class=n>1,784</td></tr>
+<tr><td>Largest contentful paint (element: H1)</td><td class=n>5,824</td></tr>
+<tr><td>DOMContentLoaded</td><td class=n>2,225</td></tr>
+<tr><td>Load event</td><td class=n>2,365</td></tr>
+<tr><td>Long tasks, total</td><td class=n>2,336</td></tr>
+<tr><td>Cumulative layout shift</td><td class=n>0.0</td></tr>
+<tr><td>Timeouts</td><td class=n>none</td></tr>
+</table>
+<p>The redirect took 80 ms. The AWS page's first byte came 672 ms after its own request started, and first content appeared at 1.8 s. The largest content element appeared at 5.8 s, well after the load event (2.4 s), because the large images and animations keep arriving.</p>
+<h2 id="cookies">6. Cookies before any choice</h2>
+<p>19 cookies were in the browser after the page settled, before any click: 17 first-party and 2 third-party (2 from other organizations). 12 live more than 30 days; the longest lives 400 days. 6 lack the Secure flag; 7 are SameSite=None. localStorage keys: 6. Each row was checked against the Set-Cookie headers in the HAR and the browser cookie store (<a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0004-amazonaws.com/meta.json">meta.json</a>).</p>
+<table>
+<tr><th>Cookie</th><th>Domain</th><th>Party</th><th>Organization</th><th>Lifetime (days)</th><th>Secure</th><th>HttpOnly</th><th>SameSite (as sent)</th><th>Times set</th></tr>
+<tr><td><code>aws-vid</code></td><td>.aws.amazon.com</td><td>first</td><td>Amazon</td><td class=n>400</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>kndctr_7742037254C95E840A4C98A6_AdobeOrg_identit</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>395</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>aws-target-data</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>390</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>aws-priv</code></td><td>.aws.amazon.com</td><td>first</td><td>Amazon</td><td class=n>365</td><td>yes</td><td>no</td><td>not set</td><td class=n>5</td></tr>
+<tr><td><code>aws-target-visitor-id</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>365</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>AMCV_7742037254C95E840A4C98A6%40AdobeOrg</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>365</td><td>no</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>_mkto_trk</code></td><td>.aws.amazon.com</td><td>first</td><td>Amazon</td><td class=n>365</td><td>no</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>awsd2c-token</code></td><td>.aws.amazon.com</td><td>first</td><td>Amazon</td><td class=n>365</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>aws-token-a</code></td><td>.aws.amazon.com</td><td>first</td><td>Amazon</td><td class=n>365</td><td>yes</td><td>no</td><td>None</td><td class=n>9</td></tr>
+<tr><td><code>kndctr_7742037254C95E840A4C98A6_AdobeOrg_consent</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>180</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>awsccc</code></td><td>.aws.amazon.com</td><td>first</td><td>Amazon</td><td class=n>1</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>aws-target-session-id</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>0.0</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>kndctr_7742037254C95E840A4C98A6_AdobeOrg_cluster</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>0.0</td><td>yes</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>aws_lang</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>session</td><td>no</td><td>no</td><td>not set</td><td class=n>1</td></tr>
+<tr><td><code>AMCVS_7742037254C95E840A4C98A6%40AdobeOrg</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>session</td><td>no</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>aws-mkto-trk</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>session</td><td>no</td><td>no</td><td>not set</td><td class=n>4</td></tr>
+<tr><td><code>s_cc</code></td><td>.amazon.com</td><td>first</td><td>Amazon</td><td class=n>session</td><td>no</td><td>no</td><td>not set</td><td class=n>0</td></tr>
+<tr><td><code>demdex</code></td><td>.demdex.net</td><td>third-other-org</td><td>Adobe</td><td class=n>180</td><td>yes</td><td>no</td><td>None</td><td class=n>2</td></tr>
+<tr><td><code>dpm</code></td><td>.dpm.demdex.net</td><td>third-other-org</td><td>Adobe</td><td class=n>180</td><td>yes</td><td>no</td><td>None</td><td class=n>1</td></tr>
+</table>
+<p>19 cookies were set before any choice. No consent banner was shown to this US visitor.</p>
+<ul>
+<li>Most are first-party cookies on .amazon.com: Adobe Analytics (<code>s_cc</code>, <code>AMCV_…</code>), Adobe Experience Platform (<code>kndctr_…</code>), Adobe Target personalization (<code>aws-target-visitor-id</code>, <code>aws-target-data</code>), Marketo lead tracking (<code>_mkto_trk</code>, <code>aws-mkto-trk</code>), and AWS's own visitor and advertising tokens (<code>aws-vid</code>, <code>aws-token-a</code>, <code>awsd2c-token</code>).</li>
+<li>Two third-party cookies come from Adobe Audience Manager (<code>demdex</code>, <code>dpm</code>), with 180-day lifetimes.</li>
+<li><strong>Cookie sync.</strong> The visitor ID was passed to Adobe Advertising Cloud (cm.everesttech.net). That server sent <code>everest_g_v2</code> with a two-year expiry, but the browser did not keep it, because it lacked the SameSite=None attribute needed for a third-party cookie.</li>
+</ul>
+<h2 id="telemetry">7. Telemetry requests</h2>
+<p>61 requests (19,681 bytes) were classed as beacons or telemetry: the browser ping type, collector-like paths, or empty 204 replies.</p>
+<table>
+<tr><th>Endpoint</th><th>Requests</th></tr>
+<tr><td><code>d2c.aws.amazon.com/csds/collector/v1/events/batch</code></td><td class=n>39</td></tr>
+<tr><td><code>insights.builderprofile.aws.dev/v1/events</code></td><td class=n>3</td></tr>
+<tr><td><code>112-tzm-766.mktoresp.com/webevents/visitWebPage</code></td><td class=n>1</td></tr>
+<tr><td><code>d2c.aws.amazon.com/csds/v2/metrics</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s26717694527558</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s26767291063764</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s24192519389450</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s26412441184417</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s25362741031513</code></td><td class=n>1</td></tr>
+<tr><td><code>edge.adobedc.net/ee/va6/v1/collect</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s24592808450601</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s27500736020235</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s27237758504223</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s26502393331462</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s21294917441749</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s22348314191886</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s24706794419568</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s25000778392889</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s29316584010802</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s29362917465515</code></td><td class=n>1</td></tr>
+<tr><td><code>amazonwebservices.d2.sc.omtrdc.net/b/ss/awsamazonallprod1/1/JS-2.22.0/s25750046753054</code></td><td class=n>1</td></tr>
+</table>
+<p>61 requests (21% of all) were telemetry:</p>
+<ul>
+<li>39 event batches went to AWS's own collector (d2c.aws.amazon.com/csds/collector).</li>
+<li>16 were Adobe Analytics beacons.</li>
+<li>Smaller numbers went to Marketo (visitWebPage), the AWS Builder ID insights endpoint, and Adobe Experience Platform.</li>
+</ul>
+<p>The total was only 19.7 KB, but each request reports on the visit.</p>
+<h2 id="security">8. Security headers and HSTS</h2>
+<table>
+<tr><th>Item</th><th>Observed</th></tr>
+<tr><td>HTTPS / TLS</td><td>TLS 1.3</td></tr>
+<tr><td>Strict-Transport-Security on final document</td><td><code>max-age=47304000; includeSubDomains</code></td></tr>
+<tr><td>HSTS on redirect responses</td><td>absent</td></tr>
+<tr><td>Chromium HSTS preload list</td><td>not preloaded; list commit <code>1fad90b693</code>, checked Dec 15, 2026 1:34:42 PM CST</td></tr>
+<tr><td>Content-Security-Policy</td><td>absent</td></tr>
+<tr><td>Security headers present</td><td>strict-transport-security, x-frame-options, x-content-type-options</td></tr>
+<tr><td>Client hints requested (Accept-CH)</td><td>none</td></tr>
+<tr><td>Server header</td><td>Server</td></tr>
+</table>
+<p>aws.amazon.com sends HSTS for 547 days with includeSubDomains, but it is not in Chromium's preload list. It also sends X-Frame-Options and X-Content-Type-Options, but no Content-Security-Policy. The first hop (amazonaws.com → aws.amazon.com) sends no HSTS. There were 12 console errors:</p>
+<ul>
+<li>a 403 from the Shortbread cookie-consent API;</li>
+<li>a blocked CORS request to a marketing chatbot health check;</li>
+<li>telemetry configuration errors.</li>
+</ul>
+<h2 id="machine">9. Machine-readability</h2>
+<table>
+<tr><th>Item</th><th>Observed</th></tr>
+<tr><td>Title / lang</td><td>Cloud Computing &amp; AI Services - Amazon Web Services (AWS) / en-US</td></tr>
+<tr><td>Meta description / canonical</td><td>yes / yes</td></tr>
+<tr><td>OpenGraph tags / JSON-LD blocks / microdata items</td><td>7 / 3 / 0</td></tr>
+<tr><td>JSON-LD types</td><td>ListItem (12), ItemList (2), WebSite (1), Organization (1), ImageObject (1)</td></tr>
+<tr><td>RSS/Atom feeds</td><td>0</td></tr>
+<tr><td>robots.txt</td><td>yes (3 sitemap lines)</td></tr>
+<tr><td>Sitemap</td><td>sitemapindex (HTTP 200, 20 entries in first 512 KB)</td></tr>
+<tr><td>security.txt with Contact</td><td>yes</td></tr>
+<tr><td>ads.txt</td><td>no (0 records)</td></tr>
+<tr><td>Links on the page</td><td>privacy: yes, terms: yes, license: no, cookies: yes, contact: yes, about: yes, accessibility: yes, api: no</td></tr>
+</table>
+<p>The page is good for machines: a meta description, a canonical link, 7 Open Graph tags, and JSON-LD (Organization, WebSite, ItemList). robots.txt lists 3 sitemaps, the sitemap is an index, and security.txt has a contact. Legal links include privacy, terms, cookies and accessibility.</p>
+<h2 id="openness">10. Openness: walls, challenges, consent</h2>
+<table>
+<tr><th>Classifier</th><th>Result (confidence)</th><th>Evidence</th></tr>
+<tr><td>Login / registration / paywall</td><td><strong>open</strong> (high)</td><td>no login redirect, password field, wall text or paywall marker</td></tr>
+<tr><td>Bot challenge or block</td><td><strong>none</strong> (high)</td><td>HTTP 200; text chars 5463</td></tr>
+<tr><td>Consent banner</td><td><strong>unclear</strong> (low)</td><td>weak text: cookie (settings|preferences|policy|notice); weak text: your privacy choices; vendor: AWS Shortbread (cookie consent); CMP loaded but no banner text in main-document innerText</td></tr>
+</table>
+<p>Page kind: <strong>content</strong>; HTTP status 200.</p>
+<table>
+<tr><th>Challenge detail</th><th>Value</th></tr>
+<tr><td>Challenge vendor</td><td>—</td></tr>
+<tr><td>Challenge type</td><td>—</td></tr>
+<tr><td>Cleared by itself</td><td>—</td></tr>
+<tr><td>Held (ms)</td><td>—</td></tr>
+<tr><td>Ray ID or similar</td><td>—</td></tr>
+<tr><td>Vendor names visible</td><td>False</td></tr>
+<tr><td>Share of visible text naming a vendor</td><td>0.0</td></tr>
+<tr><td>Share of first screen naming a vendor</td><td>0.0</td></tr>
+</table>
+<p>— means not applicable, or not recorded by the engine version used for this crawl.</p>
+<p>No login wall, no challenge. Consent was classed <em>unclear</em> and checked by hand against the screenshot: no banner appeared. AWS's consent library, "Shortbread" (cookie <code>awsccc</code>), loaded and logged "checkForCookieConsent." Its API answered 403. The page offers "Cookie Preferences" and "Your Privacy Choices" links at the bottom. In the EU or UK a banner would be expected, but this was not tested from there.</p>
+<h2 id="tech">11. Technologies and third parties</h2>
+<table>
+<tr><th>Technology</th><th>Categories</th><th>Evidence</th></tr>
+<tr><td>AWS Shortbread (cookie consent)</td><td>Consent management</td><td>request https://prod.log.shortbread.aws.dev/1x1.png?severity=info&amp;message=checkForCookieConsent&amp;payload=%7B%22timestamp%22%3A179; cookie awsccc</td></tr>
+<tr><td>Adobe Advertising Cloud</td><td>Advertising</td><td>request https://cm.everesttech.net/cm/dd?d_uuid=58087721291829354808261055149239724621</td></tr>
+<tr><td>Adobe Analytics</td><td>Analytics</td><td>request https://amazonwebservices.d2.sc.omtrdc.net/id?d_visid_ver=4.4.0&amp;d_fieldgroup=A&amp;mcorgid=7742037254C95E840A4C98A6%40AdobeO; cookie s_cc; global AppMeasurement,s_c_il</td></tr>
+<tr><td>Adobe Audience Manager</td><td>Data management platform, Advertising</td><td>request https://dpm.demdex.net/id?d_visid_ver=4.4.0&amp;d_fieldgroup=MC&amp;d_rtbd=json&amp;d_ver=2&amp;d_orgid=7742037254C95E840A4C98A6%40Adobe; cookie demdex</td></tr>
+<tr><td>Adobe Experience Platform Web SDK</td><td>Analytics, Customer data platform</td><td>request https://edge.adobedc.net/ee/v1/privacy/set-consent?configId=391977e8-1cda-4370-9374-2ce9b691cf05&amp;requestId=bb511624-dfb9; cookie kndctr_7742037254C95E840A4C98A6_AdobeOrg_identity</td></tr>
+<tr><td>Adobe Target</td><td>A/B testing, Personalization</td><td>request https://amazonwebservicesinc.tt.omtrdc.net/rest/v1/delivery?client=amazonwebservicesinc&amp;sessionId=2efd42cd-5c03-402d-a90</td></tr>
+<tr><td>Amazon CloudFront</td><td>CDN</td><td>header x-amz-cf-id: C_PoX7Wsm4c-9o3r_4z2W8G_uXukiTQa9P8aJv2bNJJjyl25w_6_0Q==</td></tr>
+<tr><td>CLRT (clrt.ai)</td><td>Analytics</td><td>request https://8810.clrt.ai/9b80aa69f632165ef1caa9c242416f97?isIgnored=false</td></tr>
+<tr><td>Marketo</td><td>Marketing automation</td><td>request https://112-tzm-766.mktoresp.com/webevents/visitWebPage?_mchNc=1797363270958&amp;_mchCn=&amp;_mchId=112-TZM-766&amp;_mchTk=_mch-aws.; cookie _mkto_trk; global Munchkin</td></tr>
+<tr><td>React</td><td>JavaScript framework</td><td>html …data-reactroot…</td></tr>
+<tr><td>jQuery</td><td>JavaScript library</td><td>global jQuery</td></tr>
+</table>
+<p>Third parties: 11 registrable domains, 213 requests, 25,651,422 bytes. Same organization as the site: 5 domains (179 requests). Other or unknown organizations: 6 domains (34 requests): omtrdc.net, adobedc.net, demdex.net, everesttech.net, clrt.ai, mktoresp.com.</p>
+<p>Signatures added during this check: Adobe Audience Manager, Adobe Advertising Cloud, Adobe Target, AWS Shortbread, and CLRT (clrt.ai), an analytics endpoint whose operator we could not identify. The organization map now treats api.aws, aws.dev, a2z.com and awsstatic.com as Amazon, and lists Adobe's domains.</p>
+<h2 id="interpretation">12. Interpretation: the page and the business model</h2>
+<p><strong>Interpretation.</strong> The following connects the measurements to the organization's business model. It is reasoning, not measurement.</p>
+<ul>
+<li><strong>A sales funnel on a machine domain.</strong> A name that exists for software is redirected to a marketing page. That page then runs Adobe's full marketing stack (analytics, audience management, ad-platform sync, personalization) plus Marketo lead tracking. That fits a business where identifying and converting companies is worth a great deal. This is interpretation.</li>
+<li><strong>Weight as a statement.</strong> 25 MB of mostly decorative imagery under the headline "Scale with the largest, most extensive global infrastructure" costs the visitor time and data, but little for a company that owns the CDN.</li>
+<li><strong>Consent by geography.</strong> Without a banner for a US visitor, tracking starts on load. That is legal in most US states, but it contrasts with the "Your Privacy Choices" link on the same page.</li>
+</ul>
+<h2 id="recommendations">13. Recommendations</h2>
+<ul>
+<li>Serve compressed modern image formats (WebP or AVIF) at display size, and lazy-load images below the first screen. The PNGs alone are 14 MB.</li>
+<li>Load one build of the 1.2 MB hero-image script, not two.</li>
+<li>Send HSTS on the amazonaws.com redirect, and consider preloading.</li>
+<li>Add a Content-Security-Policy, at least in report-only mode.</li>
+<li>Honor Global Privacy Control, and defer Adobe Audience Manager and ad-platform syncs until the visitor chooses.</li>
+</ul>
+<h3>What is already good</h3><ul><li>A clean single redirect, full machine-readable metadata, sitemaps, security.txt, clear legal links, and no wall or challenge.</li></ul>
+<h2 id="limitations">14. Limitations</h2>
+<ul><li>One sample: one visit, from one network, at one moment.</li><li>Transferred bytes are compressed bodies as Playwright's HAR reports them; HTTP header bytes are not counted.</li><li>The exit was a datacenter-style network (CLOUDFLARENET, United States). Timings, consent and bot treatment can differ at home and in other countries.</li><li>Organization ownership comes from an editable hand-made map; domains not in it count as other or unknown organizations.</li><li>Request bodies are not stored, so what beacons carried in their bodies is unknown.</li><li>JavaScript coverage is for the main frame only and counts characters.</li><li><strong>US exit.</strong> The visit came from a US exit through Cloudflare (AS13335). Consent behavior in other countries is untested.</li>
+<li><strong>Box network.</strong> This box gets no reply to plain http:// from most hosts (example.com, neverssl.com, google.com), but amazonaws.com answered over port 80. See <a href="domain-evidence.json">domain-evidence.json</a>.</li>
+<li><strong>Unidentified operator.</strong> We could not identify the operator of clrt.ai.</li>
+<li><strong>Figures.</strong> Financial figures are Amazon-wide unless they are labeled AWS.</li></ul>
+<h2 id="files">15. Files and evidence</h2>
+<table>
+<tr><th>File</th><th>What it is</th></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/survey.json">survey.json</a></td><td>Survey metadata: time, list, browser, user agent, exit network</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.jsonl">results.jsonl</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.parquet">results.parquet</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/survey.sqlite">survey.sqlite</a></td><td>Canonical record and derived tables</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0004-amazonaws.com/har.json.gz">raw/0004-amazonaws.com/har.json.gz</a></td><td>Every request and response header (bodies omitted)</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0004-amazonaws.com/meta.json">meta.json</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0004-amazonaws.com/site.json">site.json</a></td><td>Page record; robots.txt, sitemap, security.txt, ads.txt fetches</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0004-amazonaws.com/page.html.gz">page.html.gz</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0004-amazonaws.com/text.txt.gz">text.txt.gz</a></td><td>Rendered HTML and visible text</td></tr>
+<tr><td><a href="domain-evidence.json">domain-evidence.json</a></td><td>RDAP, public DNS, IP registry, TLS certificates and HTTP probes for amazonaws.com, www and s3.amazonaws.com</td></tr>
+</table>
+<p>The raw/ folder stays on the machine that ran the survey and is not in git, because it holds copies of a third-party page.</p>
+<footer><p>Internet Surveys, The Internet Foundation. Text and data: CC BY 4.0. Code: MIT. The screenshot is a copy of the site's page, kept for review; its content belongs to the site.</p></footer>
+</body>
+</html>

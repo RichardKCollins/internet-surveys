@@ -1,0 +1,651 @@
+{
+ "domain": "amazonaws.com",
+ "checked": "2026-12-15T19:36:50+00:00",
+ "note": "Probes ran from the survey runner; DNS answers are from public DNS (dns.google), not the runner's resolver. Check plain_http_works: some runners cannot reach port 80 at all.",
+ "plain_http_works": false,
+ "rdap_domain": {
+  "url": "https://rdap.org/domain/amazonaws.com",
+  "status_code": 200,
+  "handle": "197784869_DOMAIN_COM-VRSN",
+  "name": "AMAZONAWS.COM",
+  "country": null,
+  "range": null,
+  "events": [
+   {
+    "eventAction": "registration",
+    "eventDate": "2005-08-18T02:10:45Z"
+   },
+   {
+    "eventAction": "expiration",
+    "eventDate": "2028-01-16T04:59:59Z"
+   },
+   {
+    "eventAction": "last changed",
+    "eventDate": "2026-10-30T21:30:47Z"
+   },
+   {
+    "eventAction": "last update of RDAP database",
+    "eventDate": "2026-12-15T19:36:30Z"
+   }
+  ],
+  "status": [
+   "client delete prohibited",
+   "client transfer prohibited",
+   "client update prohibited",
+   "server delete prohibited",
+   "server transfer prohibited",
+   "server update prohibited"
+  ],
+  "nameservers": [
+   "NS-1321.AWSDNS-37.ORG",
+   "NS-1670.AWSDNS-16.CO.UK",
+   "NS-27.AWSDNS-03.COM",
+   "NS-967.AWSDNS-56.NET"
+  ],
+  "entities": [
+   {
+    "roles": [
+     "registrar"
+    ],
+    "fn": "MarkMonitor Inc.",
+    "org": null,
+    "country": null
+   }
+  ],
+  "remarks": null
+ },
+ "dns": {
+  "amazonaws.com NS": {
+   "status": 0,
+   "answer": [
+    "ns-967.awsdns-56.net.",
+    "ns-27.awsdns-03.com.",
+    "ns-1321.awsdns-37.org.",
+    "ns-1670.awsdns-16.co.uk."
+   ],
+   "authority": []
+  },
+  "amazonaws.com SOA": {
+   "status": 0,
+   "answer": [
+    "dns-external-route53.us-east-1.amazonaws.com. hostmaster.amazon.com. 2017224478 180 60 604800 900"
+   ],
+   "authority": []
+  },
+  "amazonaws.com MX": {
+   "status": 0,
+   "answer": [
+    "10 amazon-smtp.amazon.com."
+   ],
+   "authority": []
+  },
+  "amazonaws.com TXT": {
+   "status": 0,
+   "answer": [
+    "spf2.0/pra include:amazon.com ~all",
+    "atlassian-domain-verification=ZT4AapXgobCpXIWoNcd7gtMjZyOUdr4EDFMnFUWrqqqgdaQVbDvoGpRaIwj/tgPH",
+    "pf2vv39dfkf9tszsg5lggfs6tp6bkjn4",
+    "v=spf1 include:amazon.com ~all",
+    "google-site-verification=EEVHeL7fVZb5ix5bR0draHWtJ5MfS0538OwXAfY8HCY"
+   ],
+   "authority": []
+  },
+  "amazonaws.com CAA": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "dns-external-route53.us-east-1.amazonaws.com. hostmaster.amazon.com. 2017224478 180 60 604800 900"
+   ]
+  },
+  "amazonaws.com A": {
+   "status": 0,
+   "answer": [
+    "166.117.149.112",
+    "15.197.250.250"
+   ],
+   "authority": []
+  },
+  "amazonaws.com AAAA": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "dns-external-route53.us-east-1.amazonaws.com. hostmaster.amazon.com. 2017224478 180 60 604800 900"
+   ]
+  },
+  "amazonaws.com CNAME": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "dns-external-route53.us-east-1.amazonaws.com. hostmaster.amazon.com. 2017224478 180 60 604800 900"
+   ]
+  },
+  "www.amazonaws.com A": {
+   "status": 0,
+   "answer": [
+    "amazonaws.com.",
+    "166.117.149.112",
+    "15.197.250.250"
+   ],
+   "authority": []
+  },
+  "www.amazonaws.com AAAA": {
+   "status": 0,
+   "answer": [
+    "amazonaws.com."
+   ],
+   "authority": [
+    "dns-external-route53.us-east-1.amazonaws.com. hostmaster.amazon.com. 2017224478 180 60 604800 900"
+   ]
+  },
+  "www.amazonaws.com CNAME": {
+   "status": 0,
+   "answer": [
+    "amazonaws.com."
+   ],
+   "authority": []
+  },
+  "s3.amazonaws.com A": {
+   "status": 0,
+   "answer": [
+    "52.217.162.112",
+    "52.217.121.192",
+    "54.231.192.184",
+    "52.217.133.144",
+    "16.15.157.245",
+    "16.15.207.100",
+    "16.15.172.210",
+    "54.231.235.120"
+   ],
+   "authority": []
+  },
+  "s3.amazonaws.com AAAA": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "ns-1579.awsdns-05.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 293"
+   ]
+  },
+  "s3.amazonaws.com CNAME": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "ns-1579.awsdns-05.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 293"
+   ]
+  }
+ },
+ "ip_rdap": {
+  "15.197.250.250": {
+   "url": "https://rdap.org/ip/15.197.250.250",
+   "status_code": 200,
+   "handle": "NET-15-196-0-0-1",
+   "name": "AT-88-Z",
+   "country": null,
+   "range": [
+    "15.196.0.0",
+    "15.200.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2022-04-26T10:06:24-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2021-01-28T14:18:31-05:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon Technologies Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": [
+    "-----BEGIN CERTIFICATE-----MIIDnjCCAoYCCQCMCXLBuibPpjANBgkqhkiG9w0BAQsFADCBkDELMAkGA1UEBhMCVVMxCzAJBgNVBAgMAldBMRAwDgYDVQQHDAdTZWF0dGxlMQwwCgYDVQQKDANBV1MxETAPBgNVBAsMCElkZW50aXR5MRMwEQYDVQQDDApzaWduaW4uYXdzMSwwKgYJKoZIhvcNAQkBFh1hd3MtaWQtc2lnbmluLWNvcmVAYW1hem9uLmNvbTAeFw0yMjA0MjExODEyNDdaFw0yMzA0MjExODEyNDdaMIGQMQswCQYDVQQGEwJVUzELMAkGA1UECAwCV0ExEDAOBgNVBAcMB1NlYXR0bGUxDDAKBgNVBAoMA0FXUzERMA8GA1UECwwISWRlbnRpdHkxEzARBgNVBAMMCnNpZ25pbi5hd3MxLDAqBgkqhkiG9w0BCQEWHWF3cy1pZC1zaWduaW4tY29yZUBhbWF6b24uY29tMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2OLoxduBX+OJYYmeN1V9WSrohqUuzLeEsRA5TTgyx9IA2rSh8LyoTXiyrlMJfIGO/OE1VOjLMDUXQVoz/YO/CNIss6Iw/NZtLn14RIW/iQ4rS3O+G/ZF91v9IVdiwtPc59mhZfw/vBm/L7zgWJCEMVg/tM04EHmZEOZuodnrjoyPEPihI8qI+PzSYu3JBsZXat8aC7EPmyEcUVfXXu8dcaHm6REbEuB6WU4vCbe303zy9KoA9xbMebr6Hw9Ao/UTTGhAc1tJQD4HdPZwJmt5RMlyEa3jKyEu+YDZrx8Ci617h4KnB3uzOsmjmtbKrErDiw5bluJrZw7Vp2uzxirolQIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQDYtJyOoj1fUOYjwLyELQnPAfo06/42rktqMOk+bLGK2BYHQzvxFlyBmNl5FzawvOa/auKySgG5ISO7lu29HUMAhIOkD55JWcZu/jkxFFdccQnoezBbVKyEiOfFQJfAgmrNnHlEL587ROO+L+yfAEnJ7BgyBzzzWbaQZhdJd2zHrhAL1cVvQbdXqVPUnFti7A9DfBJ9rQ4GqyIN963AuOHpiberNJbj1ZqNFx72Y4fHAsBRtMdXkG+pxzPnQt5lurfsSFVnVwDr+/Cm1Rx1EyEwjuXZlem1hQb0olALWKtxbh9pyuP5SP1TdHWyI9EA9Y60dPpqGdL0N5nGmUJ7b2Ka-----END CERTIFICATE-----"
+   ]
+  },
+  "16.15.157.245": {
+   "url": "https://rdap.org/ip/16.15.157.245",
+   "status_code": 200,
+   "handle": "NET-16-15-0-0-1",
+   "name": "AMAZO-4",
+   "country": null,
+   "range": [
+    "16.15.0.0",
+    "16.18.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2022-10-31T11:17:22-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2021-04-28T09:12:36-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon.com, Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "16.15.172.210": {
+   "url": "https://rdap.org/ip/16.15.172.210",
+   "status_code": 200,
+   "handle": "NET-16-15-0-0-1",
+   "name": "AMAZO-4",
+   "country": null,
+   "range": [
+    "16.15.0.0",
+    "16.18.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2022-10-31T11:17:22-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2021-04-28T09:12:36-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon.com, Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "16.15.207.100": {
+   "url": "https://rdap.org/ip/16.15.207.100",
+   "status_code": 200,
+   "handle": "NET-16-15-0-0-1",
+   "name": "AMAZO-4",
+   "country": null,
+   "range": [
+    "16.15.0.0",
+    "16.18.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2022-10-31T11:17:22-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2021-04-28T09:12:36-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon.com, Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "166.117.149.112": {
+   "url": "https://rdap.arin.net/registry/ip/166.117.149.112",
+   "status_code": 200,
+   "handle": "NET-166-117-0-0-1",
+   "name": "AMAZO-4",
+   "country": null,
+   "range": [
+    "166.117.0.0",
+    "166.117.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2022-04-21T11:26:45-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2022-04-21T11:26:45-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon.com, Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "52.217.121.192": {
+   "url": "https://rdap.arin.net/registry/ip/52.217.121.192",
+   "status_code": 200,
+   "handle": "NET-52-192-0-0-1",
+   "name": "AT-88-Z",
+   "country": null,
+   "range": [
+    "52.192.0.0",
+    "52.223.191.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2020-09-24T12:40:30-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2015-09-02T14:06:36-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon Technologies Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "52.217.133.144": {
+   "url": "https://rdap.arin.net/registry/ip/52.217.133.144",
+   "status_code": 200,
+   "handle": "NET-52-192-0-0-1",
+   "name": "AT-88-Z",
+   "country": null,
+   "range": [
+    "52.192.0.0",
+    "52.223.191.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2020-09-24T12:40:30-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2015-09-02T14:06:36-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon Technologies Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "52.217.162.112": {
+   "url": "https://rdap.arin.net/registry/ip/52.217.162.112",
+   "status_code": 200,
+   "handle": "NET-52-192-0-0-1",
+   "name": "AT-88-Z",
+   "country": null,
+   "range": [
+    "52.192.0.0",
+    "52.223.191.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2020-09-24T12:40:30-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2015-09-02T14:06:36-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon Technologies Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "54.231.192.184": {
+   "url": "https://rdap.arin.net/registry/ip/54.231.192.184",
+   "status_code": 200,
+   "handle": "NET-54-230-0-0-1",
+   "name": "AMAZO-ZL4",
+   "country": null,
+   "range": [
+    "54.230.0.0",
+    "54.231.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2020-09-23T18:43:53-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-07-30T13:47:25-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon.com, Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": [
+    "-----BEGIN CERTIFICATE-----MIICljCCAX4CCQDvS1je1Bd4uzANBgkqhkiG9w0BAQsFADANMQswCQYDVQQGEwJVUzAeFw0yMDA4MjYxODQ1NThaFw0yMTA4MjYxODQ1NThaMA0xCzAJBgNVBAYTAlVTMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5geQJL7KoQhQLaTteXnFj0xsze15HgB9cpHPoL6khWVUthOg6AYCBHCcVJWeuEHuYGJcnrtW1tyLWpgfrxaw5E4ZtunSHElzO6BIp2u0215mbSGPQUt3TMR64nvXvEAY4qBP/p2+j0ud2eI47eA3s2ykFztEJPb7eZh8lVCGj5n2msRxeFiYwoB7/u3TDnW0/BwNLnJgyGkAWYUlk68hR10LHoBqGPezn7mPuiLHNa6JQP0WTYBz/80kS3m/4oZ7NS20PMieXqFjfYEgW6fPg7uJKhH3aYVVveZpBS5cRzm360HyT5hj1rUJh34nVCLMlvP+400w1wxr9buLnQzVlwIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQCZD7ERFb2LpeLdQgyji/ZqZ7lDXR8wq4m+ihMiqpPcwTVs1dfBfKDvZ4K6Ddyzkfd1NQYPWiV47nvqgJxwdISa7vN011RxBEGkYdJ8cNaRXW7aCGfQ8ZSQL6mbXsm4sbvDQNHiWJcdUB0KTzR/wpbXf9+24TbPGaOsZvfnKtd1lZhY5xFiOVCOdI59c/XyDH9aqOKNE0pOeATX55I3bU5PKeK5CM8oAtD2sFAQ956Uvj7/vFDs8QP3upzf53R+erSU10L1fTQBWHjNUCcf9wviS+U4hsaCcBZMlw6d5Q84GYX1tS+YwtA0Fv/NQcOWr9RJT+JVnpbyAxEyjI37XOqH-----END CERTIFICATE-----"
+   ]
+  },
+  "54.231.235.120": {
+   "url": "https://rdap.arin.net/registry/ip/54.231.235.120",
+   "status_code": 200,
+   "handle": "NET-54-230-0-0-1",
+   "name": "AMAZO-ZL4",
+   "country": null,
+   "range": [
+    "54.230.0.0",
+    "54.231.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "last changed",
+     "eventDate": "2020-09-23T18:43:53-04:00"
+    },
+    {
+     "eventAction": "registration",
+     "eventDate": "2012-07-30T13:47:25-04:00"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Amazon.com, Inc.",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": [
+    "-----BEGIN CERTIFICATE-----MIICljCCAX4CCQDvS1je1Bd4uzANBgkqhkiG9w0BAQsFADANMQswCQYDVQQGEwJVUzAeFw0yMDA4MjYxODQ1NThaFw0yMTA4MjYxODQ1NThaMA0xCzAJBgNVBAYTAlVTMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5geQJL7KoQhQLaTteXnFj0xsze15HgB9cpHPoL6khWVUthOg6AYCBHCcVJWeuEHuYGJcnrtW1tyLWpgfrxaw5E4ZtunSHElzO6BIp2u0215mbSGPQUt3TMR64nvXvEAY4qBP/p2+j0ud2eI47eA3s2ykFztEJPb7eZh8lVCGj5n2msRxeFiYwoB7/u3TDnW0/BwNLnJgyGkAWYUlk68hR10LHoBqGPezn7mPuiLHNa6JQP0WTYBz/80kS3m/4oZ7NS20PMieXqFjfYEgW6fPg7uJKhH3aYVVveZpBS5cRzm360HyT5hj1rUJh34nVCLMlvP+400w1wxr9buLnQzVlwIDAQABMA0GCSqGSIb3DQEBCwUAA4IBAQCZD7ERFb2LpeLdQgyji/ZqZ7lDXR8wq4m+ihMiqpPcwTVs1dfBfKDvZ4K6Ddyzkfd1NQYPWiV47nvqgJxwdISa7vN011RxBEGkYdJ8cNaRXW7aCGfQ8ZSQL6mbXsm4sbvDQNHiWJcdUB0KTzR/wpbXf9+24TbPGaOsZvfnKtd1lZhY5xFiOVCOdI59c/XyDH9aqOKNE0pOeATX55I3bU5PKeK5CM8oAtD2sFAQ956Uvj7/vFDs8QP3upzf53R+erSU10L1fTQBWHjNUCcf9wviS+U4hsaCcBZMlw6d5Q84GYX1tS+YwtA0Fv/NQcOWr9RJT+JVnpbyAxEyjI37XOqH-----END CERTIFICATE-----"
+   ]
+  }
+ },
+ "certificates": [
+  {
+   "host": "amazonaws.com",
+   "tls": "TLSv1.3",
+   "openssl": [
+    "subject=CN=amazonaws.com",
+    "issuer=C=US, O=Amazon, CN=Amazon RSA 2048 S22",
+    "notBefore=Nov  8 06:12:33 2026 GMT",
+    "notAfter=May 25 07:12:33 2027 GMT",
+    "serial=44A170B8CAD6333329D1844670E8DD67",
+    "X509v3 Subject Alternative Name: ",
+    "    DNS:amazonaws.com, DNS:www.amazonaws.com, DNS:aws.amazonaws.com"
+   ]
+  },
+  {
+   "host": "www.amazonaws.com",
+   "tls": "TLSv1.3",
+   "openssl": [
+    "subject=CN=amazonaws.com",
+    "issuer=C=US, O=Amazon, CN=Amazon RSA 2048 S22",
+    "notBefore=Nov  8 06:12:33 2026 GMT",
+    "notAfter=May 25 07:12:33 2027 GMT",
+    "serial=44A170B8CAD6333329D1844670E8DD67",
+    "X509v3 Subject Alternative Name: ",
+    "    DNS:amazonaws.com, DNS:www.amazonaws.com, DNS:aws.amazonaws.com"
+   ]
+  },
+  {
+   "host": "s3.amazonaws.com",
+   "tls": "TLSv1.3",
+   "openssl": [
+    "subject=CN=s3.amazonaws.com",
+    "issuer=C=US, O=Amazon, CN=Amazon RSA 2048 M01",
+    "notBefore=Sep 20 00:00:00 2026 GMT",
+    "notAfter=Apr  5 23:59:59 2027 GMT",
+    "serial=0EADC5AF5F12D83EEC4971B8749847E6",
+    "X509v3 Subject Alternative Name: ",
+    "    DNS:s3.amazonaws.com, DNS:*.s3.amazonaws.com, DNS:*.s3-accesspoint.us-east-1.amazonaws.com, DNS:*.s3-control.us-east-1.amazonaws.com, DNS:s3.dualstack.us-east-1.amazonaws.com, DNS:*.s3-external-2.amazonaws.com, DNS:s3-control.dualstack.us-east-1.amazonaws.com, DNS:*.s3-deprecated.us-east-1.amazonaws.com, DNS:*.s3-accesspoint.dualstack.us-east-1.amazonaws.com, DNS:s3.us-east-1.amazonaws.com, DNS:*.s3.us-east-1.amazonaws.com, DNS:*.s3-external-1.amazonaws.com, DNS:*.s3.dualstack.us-east-1.amazonaws.com, DNS:s3-external-2.amazonaws.com, DNS:s3-control.us-east-1.amazonaws.com, DNS:s3-external-1.amazonaws.com, DNS:s3-deprecated.us-east-1.amazonaws.com, DNS:*.s3-control.dualstack.us-east-1.amazonaws.com"
+   ]
+  }
+ ],
+ "http": [
+  {
+   "url": "http://amazonaws.com/",
+   "status": 301,
+   "location": "https://aws.amazon.com:443/",
+   "server": "awselb/2.0",
+   "content_type": "text/html",
+   "bytes": 134,
+   "title": "301 Moved Permanently"
+  },
+  {
+   "url": "https://amazonaws.com/",
+   "status": 301,
+   "location": "https://aws.amazon.com:443/",
+   "server": "awselb/2.0",
+   "content_type": "text/html",
+   "bytes": 134,
+   "title": "301 Moved Permanently"
+  },
+  {
+   "url": "http://www.amazonaws.com/",
+   "status": 301,
+   "location": "https://aws.amazon.com:443/",
+   "server": "awselb/2.0",
+   "content_type": "text/html",
+   "bytes": 134,
+   "title": "301 Moved Permanently"
+  },
+  {
+   "url": "https://www.amazonaws.com/",
+   "status": 301,
+   "location": "https://aws.amazon.com:443/",
+   "server": "awselb/2.0",
+   "content_type": "text/html",
+   "bytes": 134,
+   "title": "301 Moved Permanently"
+  },
+  {
+   "url": "http://s3.amazonaws.com/",
+   "status": 307,
+   "location": "https://aws.amazon.com/s3/",
+   "server": "AmazonS3",
+   "content_type": null,
+   "bytes": 0,
+   "title": ""
+  },
+  {
+   "url": "https://s3.amazonaws.com/",
+   "status": 307,
+   "location": "https://aws.amazon.com/s3/",
+   "server": "AmazonS3",
+   "content_type": null,
+   "bytes": 0,
+   "title": ""
+  }
+ ],
+ "plain_http_control": [
+  {
+   "url": "http://neverssl.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "url": "http://example.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  }
+ ]
+}

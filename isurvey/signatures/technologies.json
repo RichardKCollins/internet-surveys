@@ -1845,6 +1845,67 @@
    "cookies": [
     "^tvid$"
    ]
+  },
+  "Adobe Audience Manager": {
+   "cats": [
+    "Data management platform",
+    "Advertising"
+   ],
+   "url": [
+    "\\.demdex\\.net"
+   ],
+   "cookies": [
+    "^demdex$",
+    "^dpm$"
+   ]
+  },
+  "Adobe Advertising Cloud": {
+   "cats": [
+    "Advertising"
+   ],
+   "url": [
+    "\\.everesttech\\.net"
+   ],
+   "cookies": [
+    "^everest_g_v2$",
+    "^everest_session_v2$"
+   ]
+  },
+  "Adobe Target": {
+   "cats": [
+    "A/B testing",
+    "Personalization"
+   ],
+   "url": [
+    "\\.tt\\.omtrdc\\.net",
+    "/rest/v1/delivery"
+   ],
+   "js": [
+    "adobe.target"
+   ]
+  },
+  "AWS Shortbread (cookie consent)": {
+   "cats": [
+    "Consent management"
+   ],
+   "url": [
+    "shortbread\\.aws\\.dev",
+    "/shortbread/"
+   ],
+   "cookies": [
+    "^awsccc$"
+   ],
+   "html": [
+    "awsccc-sb-"
+   ]
+  },
+  "CLRT (clrt.ai)": {
+   "cats": [
+    "Analytics"
+   ],
+   "url": [
+    "\\.clrt\\.ai"
+   ]
   }
  }
 }

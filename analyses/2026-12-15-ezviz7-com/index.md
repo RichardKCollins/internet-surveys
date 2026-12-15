@@ -108,7 +108,7 @@ The open/closed classifiers do not apply. There was no page. The engine records 
 - Organization ownership comes from an editable hand-made map; domains not in it count as other or unknown organizations.
 - Request bodies are not stored, so what beacons carried in their bodies is unknown.
 - JavaScript coverage is for the main frame only and counts characters.
-- **Box artifacts.** This box resolves every name to a synthetic proxy address and cannot make plain http:// (port 80) requests at all. Control requests to neverssl.com and example.com also failed ([domain-evidence.json](domain-evidence.json)). The browser's ERR_CONNECTION_CLOSED, and the failed http:// probes, are therefore artifacts of the box. The public DNS answer is the real result.
+- **Box artifacts.** This box resolves every name to a synthetic proxy address and gets no reply to plain http:// (port 80) from most hosts. Control requests to neverssl.com, example.com and google.com also failed, although amazonaws.com later answered over port 80 ([domain-evidence.json](domain-evidence.json)). The browser's ERR_CONNECTION_CLOSED, is an artifact of the box, and the failed http:// probes cannot be trusted. The public DNS answer is the real result.
 - **Ownership evidence.** The registrant is not public. Ownership rests on certificates (one expired in 2020), mail configuration, IP registry data and the company's own report.
 - **Translation.** Figures from the Chinese-language annual report were read directly from the PDF tables; translations are ours.
 - **Box network.** This box exits via Cloudflare AS13335.

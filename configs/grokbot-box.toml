@@ -1,6 +1,6 @@
 [runner]
 name = "grokbot-box"
 machine = "Grok Bot cloud box: Debian 13 (trixie) VM, 8 vCPU, 15 GB RAM"
-network = "Datacenter-style network behind a proxy with synthetic DNS (198.18.x.x addresses). Exits via Cloudflare AS13335. Plain http:// (port 80) requests get no reply from this network. Timings and challenge rates are NOT representative of home users."
+network = "Datacenter-style network behind a proxy with synthetic DNS (198.18.x.x addresses). Exits via Cloudflare AS13335. Plain http:// (port 80) gets no reply from most hosts on this network. Timings and challenge rates are NOT representative of home users."
 location = "Unknown datacenter (exit IP not verified)"
 notes = "Tranco top-5 survey, one site at a time, each verified field by field before the next."

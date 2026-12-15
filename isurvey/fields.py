@@ -198,7 +198,7 @@ SURVEY_SCHEMA = {
         "finished": {"type": ["string", "null"], "description": "ISO 8601 with offset"},
         "runner": {"type": "object", "description": "Runner name, machine, network, location, notes (from config)"},
         "host": {"type": "object", "description": "hostname, platform, python, cpus"},
-        "plain_http": {"type": "object", "description": "Whether this runner can make plain http:// (port 80) requests at all: tests, works, checked. If works is false, http:// failures are runner artifacts"},
+        "plain_http": {"type": "object", "description": "Whether this runner gets replies to plain http:// (port 80) test requests: tests, works, checked. If works is false, http:// failures may be runner artifacts"},
         "network_exit": {"type": "object", "description": "Exit IP lookup at start: service, ip, country, country_iso, region, city, asn, asn_org, checked"},
         "browser": {"type": "object"}, "user_agent": {"type": "string"}, "http_user_agent": {"type": "string"},
         "list": {"type": "object", "description": "List file, name, count, and source metadata (e.g. tranco_list_id, ranks)"},

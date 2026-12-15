@@ -56,7 +56,7 @@
   },
   "plain_http": {
    "type": "object",
-   "description": "Whether this runner can make plain http:// (port 80) requests at all: tests, works, checked. If works is false, http:// failures are runner artifacts"
+   "description": "Whether this runner gets replies to plain http:// (port 80) test requests: tests, works, checked. If works is false, http:// failures may be runner artifacts"
   },
   "network_exit": {
    "type": "object",

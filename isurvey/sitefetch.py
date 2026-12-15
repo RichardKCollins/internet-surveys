@@ -212,10 +212,10 @@ PLAIN_HTTP_TESTS = ["http://neverssl.com/", "http://example.com/"]
 
 
 def plain_http_check(session, timeout=15):
-    """Can this runner make unencrypted HTTP (port 80) requests at all?
+    """Does this runner get replies to unencrypted HTTP (port 80) test requests?
 
-    Some networks (proxies, corporate or cloud egress) refuse port 80. Then every
-    http:// result would be a runner artifact, not a property of the site.
+    Some networks (proxies, corporate or cloud egress) refuse port 80 for most or all
+    hosts. Then http:// failures may be runner artifacts, not properties of the site.
     """
     import datetime as dt
     out = {"checked": dt.datetime.now().astimezone().isoformat(timespec="seconds"), "tests": []}

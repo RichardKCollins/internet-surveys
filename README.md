@@ -109,11 +109,12 @@ Written analyses that use survey data. Each is an observation to check, not a ve
 - [One visit to google.com: what a first-time visitor receives (Dec 15, 2026)](analyses/2026-12-15-google-com/index.html) ([Markdown](analyses/2026-12-15-google-com/index.md))
 - [One visit to cloudflare.com, and Cloudflare as gatekeeper (Dec 15, 2026)](analyses/2026-12-15-cloudflare-com/index.html) ([Markdown](analyses/2026-12-15-cloudflare-com/index.md))
 - [ezviz7.com: the #3 domain on the Tranco list has no website (Dec 15, 2026)](analyses/2026-12-15-ezviz7-com/index.html) ([Markdown](analyses/2026-12-15-ezviz7-com/index.md)): an EZVIZ (Hikvision group) device-cloud domain
+- [amazonaws.com: Amazon's cloud address space, and the 25 MB sales page a visitor gets (Dec 15, 2026)](analyses/2026-12-15-amazonaws-com/index.html) ([Markdown](analyses/2026-12-15-amazonaws-com/index.md))
 
 ## Known limits
 
 - Top lists include infrastructure domains (device clouds, APIs) that have no website. Each result records public DNS answers (`dns_public`), so "no address" can be told apart from "connection failed". When the owner of a domain is unclear, `python tools/domain_evidence.py <domain> <out.json> [hosts...]` collects RDAP, DNS, IP registry, certificate and HTTP evidence.
-- Each survey records whether its runner can make plain http:// requests at all (`plain_http` in survey.json). Some networks cannot.
+- Each survey records whether its runner gets replies to plain http:// test requests (`plain_http` in survey.json). Some networks block port 80 for most hosts.
 - Timings depend on the machine and network. A datacenter network is not a home connection, and sites challenge datacenter addresses more often. Each survey records where it ran.
 - Third-party means a different registrable domain (Public Suffix List). Companies that use several domains (for example bbc.co.uk and bbci.co.uk) count their own CDN as third-party.
 - JS coverage is for the main frame only and counts characters, not bytes.

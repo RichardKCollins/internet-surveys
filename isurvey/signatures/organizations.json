@@ -85,7 +85,9 @@
    "amazon.in",
    "audible.com",
    "imdb.com",
-   "awswaf.com"
+   "awswaf.com",
+   "api.aws",
+   "pulse.aws"
   ],
   "Microsoft": [
    "microsoft.com",
@@ -195,6 +197,16 @@
    "hik-connect.com",
    "hikvision.com",
    "hik-connectru.com"
+  ],
+  "Adobe": [
+   "adobe.com",
+   "adobedc.net",
+   "omtrdc.net",
+   "demdex.net",
+   "everesttech.net",
+   "typekit.net",
+   "adobe.io",
+   "adobelogin.com"
   ]
  }
 }
