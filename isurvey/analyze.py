@@ -16,6 +16,7 @@ import csv
 import gzip
 import json
 import re
+from urllib.parse import urlsplit
 import statistics
 import sys
 from collections import Counter
@@ -486,7 +487,12 @@ def analyze_site(d: Path, sigs, orgs, survey_id="", hsts_preload=None):
     first = site_of(final)
     first_org = orgs.get(first)
     r = {"schema_version": SCHEMA_VERSION, "survey_id": survey_id, "n": meta.get("n"), "dir": d.name,
-         "input_url": meta.get("input_url"), "final_url": meta.get("final_url"), "site": first, "organization": first_org,
+         "input_url": meta.get("input_url"), "final_url": meta.get("final_url"),
+         # site = the list entry as given (its host), never derived from where the page ended up
+         "site": (urlsplit(meta.get("input_url") or "").hostname or "").lower(),
+         "final_host": host_of(final) if meta.get("final_url") else None,
+         "final_registrable_domain": first if meta.get("final_url") else None,
+         "organization": first_org,
          "ok": bool(meta.get("ok")), "status": meta.get("status"),
          "error": meta.get("error") or meta.get("skipped"), "attempt": meta.get("attempt")}
     r["offsite_redirect"] = bool(meta.get("final_url")) and site_of(meta["input_url"]) != first

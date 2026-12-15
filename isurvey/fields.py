@@ -22,7 +22,9 @@ FIELDS = [
     ("dir", "string", "text", "Raw folder name under raw/", "folder name"),
     ("input_url", "string", "url", "URL as given in the list", M + ": input_url"),
     ("final_url", "string", "url", "URL of the page after redirects", M + ": final_url"),
-    ("site", "string", "text", "Registrable domain (eTLD+1, Public Suffix List) of final_url; the first party", D),
+    ("site", "string", "text", "The list entry as given (host of input_url), e.g. amazonaws.com even when it redirects elsewhere", M + ": input_url"),
+    ("final_host", "string", "text", "Host of final_url after redirects (null if nothing loaded)", M + ": final_url"),
+    ("final_registrable_domain", "string", "text", "Registrable domain (eTLD+1, Public Suffix List) of final_url: the first party for cookie and request party labels (null if nothing loaded)", M + ": final_url"),
     ("organization", "string", "text", "Organization operating the first-party domain, from signatures/organizations.json (null if not listed)", D),
     ("ok", "boolean", "flag", "True if the browser got a response or a page", M + ": ok"),
     ("status", "integer", "count", "HTTP status of the final main document", M + ": status"),
@@ -163,7 +165,7 @@ FIELDS = [
     ("wall", "object", "record", "Login / registration / paywall classifier: value, confidence, evidence", "text.txt.gz, " + M),
 ]
 
-NOT_NULL = {"schema_version", "survey_id", "n", "dir", "input_url", "ok", "page_kind"}
+NOT_NULL = {"schema_version", "survey_id", "n", "dir", "input_url", "site", "ok", "page_kind"}
 NAMES = [f[0] for f in FIELDS]
 
 

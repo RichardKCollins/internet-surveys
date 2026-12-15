@@ -72,5 +72,28 @@ class SchemaTests(unittest.TestCase):
             self.assertTrue(p["description"], name)
 
 
+class SiteFieldTests(unittest.TestCase):
+    """Regression: site must be the list entry, not the domain the page redirected to."""
+    def test_site_is_list_entry_after_offsite_redirect(self):
+        import json, tempfile
+        from pathlib import Path
+        from isurvey.analyze import analyze_site, load_organizations, load_signatures
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp) / "0004-amazonaws.com"
+            d.mkdir()
+            (d / "meta.json").write_text(json.dumps({"n": 4, "input_url": "https://amazonaws.com/", "ok": True, "status": 200,
+                                                     "final_url": "https://aws.amazon.com/", "main_headers": {}, "page": {}}))
+            (d / "site.json").write_text("{}")
+            r = analyze_site(d, load_signatures(), load_organizations(), "test")
+        self.assertEqual(r["site"], "amazonaws.com")
+        self.assertEqual(r["final_host"], "aws.amazon.com")
+        self.assertEqual(r["final_registrable_domain"], "amazon.com")
+        self.assertTrue(r["offsite_redirect"])
+
+    def test_started_time_in_chicago(self):
+        from isurvey.compare import started_ct
+        self.assertEqual(started_ct("2026-12-15T19:12:53+00:00"), "Dec 15, 2026 1:12 PM CST (19:12 UTC)")
+
+
 if __name__ == "__main__":
     unittest.main()

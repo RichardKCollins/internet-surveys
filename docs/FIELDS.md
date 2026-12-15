@@ -10,7 +10,9 @@ Generated from isurvey/fields.py by python -m isurvey.export --write-schema. Eve
 | dir | string | text | Raw folder name under raw/ | folder name |
 | input_url | string | url | URL as given in the list | meta.json: input_url |
 | final_url | string | url | URL of the page after redirects | meta.json: final_url |
-| site | string | text | Registrable domain (eTLD+1, Public Suffix List) of final_url; the first party | derived by isurvey/analyze.py |
+| site | string | text | The list entry as given (host of input_url), e.g. amazonaws.com even when it redirects elsewhere | meta.json: input_url |
+| final_host | string | text | Host of final_url after redirects (null if nothing loaded) | meta.json: final_url |
+| final_registrable_domain | string | text | Registrable domain (eTLD+1, Public Suffix List) of final_url: the first party for cookie and request party labels (null if nothing loaded) | meta.json: final_url |
 | organization | string | text | Organization operating the first-party domain, from signatures/organizations.json (null if not listed) | derived by isurvey/analyze.py |
 | ok | boolean | flag | True if the browser got a response or a page | meta.json: ok |
 | status | integer | count | HTTP status of the final main document | meta.json: status |

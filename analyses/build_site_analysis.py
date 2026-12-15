@@ -239,7 +239,7 @@ def main():
         else:
             a("<p>No technologies matched the signature set.</p>")
         a(f'<p>Third parties: {num(r["third_party_domains"])} registrable domains, {num(r["third_party_requests"])} requests, {num(r["third_party_bytes"])} bytes. '
-          f'Same organization as the site: {num(r["third_party_same_org_domains"])} domains ({num(r["third_party_same_org_requests"])} requests). '
+          f'Same organization as the final page\'s domain ({e(r.get("final_registrable_domain") or r["site"])}): {num(r["third_party_same_org_domains"])} domains ({num(r["third_party_same_org_requests"])} requests). '
           f'Other or unknown organizations: {num(r["third_party_other_org_domains"])} domains ({num(r["third_party_other_org_requests"])} requests)'
           + (": " + e(", ".join(r["third_party_other_org_top"])) if r["third_party_other_org_top"] else "") + ".</p>")
         a(N("tech"))

@@ -182,7 +182,7 @@ The telemetry goes to Google (`ccm/collect`, `rmkt/collect`, `g/collect`), The T
 | HTTPS / TLS | TLS 1.3 |
 | Strict-Transport-Security on final document | `max-age=31536000; includeSubDomains` |
 | HSTS on redirect responses | max-age=15780000; includeSubDomains |
-| Chromium HSTS preload list | preloaded via entry `cloudflare.com` (include_subdomains: yes); list commit `1fad90b693`, checked Dec 15, 2026 1:27:34 PM CST |
+| Chromium HSTS preload list | preloaded via entry `cloudflare.com` (include_subdomains: yes); list commit `1fad90b693`, checked Dec 15, 2026 1:43:18 PM CST |
 | Content-Security-Policy | enforced |
 | Security headers present | strict-transport-security, content-security-policy, x-frame-options, x-content-type-options, referrer-policy, permissions-policy, cross-origin-opener-policy, cross-origin-resource-policy |
 | Client hints requested (Accept-CH) | none |
@@ -306,7 +306,7 @@ Across a sample, these can answer:
 | Tremor / Unruly | Advertising | request https://partners.tremorhub.com/sync?UIDM=e8d24eab-062c-4cf5-827f-aea6b06f6f01; cookie tvid |
 | X (Twitter) Pixel | Advertising | request https://static.ads-twitter.com/uwt.js; global twq |
 
-Third parties: 19 registrable domains, 45 requests, 141,492 bytes. Same organization as the site: 1 domains (1 requests). Other or unknown organizations: 18 domains (44 requests): google.com, doubleclick.net, adsrvr.org, reddit.com, company-target.com, demandbase.com, marketo.net, t.co, twitter.com, rlcdn.com, casalemedia.com, googletagmanager.com, cookielaw.org, ads-twitter.com, mktoresp.com.
+Third parties: 19 registrable domains, 45 requests, 141,492 bytes. Same organization as the final page's domain (cloudflare.com): 1 domains (1 requests). Other or unknown organizations: 18 domains (44 requests): google.com, doubleclick.net, adsrvr.org, reddit.com, company-target.com, demandbase.com, marketo.net, t.co, twitter.com, rlcdn.com, casalemedia.com, googletagmanager.com, cookielaw.org, ads-twitter.com, mktoresp.com.
 
 The site is built with Astro and served by Cloudflare. The third-party list is mostly business-to-business marketing and advertising technology: account-based marketing (Demandbase), identity resolution (LiveRamp), marketing automation (Marketo), ad exchanges (Index Exchange, Magnite, PubMatic, Tremor) and ad pixels (Google, Microsoft, X, Reddit, The Trade Desk).
 

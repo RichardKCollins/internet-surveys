@@ -204,7 +204,7 @@ Page kind: **content**; HTTP status 200.
 | Google Closure / Wiz | JavaScript framework | global WIZ_global_data,_F_toggles |
 | Google Front End | Web server, CDN | header server: gws |
 
-Third parties: 1 registrable domains, 2 requests, 98,448 bytes. Same organization as the site: 1 domains (2 requests). Other or unknown organizations: 0 domains (0 requests).
+Third parties: 1 registrable domains, 2 requests, 98,448 bytes. Same organization as the final page's domain (google.com): 1 domains (2 requests). Other or unknown organizations: 0 domains (0 requests).
 
 No outside analytics, advertising, tag-manager or consent-platform code was found. Everything came from Google's own domains. The organization map now counts gstatic.com as Google; the first visit had to correct that by hand.
 

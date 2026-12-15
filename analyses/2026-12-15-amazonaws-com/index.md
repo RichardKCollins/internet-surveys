@@ -187,7 +187,7 @@ The total was only 19.7 KB, but each request reports on the visit.
 | HTTPS / TLS | TLS 1.3 |
 | Strict-Transport-Security on final document | `max-age=47304000; includeSubDomains` |
 | HSTS on redirect responses | absent |
-| Chromium HSTS preload list | not preloaded; list commit `1fad90b693`, checked Dec 15, 2026 1:34:42 PM CST |
+| Chromium HSTS preload list | not preloaded; list commit `1fad90b693`, checked Dec 15, 2026 1:43:18 PM CST |
 | Content-Security-Policy | absent |
 | Security headers present | strict-transport-security, x-frame-options, x-content-type-options |
 | Client hints requested (Accept-CH) | none |
@@ -257,7 +257,7 @@ No login wall, no challenge. Consent was classed *unclear* and checked by hand a
 | React | JavaScript framework | html …data-reactroot… |
 | jQuery | JavaScript library | global jQuery |
 
-Third parties: 11 registrable domains, 213 requests, 25,651,422 bytes. Same organization as the site: 5 domains (179 requests). Other or unknown organizations: 6 domains (34 requests): omtrdc.net, adobedc.net, demdex.net, everesttech.net, clrt.ai, mktoresp.com.
+Third parties: 11 registrable domains, 213 requests, 25,651,422 bytes. Same organization as the final page's domain (amazon.com): 5 domains (179 requests). Other or unknown organizations: 6 domains (34 requests): omtrdc.net, adobedc.net, demdex.net, everesttech.net, clrt.ai, mktoresp.com.
 
 Signatures added during this check: Adobe Audience Manager, Adobe Advertising Cloud, Adobe Target, AWS Shortbread, and CLRT (clrt.ai), an analytics endpoint whose operator we could not identify. The organization map now treats api.aws, aws.dev, a2z.com and awsstatic.com as Amazon, and lists Adobe's domains.
 

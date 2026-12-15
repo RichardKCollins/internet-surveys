@@ -28,6 +28,19 @@ COLUMNS = [  # (field or path, header, unit)
 ]
 
 
+def started_ct(iso):
+    """ISO time shown in America/Chicago, with UTC in parentheses."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    try:
+        t = dt.datetime.fromisoformat(str(iso))
+    except ValueError:
+        return str(iso)
+    c = t.astimezone(ZoneInfo("America/Chicago"))
+    u = t.astimezone(dt.timezone.utc)
+    return f"{c:%b %-d, %Y %-I:%M %p} {c.tzname()} ({u:%H:%M} UTC)"
+
+
 def get(r, path):
     v = r
     for p in path.split("."):
@@ -59,7 +72,7 @@ th{{background:#eee;cursor:pointer;position:sticky;top:0}} td.num{{text-align:ri
 </style></head><body>
 <h1>Compare sites: {html.escape(survey['survey_id'])}</h1>
 <p>{len(rs)} sites. Runner: {html.escape(str(survey.get('runner', {}).get('name')))}. Exit: {html.escape(str(ex.get('country') or ex.get('country_iso')))} ({html.escape(str(ex.get('asn_org') or ''))}).
-Started {html.escape(str(survey.get('started')))}. Canonical data: <a href="results.jsonl">results.jsonl</a> ·
+Started {html.escape(started_ct(survey.get('started')))}. Canonical data: <a href="results.jsonl">results.jsonl</a> ·
 <a href="results.parquet">results.parquet</a> · <a href="survey.sqlite">survey.sqlite</a> · <a href="results.csv">results.csv</a>.
 Click a header to sort; click again to reverse.</p>
 <p><label>Filter rows: <input id="f" size="40" placeholder="text in any column"></label> <span id="c"></span></p>

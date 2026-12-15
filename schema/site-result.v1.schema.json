@@ -12,6 +12,8 @@
   "input_url",
   "final_url",
   "site",
+  "final_host",
+  "final_registrable_domain",
   "organization",
   "ok",
   "status",
@@ -183,13 +185,28 @@
    "x-evidence": "meta.json: final_url"
   },
   "site": {
+   "type": "string",
+   "description": "The list entry as given (host of input_url), e.g. amazonaws.com even when it redirects elsewhere",
+   "x-unit": "text",
+   "x-evidence": "meta.json: input_url"
+  },
+  "final_host": {
    "type": [
     "string",
     "null"
    ],
-   "description": "Registrable domain (eTLD+1, Public Suffix List) of final_url; the first party",
+   "description": "Host of final_url after redirects (null if nothing loaded)",
    "x-unit": "text",
-   "x-evidence": "derived by isurvey/analyze.py"
+   "x-evidence": "meta.json: final_url"
+  },
+  "final_registrable_domain": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Registrable domain (eTLD+1, Public Suffix List) of final_url: the first party for cookie and request party labels (null if nothing loaded)",
+   "x-unit": "text",
+   "x-evidence": "meta.json: final_url"
   },
   "organization": {
    "type": [
