@@ -60,7 +60,7 @@
   },
   "network_exit": {
    "type": "object",
-   "description": "Exit IP lookup at start: service, ip, country, country_iso, region, city, asn, asn_org, checked"
+   "description": "Exit IP lookup at start: service, ip, country, country_iso, region, city, asn, asn_org, checked; ip and city are null, and redacted lists them, when the runner set redact_exit_ip"
   },
   "browser": {
    "type": "object"

@@ -1,0 +1,43 @@
+{
+ "dns_public": {
+  "host": "ezviz7.com",
+  "checked": "2026-12-15T19:27:26+00:00",
+  "resolver": "https://dns.google/resolve",
+  "a": [],
+  "aaaa": [],
+  "cname": [],
+  "rcode": 0,
+  "has_address": false
+ },
+ "robots": {
+  "url": "https://ezviz7.com/robots.txt",
+  "status": null,
+  "error": "SSLError: HTTPSConnectionPool(host='ezviz7.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+  "sitemaps": [],
+  "lines": 0,
+  "looks_like_robots": false
+ },
+ "robots_decision": "robots.txt unreachable (status=None); policy=allow",
+ "sitemap": {
+  "url": "https://ezviz7.com/sitemap.xml",
+  "status": null,
+  "error": "SSLError: HTTPSConnectionPool(host='ezviz7.com', port=443): Max retries exceeded with url: /sitemap.xml (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+  "declared_in_robots": false,
+  "kind": "none",
+  "loc_count_in_first_512KB": 0
+ },
+ "security_txt": {
+  "url": "https://ezviz7.com/.well-known/security.txt",
+  "status": null,
+  "error": "SSLError: HTTPSConnectionPool(host='ezviz7.com', port=443): Max retries exceeded with url: /.well-known/security.txt (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+  "has_contact": false,
+  "has_expires": false
+ },
+ "ads_txt": {
+  "url": "https://ezviz7.com/ads.txt",
+  "status": null,
+  "error": "SSLError: HTTPSConnectionPool(host='ezviz7.com', port=443): Max retries exceeded with url: /ads.txt (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
+  "records": 0,
+  "valid": false
+ }
+}

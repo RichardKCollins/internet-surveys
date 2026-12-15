@@ -220,6 +220,6 @@ One page cannot show a pattern. Still, the cookies on this page are worth a seco
 | [raw/…/page.html.gz](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/page.html.gz) · [text.txt.gz](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/text.txt.gz) | Rendered HTML and visible text |
 | [figures.json](figures.json) · [make_figures.py](make_figures.py) | The numbers and charts on this page, recomputed from the raw files |
 
-The `raw/` folder is kept on the machine that ran the survey and is not stored in git, because it holds copies of a third-party page. Those links work in a local copy of the repository.
+The `raw/` folder is now committed with the survey as research evidence (third-party material, not under CC BY; see [RAW-DATA-NOTICE.md](../../RAW-DATA-NOTICE.md)). This sentence was updated on Dec 15, 2026; it first said the folder was not in git.
 
 Part of **Internet Surveys** by The Internet Foundation. Text and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code: MIT. The screenshot is a copy of Google's page, kept for review; its content belongs to Google.

@@ -264,11 +264,12 @@ def main():
     a(table(["File", "What it is"], [
         [f'<a href="{rel}survey.json">survey.json</a>', "Survey metadata: time, list, browser, user agent, exit network"],
         [f'<a href="{rel}results.jsonl">results.jsonl</a> · <a href="{rel}results.parquet">results.parquet</a> · <a href="{rel}survey.sqlite">survey.sqlite</a>', "Canonical record and derived tables"],
-        [f'<a href="{raw}har.json.gz">raw/{e(r["dir"])}/har.json.gz</a>', "Every request and response header (bodies omitted)"],
+        *([[f'<a href="{raw}har.json.gz">raw/{e(r["dir"])}/har.json.gz</a>', "Every request and response header (bodies omitted)"]]
+          if (sdir / "raw" / r["dir"] / "har.json.gz").exists() else []),
         [f'<a href="{raw}meta.json">meta.json</a> · <a href="{raw}site.json">site.json</a>', "Page record; robots.txt, sitemap, security.txt, ads.txt fetches"],
-        [f'<a href="{raw}page.html.gz">page.html.gz</a> · <a href="{raw}text.txt.gz">text.txt.gz</a>', "Rendered HTML and visible text"]][: 5 if r["ok"] else 4]
+        [f'<a href="{raw}page.html.gz">page.html.gz</a> · <a href="{raw}text.txt.gz">text.txt.gz</a>', "Rendered HTML and visible text"]][: None if r["ok"] else -1]
         + [[f'<a href="{e(f)}">{e(f)}</a>', e(d)] for f, d in notes.get("files_extra", [])]))
-    a("<p>The raw/ folder stays on the machine that ran the survey and is not in git, because it holds copies of a third-party page.</p>")
+    a('<p>Raw files are third-party material kept as research evidence, not under CC BY; see <a href="../../RAW-DATA-NOTICE.md">RAW-DATA-NOTICE.md</a>.</p>')
     a('<footer><p>Internet Surveys, The Internet Foundation. Text and data: CC BY 4.0. Code: MIT. The screenshot is a copy of the site\'s page, kept for review; its content belongs to the site.</p></footer>\n</body>\n</html>')
     (adir / "index.html").write_text("\n".join(P), encoding="utf-8")
     print(adir / "index.html")

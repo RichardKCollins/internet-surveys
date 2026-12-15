@@ -1,0 +1,47 @@
+{
+ "robots": {
+  "url": "https://google.com/robots.txt",
+  "status": 200,
+  "final_url": "https://www.google.com/robots.txt",
+  "content_type": "text/plain",
+  "bytes": 12526,
+  "truncated": false,
+  "sitemaps": [
+   "https://www.google.com/sitemap.xml"
+  ],
+  "lines": 497,
+  "looks_like_robots": true
+ },
+ "robots_decision": "allowed by robots.txt (no matching rule)",
+ "sitemap": {
+  "url": "https://www.google.com/sitemap.xml",
+  "status": 200,
+  "final_url": "https://www.google.com/sitemap.xml",
+  "content_type": "text/xml",
+  "bytes": 2133,
+  "truncated": false,
+  "declared_in_robots": true,
+  "kind": "sitemapindex",
+  "loc_count_in_first_512KB": 24
+ },
+ "security_txt": {
+  "url": "https://google.com/.well-known/security.txt",
+  "status": 200,
+  "final_url": "https://www.google.com/.well-known/security.txt",
+  "content_type": "text/plain",
+  "bytes": 275,
+  "truncated": false,
+  "has_contact": true,
+  "has_expires": true
+ },
+ "ads_txt": {
+  "url": "https://google.com/ads.txt",
+  "status": 404,
+  "final_url": "https://www.google.com/ads.txt",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 1568,
+  "truncated": false,
+  "records": 0,
+  "valid": false
+ }
+}

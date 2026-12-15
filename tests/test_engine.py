@@ -95,5 +95,27 @@ class SiteFieldTests(unittest.TestCase):
         self.assertEqual(started_ct("2026-12-15T19:12:53+00:00"), "Dec 15, 2026 1:12 PM CST (19:12 UTC)")
 
 
+class RedactTests(unittest.TestCase):
+    def test_default_off(self):
+        from isurvey.config import load_config
+        self.assertFalse(load_config()["runner"]["redact_exit_ip"])
+
+    def test_redaction_applied(self):
+        from isurvey.config import apply_redaction
+        survey = {"network_exit": {"ip": "203.0.113.9", "city": "Austin", "country": "United States", "asn": "AS7922"},
+                  "host": {"hostname": "home-box", "cpus": 4}}
+        apply_redaction(survey, {"runner": {"redact_exit_ip": True}})
+        self.assertIsNone(survey["network_exit"]["ip"])
+        self.assertIsNone(survey["network_exit"]["city"])
+        self.assertEqual(survey["network_exit"]["asn"], "AS7922")
+        self.assertIsNone(survey["host"]["hostname"])
+
+    def test_redaction_off_keeps_values(self):
+        from isurvey.config import apply_redaction
+        survey = {"network_exit": {"ip": "203.0.113.9"}, "host": {"hostname": "x"}}
+        apply_redaction(survey, {"runner": {"redact_exit_ip": False}})
+        self.assertEqual(survey["network_exit"]["ip"], "203.0.113.9")
+
+
 if __name__ == "__main__":
     unittest.main()

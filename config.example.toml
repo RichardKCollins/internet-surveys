@@ -7,6 +7,9 @@ machine = "Dell i7 4-core, 32 GB RAM, Debian 12"
 network = "Home gigabit ethernet, residential ISP"
 location = "City, Region, Country"
 notes = ""
+# Home runners: set true so survey.json omits your exact exit IP, city and hostname
+# (country, region and ASN are kept). Raw pages can still echo your IP; see RAW-DATA-NOTICE.md.
+redact_exit_ip = false
 
 [crawl]
 concurrency = 2          # pages loaded at the same time (each URL is a different site)

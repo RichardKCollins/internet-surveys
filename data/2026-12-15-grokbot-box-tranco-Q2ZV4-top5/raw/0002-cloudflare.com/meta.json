@@ -1,0 +1,733 @@
+{
+ "n": 2,
+ "input_url": "https://cloudflare.com/",
+ "started": "2026-12-15T19:13:07+00:00",
+ "wall_timings": {
+  "domcontentloaded_wall_s": 0.666,
+  "load_wall_s": 1.12,
+  "networkidle_wall_s": 3.698,
+  "total_wall_s": 5.701
+ },
+ "redirect_hops": [
+  {
+   "url": "https://cloudflare.com/",
+   "method": "GET",
+   "status": 301,
+   "location": "https://www.cloudflare.com/",
+   "timing": {
+    "startTime": 1797361987909.9028,
+    "domainLookupStart": 0.427,
+    "domainLookupEnd": 1.639,
+    "connectStart": 1.762,
+    "secureConnectionStart": 1.967,
+    "connectEnd": 24.086,
+    "requestStart": 24.366,
+    "responseStart": 34.401,
+    "responseEnd": 35.71200000442332
+   }
+  },
+  {
+   "url": "https://www.cloudflare.com/",
+   "method": "GET",
+   "status": 200,
+   "location": null,
+   "timing": {
+    "startTime": 1797361987945.462,
+    "domainLookupStart": 0.119,
+    "domainLookupEnd": 0.745,
+    "connectStart": 0.795,
+    "secureConnectionStart": 1.011,
+    "connectEnd": 15.108,
+    "requestStart": 15.255,
+    "responseStart": 62.761,
+    "responseEnd": 93.555
+   }
+  }
+ ],
+ "redirect_chain": [
+  "https://cloudflare.com/"
+ ],
+ "status": 200,
+ "status_text": "",
+ "main_headers": {
+  "age": "8",
+  "alt-svc": "h3=\":443\"; ma=86400",
+  "cache-control": "max-age=10",
+  "cf-cache-status": "HIT",
+  "cf-ray": "a6a7c388aaa324ce-CMH",
+  "content-encoding": "br",
+  "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://static-staging.cloudflareinsights.com https://challenges.cloudflare.com https://*.onetrust.com https://cdn.cookielaw.org https://ot.www.cloudflare.com https://www.googletagmanager.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://adservice.google.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://platform.twitter.com https://static.ads-twitter.com https://scripts.demandbase.com https://tag.demandbase.com https://*.6sc.co https://*.qualified.com https://snap.licdn.com https://bat.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.doubleclick.net https://www.googleadservices.com https://translate.googleapis.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://ads-twitter.com https://analytics.twitter.com https://*.twimg.com https://api.demandbase.com https://scripts.demandbase.com https://tag.demandbase.com https://tag-logger.demandbase.com https://api.company-target.com https://*.6sc.co https://epsilon.6sense.com https://*.qualified.com https://*.ads.linkedin.com https://www.linkedin.com https://bat.bing.com https: wss://*.qualified.com wss://*.registrar.cloudflare.com; frame-src https://*.adsrvr.org https://*.cloudflare.com https://*.videodelivery.net https://*.cloudflarestream.com https://www.googletagmanager.com https://*.qualified.com https://td.doubleclick.net https://bid.g.doubleclick.net https://9309168.fls.doubleclick.net https://9973066.fls.doubleclick.net https://s.company-target.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; child-src 'self' blob:; upgrade-insecure-requests",
+  "content-type": "text/html; charset=utf-8",
+  "cross-origin-opener-policy": "unsafe-none",
+  "cross-origin-resource-policy": "cross-origin",
+  "date": "Tue, 15 Dec 2026 19:13:07 GMT",
+  "link": "<https://www.cloudflare.com/.well-known/api-catalog>; rel=\"api-catalog\", <https://www.cloudflare.com/.well-known/agents.json>; rel=\"service-desc\", <https://www.cloudflare.com/.well-known/webmcp.json>; rel=\"service-desc\", <https://www.cloudflare.com/openapi.json>; rel=\"service-desc\", <https://www.cloudflare.com/llms.txt>; rel=\"service-doc\", <https://www.cloudflare.com/sitemap.xml>; rel=\"sitemap\", </fonts/Kunst%20Grotesk%20Regular.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin, </fonts/Kunst%20Grotesk%20Medium.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin, <https://ot.www.cloudflare.com>; rel=preconnect; crossorigin, <https://imagedelivery.net>; rel=preconnect; crossorigin, </static/hero-poster.avif>; rel=preload; as=image; type=\"image/avif\"; fetchpriority=high",
+  "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+  "permissions-policy": "geolocation=(), camera=(), microphone=()",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=UTdagaOeQNJVRHuLDftJbeVvNYTbgQpzYWmBWJBveTI%2FNtdKFuv%2FR9rISbiR6QMpKuHTnX23YlWFPm5SDG8759XXDBs%2FbBOQS7OxVIA3cCu9lhwv9Q3Ve%2Bq3EpdYs4Lc56tgoaxpBUilH4CNb7CN2w%3D%3D\"}]}",
+  "server": "cloudflare",
+  "server-timing": "cfCacheStatus;desc=\"HIT\", cfEdge;dur=5,cfOrigin;dur=0,cfWorker;dur=32, earlyhints",
+  "set-cookie": "_cf_c=3; Path=/; Max-Age=33696000; Secure; HttpOnly; SameSite=Lax\n_ga=GA1.1.3ac39dd2-1a82-4274-81e5-983b5e6f4a49; Expires=Sat, 15 Jan 2028 19:13:07 GMT; Path=/\ncfz_google-analytics_v4={\"nzcr_ga4\":{\"v\":\"3ac39dd2-1a82-4274-81e5-983b5e6f4a49\",\"e\":1831576387954}}; Expires=Sat Jan 15 2028 19:13:07 GMT+0000 (Coordinated Universal Time); HttpOnly; SameSite=Lax; Path=/; Secure\ncfz_adobe={\"MsVJ_ecid\":{\"v\":\"CiYyOTI5NTYxNjg2NTc5MTExNDc1NjM5ODc5MTQ0ODk1ODEzMzQ1NFIOCIHj_dinNCoDVkE2MALwAYHj_dinNA==\",\"e\":1831489987979}}; Expires=Fri Jan 14 2028 19:13:07 GMT+0000 (Coordinated Universal Time); HttpOnly; SameSite=Lax; Path=/; Secure\nkndctr_8AD56F28618A50850A495FB6_AdobeOrg_identity=CiYyOTI5NTYxNjg2NTc5MTExNDc1NjM5ODc5MTQ0ODk1ODEzMzQ1NFIOCIHj_dinNCoDVkE2MALwAYHj_dinNA==; Expires=Fri, 14 Jan 2028 19:13:07 GMT; Path=/; Secure; SameSite=Lax\n__cf_bm=gnOiGd4uupf24dmZDV83MjfbUxzRnAg7GsFCS.oX5Eo-1797361987.9448535-1.0.1.1-lhzfVmNZ4TgOWYDU979NtlRutu0N7WEziLz2cBf6g0HzDz.jwvJnzyLlrzdQZK8BXhd2FwezmREU8E6sbPPCDyZq5j_aOk6I8YVdlCcbhrXTWM1kZjXXPDI7pb0X5MFLmpC9QOZobTI1QpbIGCBK0g; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www.cloudflare.com; Expires=Tue, 15 Dec 2026 19:43:07 GMT",
+  "strict-transport-security": "max-age=31536000; includeSubDomains",
+  "vary": "accept-encoding",
+  "x-content-type-options": "nosniff",
+  "x-frame-options": "SAMEORIGIN",
+  "x-rm": "GW",
+  "x-served-by": "marketing-site",
+  "x-xss-protection": "1; mode=block"
+ },
+ "server_addr": {
+  "ipAddress": "198.18.128.13",
+  "port": 443
+ },
+ "tls": {
+  "issuer": "WE1",
+  "protocol": "TLS 1.3",
+  "subjectName": "www.cloudflare.com",
+  "validFrom": 1797333461,
+  "validTo": 1802513858
+ },
+ "final_url": "https://www.cloudflare.com/",
+ "page": {
+  "url": "https://www.cloudflare.com/",
+  "title": "Cloudflare: Build for the agent era",
+  "lang": "en",
+  "dir": null,
+  "charset": "UTF-8",
+  "doctype": "html",
+  "meta": {
+   "description": "Welcome to Cloudflare - Powering the next generation of applications",
+   "robots": null,
+   "viewport": "width=device-width, initial-scale=1.0, viewport-fit=cover",
+   "generator": "Astro v6.3.7",
+   "author": null,
+   "keywords": null,
+   "published": null,
+   "modified": null
+  },
+  "canonical": "https://www.cloudflare.com/",
+  "hreflang_count": 19,
+  "opengraph_count": 5,
+  "twitter_card_count": 5,
+  "jsonld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Cloudflare\",\"url\":\"https://www.cloudflare.com\",\"logo\":\"https://www.cloudflare.com/logo.svg\",\"sameAs\":[\"https://github.com/cloudflare\",\"https://www.linkedin.com/company/cloudflare\",\"https://x.com/cloudflare\"]}",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Cloudflare\",\"url\":\"https://www.cloudflare.com\",\"inLanguage\":\"en\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.cloudflare.com/search?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}}",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Cloudflare: Build for the agent era\",\"description\":\"Welcome to Cloudflare - Powering the next generation of applications\",\"url\":\"https://www.cloudflare.com/\",\"inLanguage\":\"en\"}"
+  ],
+  "microdata_items": 0,
+  "rdfa_nodes": 0,
+  "feeds": [],
+  "manifest": null,
+  "counts": {
+   "elements": 3188,
+   "max_depth": 26,
+   "scripts": 57,
+   "scripts_external": 22,
+   "scripts_module": 11,
+   "iframes": 2,
+   "images": 73,
+   "images_lazy": 1,
+   "images_no_alt": 4,
+   "picture": 0,
+   "svg": 192,
+   "video": 1,
+   "audio": 0,
+   "canvas": 1,
+   "links": 111,
+   "links_same_host": 93,
+   "forms": 0,
+   "inputs": 0,
+   "buttons": 43,
+   "stylesheets": 4,
+   "style_blocks": 16,
+   "headings": 51,
+   "h1": 2,
+   "tables": 0,
+   "shadow_hosts": 2,
+   "custom_elements": 36,
+   "noscript": 0
+  },
+  "password_inputs": 0,
+  "password_inputs_visible": 0,
+  "email_inputs_visible": 0,
+  "text_chars": 10025,
+  "text_words": 1580,
+  "html_chars": 1604462,
+  "legal_links": {
+   "privacy": [
+    {
+     "text": "Privacy policy",
+     "href": "https://www.cloudflare.com/policies/privacy/"
+    }
+   ],
+   "terms": [
+    {
+     "text": "Terms of use",
+     "href": "https://www.cloudflare.com/policies/terms/"
+    }
+   ],
+   "license": [],
+   "cookies": [
+    {
+     "text": "Cookie Policy",
+     "href": "https://cookiepedia.co.uk/giving-consent-to-cookies"
+    }
+   ],
+   "contact": [
+    {
+     "text": "Contact sales",
+     "href": "https://www.cloudflare.com/resource/contact-enterprise-sales/"
+    },
+    {
+     "text": "Contact sales",
+     "href": "https://www.cloudflare.com/resource/contact-enterprise-sales/"
+    }
+   ],
+   "about": [
+    {
+     "text": "About",
+     "href": "https://www.cloudflare.com/about/"
+    }
+   ],
+   "accessibility": [],
+   "api": [
+    {
+     "text": "See more",
+     "href": "https://www.cloudflare.com/plans#developer-platform"
+    },
+    {
+     "text": "See more",
+     "href": "https://www.cloudflare.com/plans#developer-platform"
+    },
+    {
+     "text": "View docs",
+     "href": "https://developers.cloudflare.com/"
+    },
+    {
+     "text": "Documentation",
+     "href": "https://developers.cloudflare.com/"
+    }
+   ]
+  },
+  "nav_timing": {
+   "start_time": 0,
+   "redirect_start": 0,
+   "redirect_end": 0,
+   "fetch_start": 35.600000001490116,
+   "request_start": 51.400000005960464,
+   "ttfb": 60.900000005960464,
+   "response_end": 129.30000000447035,
+   "dom_interactive": 524.7000000029802,
+   "dom_content_loaded": 662.8000000044703,
+   "load": 1117.1000000014901,
+   "transfer_size": 157796,
+   "encoded_body": 157496,
+   "decoded_body": 1374958,
+   "protocol": "h2",
+   "redirect_count": 0,
+   "dns_ms": 0.6000000014901161,
+   "connect_ms": 14.399999998509884,
+   "tls_ms": 14.200000002980232
+  },
+  "paint": {
+   "first-paint": 244,
+   "first-contentful-paint": 244
+  },
+  "vitals": {
+   "lcp": 464,
+   "lcp_element": "IMG",
+   "cls": 0.008878306681612982,
+   "long_tasks": 7,
+   "long_task_ms": 553
+  },
+  "resource_count_perf_api": 184,
+  "local_storage_keys": 2,
+  "session_storage_keys": 1,
+  "service_worker_controlled": false,
+  "window_globals": [
+   "google_tags_first_party",
+   "dataLayer",
+   "__themeOverride",
+   "GTM",
+   "OptanonWrapper",
+   "__name",
+   "redwood",
+   "OneTrust",
+   "getPathFromLocale",
+   "Astro",
+   "__navScrollSyncInitialized",
+   "__navFitObserver",
+   "__navStateChangeInitialized",
+   "OneTrustStub",
+   "google_tag_manager",
+   "jspbGetTypeName",
+   "google_tag_manager_external",
+   "google_tag_data",
+   "process",
+   "__cfClickTrackingInitialized",
+   "__navLogoClickHandlerInitialized",
+   "OtTrustedType",
+   "__gpp",
+   "otStubData",
+   "uetq",
+   "__cfBeacon",
+   "gsapVersions",
+   "MotionIsMounted",
+   "otIabModule",
+   "Optanon",
+   "gtag",
+   "OnetrustActiveGroups",
+   "OptanonActiveGroups",
+   "__cfConsentEventAttached",
+   "zarazData",
+   "zaraz",
+   "__cfBodyScrollLockState",
+   "__cfScrollLockDebug",
+   "__agentation_freeze",
+   "prefixedKey",
+   "twq",
+   "GooglebQhCsO",
+   "x",
+   "TTDConversionEvents",
+   "ttdConversionEventsLayer",
+   "ttdConversionEvents",
+   "ttd_dom_ready",
+   "TTDUniversalPixelApi",
+   "ttd_up_api",
+   "twttr",
+   "Demandbase",
+   "ga",
+   "mktoMunchkinFunction",
+   "Munchkin",
+   "mktoMunchkin",
+   "MunchkinTracker"
+  ]
+ },
+ "frames": [
+  "https://www.cloudflare.com/",
+  "about:blank",
+  "https://s.company-target.com/s/sync?exc=lr"
+ ],
+ "cookies": [
+  {
+   "name": "__cf_bm",
+   "domain": ".cloudflare.com",
+   "path": "/",
+   "expires": 1797363787.944306,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "_cf_c",
+   "domain": "www.cloudflare.com",
+   "path": "/",
+   "expires": 1831057988.008174,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_ga",
+   "domain": "www.cloudflare.com",
+   "path": "/",
+   "expires": 1831576388.008215,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "cfz_google-analytics_v4",
+   "domain": "www.cloudflare.com",
+   "path": "/",
+   "expires": 1831576388.008233,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "cfz_adobe",
+   "domain": "www.cloudflare.com",
+   "path": "/",
+   "expires": 1831489988.008251,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "kndctr_8AD56F28618A50850A495FB6_AdobeOrg_identity",
+   "domain": "www.cloudflare.com",
+   "path": "/",
+   "expires": 1831489988.008268,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OTGPPConsent",
+   "domain": ".cloudflare.com",
+   "path": "/",
+   "expires": 1828897988,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "OptanonConsent",
+   "domain": ".cloudflare.com",
+   "path": "/",
+   "expires": 1828897988,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "cfz_adobe",
+   "domain": ".www.cloudflare.com",
+   "path": "/",
+   "expires": 1828897990.403983,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "zaraz-consent",
+   "domain": ".www.cloudflare.com",
+   "path": "/",
+   "expires": 1828897989.324049,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "cfz_facebook-pixel",
+   "domain": ".www.cloudflare.com",
+   "path": "/",
+   "expires": 1828897990.404017,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "cfzs_google-analytics_v4",
+   "domain": ".www.cloudflare.com",
+   "path": "/",
+   "expires": -1,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "cfz_reddit",
+   "domain": ".www.cloudflare.com",
+   "path": "/",
+   "expires": 1828897990.404049,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_gcl_au",
+   "domain": ".cloudflare.com",
+   "path": "/",
+   "expires": 1805137990,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "rbu",
+   "domain": ".reddit.com",
+   "path": "/",
+   "expires": 1831057990.248372,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "_twpid",
+   "domain": ".cloudflare.com",
+   "path": "/",
+   "expires": 1831057990.051137,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "_twsid",
+   "domain": ".cloudflare.com",
+   "path": "/",
+   "expires": 1831057990.050421,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "Strict"
+  },
+  {
+   "name": "cfz_google-analytics_v4",
+   "domain": ".www.cloudflare.com",
+   "path": "/",
+   "expires": 1828897990.403953,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "IDE",
+   "domain": ".doubleclick.net",
+   "path": "/",
+   "expires": 1831921990.076546,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "muc_ads",
+   "domain": ".t.co",
+   "path": "/",
+   "expires": 1831921990.125795,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".t.co",
+   "path": "/",
+   "expires": 1797363790.125825,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "guest_id_marketing",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1831921990.136206,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "guest_id_ads",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1831921990.136248,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "personalization_id",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1831921990.136262,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "guest_id",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1831921990.136277,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".twitter.com",
+   "path": "/",
+   "expires": 1797363790.136293,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "_mkto_trk",
+   "domain": ".cloudflare.com",
+   "path": "/",
+   "expires": 1831921990.190022,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "tuuid",
+   "domain": ".company-target.com",
+   "path": "/",
+   "expires": 1831576390.290606,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "tuuid_lu",
+   "domain": ".company-target.com",
+   "path": "/",
+   "expires": 1831576390.290675,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "rlas3",
+   "domain": ".rlcdn.com",
+   "path": "/",
+   "expires": 1828897990.475913,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "cfz_zaraz-analytics",
+   "domain": ".www.cloudflare.com",
+   "path": "/",
+   "expires": 1828897990.404079,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "__cf_bm",
+   "domain": ".www.cloudflare.com",
+   "path": "/",
+   "expires": 1797363790.404111,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "tvid",
+   "domain": ".tremorhub.com",
+   "path": "/",
+   "expires": 1828918890.408577,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "tv_UIDM",
+   "domain": ".tremorhub.com",
+   "path": "/",
+   "expires": 1831921990.408618,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "CMID",
+   "domain": ".casalemedia.com",
+   "path": "/",
+   "expires": 1828897990.559252,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "CMPS",
+   "domain": ".casalemedia.com",
+   "path": "/",
+   "expires": 1805137990.413099,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "CMPRO",
+   "domain": ".casalemedia.com",
+   "path": "/",
+   "expires": 1805137990.559313,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "pxrc",
+   "domain": ".rlcdn.com",
+   "path": "/",
+   "expires": 1802545990.475974,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "audit_p",
+   "domain": ".rubiconproject.com",
+   "path": "/",
+   "expires": 1828897990.632135,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "khaos",
+   "domain": ".rubiconproject.com",
+   "path": "/",
+   "expires": 1828897990.632195,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "khaos_p",
+   "domain": ".rubiconproject.com",
+   "path": "/",
+   "expires": 1828897990.632211,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "audit",
+   "domain": ".rubiconproject.com",
+   "path": "/",
+   "expires": 1828897990.632223,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "receive-cookie-deprecation",
+   "domain": ".rubiconproject.com",
+   "path": "/",
+   "expires": 1805137990.632235,
+   "httpOnly": true,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "KRTBCOOKIE_1571",
+   "domain": ".pubmatic.com",
+   "path": "/",
+   "expires": 1799953990.868957,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "PugT",
+   "domain": ".pubmatic.com",
+   "path": "/",
+   "expires": 1799953990.86905,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  }
+ ],
+ "js_coverage": {
+  "scripts": 146,
+  "total_chars": 5294072,
+  "used_chars": 1915264,
+  "unused_pct": 63.8
+ },
+ "console_errors": [
+  "Refused to get unsafe header \"X-OneTrust-IsBot\""
+ ],
+ "ok": true,
+ "finished": "2026-12-15T19:13:14+00:00",
+ "attempt": 1,
+ "tool_version": "0.1.0",
+ "tool_commit": "b542b10502cb4b5476c171a710f596eebeeb117b+dirty"
+}

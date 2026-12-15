@@ -122,11 +122,10 @@ Not measured: the page was not visited. In structural terms facebook.com is **cl
 |---|---|
 | [survey.json](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/survey.json) | Survey metadata: time, list, browser, user agent, exit network |
 | [results.jsonl](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.jsonl) · [results.parquet](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.parquet) · [survey.sqlite](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/survey.sqlite) | Canonical record and derived tables |
-| [raw/0005-facebook.com/har.json.gz](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0005-facebook.com/har.json.gz) | Every request and response header (bodies omitted) |
 | [meta.json](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0005-facebook.com/meta.json) · [site.json](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0005-facebook.com/site.json) | Page record; robots.txt, sitemap, security.txt, ads.txt fetches |
 | [robots-matrix.json](robots-matrix.json) | facebook.com robots.txt as a policy table: size, SHA-256, notice, 52 agent groups, allowed/disallowed for 11 sample paths (python tools/robots_matrix.py) |
 | [domain-evidence.json](domain-evidence.json) | RDAP, public DNS, IP registry and TLS certificates for facebook.com and www; HTTP probes skipped because robots.txt disallows them |
 
-The raw/ folder stays on the machine that ran the survey and is not in git, because it holds copies of a third-party page.
+Raw files are third-party material kept as research evidence, not under CC BY; see [RAW-DATA-NOTICE.md](../../RAW-DATA-NOTICE.md).
 
 Internet Surveys, The Internet Foundation. Text and data: CC BY 4.0. Code: MIT. The screenshot is a copy of the site's page, kept for review; its content belongs to the site.

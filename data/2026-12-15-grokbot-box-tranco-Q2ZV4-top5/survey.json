@@ -38,7 +38,7 @@
  "list": {
   "file": "lists/tranco-Q2ZV4-top100.txt",
   "name": "tranco-Q2ZV4-top5",
-  "count": 2,
+  "count": 5,
   "source": "tranco",
   "tranco_list_id": "Q2ZV4",
   "tranco_list_url": "https://tranco-list.eu/list/Q2ZV4/1000000",
@@ -166,12 +166,79 @@
   "js_coverage": true
  },
  "license": "Data: CC BY 4.0",
- "finished": "2026-12-15T19:13:14+00:00",
+ "finished": "2026-12-15T19:43:15+00:00",
  "resumed": [
   {
    "at": "2026-12-15T19:13:07+00:00",
    "git_commit": "b542b10502cb4b5476c171a710f596eebeeb117b+dirty",
    "count": 2
+  },
+  {
+   "at": "2026-12-15T19:25:40+00:00",
+   "git_commit": "40448d54ecde3d6576a18bba1db628ae3956ab33+dirty",
+   "count": 3
+  },
+  {
+   "at": "2026-12-15T19:27:26+00:00",
+   "git_commit": "40448d54ecde3d6576a18bba1db628ae3956ab33+dirty",
+   "count": 3
+  },
+  {
+   "at": "2026-12-15T19:34:27+00:00",
+   "git_commit": "d89881ce749361b768ac3db352ff6d4cd6dba064+dirty",
+   "count": 4,
+   "plain_http": {
+    "checked": "2026-12-15T19:34:27+00:00",
+    "tests": [
+     {
+      "url": "http://neverssl.com/",
+      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     },
+     {
+      "url": "http://example.com/",
+      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     }
+    ],
+    "works": false
+   }
+  },
+  {
+   "at": "2026-12-15T19:39:12+00:00",
+   "git_commit": "48733879414284b1f43bd4d02bda3682c624066e+dirty",
+   "count": 5,
+   "plain_http": {
+    "checked": "2026-12-15T19:39:12+00:00",
+    "tests": [
+     {
+      "url": "http://neverssl.com/",
+      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     },
+     {
+      "url": "http://example.com/",
+      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     }
+    ],
+    "works": false
+   }
+  },
+  {
+   "at": "2026-12-15T19:43:11+00:00",
+   "git_commit": "d9b60af31882e4f3905442e8420bbcb0b778903d+dirty",
+   "count": 5,
+   "plain_http": {
+    "checked": "2026-12-15T19:43:11+00:00",
+    "tests": [
+     {
+      "url": "http://neverssl.com/",
+      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     },
+     {
+      "url": "http://example.com/",
+      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     }
+    ],
+    "works": false
+   }
   }
  ]
 }

@@ -124,4 +124,4 @@ Written analyses that use survey data. Each is an observation to check, not a ve
 
 ## License
 
-Code: MIT (LICENSE). Data, signatures and documentation: CC BY 4.0 (LICENSE-DATA.md).
+Code: MIT (LICENSE). Our data, signatures, documentation and analyses: CC BY 4.0 (LICENSE-DATA.md). Raw page copies, screenshots and HTTP archives under `data/*/raw/` are third-party material kept as research evidence and are not under CC BY; see [RAW-DATA-NOTICE.md](RAW-DATA-NOTICE.md).

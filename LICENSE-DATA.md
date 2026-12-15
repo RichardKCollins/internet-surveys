@@ -5,6 +5,4 @@ files in `isurvey/signatures/technologies.json`, and the documentation are licen
 Creative Commons Attribution 4.0 International License (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 
-Screenshots and saved page text are copies of third-party web pages kept for research and review.
-Their content belongs to the sites they came from; they are not relicensed here. Raw survey copies are not committed to git; a written analysis may include
-a single screenshot as an illustration of the page it discusses (for example analyses/2026-12-15-google-com/).
+Raw survey files under `data/<survey>/raw/` (page HTML, visible text, screenshots, HTTP archives with headers) and the screenshots copied into `analyses/` are copies of third-party material kept as research evidence. They are **not** covered by CC BY 4.0; their content belongs to the sites they came from. See [RAW-DATA-NOTICE.md](RAW-DATA-NOTICE.md). CC BY 4.0 covers only our own measurements, derived tables, schemas, signatures, documentation and written analyses.

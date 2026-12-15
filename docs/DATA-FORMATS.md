@@ -4,7 +4,7 @@ Internet Surveys keeps three layers of data, each made from the one before it:
 
 1. **Raw evidence** in data/<survey-id>/raw/<nnnn>-<host>/. These are the files the browser and
    HTTP client saved: har.json.gz, meta.json, site.json, page.html.gz, text.txt.gz and screenshot.png.
-   Raw folders stay on the machine that ran the survey and are not in git.
+   Raw folders are committed for the example surveys in data/ (see RAW-DATA-NOTICE.md); for other runs they stay on the machine that ran the survey unless shared.
 2. **Canonical data**, which is lossless and versioned:
    - survey.json holds one survey's metadata. Its schema is [schema/survey.v1.schema.json](../schema/survey.v1.schema.json).
    - results.jsonl has one JSON object per site, one per line, UTF-8. Its schema is

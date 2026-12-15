@@ -1,3 +1,28 @@
 2026-12-15 19:12:58,413 INFO 0001 https://google.com/ -> 200 ok
 2026-12-15 19:13:07,701 INFO 0001 skip (already done) https://google.com/
 2026-12-15 19:13:14,862 INFO 0002 https://cloudflare.com/ -> 200 ok
+2026-12-15 19:25:40,639 INFO 0001 skip (already done) https://google.com/
+2026-12-15 19:25:40,639 INFO 0002 skip (already done) https://cloudflare.com/
+2026-12-15 19:25:41,421 WARNING 3 https://ezviz7.com/: attempt 1: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://ezviz7.com/
+2026-12-15 19:25:46,489 WARNING 3 https://ezviz7.com/: attempt 2: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://ezviz7.com/
+2026-12-15 19:25:46,718 INFO 0003 https://ezviz7.com/ -> - attempt 2: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://ezviz7.com/
+2026-12-15 19:27:26,969 INFO 0001 skip (already done) https://google.com/
+2026-12-15 19:27:26,969 INFO 0002 skip (already done) https://cloudflare.com/
+2026-12-15 19:27:27,704 WARNING 3 https://ezviz7.com/: attempt 1: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://ezviz7.com/
+2026-12-15 19:27:32,766 WARNING 3 https://ezviz7.com/: attempt 2: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://ezviz7.com/
+2026-12-15 19:27:32,787 INFO 0003 https://ezviz7.com/ -> - attempt 2: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://ezviz7.com/
+2026-12-15 19:34:27,776 INFO 0001 skip (already done) https://google.com/
+2026-12-15 19:34:27,776 INFO 0002 skip (already done) https://cloudflare.com/
+2026-12-15 19:34:27,776 INFO 0003 skip (already done) https://ezviz7.com/
+2026-12-15 19:34:40,260 INFO 0004 https://amazonaws.com/ -> 200 ok
+2026-12-15 19:39:12,901 INFO 0001 skip (already done) https://google.com/
+2026-12-15 19:39:12,901 INFO 0002 skip (already done) https://cloudflare.com/
+2026-12-15 19:39:12,901 INFO 0003 skip (already done) https://ezviz7.com/
+2026-12-15 19:39:12,901 INFO 0004 skip (already done) https://amazonaws.com/
+2026-12-15 19:39:13,598 WARNING 5 https://facebook.com/: skipped: disallowed by robots.txt (Disallow: /)
+2026-12-15 19:39:13,602 INFO 0005 https://facebook.com/ -> - robots
+2026-12-15 19:43:11,296 INFO 0002 skip (already done) https://cloudflare.com/
+2026-12-15 19:43:11,296 INFO 0003 skip (already done) https://ezviz7.com/
+2026-12-15 19:43:11,297 INFO 0004 skip (already done) https://amazonaws.com/
+2026-12-15 19:43:11,297 INFO 0005 skip (already done) https://facebook.com/
+2026-12-15 19:43:15,821 INFO 0001 https://google.com/ -> 200 ok

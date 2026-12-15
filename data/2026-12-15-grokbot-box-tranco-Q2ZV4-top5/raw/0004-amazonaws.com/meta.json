@@ -1,0 +1,658 @@
+{
+ "n": 4,
+ "input_url": "https://amazonaws.com/",
+ "started": "2026-12-15T19:34:28+00:00",
+ "wall_timings": {
+  "domcontentloaded_wall_s": 2.36,
+  "load_wall_s": 2.367,
+  "networkidle_wall_s": 7.341,
+  "total_wall_s": 9.399
+ },
+ "redirect_hops": [
+  {
+   "url": "https://amazonaws.com/",
+   "method": "GET",
+   "status": 301,
+   "location": "https://aws.amazon.com:443/",
+   "timing": {
+    "startTime": 1797363268736.844,
+    "domainLookupStart": 0.568,
+    "domainLookupEnd": 1.865,
+    "connectStart": 2.027,
+    "secureConnectionStart": 2.251,
+    "connectEnd": 62.798,
+    "requestStart": 63.239,
+    "responseStart": 78.914,
+    "responseEnd": 80.46299999841722
+   }
+  },
+  {
+   "url": "https://aws.amazon.com/",
+   "method": "GET",
+   "status": 200,
+   "location": null,
+   "timing": {
+    "startTime": 1797363268817.071,
+    "domainLookupStart": 0.325,
+    "domainLookupEnd": 1.095,
+    "connectStart": 1.147,
+    "secureConnectionStart": 1.309,
+    "connectEnd": 406.291,
+    "requestStart": 406.44,
+    "responseStart": 671.579,
+    "responseEnd": 738.03
+   }
+  }
+ ],
+ "redirect_chain": [
+  "https://amazonaws.com/"
+ ],
+ "status": 200,
+ "status_text": "",
+ "main_headers": {
+  "content-encoding": "gzip",
+  "content-type": "text/html;charset=utf-8",
+  "date": "Tue, 15 Dec 2026 19:34:29 GMT",
+  "last-modified": "Tue, 15 Dec 2026 00:05:47 GMT",
+  "server": "Server",
+  "set-cookie": "aws-priv=eyJ2IjoxLCJldSI6MCwic3QiOjB9; Version=1; Comment=\"Anonymous cookie for privacy regulations\"; Domain=.aws.amazon.com; Max-Age=31536000; Expires=Wed, 15 Dec 2027 19:34:29 GMT; Path=/; Secure\naws_lang=en; Domain=.amazon.com; Path=/",
+  "strict-transport-security": "max-age=47304000; includeSubDomains",
+  "vary": "accept,accept-encoding",
+  "via": "1.1 46aa4050c20cbff002bd79bde024b1a2.cloudfront.net (CloudFront)",
+  "x-amz-cf-id": "C_PoX7Wsm4c-9o3r_4z2W8G_uXukiTQa9P8aJv2bNJJjyl25w_6_0Q==",
+  "x-amz-cf-pop": "ORD56-P14",
+  "x-amz-id-1": "2B7F1D4EC0564D4F9D33",
+  "x-cache": "Miss from cloudfront",
+  "x-content-type-options": "nosniff",
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "1; mode=block"
+ },
+ "server_addr": {
+  "ipAddress": "198.18.128.58",
+  "port": 443
+ },
+ "tls": {
+  "issuer": "Amazon RSA 2048 M04",
+  "protocol": "TLS 1.3",
+  "subjectName": "aws.amazon.com",
+  "validFrom": 1787097600,
+  "validTo": 1804204799
+ },
+ "final_url": "https://aws.amazon.com/",
+ "page": {
+  "url": "https://aws.amazon.com/",
+  "title": "Cloud Computing & AI Services - Amazon Web Services (AWS)",
+  "lang": "en-US",
+  "dir": null,
+  "charset": "UTF-8",
+  "doctype": "html",
+  "meta": {
+   "description": "Amazon Web Services offers reliable, scalable, and inexpensive cloud computing services. Free to join, pay only for what you use.",
+   "robots": null,
+   "viewport": "width=device-width, initial-scale=1.0",
+   "generator": null,
+   "author": null,
+   "keywords": null,
+   "published": null,
+   "modified": null
+  },
+  "canonical": "https://aws.amazon.com/",
+  "hreflang_count": 16,
+  "opengraph_count": 7,
+  "twitter_card_count": 0,
+  "jsonld": [
+   "{\n  \"@context\": \"https://schema.org/\",\n  \"@type\": \"WebSite\",\n  \"name\": \"Amazon Web Services (AWS)\",\n  \"url\": \"https://aws.amazon.com/\",\n \"sameAs\": [\n    \"https://en.wikipedia.org/wiki/Amazon_Web_Services\",\n    \"https://www.facebook.com/amazonwebservices/\",\n    \"https://www.linkedin.com/company/amazon-web-services/\",\n    \"https://www.youtube.com/channel/UCd6MoB9NC6uYN2grvUNT-Zg\"\n  ],\n  \"inLanguage\": \"EN\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"@id\": \"https://aws.amazon.com/#organization\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://assets.aboutamazon.com/ff/9f/c88d0578474381e7ee1b6d337d23/aws-logo-rgb.png\"\n    },\n    \"name\": \"Amazon Web Services\",\n    \"url\": \"https://aws.amazon.com/\"\n  }\n}",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"identifier\":\"ams#c2\",\"name\":\"Get the very best of AWS re:Invent, free from anywhere\",\"description\":\"Best of AWS re:Invent is free Dec 15. Get 60+ top sessions across six topics, exclusive takeaways, and live expert Q&A.\"},{\"@type\":\"ListItem\",\"position\":2,\"identifier\":\"ams#c3\",\"name\":\"Explore all re:Invent launches\",\"description\":\"Every new service and feature from re:Invent 2026, in one place.\"},{\"@type\":\"ListItem\",\"position\":3,\"identifier\":\"ams#c4\",\"name\":\"Ship more code faster, at lower cost\",\"description\":\"A fast, cost-effective frontier open weight model for coding and AI agents on Amazon Bedrock.\"}],\"numberOfItems\":3,\"itemListOrder\":\"ItemListUnordered\"}",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"identifier\":\"ams#c2\",\"name\":\"Financial services\",\"description\":\"Develop innovative and secure solutions across banking, capital markets, insurance, and payments\"},{\"@type\":\"ListItem\",\"position\":2,\"identifier\":\"ams#c3\",\"name\":\"Healthcare and Life Sciences\",\"description\":\"Accelerate innovation and improve patient care with healthcare data management and security\"},{\"@type\":\"ListItem\",\"position\":3,\"identifier\":\"ams#c4\",\"name\":\"Aerospace and Satellite\",\"description\":\"Cloud solutions to help customers build satellites, conduct space and launch operations, and reimagine space exploration\"},{\"@type\":\"ListItem\",\"position\":4,\"identifier\":\"ams#c5\",\"name\":\"Telecommunications\",\"description\":\"Accelerate innovation, scale with confidence, and add agility with cloud-based telecom solutions\"},{\"@type\":\"ListItem\",\"position\":5,\"identifier\":\"ams#c6\",\"name\":\"Advertising and Marketing\",\"description\":\"Turn data into customer-winning campaigns\"},{\"@type\":\"ListItem\",\"position\":6,\"identifier\":\"ams#c7\",\"name\":\"Manufacturing\",\"description\":\"Optimize production and speed time-to-market\"},{\"@type\":\"ListItem\",\"position\":7,\"identifier\":\"ams#c8\",\"name\":\"Media and Entertainment\",\"description\":\"Transform media & entertainment with the most purpose-built capabilities and partner solutions of any cloud\"},{\"@type\":\"ListItem\",\"position\":8,\"identifier\":\"ams#c9\",\"name\":\"Games\",\"description\":\"Enable game development for every genre and platform, from AAA titles to indie studios\"},{\"@type\":\"ListItem\",\"position\":9,\"identifier\":\"ams#c10\",\"name\":\"Automotive\",\"description\":\"Build smarter vehicles and transform mobility with cloud solutions\"}],\"numberOfItems\":9,\"itemListOrder\":\"ItemListUnordered\"}"
+  ],
+  "microdata_items": 0,
+  "rdfa_nodes": 0,
+  "feeds": [],
+  "manifest": null,
+  "counts": {
+   "elements": 2319,
+   "max_depth": 39,
+   "scripts": 34,
+   "scripts_external": 15,
+   "scripts_module": 6,
+   "iframes": 1,
+   "images": 33,
+   "images_lazy": 18,
+   "images_no_alt": 0,
+   "picture": 0,
+   "svg": 135,
+   "video": 0,
+   "audio": 0,
+   "canvas": 2,
+   "links": 142,
+   "links_same_host": 108,
+   "forms": 2,
+   "inputs": 10,
+   "buttons": 30,
+   "stylesheets": 14,
+   "style_blocks": 80,
+   "headings": 42,
+   "h1": 1,
+   "tables": 0,
+   "shadow_hosts": 0,
+   "custom_elements": 0,
+   "noscript": 0
+  },
+  "password_inputs": 0,
+  "password_inputs_visible": 0,
+  "email_inputs_visible": 0,
+  "text_chars": 5463,
+  "text_words": 836,
+  "html_chars": 1067591,
+  "legal_links": {
+   "privacy": [
+    {
+     "text": "AWS Privacy Notice",
+     "href": "https://aws.amazon.com/privacy/"
+    },
+    {
+     "text": "Privacy",
+     "href": "https://aws.amazon.com/privacy/?nc1=f_pr"
+    },
+    {
+     "text": "Your Privacy ChoicesCalifornia Consumer Privacy Act (CCPA) Opt-Out Icon.st0{fill",
+     "href": "https://aws.amazon.com/"
+    }
+   ],
+   "terms": [
+    {
+     "text": "AWS Cookie Notice",
+     "href": "https://aws.amazon.com/legal/cookies/"
+    },
+    {
+     "text": "Cookie Notice",
+     "href": "https://aws.amazon.com/legal/cookies/"
+    },
+    {
+     "text": "Legal",
+     "href": "https://aws.amazon.com/legal/?nc1=f_cc"
+    },
+    {
+     "text": "Event Terms & Conditions",
+     "href": "https://aws.amazon.com/events/terms/?nc1=f_cc"
+    },
+    {
+     "text": "Site terms",
+     "href": "https://aws.amazon.com/terms/?nc1=f_pr"
+    }
+   ],
+   "license": [],
+   "cookies": [
+    {
+     "text": "AWS Cookie Notice",
+     "href": "https://aws.amazon.com/legal/cookies/"
+    },
+    {
+     "text": "Cookie Notice",
+     "href": "https://aws.amazon.com/legal/cookies/"
+    },
+    {
+     "text": "Cookie Preferences",
+     "href": "https://aws.amazon.com/"
+    }
+   ],
+   "contact": [
+    {
+     "text": "Contact us",
+     "href": "https://aws.amazon.com/contact-us/?nc2=h_ut_cu"
+    },
+    {
+     "text": "Contact Us",
+     "href": "https://aws.amazon.com/contact-us/?nc1=f_m"
+    }
+   ],
+   "about": [
+    {
+     "text": "Our Impact",
+     "href": "https://aws.amazon.com/about-aws/our-impact/?nc2=h_dsc_aa_imp"
+    },
+    {
+     "text": "Global Infrastructure",
+     "href": "https://aws.amazon.com/about-aws/global-infrastructure/?nc2=h_dsc_aa_gi"
+    },
+    {
+     "text": "AWS PricingLearn about pricing and plans in one place",
+     "href": "https://aws.amazon.com/pricing/?nc2=h_pr_hub"
+    },
+    {
+     "text": "Cloud term glossaryLearn more about key cloud computing concepts",
+     "href": "https://aws.amazon.com/what-is/?nc2=h_rsc_lrn_ccc"
+    },
+    {
+     "text": "Explore regional services",
+     "href": "https://aws.amazon.com/about-aws/global-infrastructure/?hp=gi27"
+    }
+   ],
+   "accessibility": [
+    {
+     "text": "AWS Accessibility",
+     "href": "https://aws.amazon.com/accessibility/?nc1=f_cc"
+    }
+   ],
+   "api": []
+  },
+  "nav_timing": {
+   "start_time": 0,
+   "redirect_start": 0,
+   "redirect_end": 0,
+   "fetch_start": 80.29999999701977,
+   "request_start": 487.29999999701977,
+   "ttfb": 752.2999999970198,
+   "response_end": 818.5999999940395,
+   "dom_interactive": 1797.5,
+   "dom_content_loaded": 2225.39999999851,
+   "load": 2364.6999999955297,
+   "transfer_size": 69345,
+   "encoded_body": 69045,
+   "decoded_body": 457543,
+   "protocol": "h2",
+   "redirect_count": 0,
+   "dns_ms": 0.7000000029802322,
+   "connect_ms": 405.29999999701977,
+   "tls_ms": 405.1000000014901
+  },
+  "paint": {
+   "first-paint": 1452,
+   "first-contentful-paint": 1784
+  },
+  "vitals": {
+   "lcp": 5824,
+   "lcp_element": "H1",
+   "cls": 0.0004556812968794548,
+   "long_tasks": 14,
+   "long_task_ms": 2336
+  },
+  "resource_count_perf_api": 250,
+  "local_storage_keys": 6,
+  "session_storage_keys": 2,
+  "service_worker_controlled": false,
+  "window_globals": [
+   "Vr",
+   "qn",
+   "Xr",
+   "Qr",
+   "Gr",
+   "Yr",
+   "Jr",
+   "Kr",
+   "Zr",
+   "Hn",
+   "It",
+   "ei",
+   "Pn",
+   "ti",
+   "On",
+   "ni",
+   "Mn",
+   "$",
+   "jQuery",
+   "AWS",
+   "importShim",
+   "e",
+   "AppMeasurement",
+   "s_gi",
+   "s_pgicq",
+   "AppMeasurement_Module_Media",
+   "AWSMA",
+   "aws_sc",
+   "adobe",
+   "Visitor",
+   "s_objectID",
+   "s_giq",
+   "s_c_il",
+   "s_c_in",
+   "s",
+   "awsWebSDK",
+   "Munchkin",
+   "MunchkinTracker",
+   "mktoMunchkin",
+   "mktoMunchkinFunction",
+   "AWSPanorama",
+   "GlobalSnowplowNamespace",
+   "panorama",
+   "panoramaInitInitialized",
+   "cleanUrl",
+   "getUrlHash",
+   "createRequest",
+   "validateSearchParam",
+   "sendInfoToCaPlugin",
+   "sendStatusCodeLog",
+   "loadDebugMode",
+   "pingRules",
+   "pingVariables",
+   "processResponse",
+   "processSingleMatch",
+   "processMultiMatch",
+   "processRules",
+   "storeVariable",
+   "processXpathVariable",
+   "processCssVariable",
+   "processShadowRootVariable",
+   "processGtmVariable",
+   "extractSchemaVariable",
+   "storeSchemaVariable",
+   "extractSchemaMultiMatchVariable",
+   "storeSchemaMultiMatchVariable",
+   "processSchemaVariable",
+   "countTag",
+   "processUrlVariable",
+   "processMultiMatchVariable",
+   "countMatches",
+   "queryShadowRoot",
+   "queryShadowRootAll",
+   "processDynamicVariable",
+   "processEachVariable",
+   "processVariables",
+   "advancedVariableOperations",
+   "contentOperation",
+   "optimizeDateFormat",
+   "convertDateToISOFormat",
+   "checkIfElemExists",
+   "checkIfShadowRootExists",
+   "performDelay",
+   "anchorOpenDepthInSlice",
+   "isInsideHtmlTag",
+   "isInsideLink",
+   "isAdjacentToLink",
+   "headingOpenDepthInSlice",
+   "isInsideHeadline",
+   "linkSeekerEscapeHtmlAttr",
+   "linkSeekerEscapeHtmlText",
+   "linkSeekerEscapeRegex",
+   "linkSeekerHostAllowed",
+   "linkSeekerProtocolAllowed",
+   "validateAndSanitizeLinkSeekerUrl",
+   "getLinkSeekerSafeStyle",
+   "updateSingleNodeContent",
+   "a",
+   "countKeywordLinksInSelectors",
+   "hyperlinkKeywords",
+   "processContent",
+   "performAction",
+   "isArrayOfObjects",
+   "isArrayOfStrings",
+   "performUpdateSchema",
+   "processUpdateSchema",
+   "getRequiredSchema",
+   "updateSchema",
+   "insertSchema",
+   "moveContent",
+   "advancedOperations",
+   "updateIndexInfo",
+   "b",
+   "setVariableIndices",
+   "updateVariableContent",
+   "getFormat",
+   "processDate",
+   "removeUnwantedSchemaFields",
+   "updateDynamicVariableContent",
+   "updateContentPicker",
+   "hyperLink",
+   "replaceWithLinks",
+   "manageLinks",
+   "replaceTag",
+   "replaceContent",
+   "updateContent",
+   "updateContentForAttributeType",
+   "updateContentForNonAttributeType",
+   "isHTML",
+   "isUrlAttrName",
+   "isUnsafeAttr",
+   "isUnsafeUrlAttrValue",
+   "getInertDocument",
+   "sanitizeHtmlValue",
+   "sanitizeHtmlContainer",
+   "deleteContent",
+   "decodeContent",
+   "removePrototype",
+   "murmurHash3",
+   "_x64LeftShift",
+   "_x64Fmix",
+   "_x64Xor",
+   "_x64Add",
+   "_x64Rotl",
+   "_x64Multiply",
+   "optimize",
+   "removeClrtOptElements",
+   "revertSchema",
+   "revertElements",
+   "updateVariableIndices",
+   "revertVariables",
+   "updateErrors",
+   "createApiData",
+   "callExtApi",
+   "updateOptimizedSchema",
+   "updateOptimizedElementDataList",
+   "updateVariableElementDataList",
+   "contentAssistant",
+   "processUsingSidePanel",
+   "parcelRequire39bd",
+   "__zod_globalConfig",
+   "vttjs",
+   "WebVTT",
+   "BuilderProfile",
+   "bp",
+   "videojs_hotkeys",
+   "s_i_awsamazonallprod1",
+   "YT",
+   "YTConfig",
+   "onYTReady",
+   "yt",
+   "ytDomDomGetNextId",
+   "ytEventsEventsListeners",
+   "ytEventsEventsCounter"
+  ],
+  "branding": [],
+  "viewport": {
+   "w": 1366,
+   "h": 768
+  }
+ },
+ "frames": [
+  "https://aws.amazon.com/",
+  "https://aws.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Faws.amazon.com"
+ ],
+ "cookies": [
+  {
+   "name": "aws-priv",
+   "domain": ".aws.amazon.com",
+   "path": "/",
+   "expires": 1828899272.183257,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aws_lang",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": -1,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "awsccc",
+   "domain": ".aws.amazon.com",
+   "path": "/",
+   "expires": 1797449669.67544,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aws-target-session-id",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": 1797365069,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aws-target-visitor-id",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": 1828899269,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aws-target-data",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": 1831059269,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "demdex",
+   "domain": ".demdex.net",
+   "path": "/",
+   "expires": 1812915270.609611,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "AMCVS_7742037254C95E840A4C98A6%40AdobeOrg",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": -1,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "dpm",
+   "domain": ".dpm.demdex.net",
+   "path": "/",
+   "expires": 1812915270.609658,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "AMCV_7742037254C95E840A4C98A6%40AdobeOrg",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": 1828899270,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "_mkto_trk",
+   "domain": ".aws.amazon.com",
+   "path": "/",
+   "expires": 1828899270,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "kndctr_7742037254C95E840A4C98A6_AdobeOrg_identity",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": 1831491270,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "kndctr_7742037254C95E840A4C98A6_AdobeOrg_cluster",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": 1797365074,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "kndctr_7742037254C95E840A4C98A6_AdobeOrg_consent",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": 1812915270,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "aws-vid",
+   "domain": ".aws.amazon.com",
+   "path": "/",
+   "expires": 1831923274.542894,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "aws-mkto-trk",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": -1,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Lax"
+  },
+  {
+   "name": "awsd2c-token",
+   "domain": ".aws.amazon.com",
+   "path": "/",
+   "expires": 1828899272.406136,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "aws-token-a",
+   "domain": ".aws.amazon.com",
+   "path": "/",
+   "expires": 1828899272.589826,
+   "httpOnly": false,
+   "secure": true,
+   "sameSite": "None"
+  },
+  {
+   "name": "s_cc",
+   "domain": ".amazon.com",
+   "path": "/",
+   "expires": -1,
+   "httpOnly": false,
+   "secure": false,
+   "sameSite": "Lax"
+  }
+ ],
+ "js_coverage": {
+  "scripts": 67,
+  "total_chars": 26184697,
+  "used_chars": 14762283,
+  "unused_pct": 43.6
+ },
+ "console_errors": [
+  "[TangerineBox] Telemetry configuration is missing. Error: Error: Session data meta tag not found",
+  "[TangerineBox] Telemetry configuration is missing. Error: Error: Session data meta tag not found",
+  "Couldn't determine console domain and dual-stack values.",
+  "Failed to load resource: the server responded with a status of 403 ()",
+  "Access to fetch at 'https://chatbot-api.us-east-1.prod.mrc-sunrise.marketing.aws.dev/health-check' from origin 'https://aws.amazon.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+  "Failed to load resource: net::ERR_FAILED",
+  "Access to fetch at 'https://insights.builderprofile.aws.dev/v1/events' from origin 'https://aws.amazon.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+  "Failed to load resource: net::ERR_FAILED",
+  "Access to fetch at 'https://insights.builderprofile.aws.dev/v1/events' from origin 'https://aws.amazon.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+  "Failed to load resource: net::ERR_FAILED",
+  "Access to fetch at 'https://insights.builderprofile.aws.dev/v1/events' from origin 'https://aws.amazon.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+  "Failed to load resource: net::ERR_FAILED"
+ ],
+ "ok": true,
+ "finished": "2026-12-15T19:34:39+00:00",
+ "attempt": 1,
+ "tool_version": "0.1.0",
+ "tool_commit": "d89881ce749361b768ac3db352ff6d4cd6dba064+dirty"
+}

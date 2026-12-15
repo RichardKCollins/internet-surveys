@@ -260,6 +260,6 @@ One page cannot show a pattern. Still, the cookies here are worth a second look.
 | [first-visit.html](first-visit.html) | The first written analysis (first visit, earlier engine), kept unchanged with figures.json and make_figures.py |
 | [domain-evidence.json](domain-evidence.json) | RDAP, public DNS, IP registry, TLS certificates and HTTP probes for google.com and www |
 
-The raw/ folder stays on the machine that ran the survey and is not in git, because it holds copies of a third-party page.
+Raw files are third-party material kept as research evidence, not under CC BY; see [RAW-DATA-NOTICE.md](../../RAW-DATA-NOTICE.md).
 
 Internet Surveys, The Internet Foundation. Text and data: CC BY 4.0. Code: MIT. The screenshot is a copy of the site's page, kept for review; its content belongs to the site.

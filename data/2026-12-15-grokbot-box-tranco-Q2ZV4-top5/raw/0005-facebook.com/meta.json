@@ -1,0 +1,9 @@
+{
+ "n": 5,
+ "input_url": "https://facebook.com/",
+ "ok": false,
+ "skipped": "robots",
+ "reason": "disallowed by robots.txt (Disallow: /)",
+ "tool_version": "0.1.0",
+ "tool_commit": "48733879414284b1f43bd4d02bda3682c624066e+dirty"
+}

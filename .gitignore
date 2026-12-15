@@ -3,4 +3,7 @@ __pycache__/
 *.pyc
 config.toml
 data/*/raw/
+# Example surveys: raw evidence is committed (see RAW-DATA-NOTICE.md)
+!data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/
+!data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/
 isurvey/signatures/external/

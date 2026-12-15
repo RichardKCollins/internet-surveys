@@ -1,0 +1,28 @@
+{
+ "dns_public": {
+  "host": "facebook.com",
+  "checked": "2026-12-15T19:39:12+00:00",
+  "resolver": "https://dns.google/resolve",
+  "a": [
+   "57.144.218.1"
+  ],
+  "aaaa": [
+   "2a03:2880:f36d:1:face:b00c:0:25de"
+  ],
+  "cname": [],
+  "rcode": 0,
+  "has_address": true
+ },
+ "robots": {
+  "url": "https://facebook.com/robots.txt",
+  "status": 200,
+  "final_url": "https://facebook.com/robots.txt",
+  "content_type": "text/plain; charset=utf-8",
+  "bytes": 50849,
+  "truncated": false,
+  "sitemaps": [],
+  "lines": 1998,
+  "looks_like_robots": true
+ },
+ "robots_decision": "disallowed by robots.txt (Disallow: /)"
+}

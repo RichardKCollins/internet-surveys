@@ -28,7 +28,7 @@ from playwright.async_api import async_playwright, Error as PWError, TimeoutErro
 
 from . import PROJECT_URL, __version__
 from . import sitefetch
-from .config import load_config
+from .config import apply_redaction, load_config
 
 AGENT_TOKEN = "InternetSurveys"
 
@@ -526,6 +526,7 @@ async def main_async(args):
                 survey.setdefault("resumed", []).append({"at": dt.datetime.now().astimezone().isoformat(timespec="seconds"),
                                                          "git_commit": git_commit(), "count": len(urls),
                                                          "plain_http": await asyncio.get_running_loop().run_in_executor(None, sitefetch.plain_http_check, cr.session)})
+            apply_redaction(survey, cfg)
             (out / "survey.json").write_text(json.dumps(survey, indent=1), encoding="utf-8")
             sem = asyncio.Semaphore(int(cfg["crawl"]["concurrency"]))
 

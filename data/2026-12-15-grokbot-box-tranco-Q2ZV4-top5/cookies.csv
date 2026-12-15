@@ -1,7 +1,7 @@
 survey_id,n,site,name,domain,party,organization,lifetime_days,secure,http_only,same_site,same_site_attribute,set_events
 2026-12-15-grokbot-box-tranco-Q2ZV4-top5,1,google.com,AEC,.google.com,first,Google (Alphabet),180.0,True,True,Lax,lax,1
 2026-12-15-grokbot-box-tranco-Q2ZV4-top5,1,google.com,NID,.google.com,first,Google (Alphabet),183.0,False,True,Lax,,3
-2026-12-15-grokbot-box-tranco-Q2ZV4-top5,1,google.com,__Secure-STRP,.google.com,first,Google (Alphabet),0.003,True,True,Strict,strict,7
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,1,google.com,__Secure-STRP,.google.com,first,Google (Alphabet),0.003,True,True,Strict,strict,8
 2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,__cf_bm,.cloudflare.com,first,Cloudflare,0.021,True,True,None,None,1
 2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,_cf_c,www.cloudflare.com,first,Cloudflare,390.0,True,True,Lax,Lax,1
 2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,_ga,www.cloudflare.com,first,Cloudflare,396.0,False,False,Lax,,1
@@ -47,3 +47,22 @@ survey_id,n,site,name,domain,party,organization,lifetime_days,secure,http_only,s
 2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,receive-cookie-deprecation,.rubiconproject.com,third-other-org,,90.0,True,True,None,None,1
 2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,KRTBCOOKIE_1571,.pubmatic.com,third-other-org,,30.0,True,False,None,None,1
 2026-12-15-grokbot-box-tranco-Q2ZV4-top5,2,cloudflare.com,PugT,.pubmatic.com,third-other-org,,30.0,True,False,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,aws-priv,.aws.amazon.com,first,Amazon,365.0,True,False,Lax,,5
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,aws_lang,.amazon.com,first,Amazon,,False,False,Lax,,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,awsccc,.aws.amazon.com,first,Amazon,1.0,True,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,aws-target-session-id,.amazon.com,first,Amazon,0.021,True,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,aws-target-visitor-id,.amazon.com,first,Amazon,365.0,True,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,aws-target-data,.amazon.com,first,Amazon,390.0,True,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,demdex,.demdex.net,third-other-org,Adobe,180.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,AMCVS_7742037254C95E840A4C98A6%40AdobeOrg,.amazon.com,first,Amazon,,False,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,dpm,.dpm.demdex.net,third-other-org,Adobe,180.0,True,False,None,None,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,AMCV_7742037254C95E840A4C98A6%40AdobeOrg,.amazon.com,first,Amazon,365.0,False,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,_mkto_trk,.aws.amazon.com,first,Amazon,365.0,False,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,kndctr_7742037254C95E840A4C98A6_AdobeOrg_identity,.amazon.com,first,Amazon,395.0,True,False,None,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,kndctr_7742037254C95E840A4C98A6_AdobeOrg_cluster,.amazon.com,first,Amazon,0.021,True,False,None,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,kndctr_7742037254C95E840A4C98A6_AdobeOrg_consent,.amazon.com,first,Amazon,180.0,True,False,None,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,aws-vid,.aws.amazon.com,first,Amazon,400.0,True,False,Lax,,0
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,aws-mkto-trk,.amazon.com,first,Amazon,,False,False,Lax,,4
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,awsd2c-token,.aws.amazon.com,first,Amazon,365.0,True,False,None,None,2
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,aws-token-a,.aws.amazon.com,first,Amazon,365.0,True,False,None,None,9
+2026-12-15-grokbot-box-tranco-Q2ZV4-top5,4,amazonaws.com,s_cc,.amazon.com,first,Amazon,,False,False,Lax,,0

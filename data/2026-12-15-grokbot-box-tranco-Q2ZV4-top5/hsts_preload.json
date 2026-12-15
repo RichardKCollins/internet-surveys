@@ -4,16 +4,48 @@
   "sha": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
   "date": "2026-12-14T15:12:38Z"
  },
- "checked": "2026-12-15T19:13:16+00:00",
+ "checked": "2026-12-15T19:43:18+00:00",
  "entries_in_list": 98069,
  "hosts": {
+  "amazonaws.com": {
+   "preloaded": false,
+   "entry": null,
+   "include_subdomains": null,
+   "policy": null,
+   "list_commit": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
+   "checked": "2026-12-15T19:43:18+00:00"
+  },
+  "aws.amazon.com": {
+   "preloaded": false,
+   "entry": null,
+   "include_subdomains": null,
+   "policy": null,
+   "list_commit": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
+   "checked": "2026-12-15T19:43:18+00:00"
+  },
   "cloudflare.com": {
    "preloaded": true,
    "entry": "cloudflare.com",
    "include_subdomains": true,
    "policy": "custom",
    "list_commit": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
-   "checked": "2026-12-15T19:13:16+00:00"
+   "checked": "2026-12-15T19:43:18+00:00"
+  },
+  "ezviz7.com": {
+   "preloaded": false,
+   "entry": null,
+   "include_subdomains": null,
+   "policy": null,
+   "list_commit": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
+   "checked": "2026-12-15T19:43:18+00:00"
+  },
+  "facebook.com": {
+   "preloaded": true,
+   "entry": "facebook.com",
+   "include_subdomains": false,
+   "policy": "custom",
+   "list_commit": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
+   "checked": "2026-12-15T19:43:18+00:00"
   },
   "google.com": {
    "preloaded": false,
@@ -21,7 +53,7 @@
    "include_subdomains": null,
    "policy": null,
    "list_commit": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
-   "checked": "2026-12-15T19:13:16+00:00"
+   "checked": "2026-12-15T19:43:18+00:00"
   },
   "www.cloudflare.com": {
    "preloaded": true,
@@ -29,7 +61,7 @@
    "include_subdomains": true,
    "policy": "custom",
    "list_commit": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
-   "checked": "2026-12-15T19:13:16+00:00"
+   "checked": "2026-12-15T19:43:18+00:00"
   },
   "www.google.com": {
    "preloaded": false,
@@ -37,7 +69,7 @@
    "include_subdomains": null,
    "policy": null,
    "list_commit": "1fad90b6937e4cdab096e8bb9fc93f425771a590",
-   "checked": "2026-12-15T19:13:16+00:00"
+   "checked": "2026-12-15T19:43:18+00:00"
   }
  }
 }

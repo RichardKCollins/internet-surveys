@@ -1,1 +1,2 @@
 n,site,url,classifier,value,confidence,evidence,screenshot,human_decision
+4,amazonaws.com,https://aws.amazon.com/,consent,unclear,low,weak text: cookie (settings|preferences|policy|notice) | weak text: your privacy choices | vendor: AWS Shortbread (cookie consent) | CMP loaded but no banner text in main-document innerText,raw/0004-amazonaws.com/screenshot.png,

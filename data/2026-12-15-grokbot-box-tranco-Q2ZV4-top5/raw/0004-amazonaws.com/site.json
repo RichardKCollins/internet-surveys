@@ -1,0 +1,62 @@
+{
+ "dns_public": {
+  "host": "amazonaws.com",
+  "checked": "2026-12-15T19:34:27+00:00",
+  "resolver": "https://dns.google/resolve",
+  "a": [
+   "166.117.149.112",
+   "15.197.250.250"
+  ],
+  "aaaa": [],
+  "cname": [],
+  "rcode": 0,
+  "has_address": true
+ },
+ "robots": {
+  "url": "https://amazonaws.com/robots.txt",
+  "status": 200,
+  "final_url": "https://aws.amazon.com:443/robots.txt",
+  "content_type": "text/plain;charset=UTF-8",
+  "bytes": 13929,
+  "truncated": false,
+  "sitemaps": [
+   "https://aws.amazon.com/sitemaps/index/",
+   "https://d36a099zv34xie.cloudfront.net/psf-sitemap.xml",
+   "https://aws.amazon.com/marketplace/sitemap"
+  ],
+  "lines": 316,
+  "looks_like_robots": true
+ },
+ "robots_decision": "allowed by robots.txt (no matching rule)",
+ "sitemap": {
+  "url": "https://aws.amazon.com/sitemaps/index/",
+  "status": 200,
+  "final_url": "https://aws.amazon.com/sitemaps/index/",
+  "content_type": "application/xml;charset=UTF-8",
+  "bytes": 2669,
+  "truncated": false,
+  "declared_in_robots": true,
+  "kind": "sitemapindex",
+  "loc_count_in_first_512KB": 20
+ },
+ "security_txt": {
+  "url": "https://amazonaws.com/.well-known/security.txt",
+  "status": 200,
+  "final_url": "https://aws.amazon.com:443/.well-known/security.txt",
+  "content_type": "text/plain;charset=UTF-8",
+  "bytes": 575,
+  "truncated": false,
+  "has_contact": true,
+  "has_expires": true
+ },
+ "ads_txt": {
+  "url": "https://amazonaws.com/ads.txt",
+  "status": 404,
+  "final_url": "https://aws.amazon.com:443/ads.txt",
+  "content_type": "text/html;charset=UTF-8",
+  "bytes": 307277,
+  "truncated": false,
+  "records": 0,
+  "valid": false
+ }
+}

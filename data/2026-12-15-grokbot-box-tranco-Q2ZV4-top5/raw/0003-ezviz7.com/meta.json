@@ -1,0 +1,9 @@
+{
+ "n": 3,
+ "input_url": "https://ezviz7.com/",
+ "ok": false,
+ "error": "attempt 2: Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://ezviz7.com/",
+ "attempt": 2,
+ "tool_version": "0.1.0",
+ "tool_commit": "40448d54ecde3d6576a18bba1db628ae3956ab33+dirty"
+}

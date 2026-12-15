@@ -359,6 +359,6 @@ The page fits a company whose revenue depends on finding and converting business
 | [meta.json](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/meta.json) · [site.json](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/site.json) | Page record; robots.txt, sitemap, security.txt, ads.txt fetches |
 | [page.html.gz](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/page.html.gz) · [text.txt.gz](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0002-cloudflare.com/text.txt.gz) | Rendered HTML and visible text |
 
-The raw/ folder stays on the machine that ran the survey and is not in git, because it holds copies of a third-party page.
+Raw files are third-party material kept as research evidence, not under CC BY; see [RAW-DATA-NOTICE.md](../../RAW-DATA-NOTICE.md).
 
 Internet Surveys, The Internet Foundation. Text and data: CC BY 4.0. Code: MIT. The screenshot is a copy of the site's page, kept for review; its content belongs to the site.

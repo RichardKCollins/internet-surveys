@@ -123,6 +123,6 @@ The open/closed classifiers do not apply. There was no page. The engine records 
 | [meta.json](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0003-ezviz7.com/meta.json) · [site.json](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0003-ezviz7.com/site.json) | Page record; robots.txt, sitemap, security.txt, ads.txt fetches |
 | [domain-evidence.json](domain-evidence.json) | RDAP, public DNS, IP registry, TLS certificates and HTTP probes for ezviz7.com, www, us.ezviz7.com and www.ezvizlife.com (python tools/domain_evidence.py ezviz7.com ... us.ezviz7.com www.ezvizlife.com) |
 
-The raw/ folder stays on the machine that ran the survey and is not in git, because it holds copies of a third-party page.
+Raw files are third-party material kept as research evidence, not under CC BY; see [RAW-DATA-NOTICE.md](../../RAW-DATA-NOTICE.md).
 
 Internet Surveys, The Internet Foundation. Text and data: CC BY 4.0. Code: MIT. The screenshot is a copy of the site's page, kept for review; its content belongs to the site.
