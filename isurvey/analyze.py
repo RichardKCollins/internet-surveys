@@ -289,8 +289,83 @@ def classify_wall(meta, text, techs, blocked):
             "paywall_vendor_present": pay_vendors}
 
 
+# ---------------------------------------------------------------- organizations and request classes
+def load_organizations():
+    raw = json.loads((SIG_DIR / "organizations.json").read_text(encoding="utf-8"))["organizations"]
+    return {d.lower(): org for org, ds in raw.items() for d in ds}
+
+
+TELEMETRY_URL = re.compile(
+    r"/(gen_204|client_204|generate_204|collect|g/collect|j/collect|beacon|b/ss/|log(?:ging)?(?:\?|$|/)|track|pixel|"
+    r"tr(?:\?|/)|events?(?:\?|$|/)|rum(?:\?|$|/)|telemetry|metrics(?:\?|$|/)|ping(?:\?|$)|csp[-_/]?report|report-to(?:\?|$|/)|"
+    r"v1/events|i/jot|ajax/bz|ajax/bnzai|cdn-cgi/rum)", re.I)
+
+
+def is_telemetry(entry):
+    """Beacon / telemetry: ping resource type, known collector paths, or empty 204 replies to scripts."""
+    rt = (entry.get("_resourceType") or "").lower()
+    url = entry["request"]["url"]
+    resp = entry.get("response") or {}
+    if rt == "ping":
+        return True, "resource type ping"
+    path = re.sub(r"^[a-z]+://[^/]+", "", url)
+    if rt in ("xhr", "fetch", "image", "other", "") and TELEMETRY_URL.search(path):
+        return True, "collector-like path"
+    if rt in ("xhr", "fetch", "image") and resp.get("status") == 204 and not ((resp.get("content") or {}).get("size") or 0):
+        return True, "empty 204 reply"
+    return False, ""
+
+
+def endpoint_of(url):
+    p = re.match(r"^[a-z]+://([^/?#]+)([^?#]*)", url)
+    return (p.group(1) + (p.group(2) or "/")) if p else url[:100]
+
+
+def parse_set_cookie(value):
+    parts = [p.strip() for p in value.split(";")]
+    name = parts[0].split("=", 1)[0].strip() if parts else ""
+    attrs = {}
+    for p in parts[1:]:
+        k, _, v = p.partition("=")
+        attrs[k.strip().lower()] = v.strip()
+    return name, attrs
+
+
+def request_rows(entries, first, orgs):
+    """One normalized row per HAR request (shared by analyze and export)."""
+    first_org = orgs.get(first)
+    rows = []
+    for i, e in enumerate(entries):
+        url = e["request"]["url"]
+        if url.startswith("data:"):
+            continue
+        resp = e.get("response") or {}
+        tx = resp.get("_transferSize")
+        if not isinstance(tx, (int, float)) or tx < 0:
+            tx = max(resp.get("bodySize") or 0, 0) + max(resp.get("headersSize") or 0, 0)
+        dec = max(((resp.get("content") or {}).get("size") or 0), 0)
+        tele, why = is_telemetry(e)
+        cls = "beacon" if tele else resource_class(e)
+        dom = site_of(url)
+        org = orgs.get(dom)
+        party = "first" if dom == first else ("third-same-org" if first_org and org == first_org else "third-other-org")
+        rows.append({"i": i, "url": url, "host": host_of(url), "domain": dom, "organization": org, "party": party,
+                     "method": e["request"].get("method"), "status": resp.get("status"), "class": cls,
+                     "resource_type": e.get("_resourceType"), "mime": fmt_class(e), "http_version": (resp.get("httpVersion") or "").lower(),
+                     "transfer_bytes": int(tx), "decoded_bytes": int(dec), "time_ms": e.get("time"),
+                     "started": e.get("startedDateTime"), "server_ip": e.get("serverIPAddress"),
+                     "telemetry_reason": why or None, "redirect_url": resp.get("redirectURL") or None,
+                     "set_cookie_count": sum(1 for h in resp.get("headers", []) if h["name"].lower() == "set-cookie")})
+    return rows
+
+
 # ---------------------------------------------------------------- per site
-def analyze_site(d: Path, sigs):
+def _r(x):
+    return round(x) if isinstance(x, (int, float)) else None
+
+
+def analyze_site(d: Path, sigs, orgs, survey_id="", hsts_preload=None):
+    from .fields import NAMES, SCHEMA_VERSION
     meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
     site = json.loads((d / "site.json").read_text(encoding="utf-8")) if (d / "site.json").exists() else {}
     har = {}
@@ -305,127 +380,199 @@ def analyze_site(d: Path, sigs):
     page = meta.get("page") or {}
     final = meta.get("final_url") or meta.get("input_url")
     first = site_of(final)
-    r = {"n": meta.get("n"), "dir": d.name, "input_url": meta.get("input_url"), "final_url": meta.get("final_url"),
-         "site": first, "ok": bool(meta.get("ok")), "status": meta.get("status"),
+    first_org = orgs.get(first)
+    r = {"schema_version": SCHEMA_VERSION, "survey_id": survey_id, "n": meta.get("n"), "dir": d.name,
+         "input_url": meta.get("input_url"), "final_url": meta.get("final_url"), "site": first, "organization": first_org,
+         "ok": bool(meta.get("ok")), "status": meta.get("status"),
          "error": meta.get("error") or meta.get("skipped"), "attempt": meta.get("attempt")}
     r["offsite_redirect"] = bool(meta.get("final_url")) and site_of(meta["input_url"]) != first
-    r["redirects"] = len(meta.get("redirect_chain") or [])
-    r["screenshot"] = str(d / "screenshot.png") if (d / "screenshot.png").exists() else None
+    r["screenshot"] = f"raw/{d.name}/screenshot.png" if (d / "screenshot.png").exists() else None
 
-    # ---- requests (HAR)
-    by_class, bytes_class, fmts, protos, tp_domains, fail = Counter(), Counter(), Counter(), Counter(), Counter(), 0
-    tx_total = dec_total = js_mime_bytes = 0
-    tp_req = tp_bytes = 0
-    for e in entries:
-        resp = e.get("response") or {}
-        url = e["request"]["url"]
-        if url.startswith("data:"):
-            continue
-        tx = resp.get("_transferSize")
-        if not isinstance(tx, (int, float)) or tx < 0:
-            tx = max(resp.get("bodySize") or 0, 0) + max(resp.get("headersSize") or 0, 0)
-        dec = max(((resp.get("content") or {}).get("size") or 0), 0)
-        c = resource_class(e)
-        by_class[c] += 1
-        bytes_class[c] += tx
-        if dec > 0:  # count formats only for responses that carried a body
-            fmts[fmt_class(e)] += 1
-        if "javascript" in fmt_class(e) or "ecmascript" in fmt_class(e):
-            js_mime_bytes += tx
-        protos[(resp.get("httpVersion") or "?").lower()] += 1
-        tx_total += tx
-        dec_total += dec
-        st = resp.get("status") or 0
-        if st == 0 or st >= 400:
-            fail += 1
-        dom = site_of(url)
-        if dom and dom != first:
-            tp_req += 1
-            tp_bytes += tx
-            tp_domains[dom] += 1
-    # Note: Playwright's HAR _transferSize equals the encoded body size; it does not
-    # include HTTP headers (headersSize is reported as 0). So bytes_transfer is
-    # "compressed body bytes", slightly below what DevTools shows as transferred.
-    r.update(requests=len([e for e in entries if not e["request"]["url"].startswith("data:")]),
-             bytes_transfer=tx_total, bytes_decoded=dec_total, failed_requests=fail,
-             third_party_requests=tp_req, third_party_bytes=tp_bytes, third_party_domains=len(tp_domains),
-             third_party_top=[d_ for d_, _ in tp_domains.most_common(15)],
+    # ---- redirects
+    hops = []
+    for h in meta.get("redirect_hops") or []:
+        t = h.get("timing") or {}
+        hops.append({"url": h.get("url"), "method": h.get("method"), "status": h.get("status"), "location": h.get("location"),
+                     "started": t.get("startTime"), "response_start_ms": _r(t.get("responseStart")) if (t.get("responseStart") or -1) >= 0 else None})
+    if not hops and meta.get("redirect_chain") is not None:  # records from tool versions before redirect_hops
+        hops = [{"url": u, "method": None, "status": None, "location": None, "started": None, "response_start_ms": None}
+                for u in meta["redirect_chain"] + [meta.get("final_url")]]
+    r["redirects"] = max(len(hops) - 1, 0) if hops else 0
+    r["redirect_hops"] = hops
+    docs3 = [e for e in entries if e.get("_resourceType") == "document" and 300 <= ((e.get("response") or {}).get("status") or 0) < 400]
+    r["redirect_ms"] = _r(sum(e.get("time") or 0 for e in docs3)) if docs3 else 0
+
+    def hval(e, name):
+        for h in (e.get("response") or {}).get("headers", []):
+            if h["name"].lower() == name:
+                return h["value"]
+        return None
+    r_hsts_redirects = [hval(e, "strict-transport-security") for e in docs3]
+
+    # ---- requests
+    rows = request_rows(entries, first, orgs)
+    by_class, bytes_class, fmts, protos = Counter(), Counter(), Counter(), Counter()
+    tp_dom, same_dom, other_dom, tele_ep = Counter(), Counter(), Counter(), Counter()
+    agg = Counter()
+    for q in rows:
+        by_class[q["class"]] += 1
+        bytes_class[q["class"]] += q["transfer_bytes"]
+        if q["decoded_bytes"] > 0:
+            fmts[q["mime"] or "unknown"] += 1
+        protos[q["http_version"] or "?"] += 1
+        agg["tx"] += q["transfer_bytes"]
+        agg["dec"] += q["decoded_bytes"]
+        if not q["status"] or q["status"] >= 400:
+            agg["fail"] += 1
+        if "javascript" in q["mime"] or "ecmascript" in q["mime"]:
+            agg["js"] += q["transfer_bytes"]
+            agg["jsd"] += q["decoded_bytes"]
+        if q["party"] != "first" and q["domain"]:
+            tp_dom[q["domain"]] += 1
+            agg["tp"] += 1
+            agg["tpb"] += q["transfer_bytes"]
+            if q["party"] == "third-same-org":
+                same_dom[q["domain"]] += 1
+                agg["sp"] += 1
+                agg["spb"] += q["transfer_bytes"]
+            else:
+                other_dom[q["domain"]] += 1
+                agg["op"] += 1
+                agg["opb"] += q["transfer_bytes"]
+        if q["class"] == "beacon":
+            tele_ep[endpoint_of(q["url"])] += 1
+            agg["tel"] += 1
+            agg["telb"] += q["transfer_bytes"]
+    r.update(requests=len(rows), bytes_transfer=agg["tx"], bytes_decoded=agg["dec"], failed_requests=agg["fail"],
              requests_by_type=dict(by_class), bytes_by_type=dict(bytes_class),
-             js_bytes=js_mime_bytes, js_bytes_script_tags=bytes_class.get("script", 0), image_bytes=bytes_class.get("image", 0),
-             formats=dict(fmts.most_common(25)), protocols=dict(protos))
+             js_bytes=agg["js"], js_bytes_decoded=agg["jsd"], image_bytes=bytes_class.get("image", 0),
+             formats=dict(fmts.most_common(25)), protocols=dict(protos),
+             third_party_requests=agg["tp"], third_party_bytes=agg["tpb"], third_party_domains=len(tp_dom),
+             third_party_top=[x for x, _ in tp_dom.most_common(15)],
+             third_party_same_org_requests=agg["sp"], third_party_same_org_bytes=agg["spb"], third_party_same_org_domains=len(same_dom),
+             third_party_other_org_requests=agg["op"], third_party_other_org_bytes=agg["opb"], third_party_other_org_domains=len(other_dom),
+             third_party_other_org_top=[x for x, _ in other_dom.most_common(15)],
+             telemetry_requests=agg["tel"], telemetry_bytes=agg["telb"],
+             telemetry_endpoints=[{"endpoint": k, "count": v} for k, v in tele_ep.most_common(30)])
 
     # ---- cookies set before any interaction
+    import datetime as _dt
     cks = meta.get("cookies") or []
-    tp_ck = [c for c in cks if registrable((c.get("domain") or "").lstrip(".")) != first]
-    now = None
     try:
-        import datetime as _dt
         now = _dt.datetime.fromisoformat(meta.get("finished")).timestamp()
     except (TypeError, ValueError):
-        pass
-    persistent = [c for c in cks if (c.get("expires") or -1) > 0]
-    max_days = max(((c["expires"] - now) / 86400 for c in persistent), default=None) if now else None
-    r.update(cookies=len(cks), cookies_third_party=len(tp_ck), cookies_session=len(cks) - len(persistent),
-             cookies_max_days=round(max_days, 1) if max_days is not None else None,
+        now = None
+    set_events, sent_attrs = Counter(), {}
+    for e in entries:
+        for h in (e.get("response") or {}).get("headers", []):
+            if h["name"].lower() == "set-cookie":
+                for line in h["value"].split("\n"):
+                    name, attrs = parse_set_cookie(line)
+                    dom = (attrs.get("domain") or host_of(e["request"]["url"])).lstrip(".").lower()
+                    set_events[(name, registrable(dom))] += 1
+                    sent_attrs[(name, registrable(dom))] = attrs
+    details = []
+    for c in cks:
+        cd = (c.get("domain") or "").lstrip(".").lower()
+        reg = registrable(cd)
+        org = orgs.get(reg)
+        party = "first" if reg == first else ("third-same-org" if first_org and org == first_org else "third-other-org")
+        exp = c.get("expires")
+        life = round((exp - now) / 86400, 3) if (now and isinstance(exp, (int, float)) and exp > 0) else None
+        sa = sent_attrs.get((c.get("name"), reg))
+        details.append({"name": c.get("name"), "domain": c.get("domain"), "party": party, "organization": org,
+                        "lifetime_days": life, "secure": c.get("secure"), "http_only": c.get("httpOnly"),
+                        "same_site": c.get("sameSite"),
+                        "same_site_attribute": (sa.get("samesite") if sa and "samesite" in sa else None),
+                        "set_events": set_events.get((c.get("name"), reg), 0)})
+    lives = [x["lifetime_days"] for x in details if x["lifetime_days"] is not None]
+    r.update(cookies=len(cks), cookies_third_party=sum(1 for x in details if x["party"] != "first"),
+             cookies_third_party_other_org=sum(1 for x in details if x["party"] == "third-other-org"),
+             cookies_session=sum(1 for x in details if x["lifetime_days"] is None),
+             cookies_long_lived=sum(1 for v in lives if v > 30),
+             cookies_max_days=round(max(lives), 1) if lives else None,
              cookies_not_secure=sum(1 for c in cks if not c.get("secure")),
              cookies_samesite_none=sum(1 for c in cks if c.get("sameSite") == "None"),
              cookie_domains=sorted({(c.get("domain") or "").lstrip(".") for c in cks}),
-             local_storage_keys=page.get("local_storage_keys"))
+             cookie_details=details, local_storage_keys=page.get("local_storage_keys"))
 
     # ---- main document headers
     hdr = {k.lower(): v for k, v in (meta.get("main_headers") or {}).items()}
+    final_doc = next((e for e in reversed(entries) if e.get("_resourceType") == "document"
+                      and e["request"]["url"] == meta.get("final_url")), None)
+    ach = []
+    if final_doc:
+        for h in final_doc["response"].get("headers", []):
+            if h["name"].lower() == "accept-ch":
+                ach += [x.strip() for x in h["value"].split(",") if x.strip()]
+    hp = (hsts_preload or {}).get(host_of(final or "")) if hsts_preload else None
     r.update(server=hdr.get("server"), content_type=hdr.get("content-type"), content_encoding=hdr.get("content-encoding"),
              cache_control=hdr.get("cache-control"),
              security_headers=[h for h in SECURITY_HEADERS if h in hdr],
-             hsts=hdr.get("strict-transport-security"), tls_protocol=(meta.get("tls") or {}).get("protocol"),
+             hsts=hdr.get("strict-transport-security"), hsts_on_redirects=r_hsts_redirects, hsts_preload=hp,
+             csp_enforced="content-security-policy" in hdr, csp_report_only="content-security-policy-report-only" in hdr,
+             accept_ch=ach, tls_protocol=(meta.get("tls") or {}).get("protocol"),
              server_ip=(meta.get("server_addr") or {}).get("ipAddress"))
 
     # ---- performance
     nt = page.get("nav_timing") or {}
     vit = page.get("vitals") or {}
     cov = meta.get("js_coverage") or {}
-    r.update(ttfb_ms=_r(nt.get("ttfb")), dcl_ms=_r(nt.get("dom_content_loaded")), load_ms=_r(nt.get("load")),
+    fs = nt.get("fetch_start")
+    ttfb = nt.get("ttfb")
+    r.update(ttfb_ms=_r(ttfb) if ttfb else None,
+             ttfb_final_doc_ms=_r(ttfb - fs) if (ttfb and isinstance(fs, (int, float))) else None,
+             pre_fetch_ms=_r(fs) if isinstance(fs, (int, float)) else None,
+             dcl_ms=_r(nt.get("dom_content_loaded")) or None, load_ms=_r(nt.get("load")) or None,
              fcp_ms=_r((page.get("paint") or {}).get("first-contentful-paint")), lcp_ms=_r(vit.get("lcp")),
+             lcp_element=vit.get("lcp_element"),
              cls=round(vit["cls"], 4) if isinstance(vit.get("cls"), (int, float)) else None,
-             long_task_ms=_r(vit.get("long_task_ms")), main_protocol=nt.get("protocol"),
-             js_coverage_unused_pct=cov.get("unused_pct"), js_coverage_total_chars=cov.get("total_chars"),
+             long_task_ms=_r(vit.get("long_task_ms")), main_protocol=nt.get("protocol") or None,
+             js_coverage_total_chars=cov.get("total_chars"), js_coverage_used_chars=cov.get("used_chars"),
+             js_coverage_unused_pct=cov.get("unused_pct"),
              timeouts=[k for k in ("nav_timeout", "load_timeout", "networkidle_timeout") if meta.get(k)],
              console_errors=len(meta.get("console_errors") or []))
 
     # ---- DOM and content
     cnt = page.get("counts") or {}
+    tc, tw = page.get("text_chars"), page.get("text_words")
     r.update(title=page.get("title"), lang=page.get("lang"), elements=cnt.get("elements"), dom_depth=cnt.get("max_depth"),
              scripts=cnt.get("scripts"), scripts_external=cnt.get("scripts_external"), iframes=cnt.get("iframes"),
              images=cnt.get("images"), images_no_alt=cnt.get("images_no_alt"), links=cnt.get("links"),
              forms=cnt.get("forms"), shadow_hosts=cnt.get("shadow_hosts"),
-             text_chars=page.get("text_chars"), text_words=page.get("text_words"), html_chars=page.get("html_chars"),
-             text_chars_per_kb=round(page["text_chars"] / (tx_total / 1024), 2) if page.get("text_chars") and tx_total else None)
+             text_chars=tc, text_words=tw, html_chars=page.get("html_chars"),
+             text_chars_per_kb=round(tc / (agg["tx"] / 1024), 2) if tc and agg["tx"] else None,
+             bytes_per_word=round(agg["tx"] / tw, 1) if tw else None)
 
-    # ---- machine-readability and completeness
+    # ---- machine-readability
     types = Counter()
     for s in page.get("jsonld") or []:
         for m in re.finditer(r'"@type"\s*:\s*"([^"]+)"', s):
             types[m.group(1)] += 1
     rob, sm = site.get("robots") or {}, site.get("sitemap") or {}
-    r.update(meta_description=bool((page.get("meta") or {}).get("description")), canonical=bool(page.get("canonical")),
-             hreflang=page.get("hreflang_count"), opengraph=page.get("opengraph_count"), jsonld_blocks=len(page.get("jsonld") or []),
-             jsonld_types=dict(types.most_common(10)), microdata_items=page.get("microdata_items"), feeds=len(page.get("feeds") or []),
-             robots_txt=rob.get("status") == 200 and bool(rob.get("looks_like_robots")), robots_sitemaps=len(rob.get("sitemaps") or []),
-             sitemap_status=sm.get("status"), sitemap_kind=sm.get("kind"),
-             security_txt=bool((site.get("security_txt") or {}).get("has_contact")),
-             ads_txt=bool((site.get("ads_txt") or {}).get("valid")), ads_txt_records=(site.get("ads_txt") or {}).get("records"),
+    r.update(meta_description=bool((page.get("meta") or {}).get("description")) if page else None,
+             canonical=bool(page.get("canonical")) if page else None,
+             hreflang=page.get("hreflang_count"), opengraph=page.get("opengraph_count"),
+             jsonld_blocks=len(page.get("jsonld") or []) if page else None,
+             jsonld_types=dict(types.most_common(10)), microdata_items=page.get("microdata_items"), feeds=len(page.get("feeds") or []) if page else None,
+             robots_txt=(rob.get("status") == 200 and bool(rob.get("looks_like_robots"))) if rob else None,
+             robots_sitemaps=len(rob.get("sitemaps") or []) if rob else None,
+             sitemap_status=sm.get("status"), sitemap_kind=sm.get("kind"), sitemap_entries=sm.get("loc_count_in_first_512KB"),
+             security_txt=bool((site.get("security_txt") or {}).get("has_contact")) if site.get("security_txt") else None,
+             ads_txt=bool((site.get("ads_txt") or {}).get("valid")) if site.get("ads_txt") else None,
+             ads_txt_records=(site.get("ads_txt") or {}).get("records"),
              legal_links={k: bool(v) for k, v in (page.get("legal_links") or {}).items()},
-             manifest=bool(page.get("manifest")), service_worker=page.get("service_worker_controlled"))
+             manifest=bool(page.get("manifest")) if page else None, service_worker=page.get("service_worker_controlled"))
 
     # ---- classifiers
-    req_urls = [e["request"]["url"] for e in entries if not e["request"]["url"].startswith("data:")]
+    req_urls = [q["url"] for q in rows]
     globals_ = set(page.get("window_globals") or [])
     meta_tags = {k: v for k, v in (page.get("meta") or {}).items() if v}
     techs = detect_technologies(sigs, req_urls, hdr, [c.get("name", "") for c in cks], html, globals_, meta_tags)
     r["technologies"] = {k: {"cats": v["cats"], "confidence": v["confidence"], "evidence": v["evidence"]} for k, v in sorted(techs.items())}
     r["tech_categories"] = sorted({c for v in techs.values() for c in v["cats"]})
     ch = classify_challenge(meta, html, page.get("text_chars") or 0, techs, r["requests"])
-    blocked = ch["value"] not in ("none",)  and ch["confidence"] != "low" or not meta.get("ok")
+    blocked = (ch["value"] != "none" and ch["confidence"] != "low") or not meta.get("ok")
     r["challenge"] = ch
     r["consent"] = classify_consent(text, techs, blocked)
     r["wall"] = classify_wall(meta, text, techs, blocked)
@@ -433,51 +580,46 @@ def analyze_site(d: Path, sigs):
                       else "http-error" if (meta.get("status") or 0) >= 400 else
                       "non-html" if "html" not in (hdr.get("content-type") or "html") else
                       "empty" if (page.get("text_chars") or 0) < 50 else "content")
-    return r
+    missing = [k for k in NAMES if k not in r]
+    if missing:
+        raise ValueError(f"fields not set: {missing}")
+    return {k: r[k] for k in NAMES}
 
 
-def _r(x):
-    return round(x) if isinstance(x, (int, float)) else None
-
-
-CSV_FIELDS = ["n", "input_url", "final_url", "site", "ok", "status", "page_kind", "error", "offsite_redirect", "redirects",
-              "requests", "bytes_transfer", "bytes_decoded", "js_bytes", "image_bytes", "third_party_requests", "third_party_domains",
-              "third_party_bytes", "failed_requests", "cookies", "cookies_third_party", "cookies_max_days", "local_storage_keys",
-              "ttfb_ms", "fcp_ms", "lcp_ms", "cls", "dcl_ms", "load_ms", "long_task_ms", "js_coverage_unused_pct", "main_protocol",
-              "server", "content_encoding", "security_headers", "elements", "dom_depth", "scripts", "iframes", "images",
-              "text_chars", "text_words", "lang", "title", "meta_description", "canonical", "opengraph", "jsonld_blocks", "feeds",
-              "robots_txt", "sitemap_kind", "security_txt", "ads_txt",
-              "challenge", "challenge_conf", "consent", "consent_conf", "consent_vendors", "wall", "wall_conf", "technologies", "screenshot"]
-
-
-def flat(r):
-    row = {k: r.get(k) for k in CSV_FIELDS}
-    row["security_headers"] = " ".join(r.get("security_headers") or [])
-    row["challenge"], row["challenge_conf"] = r["challenge"]["value"], r["challenge"]["confidence"]
-    row["consent"], row["consent_conf"] = r["consent"]["value"], r["consent"]["confidence"]
-    row["consent_vendors"] = " ".join(r["consent"].get("vendors") or [])
-    row["wall"], row["wall_conf"] = r["wall"]["value"], r["wall"]["confidence"]
-    row["technologies"] = "; ".join(r["technologies"].keys())
-    return row
+CSV_FIELDS = None  # flat columns are defined in isurvey/export.py
 
 
 def main():
+    from .fields import json_schema
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("survey_dir")
     a = ap.parse_args()
     out = Path(a.survey_dir)
-    sigs = load_signatures()
-    results, review = [], []
+    sigs, orgs = load_signatures(), load_organizations()
+    survey = json.loads((out / "survey.json").read_text(encoding="utf-8")) if (out / "survey.json").exists() else {}
+    hp = json.loads((out / "hsts_preload.json").read_text(encoding="utf-8"))["hosts"] if (out / "hsts_preload.json").exists() else None
+    try:
+        import jsonschema
+        validator = jsonschema.Draft202012Validator(json_schema())
+    except ImportError:
+        validator = None
+        print("warning: jsonschema not installed; records not validated", file=sys.stderr)
+    results, review, invalid = [], [], 0
     for d in sorted((out / "raw").iterdir()):
         if not (d / "meta.json").exists():
             continue
         try:
-            r = analyze_site(d, sigs)
+            r = analyze_site(d, sigs, orgs, survey.get("survey_id", out.name), hp)
         except Exception as e:  # log and continue; one bad file must not stop the run
             print(f"error analyzing {d}: {type(e).__name__}: {e}", file=sys.stderr)
             with open(out / "errors.log", "a", encoding="utf-8") as f:
                 f.write(f"analyze\t{d.name}\t{type(e).__name__}: {e}\n")
             continue
+        if validator:
+            errs = sorted(validator.iter_errors(r), key=lambda e: list(e.path))
+            for e in errs[:5]:
+                print(f"schema: {d.name}: {'/'.join(map(str, e.path))}: {e.message[:200]}", file=sys.stderr)
+            invalid += bool(errs)
         results.append(r)
         for cname in ("challenge", "consent", "wall"):
             c = r[cname]
@@ -485,20 +627,25 @@ def main():
                 review.append({"n": r["n"], "site": r["site"], "url": r["final_url"] or r["input_url"], "classifier": cname,
                                "value": c["value"], "confidence": c["confidence"], "evidence": " | ".join(c["evidence"])[:600],
                                "screenshot": r["screenshot"], "human_decision": ""})
+    # keep human decisions already written into review.csv
+    prev = {}
+    if (out / "review.csv").exists():
+        with open(out / "review.csv", newline="", encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                if row.get("human_decision"):
+                    prev[(row["n"], row["classifier"])] = row["human_decision"]
+    for row in review:
+        row["human_decision"] = prev.get((str(row["n"]), row["classifier"]), "")
     with open(out / "results.jsonl", "w", encoding="utf-8") as f:
         for r in results:
-            f.write(json.dumps(r, ensure_ascii=False, default=str) + "\n")
-    with open(out / "results.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=CSV_FIELDS)
-        w.writeheader()
-        for r in results:
-            w.writerow(flat(r))
+            f.write(json.dumps(r, ensure_ascii=False, sort_keys=False) + "\n")
     with open(out / "review.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["n", "site", "url", "classifier", "value", "confidence", "evidence", "screenshot", "human_decision"])
         w.writeheader()
         w.writerows(review)
-    print(f"{len(results)} sites analyzed, {len(review)} rows for human review -> {out}")
+    print(f"{len(results)} sites analyzed, {invalid} failed schema validation, {len(review)} rows for human review -> {out}")
+    return 1 if invalid else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

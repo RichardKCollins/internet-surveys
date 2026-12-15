@@ -1,0 +1,1231 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/RichardKCollins/internet-surveys/schema/site-result.v1.schema.json",
+ "title": "Internet Surveys: one site result (site-result.v1)",
+ "description": "One line of results.jsonl. Units are in x-unit; x-evidence says where in raw/<dir>/ the value comes from. Bytes are octets; ms are milliseconds; days are 86400 s.",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "survey_id",
+  "n",
+  "dir",
+  "input_url",
+  "final_url",
+  "site",
+  "organization",
+  "ok",
+  "status",
+  "error",
+  "attempt",
+  "page_kind",
+  "offsite_redirect",
+  "screenshot",
+  "redirects",
+  "redirect_hops",
+  "redirect_ms",
+  "requests",
+  "bytes_transfer",
+  "bytes_decoded",
+  "failed_requests",
+  "requests_by_type",
+  "bytes_by_type",
+  "js_bytes",
+  "js_bytes_decoded",
+  "image_bytes",
+  "formats",
+  "protocols",
+  "third_party_requests",
+  "third_party_bytes",
+  "third_party_domains",
+  "third_party_top",
+  "third_party_same_org_requests",
+  "third_party_same_org_bytes",
+  "third_party_same_org_domains",
+  "third_party_other_org_requests",
+  "third_party_other_org_bytes",
+  "third_party_other_org_domains",
+  "third_party_other_org_top",
+  "telemetry_requests",
+  "telemetry_bytes",
+  "telemetry_endpoints",
+  "cookies",
+  "cookies_third_party",
+  "cookies_third_party_other_org",
+  "cookies_session",
+  "cookies_long_lived",
+  "cookies_max_days",
+  "cookies_not_secure",
+  "cookies_samesite_none",
+  "cookie_domains",
+  "cookie_details",
+  "local_storage_keys",
+  "server",
+  "content_type",
+  "content_encoding",
+  "cache_control",
+  "security_headers",
+  "hsts",
+  "hsts_on_redirects",
+  "hsts_preload",
+  "csp_enforced",
+  "csp_report_only",
+  "accept_ch",
+  "tls_protocol",
+  "server_ip",
+  "ttfb_ms",
+  "ttfb_final_doc_ms",
+  "pre_fetch_ms",
+  "fcp_ms",
+  "lcp_ms",
+  "lcp_element",
+  "cls",
+  "dcl_ms",
+  "load_ms",
+  "long_task_ms",
+  "main_protocol",
+  "js_coverage_total_chars",
+  "js_coverage_used_chars",
+  "js_coverage_unused_pct",
+  "timeouts",
+  "console_errors",
+  "title",
+  "lang",
+  "elements",
+  "dom_depth",
+  "scripts",
+  "scripts_external",
+  "iframes",
+  "images",
+  "images_no_alt",
+  "links",
+  "forms",
+  "shadow_hosts",
+  "text_chars",
+  "text_words",
+  "html_chars",
+  "text_chars_per_kb",
+  "bytes_per_word",
+  "meta_description",
+  "canonical",
+  "hreflang",
+  "opengraph",
+  "jsonld_blocks",
+  "jsonld_types",
+  "microdata_items",
+  "feeds",
+  "robots_txt",
+  "robots_sitemaps",
+  "sitemap_status",
+  "sitemap_kind",
+  "sitemap_entries",
+  "security_txt",
+  "ads_txt",
+  "ads_txt_records",
+  "legal_links",
+  "manifest",
+  "service_worker",
+  "technologies",
+  "tech_categories",
+  "challenge",
+  "consent",
+  "wall"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "type": "string",
+   "description": "Schema id of this record, e.g. site-result.v1",
+   "x-unit": "text",
+   "x-evidence": "derived by isurvey/analyze.py"
+  },
+  "survey_id": {
+   "type": "string",
+   "description": "Survey folder name: <date>-<runner>-<list>",
+   "x-unit": "text",
+   "x-evidence": "survey.json: survey_id"
+  },
+  "n": {
+   "type": "integer",
+   "description": "Position of the URL in the input list (1-based)",
+   "x-unit": "count",
+   "x-evidence": "meta.json: n"
+  },
+  "dir": {
+   "type": "string",
+   "description": "Raw folder name under raw/",
+   "x-unit": "text",
+   "x-evidence": "folder name"
+  },
+  "input_url": {
+   "type": "string",
+   "description": "URL as given in the list",
+   "x-unit": "url",
+   "x-evidence": "meta.json: input_url"
+  },
+  "final_url": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "URL of the page after redirects",
+   "x-unit": "url",
+   "x-evidence": "meta.json: final_url"
+  },
+  "site": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Registrable domain (eTLD+1, Public Suffix List) of final_url; the first party",
+   "x-unit": "text",
+   "x-evidence": "derived by isurvey/analyze.py"
+  },
+  "organization": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Organization operating the first-party domain, from signatures/organizations.json (null if not listed)",
+   "x-unit": "text",
+   "x-evidence": "derived by isurvey/analyze.py"
+  },
+  "ok": {
+   "type": "boolean",
+   "description": "True if the browser got a response or a page",
+   "x-unit": "flag",
+   "x-evidence": "meta.json: ok"
+  },
+  "status": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "HTTP status of the final main document",
+   "x-unit": "count",
+   "x-evidence": "meta.json: status"
+  },
+  "error": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Navigation error or skip reason",
+   "x-unit": "text",
+   "x-evidence": "meta.json: error | skipped"
+  },
+  "attempt": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Attempt number that produced this record (1 = first try)",
+   "x-unit": "count",
+   "x-evidence": "meta.json: attempt"
+  },
+  "page_kind": {
+   "type": "string",
+   "description": "content | empty | http-error | challenge | non-html | not-loaded",
+   "x-unit": "text",
+   "x-evidence": "derived by isurvey/analyze.py"
+  },
+  "offsite_redirect": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "Final registrable domain differs from the input's",
+   "x-unit": "flag",
+   "x-evidence": "derived by isurvey/analyze.py"
+  },
+  "screenshot": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Path of the viewport screenshot (raw/<dir>/screenshot.png)",
+   "x-unit": "text",
+   "x-evidence": "screenshot.png"
+  },
+  "redirects": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Number of main-document redirects",
+   "x-unit": "count",
+   "x-evidence": "meta.json: redirect_hops"
+  },
+  "redirect_hops": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Each main-document hop: url, method, status, location, started (epoch ms), response_start_ms (ms after hop start)",
+   "x-unit": "list",
+   "x-evidence": "meta.json: redirect_hops"
+  },
+  "redirect_ms": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Sum of HAR time of 3xx main-document responses",
+   "x-unit": "ms",
+   "x-evidence": "har.json.gz: log.entries[*] (document, 3xx)"
+  },
+  "requests": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Network requests in the HAR (data: URLs excluded)",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "bytes_transfer": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Sum of compressed response body bytes (Playwright _transferSize; HTTP headers not included)",
+   "x-unit": "bytes",
+   "x-evidence": "har.json.gz: log.entries[*].response._transferSize"
+  },
+  "bytes_decoded": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Sum of decoded (uncompressed) response body bytes",
+   "x-unit": "bytes",
+   "x-evidence": "har.json.gz: log.entries[*].response.content.size"
+  },
+  "failed_requests": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Requests with status 0 or >= 400",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*].response.status"
+  },
+  "requests_by_type": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Requests per class: document, script, stylesheet, image, font, media, fetch/xhr, beacon, websocket, manifest, other",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "bytes_by_type": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Transferred bytes per request class",
+   "x-unit": "bytes",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "js_bytes": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Transferred bytes of responses with a JavaScript MIME type",
+   "x-unit": "bytes",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "js_bytes_decoded": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Decoded bytes of responses with a JavaScript MIME type",
+   "x-unit": "bytes",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "image_bytes": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Transferred bytes of image requests",
+   "x-unit": "bytes",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "formats": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Responses with a body, per MIME type",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*].response.content.mimeType"
+  },
+  "protocols": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Requests per HTTP version",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*].response.httpVersion"
+  },
+  "third_party_requests": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Requests to a registrable domain other than the site",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "third_party_bytes": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Transferred bytes of third-party requests",
+   "x-unit": "bytes",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "third_party_domains": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Distinct third-party registrable domains",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "third_party_top": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Up to 15 third-party domains, most requests first",
+   "x-unit": "list",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "third_party_same_org_requests": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Third-party requests to domains of the same organization (organizations.json)",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "third_party_same_org_bytes": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Transferred bytes of same-organization third-party requests",
+   "x-unit": "bytes",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "third_party_same_org_domains": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Distinct same-organization third-party domains",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "third_party_other_org_requests": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Third-party requests to domains of other or unknown organizations",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "third_party_other_org_bytes": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Transferred bytes of other-organization third-party requests",
+   "x-unit": "bytes",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "third_party_other_org_domains": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Distinct other-organization third-party domains",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "third_party_other_org_top": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Up to 15 other-organization domains, most requests first",
+   "x-unit": "list",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "telemetry_requests": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Requests classed as beacon/telemetry (ping type, known collector paths, or empty 204 replies)",
+   "x-unit": "count",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "telemetry_bytes": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Transferred bytes of telemetry requests",
+   "x-unit": "bytes",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "telemetry_endpoints": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Telemetry endpoints (host + path) with counts",
+   "x-unit": "list",
+   "x-evidence": "har.json.gz: log.entries[*]"
+  },
+  "cookies": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Cookies in the browser store after load, before any interaction",
+   "x-unit": "count",
+   "x-evidence": "meta.json: cookies"
+  },
+  "cookies_third_party": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Cookies whose domain is not the site's registrable domain",
+   "x-unit": "count",
+   "x-evidence": "meta.json: cookies"
+  },
+  "cookies_third_party_other_org": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Third-party cookies from other or unknown organizations",
+   "x-unit": "count",
+   "x-evidence": "meta.json: cookies"
+  },
+  "cookies_session": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Cookies without an expiry (end with the browser session)",
+   "x-unit": "count",
+   "x-evidence": "meta.json: cookies[*].expires"
+  },
+  "cookies_long_lived": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Cookies that live more than 30 days",
+   "x-unit": "count",
+   "x-evidence": "meta.json: cookies[*].expires"
+  },
+  "cookies_max_days": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Longest cookie lifetime from the end of the visit",
+   "x-unit": "days",
+   "x-evidence": "meta.json: cookies[*].expires, finished"
+  },
+  "cookies_not_secure": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Cookies without the Secure flag",
+   "x-unit": "count",
+   "x-evidence": "meta.json: cookies[*].secure"
+  },
+  "cookies_samesite_none": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Cookies with SameSite=None",
+   "x-unit": "count",
+   "x-evidence": "meta.json: cookies[*].sameSite"
+  },
+  "cookie_domains": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Distinct cookie domains",
+   "x-unit": "list",
+   "x-evidence": "meta.json: cookies[*].domain"
+  },
+  "cookie_details": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Each cookie: name, domain, party, organization, lifetime_days, secure, http_only, same_site, same_site_attribute (as sent, null if absent), set_events (Set-Cookie headers seen)",
+   "x-unit": "list",
+   "x-evidence": "meta.json: cookies; har.json.gz: log.entries[*].response.headers[set-cookie]"
+  },
+  "local_storage_keys": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "localStorage keys after load",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.local_storage_keys"
+  },
+  "server": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Server header of the final document",
+   "x-unit": "text",
+   "x-evidence": "meta.json: main_headers.server"
+  },
+  "content_type": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Content-Type of the final document",
+   "x-unit": "text",
+   "x-evidence": "meta.json: main_headers"
+  },
+  "content_encoding": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Content-Encoding of the final document",
+   "x-unit": "text",
+   "x-evidence": "meta.json: main_headers"
+  },
+  "cache_control": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Cache-Control of the final document",
+   "x-unit": "text",
+   "x-evidence": "meta.json: main_headers"
+  },
+  "security_headers": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Security headers present on the final document",
+   "x-unit": "list",
+   "x-evidence": "meta.json: main_headers"
+  },
+  "hsts": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Strict-Transport-Security value on the final document (null if absent)",
+   "x-unit": "text",
+   "x-evidence": "meta.json: main_headers"
+  },
+  "hsts_on_redirects": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "HSTS value on each redirect hop response (null where absent)",
+   "x-unit": "list",
+   "x-evidence": "har.json.gz: log.entries[*] (document, 3xx)"
+  },
+  "hsts_preload": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Chromium HSTS preload result for the final host: preloaded, entry, include_subdomains, list commit (null if hstscheck was not run)",
+   "x-unit": "record",
+   "x-evidence": "hsts_preload.json (python -m isurvey.hstscheck)"
+  },
+  "csp_enforced": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "A Content-Security-Policy header (enforcing) is present",
+   "x-unit": "flag",
+   "x-evidence": "meta.json: main_headers"
+  },
+  "csp_report_only": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "A Content-Security-Policy-Report-Only header is present",
+   "x-unit": "flag",
+   "x-evidence": "meta.json: main_headers"
+  },
+  "accept_ch": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Client hints requested via Accept-CH",
+   "x-unit": "list",
+   "x-evidence": "har.json.gz: log.entries[*] (final document headers)"
+  },
+  "tls_protocol": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "TLS protocol of the final document",
+   "x-unit": "text",
+   "x-evidence": "meta.json: tls.protocol"
+  },
+  "server_ip": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Server address the browser connected to (may be a proxy or synthetic DNS address)",
+   "x-unit": "text",
+   "x-evidence": "meta.json: server_addr.ipAddress"
+  },
+  "ttfb_ms": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Time to first byte of the final document from navigation start, including redirects",
+   "x-unit": "ms",
+   "x-evidence": "meta.json: page.nav_timing.ttfb"
+  },
+  "ttfb_final_doc_ms": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Time to first byte of the final document from its own fetch start (excludes redirects)",
+   "x-unit": "ms",
+   "x-evidence": "meta.json: page.nav_timing.ttfb - fetch_start"
+  },
+  "pre_fetch_ms": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Navigation start to final-document fetch start (redirects and setup)",
+   "x-unit": "ms",
+   "x-evidence": "meta.json: page.nav_timing.fetch_start"
+  },
+  "fcp_ms": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "First contentful paint",
+   "x-unit": "ms",
+   "x-evidence": "meta.json: page.paint"
+  },
+  "lcp_ms": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Largest contentful paint (last candidate before measurement)",
+   "x-unit": "ms",
+   "x-evidence": "meta.json: page.vitals.lcp"
+  },
+  "lcp_element": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Tag of the LCP element",
+   "x-unit": "text",
+   "x-evidence": "meta.json: page.vitals.lcp_element"
+  },
+  "cls": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Cumulative layout shift",
+   "x-unit": "ratio",
+   "x-evidence": "meta.json: page.vitals.cls"
+  },
+  "dcl_ms": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "DOMContentLoaded end",
+   "x-unit": "ms",
+   "x-evidence": "meta.json: page.nav_timing.dom_content_loaded"
+  },
+  "load_ms": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Load event end",
+   "x-unit": "ms",
+   "x-evidence": "meta.json: page.nav_timing.load"
+  },
+  "long_task_ms": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Total duration of long tasks (> 50 ms)",
+   "x-unit": "ms",
+   "x-evidence": "meta.json: page.vitals.long_task_ms"
+  },
+  "main_protocol": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Protocol of the final document (h2, h3, http/1.1)",
+   "x-unit": "text",
+   "x-evidence": "meta.json: page.nav_timing.protocol"
+  },
+  "js_coverage_total_chars": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "JavaScript parsed in the main frame",
+   "x-unit": "chars",
+   "x-evidence": "meta.json: js_coverage"
+  },
+  "js_coverage_used_chars": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "JavaScript executed at least once during the visit",
+   "x-unit": "chars",
+   "x-evidence": "meta.json: js_coverage"
+  },
+  "js_coverage_unused_pct": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Share of parsed main-frame JavaScript never executed",
+   "x-unit": "percent",
+   "x-evidence": "meta.json: js_coverage"
+  },
+  "timeouts": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Wait stages that timed out: nav_timeout, load_timeout, networkidle_timeout",
+   "x-unit": "list",
+   "x-evidence": "meta.json"
+  },
+  "console_errors": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Console errors and uncaught page errors (max 50 kept)",
+   "x-unit": "count",
+   "x-evidence": "meta.json: console_errors"
+  },
+  "title": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Document title",
+   "x-unit": "text",
+   "x-evidence": "meta.json: page.title"
+  },
+  "lang": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "html lang attribute",
+   "x-unit": "text",
+   "x-evidence": "meta.json: page.lang"
+  },
+  "elements": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "DOM elements",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.counts.elements"
+  },
+  "dom_depth": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Maximum DOM depth",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.counts.max_depth"
+  },
+  "scripts": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "script elements",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.counts.scripts"
+  },
+  "scripts_external": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "script elements with src",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.counts.scripts_external"
+  },
+  "iframes": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "iframe elements",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.counts.iframes"
+  },
+  "images": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "img elements",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.counts.images"
+  },
+  "images_no_alt": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "img elements without alt",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.counts.images_no_alt"
+  },
+  "links": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "a[href] elements",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.counts.links"
+  },
+  "forms": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "form elements",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.counts.forms"
+  },
+  "shadow_hosts": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Elements with an open shadow root",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.counts.shadow_hosts"
+  },
+  "text_chars": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Visible text length (body.innerText)",
+   "x-unit": "chars",
+   "x-evidence": "meta.json: page.text_chars; text.txt.gz"
+  },
+  "text_words": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Whitespace-separated words in visible text",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.text_words"
+  },
+  "html_chars": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Length of the rendered HTML",
+   "x-unit": "chars",
+   "x-evidence": "meta.json: page.html_chars; page.html.gz"
+  },
+  "text_chars_per_kb": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Visible text characters per transferred kilobyte",
+   "x-unit": "ratio",
+   "x-evidence": "derived by isurvey/analyze.py"
+  },
+  "bytes_per_word": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "Transferred bytes per visible word",
+   "x-unit": "bytes",
+   "x-evidence": "derived by isurvey/analyze.py"
+  },
+  "meta_description": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "meta name=description present and non-empty",
+   "x-unit": "flag",
+   "x-evidence": "meta.json: page.meta.description"
+  },
+  "canonical": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "link rel=canonical present",
+   "x-unit": "flag",
+   "x-evidence": "meta.json: page.canonical"
+  },
+  "hreflang": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "link rel=alternate hreflang elements",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.hreflang_count"
+  },
+  "opengraph": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "OpenGraph meta tags",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.opengraph_count"
+  },
+  "jsonld_blocks": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "JSON-LD script blocks",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.jsonld"
+  },
+  "jsonld_types": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "@type values in JSON-LD",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.jsonld"
+  },
+  "microdata_items": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Elements with itemscope",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.microdata_items"
+  },
+  "feeds": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "RSS/Atom alternate links",
+   "x-unit": "count",
+   "x-evidence": "meta.json: page.feeds"
+  },
+  "robots_txt": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "robots.txt returned 200 and looks like robots rules",
+   "x-unit": "flag",
+   "x-evidence": "site.json: robots"
+  },
+  "robots_sitemaps": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Sitemap lines in robots.txt",
+   "x-unit": "count",
+   "x-evidence": "site.json: robots.sitemaps"
+  },
+  "sitemap_status": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "HTTP status of the sitemap fetch",
+   "x-unit": "count",
+   "x-evidence": "site.json: sitemap.status"
+  },
+  "sitemap_kind": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "urlset | sitemapindex | rss/atom | html | other | none",
+   "x-unit": "text",
+   "x-evidence": "site.json: sitemap.kind"
+  },
+  "sitemap_entries": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "<loc> entries in the first 512 KB of the sitemap",
+   "x-unit": "count",
+   "x-evidence": "site.json: sitemap.loc_count_in_first_512KB"
+  },
+  "security_txt": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "/.well-known/security.txt with a Contact line",
+   "x-unit": "flag",
+   "x-evidence": "site.json: security_txt"
+  },
+  "ads_txt": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "/ads.txt with at least one record",
+   "x-unit": "flag",
+   "x-evidence": "site.json: ads_txt"
+  },
+  "ads_txt_records": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Records in ads.txt",
+   "x-unit": "count",
+   "x-evidence": "site.json: ads_txt.records"
+  },
+  "legal_links": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Presence of links: privacy, terms, license, cookies, contact, about, accessibility, api",
+   "x-unit": "flag",
+   "x-evidence": "meta.json: page.legal_links"
+  },
+  "manifest": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "Web app manifest link present",
+   "x-unit": "flag",
+   "x-evidence": "meta.json: page.manifest"
+  },
+  "service_worker": {
+   "type": [
+    "boolean",
+    "null"
+   ],
+   "description": "Page controlled by a service worker",
+   "x-unit": "flag",
+   "x-evidence": "meta.json: page.service_worker_controlled"
+  },
+  "technologies": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Detected technologies: name -> {cats, confidence, evidence}",
+   "x-unit": "record",
+   "x-evidence": "signatures/technologies.json applied to HAR, headers, cookies, globals, meta, HTML"
+  },
+  "tech_categories": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "Categories of detected technologies",
+   "x-unit": "list",
+   "x-evidence": "derived by isurvey/analyze.py"
+  },
+  "challenge": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Bot challenge / block classifier: value, confidence, evidence, protection, captcha_widgets",
+   "x-unit": "record",
+   "x-evidence": "page.html.gz, meta.json"
+  },
+  "consent": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Consent banner classifier: value (banner|unclear|none|n/a), confidence, evidence, vendors",
+   "x-unit": "record",
+   "x-evidence": "text.txt.gz, technologies"
+  },
+  "wall": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "description": "Login / registration / paywall classifier: value, confidence, evidence",
+   "x-unit": "record",
+   "x-evidence": "text.txt.gz, meta.json"
+  }
+ }
+}

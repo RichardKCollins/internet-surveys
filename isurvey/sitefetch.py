@@ -145,3 +145,34 @@ def make_session(user_agent):
     s.headers["User-Agent"] = user_agent
     s.headers["Accept-Language"] = "en-US,en;q=0.8"
     return s
+
+
+EXIT_SERVICES = ["https://ifconfig.co/json", "https://www.cloudflare.com/cdn-cgi/trace"]
+
+
+def exit_info(session, timeout=15):
+    """Public exit IP and country of this machine, from one neutral lookup service.
+
+    Tries ifconfig.co first and Cloudflare's trace endpoint as a fallback. The
+    service used is recorded with the answer. Only the HTTP client is checked;
+    the browser goes out through the same machine network.
+    """
+    import datetime as dt
+    out = {"checked": dt.datetime.now().astimezone().isoformat(timespec="seconds")}
+    for url in EXIT_SERVICES:
+        try:
+            r = session.get(url, timeout=timeout, headers={"Accept": "application/json"})
+            if r.status_code != 200:
+                out.setdefault("errors", []).append(f"{url}: HTTP {r.status_code}")
+                continue
+            if url.endswith("/json"):
+                j = r.json()
+                out.update(service=url, ip=j.get("ip"), country=j.get("country"), country_iso=j.get("country_iso"),
+                           region=j.get("region_name"), city=j.get("city"), asn=j.get("asn"), asn_org=j.get("asn_org"))
+            else:
+                kv = dict(line.split("=", 1) for line in r.text.splitlines() if "=" in line)
+                out.update(service=url, ip=kv.get("ip"), country_iso=kv.get("loc"), colo=kv.get("colo"))
+            return out
+        except (requests.RequestException, ValueError) as e:
+            out.setdefault("errors", []).append(f"{url}: {type(e).__name__}")
+    return out

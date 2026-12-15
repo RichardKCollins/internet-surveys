@@ -110,6 +110,8 @@ PAGE_JS = r"""
       api: pick(/\bapi\b|developers?\b/i),
     },
     nav_timing: {
+      start_time: nav.startTime, redirect_start: nav.redirectStart, redirect_end: nav.redirectEnd,
+      fetch_start: nav.fetchStart, request_start: nav.requestStart,
       ttfb: nav.responseStart, response_end: nav.responseEnd,
       dom_interactive: nav.domInteractive, dom_content_loaded: nav.domContentLoadedEventEnd, load: nav.loadEventEnd,
       transfer_size: nav.transferSize, encoded_body: nav.encodedBodySize, decoded_body: nav.decodedBodySize,
@@ -128,6 +130,19 @@ PAGE_JS = r"""
 """
 
 log = logging.getLogger("isurvey")
+
+
+def git_commit():
+    """Commit of this tool's checkout, if it is a git checkout (recorded in survey.json)."""
+    import subprocess
+    try:
+        out = subprocess.run(["git", "rev-parse", "HEAD"], cwd=Path(__file__).resolve().parent.parent,
+                             capture_output=True, text=True, timeout=10)
+        dirty = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no"], cwd=Path(__file__).resolve().parent.parent,
+                               capture_output=True, text=True, timeout=10).stdout.strip()
+        return (out.stdout.strip() + ("+dirty" if dirty else "")) or None
+    except (OSError, subprocess.SubprocessError):
+        return None
 
 
 def read_url_list(path):
@@ -258,12 +273,24 @@ class Crawler:
             meta["wall_timings"] = timings
 
             if resp is not None:
-                chain = []
-                r = resp.request.redirected_from
-                while r is not None:
-                    chain.append(r.url)
-                    r = r.redirected_from
-                meta["redirect_chain"] = list(reversed(chain))
+                # Every hop of the main-document redirect chain, with status and timing.
+                hops = []
+                rq = resp.request
+                while rq is not None:
+                    hop = {"url": rq.url, "method": rq.method, "status": None, "location": None, "timing": None}
+                    try:
+                        rr = await rq.response()
+                        if rr is not None:
+                            hop["status"] = rr.status
+                            hop["location"] = (await rr.all_headers()).get("location")
+                        hop["timing"] = rq.timing
+                    except PWError as e:
+                        hop["error"] = str(e)[:200]
+                    hops.append(hop)
+                    rq = rq.redirected_from
+                hops.reverse()
+                meta["redirect_hops"] = hops
+                meta["redirect_chain"] = [h["url"] for h in hops[:-1]]
                 meta["status"] = resp.status
                 meta["status_text"] = resp.status_text
                 meta["main_headers"] = await resp.all_headers()
@@ -403,12 +430,14 @@ async def main_async(args):
                 survey = {
                     "survey_id": out.name,
                     "tool": "internet-surveys", "tool_version": __version__, "project_url": PROJECT_URL,
+                    "git_commit": git_commit(),
                     "started": dt.datetime.now().astimezone().isoformat(timespec="seconds"),
                     "runner": cfg["runner"],
                     "host": {"hostname": socket.gethostname(), "platform": platform.platform(),
                              "python": platform.python_version(), "cpus": os.cpu_count()},
                     "browser": {"name": "chromium (Playwright, headless)", "version": browser.version},
                     "user_agent": cr.ua, "http_user_agent": cr.http_ua,
+                    "network_exit": await asyncio.get_running_loop().run_in_executor(None, sitefetch.exit_info, cr.session),
                     "list": {"file": str(args.list), "name": list_name, "count": len(urls), **list_meta},
                     "crawl_settings": cfg["crawl"],
                     "license": "Data: CC BY 4.0",

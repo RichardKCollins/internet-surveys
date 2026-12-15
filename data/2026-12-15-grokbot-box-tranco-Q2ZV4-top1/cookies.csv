@@ -1,0 +1,4 @@
+survey_id,n,site,name,domain,party,organization,lifetime_days,secure,http_only,same_site,same_site_attribute,set_events
+2026-12-15-grokbot-box-tranco-Q2ZV4-top1,1,google.com,__Secure-STRP,.google.com,first,Google (Alphabet),0.003,True,True,Strict,strict,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top1,1,google.com,AEC,.google.com,first,Google (Alphabet),180.0,True,True,Lax,lax,1
+2026-12-15-grokbot-box-tranco-Q2ZV4-top1,1,google.com,NID,.google.com,first,Google (Alphabet),183.0,False,True,Lax,,3

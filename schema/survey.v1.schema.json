@@ -1,0 +1,81 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/RichardKCollins/internet-surveys/schema/survey.v1.schema.json",
+ "title": "Internet Surveys: survey metadata (survey.v1)",
+ "type": "object",
+ "required": [
+  "survey_id",
+  "tool",
+  "tool_version",
+  "started",
+  "runner",
+  "browser",
+  "user_agent",
+  "list",
+  "crawl_settings"
+ ],
+ "properties": {
+  "survey_id": {
+   "type": "string",
+   "description": "<date>-<runner>-<list>"
+  },
+  "tool": {
+   "type": "string"
+  },
+  "tool_version": {
+   "type": "string"
+  },
+  "project_url": {
+   "type": "string"
+  },
+  "git_commit": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Commit of the tool that ran the crawl, if known"
+  },
+  "started": {
+   "type": "string",
+   "description": "ISO 8601 with offset"
+  },
+  "finished": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "ISO 8601 with offset"
+  },
+  "runner": {
+   "type": "object",
+   "description": "Runner name, machine, network, location, notes (from config)"
+  },
+  "host": {
+   "type": "object",
+   "description": "hostname, platform, python, cpus"
+  },
+  "network_exit": {
+   "type": "object",
+   "description": "Exit IP lookup at start: service, ip, country, country_iso, region, city, asn, asn_org, checked"
+  },
+  "browser": {
+   "type": "object"
+  },
+  "user_agent": {
+   "type": "string"
+  },
+  "http_user_agent": {
+   "type": "string"
+  },
+  "list": {
+   "type": "object",
+   "description": "List file, name, count, and source metadata (e.g. tranco_list_id, ranks)"
+  },
+  "crawl_settings": {
+   "type": "object"
+  },
+  "license": {
+   "type": "string"
+  }
+ }
+}
