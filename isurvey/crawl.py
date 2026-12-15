@@ -430,7 +430,8 @@ class Crawler:
             allowed, why, origin = True, f"robots check failed: {e}", sitefetch.origin_of(url)
             site["robots_decision"] = why
         if self.c.get("respect_robots", True) and not allowed:
-            meta = {"n": n, "input_url": url, "ok": False, "skipped": "robots", "reason": why}
+            meta = {"n": n, "input_url": url, "ok": False, "skipped": "robots", "reason": why,
+                    "checked": dt.datetime.now().astimezone().isoformat(timespec="seconds")}
             self.err(n, url, f"skipped: {why}")
         else:
             meta = None

@@ -113,7 +113,9 @@ def main():
     rows = [["Page", hops],
             ["Why this site", f'Rank {rank} on <a href="{e(survey["list"].get("tranco_list_url", ""))}">Tranco list {e(survey["list"].get("tranco_list_id", ""))}</a>' if rank else "From the survey list"],
             ["When", f'{ct(meta.get("started"))} to {ct(meta.get("finished"))}' if meta.get("started") else
-             "Not recorded in meta.json (failed visit, engine before the fix); public DNS checked " + ct((r.get("dns_public") or {}).get("checked"))],
+             ("Not visited (robots.txt disallows our agent); robots.txt and DNS checked " + ct(meta.get("checked") or (r.get("dns_public") or {}).get("checked"))
+              if meta.get("skipped") == "robots" else
+              "Not recorded in meta.json (failed visit, engine before the fix); public DNS checked " + ct((r.get("dns_public") or {}).get("checked")))],
             ["Browser", f'{e(survey["browser"]["name"])} {e(survey["browser"]["version"])}; fresh profile; 1366×768; locale en-US; no clicks'],
             ["User agent", f'<code>{e(survey["user_agent"])}</code>'],
             ["Network", e(survey["runner"].get("network", "")) + f' Exit address checked at the start of the run with {e(ex.get("service", "?"))}: '

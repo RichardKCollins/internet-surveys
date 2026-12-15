@@ -253,7 +253,7 @@
   },
   "page_kind": {
    "type": "string",
-   "description": "content | empty | http-error | challenge | non-html | not-loaded",
+   "description": "content | empty | http-error | challenge | non-html | not-loaded | robots-excluded (not visited because robots.txt disallows our agent)",
    "x-unit": "text",
    "x-evidence": "derived by isurvey/analyze.py"
   },

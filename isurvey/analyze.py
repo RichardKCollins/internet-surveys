@@ -208,6 +208,9 @@ def classify_challenge(meta, html, text_chars, techs, n_requests):
     protection = [n for n, v in techs.items() if "Bot protection" in v["cats"]]
     captchas = [n for n, v in techs.items() if "CAPTCHA" in v["cats"]]
     if not meta.get("ok"):
+        if meta.get("skipped") == "robots":
+            return {"value": "n/a", "confidence": "high", "evidence": ["not visited: " + (meta.get("reason") or "robots.txt")],
+                    "protection": protection, "captcha_widgets": captchas}
         ev = [meta.get("error") or meta.get("skipped") or "no response"]
         if (meta.get("dns_public") or {}).get("has_address") is False:
             ev.append("public DNS has no A/AAAA address for the host")
@@ -357,7 +360,7 @@ def challenge_details(meta, html, text, ch, headers, challenge_html=""):
         vendor = next((WATCH_VENDOR[m] for m in watch.get("markers", []) if WATCH_VENDOR.get(m)), None)
     if watch and challenge_html:
         src_html = challenge_html
-    challenged = ch["value"] not in ("none", "not-loaded", "unclear-empty-page", "captcha-widget") or bool(watch)
+    challenged = ch["value"] not in ("none", "n/a", "not-loaded", "unclear-empty-page", "captcha-widget") or bool(watch)
     out = {"challenge_vendor": vendor if challenged else None,
            "challenge_type": (challenge_type(vendor, src_html, text) or ch["value"]) if challenged else None,
            "challenge_cleared": None, "challenge_held_ms": None,
@@ -690,7 +693,7 @@ def analyze_site(d: Path, sigs, orgs, survey_id="", hsts_preload=None):
     r.update(challenge_details(meta, html, text, ch, hdr, jl(d / "challenge.html.gz") if (d / "challenge.html.gz").exists() else ""))
     r["consent"] = classify_consent(text, techs, blocked)
     r["wall"] = classify_wall(meta, text, techs, blocked)
-    r["page_kind"] = ("not-loaded" if not meta.get("ok") else "challenge" if ch["value"] not in ("none", "unclear-empty-page", "captcha-widget")
+    r["page_kind"] = ("robots-excluded" if meta.get("skipped") == "robots" else "not-loaded" if not meta.get("ok") else "challenge" if ch["value"] not in ("none", "unclear-empty-page", "captcha-widget")
                       else "http-error" if (meta.get("status") or 0) >= 400 else
                       "non-html" if "html" not in (hdr.get("content-type") or "html") else
                       "empty" if (page.get("text_chars") or 0) < 50 else "content")

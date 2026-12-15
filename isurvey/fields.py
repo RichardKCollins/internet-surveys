@@ -30,7 +30,7 @@ FIELDS = [
     ("attempt", "integer", "count", "Attempt number that produced this record (1 = first try)", M + ": attempt"),
     ("dns_public", "object", "record", "Public DNS-over-HTTPS answers for the input host: resolver, a, aaaa, cname, rcode, has_address, checked", S + ": dns_public"),
     ("dns_public_has_address", "boolean", "flag", "Public DNS returned an A or AAAA address for the input host (null if not checked)", S + ": dns_public.has_address"),
-    ("page_kind", "string", "text", "content | empty | http-error | challenge | non-html | not-loaded", D),
+    ("page_kind", "string", "text", "content | empty | http-error | challenge | non-html | not-loaded | robots-excluded (not visited because robots.txt disallows our agent)", D),
     ("offsite_redirect", "boolean", "flag", "Final registrable domain differs from the input's", D),
     ("screenshot", "string", "text", "Path of the viewport screenshot (raw/<dir>/screenshot.png)", "screenshot.png"),
     # redirects

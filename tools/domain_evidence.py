@@ -22,6 +22,10 @@ import sys
 import requests
 import urllib3
 
+from isurvey.sitefetch import robots_decision
+
+AGENT_TOKEN = "InternetSurveys"
+
 urllib3.disable_warnings()
 UA = "InternetSurveys-evidence/0.1 (+https://github.com/RichardKCollins/internet-surveys)"
 S = requests.Session()
@@ -84,6 +88,18 @@ def probe(url):
         return {"url": url, "error": f"{type(e).__name__}: {str(e)[:160]}"}
 
 
+def robots_ok(host):
+    """Respect robots.txt for the HTTP probes, as the survey does (certificates and DNS are not fetches of pages)."""
+    try:
+        r = S.get(f"https://{host}/robots.txt", timeout=15)
+    except requests.RequestException:
+        return True, "robots.txt unreachable"
+    if r.status_code != 200:
+        return True, f"robots.txt HTTP {r.status_code}"
+    ok, rule = robots_decision(r.text, f"https://{host}/", AGENT_TOKEN)
+    return ok, rule
+
+
 def main():
     domain, out = sys.argv[1], sys.argv[2]
     hosts = [domain, "www." + domain] + sys.argv[3:]
@@ -109,7 +125,11 @@ def main():
     ev["plain_http_works"], ev["plain_http_control"] = any("status" in c for c in ctl), ctl
     for h in hosts:
         ev["certificates"].append(cert(h))
-        ev["http"] += [probe(f"http://{h}/"), probe(f"https://{h}/")]
+        ok, rule = robots_ok(h)
+        if ok:
+            ev["http"] += [probe(f"http://{h}/"), probe(f"https://{h}/")]
+        else:
+            ev["http"].append({"url": f"https://{h}/", "skipped": "robots.txt disallows / for our agent", "rule": rule})
     with open(out, "w", encoding="utf-8") as f:
         json.dump(ev, f, indent=1, ensure_ascii=False)
     print(out)

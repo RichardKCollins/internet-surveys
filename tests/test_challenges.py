@@ -65,5 +65,11 @@ class ChallengeVendorTests(unittest.TestCase):
         self.assertIn("public DNS has no A/AAAA address for the host", ch["evidence"])
 
 
+    def test_robots_skip_is_not_a_challenge(self):
+        meta = {"ok": False, "skipped": "robots", "reason": "disallowed by robots.txt (Disallow: /)"}
+        ch = classify_challenge(meta, "", 0, {}, 0)
+        self.assertEqual(ch["value"], "n/a")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -18,7 +18,7 @@ Generated from isurvey/fields.py by python -m isurvey.export --write-schema. Eve
 | attempt | integer | count | Attempt number that produced this record (1 = first try) | meta.json: attempt |
 | dns_public | object | record | Public DNS-over-HTTPS answers for the input host: resolver, a, aaaa, cname, rcode, has_address, checked | site.json: dns_public |
 | dns_public_has_address | boolean | flag | Public DNS returned an A or AAAA address for the input host (null if not checked) | site.json: dns_public.has_address |
-| page_kind | string | text | content / empty / http-error / challenge / non-html / not-loaded | derived by isurvey/analyze.py |
+| page_kind | string | text | content / empty / http-error / challenge / non-html / not-loaded / robots-excluded (not visited because robots.txt disallows our agent) | derived by isurvey/analyze.py |
 | offsite_redirect | boolean | flag | Final registrable domain differs from the input's | derived by isurvey/analyze.py |
 | screenshot | string | text | Path of the viewport screenshot (raw/<dir>/screenshot.png) | screenshot.png |
 | redirects | integer | count | Number of main-document redirects | meta.json: redirect_hops |

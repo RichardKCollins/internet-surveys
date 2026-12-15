@@ -1,0 +1,407 @@
+{
+ "domain": "facebook.com",
+ "checked": "2026-12-15T19:40:00+00:00",
+ "note": "Probes ran from the survey runner; DNS answers are from public DNS (dns.google), not the runner's resolver. Check plain_http_works: some runners cannot reach port 80 at all.",
+ "plain_http_works": false,
+ "rdap_domain": {
+  "url": "https://rdap.org/domain/facebook.com",
+  "status_code": 200,
+  "handle": "2320948_DOMAIN_COM-VRSN",
+  "name": "FACEBOOK.COM",
+  "country": null,
+  "range": null,
+  "events": [
+   {
+    "eventAction": "registration",
+    "eventDate": "1997-03-29T05:00:00Z"
+   },
+   {
+    "eventAction": "expiration",
+    "eventDate": "2034-03-30T04:00:00Z"
+   },
+   {
+    "eventAction": "last changed",
+    "eventDate": "2025-04-23T19:08:37Z"
+   },
+   {
+    "eventAction": "last update of RDAP database",
+    "eventDate": "2026-12-15T19:39:45Z"
+   }
+  ],
+  "status": [
+   "client delete prohibited",
+   "client transfer prohibited",
+   "client update prohibited",
+   "server delete prohibited",
+   "server transfer prohibited",
+   "server update prohibited"
+  ],
+  "nameservers": [
+   "A.NS.FACEBOOK.COM",
+   "B.NS.FACEBOOK.COM",
+   "C.NS.FACEBOOK.COM",
+   "D.NS.FACEBOOK.COM"
+  ],
+  "entities": [
+   {
+    "roles": [
+     "registrar"
+    ],
+    "fn": "RegistrarSafe, LLC",
+    "org": null,
+    "country": null
+   }
+  ],
+  "remarks": null
+ },
+ "dns": {
+  "facebook.com NS": {
+   "status": 0,
+   "answer": [
+    "c.ns.facebook.com.",
+    "d.ns.facebook.com.",
+    "a.ns.facebook.com.",
+    "b.ns.facebook.com."
+   ],
+   "authority": []
+  },
+  "facebook.com SOA": {
+   "status": 0,
+   "answer": [
+    "a.ns.facebook.com. dns.facebook.com. 4207849484 14400 1800 604800 300"
+   ],
+   "authority": []
+  },
+  "facebook.com MX": {
+   "status": 0,
+   "answer": [
+    "10 smtpin.vvv.facebook.com."
+   ],
+   "authority": []
+  },
+  "facebook.com TXT": {
+   "status": 0,
+   "answer": [
+    "zoom-domain-verification=ZOOM_verify_e6c41daeb8a04c56b2c1d1702e312f88",
+    "google-site-verification=sK6uY9x7eaMoEMfn3OILqwTFYgaNp4llmguKI-C3_iA",
+    "hubspot-developer-verification=MzQ2OTc4NWYtNDNmNS00ZmFlLWE3YTUtMDEwOTllNmEyYWZm",
+    "google-site-verification=wdH5DTJTc9AYNwVunSVFeK0hYDGUIEOGb-RReU6pJlY",
+    "v=spf1 redirect=_spf.facebook.com",
+    "google-site-verification=A2WZWCNQHrGV_TWwKh6KHY90tY0SHZo_RnyMJoDaG0s",
+    "facebook-domain-verification=y7isfmi3kzyg1r4wophh9vyb6pgbda",
+    "zoom-domain-verification=4b2ef4e1-6dee-4483-9869-9bef353fd147"
+   ],
+   "authority": []
+  },
+  "facebook.com CAA": {
+   "status": 0,
+   "answer": [
+    "0 issue \"digicert.com; account=271b0beda0771d006aa3a6c11b05187d456d6c239b46cb5241196095b09c92af\""
+   ],
+   "authority": []
+  },
+  "facebook.com A": {
+   "status": 0,
+   "answer": [
+    "57.144.218.1"
+   ],
+   "authority": []
+  },
+  "facebook.com AAAA": {
+   "status": 0,
+   "answer": [
+    "2a03:2880:f36d:1:face:b00c:0:25de"
+   ],
+   "authority": []
+  },
+  "facebook.com CNAME": {
+   "status": 0,
+   "answer": [],
+   "authority": [
+    "a.ns.facebook.com. dns.facebook.com. 4207849484 14400 1800 604800 300"
+   ]
+  },
+  "www.facebook.com A": {
+   "status": 0,
+   "answer": [
+    "star-mini.c10r.facebook.com.",
+    "57.145.2.1"
+   ],
+   "authority": []
+  },
+  "www.facebook.com AAAA": {
+   "status": 0,
+   "answer": [
+    "star-mini.c10r.facebook.com.",
+    "2a03:2880:f36d:1:face:b00c:0:25de"
+   ],
+   "authority": []
+  },
+  "www.facebook.com CNAME": {
+   "status": 0,
+   "answer": [
+    "star-mini.c10r.facebook.com."
+   ],
+   "authority": []
+  }
+ },
+ "ip_rdap": {
+  "2a03:2880:f36d:1:face:b00c:0:25de": {
+   "url": "https://rdap.org/ip/2a03:2880:f36d:1:face:b00c:0:25de",
+   "status_code": 200,
+   "handle": "2a03:2880::/29",
+   "name": "IE-FACEBOOK-201100822",
+   "country": "IE",
+   "range": [
+    "2a03:2880::",
+    "2a03:2887:ffff:ffff:ffff:ffff:ffff:ffff"
+   ],
+   "events": [
+    {
+     "eventAction": "registration",
+     "eventDate": "2015-09-24T12:59:37Z"
+    },
+    {
+     "eventAction": "last changed",
+     "eventDate": "2022-10-29T00:51:39Z"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "meta-mnt",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "administrative",
+      "technical"
+     ],
+     "fn": "Network Engineering",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Meta Platforms Ireland Limited",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "RIPE-NCC-HM-MNT",
+     "org": "ORG-NCC1-RIPE",
+     "country": null
+    },
+    {
+     "roles": [
+      "abuse"
+     ],
+     "fn": "RIPE DBM",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "57.144.218.1": {
+   "url": "https://rdap.org/ip/57.144.218.1",
+   "status_code": 200,
+   "handle": "57.141.0.0 - 57.149.255.255",
+   "name": "FB-BLOCK",
+   "country": "IE",
+   "range": [
+    "57.141.0.0",
+    "57.149.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "registration",
+     "eventDate": "2022-08-23T13:58:05Z"
+    },
+    {
+     "eventAction": "last changed",
+     "eventDate": "2023-06-23T09:09:37Z"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "meta-mnt",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "administrative",
+      "technical"
+     ],
+     "fn": "Network Engineering",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Meta Platforms Ireland Limited",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "RIPE-NCC-LEGACY-MNT",
+     "org": "ORG-NCC1-RIPE",
+     "country": null
+    },
+    {
+     "roles": [
+      "abuse"
+     ],
+     "fn": "RIPE DBM",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  },
+  "57.145.2.1": {
+   "url": "https://rdap.org/ip/57.145.2.1",
+   "status_code": 200,
+   "handle": "57.141.0.0 - 57.149.255.255",
+   "name": "FB-BLOCK",
+   "country": "IE",
+   "range": [
+    "57.141.0.0",
+    "57.149.255.255"
+   ],
+   "events": [
+    {
+     "eventAction": "registration",
+     "eventDate": "2022-08-23T13:58:05Z"
+    },
+    {
+     "eventAction": "last changed",
+     "eventDate": "2023-06-23T09:09:37Z"
+    }
+   ],
+   "status": [
+    "active"
+   ],
+   "nameservers": null,
+   "entities": [
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "meta-mnt",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "administrative",
+      "technical"
+     ],
+     "fn": "Network Engineering",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "Meta Platforms Ireland Limited",
+     "org": null,
+     "country": null
+    },
+    {
+     "roles": [
+      "registrant"
+     ],
+     "fn": "RIPE-NCC-LEGACY-MNT",
+     "org": "ORG-NCC1-RIPE",
+     "country": null
+    },
+    {
+     "roles": [
+      "abuse"
+     ],
+     "fn": "RIPE DBM",
+     "org": null,
+     "country": null
+    }
+   ],
+   "remarks": null
+  }
+ },
+ "certificates": [
+  {
+   "host": "facebook.com",
+   "tls": "TLSv1.3",
+   "openssl": [
+    "subject=C=US, ST=California, L=Menlo Park, O=Meta Platforms, Inc., CN=*.facebook.com",
+    "issuer=C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+    "notBefore=Sep 24 00:00:00 2026 GMT",
+    "notAfter=Dec 23 23:59:59 2026 GMT",
+    "serial=09758379EB8758724B449332F69A378B",
+    "X509v3 Subject Alternative Name: ",
+    "    DNS:*.facebook.com, DNS:*.facebook.net, DNS:*.fbcdn.net, DNS:*.fbsbx.com, DNS:*.m.facebook.com, DNS:*.messenger.com, DNS:*.xx.fbcdn.net, DNS:*.xy.fbcdn.net, DNS:*.xz.fbcdn.net, DNS:facebook.com, DNS:messenger.com"
+   ]
+  },
+  {
+   "host": "www.facebook.com",
+   "tls": "TLSv1.3",
+   "openssl": [
+    "subject=C=US, ST=California, L=Menlo Park, O=Meta Platforms, Inc., CN=*.facebook.com",
+    "issuer=C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+    "notBefore=Sep 24 00:00:00 2026 GMT",
+    "notAfter=Dec 23 23:59:59 2026 GMT",
+    "serial=09758379EB8758724B449332F69A378B",
+    "X509v3 Subject Alternative Name: ",
+    "    DNS:*.facebook.com, DNS:*.facebook.net, DNS:*.fbcdn.net, DNS:*.fbsbx.com, DNS:*.m.facebook.com, DNS:*.messenger.com, DNS:*.xx.fbcdn.net, DNS:*.xy.fbcdn.net, DNS:*.xz.fbcdn.net, DNS:facebook.com, DNS:messenger.com"
+   ]
+  }
+ ],
+ "http": [
+  {
+   "url": "https://facebook.com/",
+   "skipped": "robots.txt disallows / for our agent",
+   "rule": "Disallow: /"
+  },
+  {
+   "url": "https://www.facebook.com/",
+   "skipped": "robots.txt disallows / for our agent",
+   "rule": "Disallow: /"
+  }
+ ],
+ "plain_http_control": [
+  {
+   "url": "http://neverssl.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "url": "http://example.com/",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  }
+ ]
+}

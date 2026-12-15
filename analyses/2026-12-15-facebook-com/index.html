@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>facebook.com: closed to this survey by robots.txt, open to 19 named crawlers</title>
+<style>body{max-width:52em;margin:1em auto;padding:0 1em;font-family:sans-serif;line-height:1.5}table{border-collapse:collapse;margin:.5em 0 1em}th,td{border:1px solid #999;padding:2px 6px;text-align:left;vertical-align:top}td.n{text-align:right}img{max-width:100%;height:auto;border:1px solid #999}</style>
+</head>
+<body>
+<p>Internet Surveys · Analysis</p>
+<h1>facebook.com: closed to this survey by robots.txt, open to 19 named crawlers</h1>
+<p>Richard Collins, The Internet Foundation, with GrokBot · Written December 15, 2026 · Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>Part of <em>Internet Surveys</em>, an open tool that records what a page sends to a first-time visitor: a fresh browser, no history, no clicks, no consent given or refused. These are observations from one visit, to be checked, not verdicts. Broader surveys are a hope, not a promise. Sections marked <strong>Interpretation</strong> go beyond the measurements.</p>
+<nav><p>Contents</p><ol><li><a href="#org">The organization behind the page</a></li><li><a href="#domain">What this domain is and what a visitor gets</a></li><li><a href="#method">Method and conditions</a></li><li><a href="#openness">Openness: walls, challenges, consent</a></li><li><a href="#interpretation">Interpretation: the page and the business model</a></li><li><a href="#recommendations">Recommendations</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#files">Files and evidence</a></li></ol></nav>
+<h2 id="org">1. The organization behind the page</h2>
+<p><strong>Who.</strong> facebook.com is run by Meta Platforms, Inc. (Nasdaq: META) of Menlo Park, California. The evidence is direct (<a href="domain-evidence.json">domain-evidence.json</a>, checked Dec 15, 2026):</p>
+<ul>
+<li>The domain was registered in 1997 and is locked at both the registrar and the registry.</li>
+<li>It uses its own name servers (a–d.ns.facebook.com).</li>
+<li>Its certificate names "Meta Platforms, Inc., Menlo Park."</li>
+<li>Its addresses are registered to Meta's network engineering team.</li>
+</ul>
+<p><strong>Business model.</strong> "Substantially all" of Meta's revenue comes from "selling advertising placements" on Facebook, Instagram, Messenger, Threads and WhatsApp. Its second segment, Reality Labs (VR headsets and AI glasses), runs at a loss (<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">Meta Form 10-K for 2025</a>).</p>
+<p><strong>Financials.</strong></p>
+<ul>
+<li><strong>2025:</strong> revenue $201.0 billion (up 22%), operating income $83.3 billion, net income $60.5 billion. Headcount was 78,865 at year-end (<a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx">Q4 and full-year 2025 results, Jan 28, 2026</a>).</li>
+<li><strong>Third quarter of 2026:</strong> revenue $64.6 billion (up 26%), net income $9.9 billion. That quarter included a $9.89 billion charge for an August 2026 agreement with 52 state attorneys general over teen mental health litigation, which provides for payments of up to about $18.59 billion. Headcount was 66,775, down 15% from a year earlier (<a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">Q3 2026 results, Oct 21, 2026</a>).</li>
+<li><strong>Market capitalization:</strong> about $1.71 trillion (<a href="https://companiesmarketcap.com/meta-platforms/marketcap/">companiesmarketcap.com</a>, a secondary source, December 2026, read Dec 15, 2026).</li>
+</ul>
+<p><strong>Scale.</strong> 3.64 billion "daily active people" across Meta's apps on average in September 2026 (<a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">Q3 2026 results, Oct 21, 2026</a>).</p>
+<p><strong>Impact, positive and contested.</strong></p>
+<ul>
+<li><strong>Positive:</strong> free communication and publishing for billions of people, and an ad system that small businesses can use.</li>
+<li><strong>EU:</strong> on Apr 23, 2025 the European Commission fined Meta €200 million under the Digital Markets Act over its "pay or consent" model, which combined personal data across services for advertising (<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:C_202503466">Commission decision summary, DMA.100055</a>).</li>
+<li><strong>US antitrust:</strong> in November 2025 a federal judge rejected the FTC's case seeking to split off Instagram and WhatsApp (<a href="https://apnews.com/article/meta-antitrust-ftc-instagram-whatsapp-c36b941a372321e4ecd05e83e0db1678">AP, Nov 2025</a>).</li>
+<li><strong>Teen mental health:</strong> the 2026 state settlement above.</li>
+</ul>
+<p><strong>Mission and inferred motivation.</strong> The stated mission is "to build the future of human connection and the technology that makes it possible" (<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">Meta Form 10-K for 2025</a>). <em>Inference, not a stated fact:</em> an advertising business built on what people post and do inside its apps has strong reasons to keep that content behind its own login and terms. It lets in only the crawlers that send it traffic or previews, and keeps out the ones that would reuse the content elsewhere, including AI training.</p>
+<h2 id="domain">2. What this domain is and what a visitor gets</h2>
+<p><strong>What happened.</strong> The survey did not visit the page. The engine reads robots.txt first and follows RFC 9309. For any agent not named in it, facebook.com's robots.txt ends with <code>User-agent: *</code> / <code>Disallow: /</code>. Our crawler identifies itself as InternetSurveys, is not named, and so is excluded from every path. The result is recorded as <code>page_kind = robots-excluded</code>, not as a failure or a challenge.</p>
+<p>The survey also skipped the HTTP probes in the domain-evidence check, sitemap, security.txt and ads.txt, because all of them fall under <code>Disallow: /</code>. Public DNS, RDAP and the TLS certificate are not page fetches, and they were recorded.</p>
+<p><strong>What the policy says</strong> (<a href="robots-matrix.json">robots-matrix.json</a>: a policy table derived from the file, plus its size and SHA-256 hash; the file itself is not stored).</p>
+<ul>
+<li>The file is 50,849 bytes, 1,997 lines, with 52 user-agent groups.</li>
+<li>It opens with a notice: "Collection of data on Facebook through automated means is prohibited unless you have express written permission from Facebook…". It points to Meta's Automated Data Collection Terms. We did not open that page, because it is also under <code>Disallow: /</code> for us.</li>
+<li><strong>Root page allowed (19 named crawlers):</strong> search and link-preview crawlers from Google, Microsoft (Bing, msnbot), Apple, DuckDuckGo, Yahoo (Slurp), Seznam, Teoma, LinkedIn, Pinterest, Twitter/X, Telegram and Discord, Meta's own link previewer (facebookexternalhit), and the Screaming Frog SEO tool.</li>
+<li><strong>Disallowed everywhere (32 named agents plus everyone else):</strong>
+  <ul>
+  <li>every AI crawler and AI-assistant agent named, including GPTBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended, Amazonbot, CCBot, Bytespider, GrokBot and xAI-Grok, and Meta's own AI crawler, Meta-ExternalAgent;</li>
+  <li>a token named <code>__usage_ai-training</code>;</li>
+  <li>Yandex, Petal and Yeti (Naver), and uptime and SEO tools.</li>
+  </ul></li>
+</ul>
+<h2 id="method">3. Method and conditions</h2>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>Page</td><td>https://facebook.com/</td></tr>
+<tr><td>Why this site</td><td>Rank 5 on <a href="https://tranco-list.eu/list/Q2ZV4/1000000">Tranco list Q2ZV4</a></td></tr>
+<tr><td>When</td><td>Not visited (robots.txt disallows our agent); robots.txt and DNS checked Dec 15, 2026 1:39:12 PM CST</td></tr>
+<tr><td>Browser</td><td>chromium (Playwright, headless) 160.0.8195.19; fresh profile; 1366×768; locale en-US; no clicks</td></tr>
+<tr><td>User agent</td><td><code>Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36 InternetSurveys/0.1.0 (+https://github.com/RichardKCollins/internet-surveys)</code></td></tr>
+<tr><td>Network</td><td>Datacenter-style network, likely behind a proxy with synthetic DNS (198.18.x.x addresses). Timings and challenge rates are NOT representative of home users. Exit address checked at the start of the run with https://ifconfig.co/json: United States (Texas), AS13335 CLOUDFLARENET. <strong>Not representative of a home user.</strong></td></tr>
+<tr><td>Sample</td><td>One visit, one page, one moment</td></tr>
+<tr><td>Tool</td><td>internet-surveys 0.1.0, commit <code>487338794142</code></td></tr>
+<tr><td>Survey data</td><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/compare.html">compare.html</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.jsonl">results.jsonl</a> (record n=5)</td></tr>
+</table>
+<h2 id="openness">4. Openness: walls, challenges, consent</h2>
+<table>
+<tr><th>Classifier</th><th>Result (confidence)</th><th>Evidence</th></tr>
+<tr><td>Login / registration / paywall</td><td><strong>n/a</strong> (high)</td><td>page blocked or not loaded</td></tr>
+<tr><td>Bot challenge or block</td><td><strong>n/a</strong> (high)</td><td>not visited: disallowed by robots.txt (Disallow: /)</td></tr>
+<tr><td>Consent banner</td><td><strong>n/a</strong> (high)</td><td>page blocked or not loaded</td></tr>
+</table>
+<p>Page kind: <strong>robots-excluded</strong>; HTTP status None.</p>
+<table>
+<tr><th>Challenge detail</th><th>Value</th></tr>
+<tr><td>Challenge vendor</td><td>—</td></tr>
+<tr><td>Challenge type</td><td>—</td></tr>
+<tr><td>Cleared by itself</td><td>—</td></tr>
+<tr><td>Held (ms)</td><td>—</td></tr>
+<tr><td>Ray ID or similar</td><td>—</td></tr>
+<tr><td>Vendor names visible</td><td>—</td></tr>
+<tr><td>Share of visible text naming a vendor</td><td>—</td></tr>
+<tr><td>Share of first screen naming a vendor</td><td>—</td></tr>
+</table>
+<p>— means not applicable, or not recorded by the engine version used for this crawl.</p>
+<p>Not measured: the page was not visited. In structural terms facebook.com is <strong>closed to unnamed automated visitors by policy</strong>, before any login wall or challenge comes into play. A human visitor's experience (login prompt, cookie banner, trackers) was not observed, and this survey will not observe it unless Meta grants permission.</p>
+<h2 id="interpretation">5. Interpretation: the page and the business model</h2>
+<p><strong>Interpretation.</strong> The following connects the measurements to the organization's business model. It is reasoning, not measurement.</p>
+<ul>
+<li><strong>A list of who may read.</strong> The robots file works as a whitelist. Crawlers that bring visitors or render link previews (search engines and social apps) are allowed. Everything that might reuse content without sending traffic back, especially AI training and AI agents, is refused, including Meta's own AI crawler on this domain. That fits a business whose ad revenue depends on people coming to its apps. It is the publisher-side counterpart to the gatekeeper question in the Cloudflare analysis: here the site itself sets the access policy, in a public file. This is interpretation.</li>
+<li><strong>Research access.</strong> Independent measurement of the world's largest social site requires written permission. Researchers who want to describe how Meta presents itself to a first-time visitor must ask, use Meta's own research programs, or use manual browsing.</li>
+<li><strong>Respecting the file is a choice.</strong> robots.txt is a request, not a technical barrier. This survey treats it as binding, so the result here records a policy, not a measurement of the page.</li>
+</ul>
+<h2 id="recommendations">6. Recommendations</h2>
+<ul>
+<li><strong>For Meta:</strong> allow non-commercial, rate-limited measurement of public entry pages (/, /privacy/policy/, /help/) by declared research crawlers. Publish security.txt at a path that robots.txt allows (it is currently excluded along with everything else).</li>
+<li><strong>For this project:</strong> keep honoring robots.txt, and record exclusion as a first-class result (now <code>robots-excluded</code>). Track the robots policy table over time: it changes as Meta adds and removes named agents. If Richard wants a human-visit record of facebook.com, do it manually and label it as such.</li>
+</ul>
+<h2 id="limitations">7. Limitations</h2>
+<ul><li>One sample: one visit, from one network, at one moment.</li><li>Transferred bytes are compressed bodies as Playwright's HAR reports them; HTTP header bytes are not counted.</li><li>The exit was a datacenter-style network (CLOUDFLARENET, United States). Timings, consent and bot treatment can differ at home and in other countries.</li><li>Organization ownership comes from an editable hand-made map; domains not in it count as other or unknown organizations.</li><li>Request bodies are not stored, so what beacons carried in their bodies is unknown.</li><li>JavaScript coverage is for the main frame only and counts characters.</li><li><strong>Not visited.</strong> Nothing about the page itself (weight, cookies, trackers, consent) was measured.</li>
+<li><strong>Policy table.</strong> It covers 11 sample paths for each named agent, matched under RFC 9309, the same matcher the engine uses. Real crawlers may interpret edge cases differently.</li>
+<li><strong>Box network.</strong> DNS and certificate checks came from this box, which exits via Cloudflare AS13335.</li></ul>
+<h2 id="files">8. Files and evidence</h2>
+<table>
+<tr><th>File</th><th>What it is</th></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/survey.json">survey.json</a></td><td>Survey metadata: time, list, browser, user agent, exit network</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.jsonl">results.jsonl</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/results.parquet">results.parquet</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/survey.sqlite">survey.sqlite</a></td><td>Canonical record and derived tables</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0005-facebook.com/har.json.gz">raw/0005-facebook.com/har.json.gz</a></td><td>Every request and response header (bodies omitted)</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0005-facebook.com/meta.json">meta.json</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/raw/0005-facebook.com/site.json">site.json</a></td><td>Page record; robots.txt, sitemap, security.txt, ads.txt fetches</td></tr>
+<tr><td><a href="robots-matrix.json">robots-matrix.json</a></td><td>facebook.com robots.txt as a policy table: size, SHA-256, notice, 52 agent groups, allowed/disallowed for 11 sample paths (python tools/robots_matrix.py)</td></tr>
+<tr><td><a href="domain-evidence.json">domain-evidence.json</a></td><td>RDAP, public DNS, IP registry and TLS certificates for facebook.com and www; HTTP probes skipped because robots.txt disallows them</td></tr>
+</table>
+<p>The raw/ folder stays on the machine that ran the survey and is not in git, because it holds copies of a third-party page.</p>
+<footer><p>Internet Surveys, The Internet Foundation. Text and data: CC BY 4.0. Code: MIT. The screenshot is a copy of the site's page, kept for review; its content belongs to the site.</p></footer>
+</body>
+</html>
