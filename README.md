@@ -37,15 +37,26 @@ to \`review.csv\` for a person to decide.
     # Option B: your own list, one URL or domain per line, # for comments
     python -m isurvey.crawl --list mysites.txt --config config.toml
 
-    # then, any number of times:
-    python -m isurvey.analyze data/<survey-id>
-    python -m isurvey.report  data/<survey-id>     # writes report.md and report.html
+    # then, any number of times (no network needed except hstscheck):
+    python -m isurvey.hstscheck data/<survey-id>   # optional: Chromium HSTS preload list check
+    python -m isurvey.analyze data/<survey-id>     # results.jsonl (validated) + review.csv
+    python -m isurvey.export  data/<survey-id>     # Parquet, SQLite, CSV tables
+    python -m isurvey.compare data/<survey-id>     # compare.html: sortable, filterable table of all sites
+    python -m isurvey.report  data/<survey-id>     # report.md and report.html summary
 
 Useful flags for \`crawl\`: \`--limit N\` (first N URLs), \`--concurrency N\`,
 \`--runner NAME\`, \`--resume data/<survey-id>\` (continue an interrupted run;
 finished sites are skipped).
 
 Tests: \`python -m unittest discover -s tests\` (offline) and \`tests/smoke.sh\` (3 live sites).
+
+## Data formats
+
+The canonical, lossless data is results.jsonl (one JSON record per site) with survey.json, both
+validated against versioned JSON Schemas in [schema/](schema/). Parquet files, an SQLite database, CSV and
+compare.html are generated from it for people and tools that compare many sites. See
+[docs/DATA-FORMATS.md](docs/DATA-FORMATS.md) (with DuckDB and SQLite examples) and [docs/FIELDS.md](docs/FIELDS.md)
+(every field with its type, unit, description and evidence path).
 
 ## What gets saved
 

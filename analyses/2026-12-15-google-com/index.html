@@ -8,56 +8,28 @@
 <meta name="author" content="Richard Collins, The Internet Foundation, with GrokBot">
 <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
 <style>
-:root{--ink:#1f2328;--muted:#59636e;--line:#d0d7de;--bg:#fff;--soft:#f6f8fa;--accent:#3b6ea5;--warn:#9a6700}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
-main{max-width:860px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
-h1,h2,h3,table,figcaption,.meta,nav,.note,code,.pill{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-h1{font-size:2rem;line-height:1.2;margin:.2rem 0 .6rem}
-h2{font-size:1.35rem;margin:2.6rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--line)}
-h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
-.meta{color:var(--muted);font-size:.92rem}
-.kicker{font-family:system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;color:var(--accent);font-weight:600}
-nav{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:.8rem 1.1rem;font-size:.92rem;margin:1.5rem 0}
-nav ol{margin:.3rem 0 0;padding-left:1.2rem;columns:2}
-a{color:var(--accent)}
-table{border-collapse:collapse;width:100%;font-size:.88rem;margin:.6rem 0 1.2rem}
-th,td{border:1px solid var(--line);padding:.35rem .55rem;text-align:left;vertical-align:top}
-th{background:var(--soft);font-weight:600}
-td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
-code{font-size:.84em;background:var(--soft);padding:.05em .3em;border-radius:4px;word-break:break-word}
-figure{margin:1.2rem 0}
-figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
-figcaption{font-size:.85rem;color:var(--muted);margin-top:.3rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7rem;margin:1rem 0}
-.card{border:1px solid var(--line);border-radius:8px;padding:.7rem .9rem;background:var(--soft);font-family:system-ui,sans-serif}
-.card b{display:block;font-size:1.35rem}
-.card span{font-size:.82rem;color:var(--muted)}
-.note{font-size:.9rem;background:#fff8e6;border-left:4px solid var(--warn);padding:.6rem .9rem;margin:1rem 0}
-.rec{border-left:4px solid var(--accent);padding:.2rem 0 .2rem .9rem;margin:1rem 0}
-.rec p{margin:.25rem 0}
-.ev{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted)}
-footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted);font-family:system-ui,sans-serif}
-@media (max-width:640px){nav ol{columns:1}body{font-size:16px}}
+body{max-width:52em;margin:1em auto;padding:0 1em;font-family:sans-serif;line-height:1.5}
+table{border-collapse:collapse;margin:.5em 0 1em}th,td{border:1px solid #999;padding:2px 6px;text-align:left;vertical-align:top}
+td.n,th.n{text-align:right}img,svg{max-width:100%;height:auto}
 </style>
 </head>
 <body>
 <main>
-<p class="kicker">Internet Surveys · Analysis</p>
+<p>Internet Surveys · Analysis</p>
 <h1>One visit to google.com: what a first-time visitor receives (Dec 15, 2026)</h1>
-<p class="meta">Richard Collins, The Internet Foundation, with GrokBot · Written December 15, 2026 · Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>Richard Collins, The Internet Foundation, with GrokBot · Written December 15, 2026 · Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
 
 <p>This is the first written analysis from <em>Internet Surveys</em>, an open tool that records what a web page sends to a visitor who has never been there before. A browser with no history, no cookies and no logins loaded the page, clicked nothing, and saved everything it received. This page describes one such visit to <code>google.com</code>, the first domain on the Tranco top-sites list.</p>
 <p>These are observations from one visit. They are meant to be checked, not taken as verdicts. Broader surveys of the top 100 sites and other lists are a hope, not a promise. They will run once the tool has been tested on home connections.</p>
 
-<div class="cards">
- <div class="card"><b>30</b><span>requests</span></div>
- <div class="card"><b>893 KB</b><span>transferred (compressed bodies)</span></div>
- <div class="card"><b>2.5 MB</b><span>after decompression</span></div>
- <div class="card"><b>23</b><span>visible words</span></div>
- <div class="card"><b>63%</b><span>of JavaScript never ran</span></div>
- <div class="card"><b>3</b><span>cookies set before any choice</span></div>
-</div>
+<ul>
+<li><b>30</b> requests</li>
+<li><b>893 KB</b> transferred (compressed bodies)</li>
+<li><b>2.5 MB</b> after decompression</li>
+<li><b>23</b> visible words</li>
+<li><b>63%</b> of JavaScript never ran</li>
+<li><b>3</b> cookies set before any choice</li>
+</ul>
 
 <nav aria-label="Contents"><strong>Contents</strong>
 <ol>
@@ -80,6 +52,8 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <img src="screenshot-google-com.png" width="1366" height="768" alt="Screenshot of the Google home page as the survey browser saw it: logo, search box, two buttons, a few links, no cookie banner.">
 <figcaption>What the survey browser saw at 1366×768 after the page settled: no banner, no challenge, no login prompt. Copy of <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/screenshot.png">raw/0001-google.com/screenshot.png</a>.</figcaption>
 </figure>
+
+<p>A second visit to google.com, made with the improved engine, is part of the <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/compare.html">Tranco top-5 survey</a>. This page describes only the first visit.</p>
 
 <h2 id="method">1. Method and conditions</h2>
 <table>
@@ -106,7 +80,24 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <tr><td>ping (beacons)</td><td class="n">9</td><td class="n">1,991</td><td class="n">0</td></tr>
 <tr><th>Total</th><th class="n">30</th><th class="n">892,562</th><th class="n">2,516,046</th></tr>
 </table>
-<figure><img src="bytes-decoded.svg" alt="Bar chart: decoded bytes by request type; script dominates at 2,261,906 bytes."><figcaption>Decoded bytes by request type, drawn from the HAR by make_figures.py.</figcaption></figure>
+<figure><svg role="img" aria-label="Bar chart: decoded bytes by request type; script dominates at 2,261,906 bytes." xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" font-family="system-ui,sans-serif" font-size="13">
+<text x="0" y="18" font-weight="600" font-size="14">Bytes after decompression by request type</text>
+<text x="112" y="49" text-anchor="end">script</text>
+<rect x="120" y="36" width="370.0" height="18" fill="#7a9cc6"/>
+<text x="496.0" y="49">2,261,906 B</text>
+<text x="112" y="79" text-anchor="end">document</text>
+<rect x="120" y="66" width="35.3" height="18" fill="#7a9cc6"/>
+<text x="161.3" y="79">215,546 B</text>
+<text x="112" y="109" text-anchor="end">fetch/xhr</text>
+<rect x="120" y="96" width="4.2" height="18" fill="#7a9cc6"/>
+<text x="130.2" y="109">25,763 B</text>
+<text x="112" y="139" text-anchor="end">stylesheet</text>
+<rect x="120" y="126" width="2.1" height="18" fill="#7a9cc6"/>
+<text x="128.1" y="139">12,831 B</text>
+<text x="112" y="169" text-anchor="end">ping</text>
+<rect x="120" y="156" width="1.0" height="18" fill="#7a9cc6"/>
+<text x="127.0" y="169">0 B</text>
+</svg><figcaption>Decoded bytes by request type, drawn from the HAR by make_figures.py.</figcaption></figure>
 <table>
 <tr><th>Measure</th><th class="n">Value</th></tr>
 <tr><td>JavaScript, transferred (by MIME type, including 1 script fetched by XHR)</td><td class="n">813,996 B, 91.2% of all bytes</td></tr>
@@ -117,7 +108,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <tr><td>Rendered HTML</td><td class="n">255,379 characters, 357 elements, 43 style blocks</td></tr>
 <tr><td>Bytes per visible word</td><td class="n">38,807 transferred; 109,393 decoded</td></tr>
 </table>
-<p class="ev">"Never executed" comes from Chromium's precise code coverage for the main frame, measured in characters. Code that runs later, after a click or a keystroke, counts as unused here. That is normal for a search box, so the figure measures what the first view needs, not waste in the absolute sense.</p>
+<p>"Never executed" comes from Chromium's precise code coverage for the main frame, measured in characters. Code that runs later, after a click or a keystroke, counts as unused here. That is normal for a search box, so the figure measures what the first view needs, not waste in the absolute sense.</p>
 
 <h2 id="timing">3. Timing</h2>
 <table>
@@ -132,7 +123,24 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <tr><td>Long tasks (2) blocking the main thread</td><td class="n">347 total</td></tr>
 <tr><td>Cumulative layout shift</td><td class="n">0</td></tr>
 </table>
-<figure><img src="timeline.svg" alt="Bar chart of page milestones: TTFB 294, first paint 472, LCP 480, DOM ready 805, load 1102 ms."><figcaption>Milestones from the browser's own timing APIs. A datacenter network was used, so absolute times will differ at home.</figcaption></figure>
+<figure><svg role="img" aria-label="Bar chart of page milestones: TTFB 294, first paint 472, LCP 480, DOM ready 805, load 1102 ms." xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" font-family="system-ui,sans-serif" font-size="13">
+<text x="0" y="18" font-weight="600" font-size="14">Page timeline (ms from navigation start)</text>
+<text x="112" y="49" text-anchor="end">TTFB</text>
+<rect x="120" y="36" width="98.7" height="18" fill="#a5713b"/>
+<text x="224.7" y="49">294 ms</text>
+<text x="112" y="79" text-anchor="end">First paint</text>
+<rect x="120" y="66" width="158.5" height="18" fill="#a5713b"/>
+<text x="284.5" y="79">472 ms</text>
+<text x="112" y="109" text-anchor="end">LCP</text>
+<rect x="120" y="96" width="161.2" height="18" fill="#a5713b"/>
+<text x="287.2" y="109">480 ms</text>
+<text x="112" y="139" text-anchor="end">DOM ready</text>
+<rect x="120" y="126" width="270.3" height="18" fill="#a5713b"/>
+<text x="396.3" y="139">805 ms</text>
+<text x="112" y="169" text-anchor="end">Load</text>
+<rect x="120" y="156" width="370.0" height="18" fill="#a5713b"/>
+<text x="496.0" y="169">1,102 ms</text>
+</svg><figcaption>Milestones from the browser's own timing APIs. A datacenter network was used, so absolute times will differ at home.</figcaption></figure>
 <p>By ordinary web measures this page is fast. Content was painted in under half a second, and nothing moved after it appeared.</p>
 
 <h2 id="cookies">4. Cookies set before any choice</h2>
@@ -145,7 +153,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 </table>
 <p>One localStorage key was also written. No third-party cookies were set.</p>
 <p><code>NID</code> is a long-lived identifier cookie. It was sent without the <code>Secure</code> attribute, so the browser may send it over plain HTTP to any google.com host that is not forced to HTTPS (see <a href="#security">section 6</a>). It also has no <code>SameSite</code> attribute.</p>
-<p class="note">Correction to the earlier short summary: it said "none are session cookies", which is true, but it made all three sound long-lived. <code>__Secure-STRP</code> expires five minutes after it is set. The long-lived ones are <code>NID</code> (183 days) and <code>AEC</code> (180 days).</p>
+<p>Correction to the earlier short summary: it said "none are session cookies", which is true, but it made all three sound long-lived. <code>__Secure-STRP</code> expires five minutes after it is set. The long-lived ones are <code>NID</code> (183 days) and <code>AEC</code> (180 days).</p>
 
 <h2 id="telemetry">5. Telemetry requests</h2>
 <p>Eleven of the 30 requests were measurement beacons. Together they transferred 2,957 bytes.</p>
@@ -209,11 +217,11 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 
 <h2 id="recommendations">10. Recommendations to the domain owners</h2>
 <p>Offered as suggestions to consider, each tied to its evidence above.</p>
-<div class="rec"><p><strong>Ship less JavaScript for a minimal first view.</strong> About 2.27 MB of decoded JavaScript (813,996 bytes on the wire) arrives for 23 words, and 63% of the parsed script did not run. Loading the search-assist code when the box is focused would shrink the first visit.</p><p class="ev">Evidence: <a href="#weight">section 2</a>; coverage in meta.json.</p></div>
-<div class="rec"><p><strong>Ask before setting long-lived cookies, and mark every cookie Secure.</strong> <code>NID</code> (183 days) and <code>AEC</code> (180 days) are set before any choice. <code>NID</code> lacks <code>Secure</code> and <code>SameSite</code>, and it is re-issued three times in one visit.</p><p class="ev">Evidence: <a href="#cookies">section 4</a>; Set-Cookie headers in har.json.gz.</p></div>
-<div class="rec"><p><strong>Document the telemetry.</strong> Eleven beacons (gen_204, client_204, play.google.com/log) are a normal part of the page. A short public description of what they carry and how long it is kept would let visitors and researchers understand them.</p><p class="ev">Evidence: <a href="#telemetry">section 5</a>.</p></div>
-<div class="rec"><p><strong>Add basic page metadata and structured data.</strong> A meta description, a canonical link and a small JSON-LD <code>WebSite</code> block with a <code>SearchAction</code> would describe the page to machines in the open formats Google itself recommends to others.</p><p class="ev">Evidence: <a href="#machine">section 7</a>.</p></div>
-<div class="rec"><p><strong>Finish the security headers.</strong> Since neither google.com nor www.google.com is HSTS-preloaded, an HSTS header on these responses is what would protect a returning visitor who types <code>google.com</code>, and would protect the non-Secure <code>NID</code> cookie. Moving the CSP from report-only to enforced, and adding <code>X-Content-Type-Options: nosniff</code> and a <code>Referrer-Policy</code>, would complete the set.</p><p class="ev">Evidence: <a href="#security">section 6</a>.</p></div>
+<div><p><strong>Ship less JavaScript for a minimal first view.</strong> About 2.27 MB of decoded JavaScript (813,996 bytes on the wire) arrives for 23 words, and 63% of the parsed script did not run. Loading the search-assist code when the box is focused would shrink the first visit.</p><p>Evidence: <a href="#weight">section 2</a>; coverage in meta.json.</p></div>
+<div><p><strong>Ask before setting long-lived cookies, and mark every cookie Secure.</strong> <code>NID</code> (183 days) and <code>AEC</code> (180 days) are set before any choice. <code>NID</code> lacks <code>Secure</code> and <code>SameSite</code>, and it is re-issued three times in one visit.</p><p>Evidence: <a href="#cookies">section 4</a>; Set-Cookie headers in har.json.gz.</p></div>
+<div><p><strong>Document the telemetry.</strong> Eleven beacons (gen_204, client_204, play.google.com/log) are a normal part of the page. A short public description of what they carry and how long it is kept would let visitors and researchers understand them.</p><p>Evidence: <a href="#telemetry">section 5</a>.</p></div>
+<div><p><strong>Add basic page metadata and structured data.</strong> A meta description, a canonical link and a small JSON-LD <code>WebSite</code> block with a <code>SearchAction</code> would describe the page to machines in the open formats Google itself recommends to others.</p><p>Evidence: <a href="#machine">section 7</a>.</p></div>
+<div><p><strong>Finish the security headers.</strong> Since neither google.com nor www.google.com is HSTS-preloaded, an HSTS header on these responses is what would protect a returning visitor who types <code>google.com</code>, and would protect the non-Secure <code>NID</code> cookie. Moving the CSP from report-only to enforced, and adding <code>X-Content-Type-Options: nosniff</code> and a <code>Referrer-Policy</code>, would complete the set.</p><p>Evidence: <a href="#security">section 6</a>.</p></div>
 <h3>What is already good</h3>
 <ul>
 <li>Fast: content painted in under half a second, with no layout shift.</li>
@@ -250,7 +258,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/page.html.gz">raw/…/page.html.gz</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/text.txt.gz">text.txt.gz</a></td><td>Rendered HTML and visible text</td></tr>
 <tr><td><a href="figures.json">figures.json</a> · <a href="make_figures.py">make_figures.py</a></td><td>The numbers and charts on this page, recomputed from the raw files</td></tr>
 </table>
-<p class="ev">The <code>raw/</code> folder is kept on the machine that ran the survey and is not stored in git, because it holds copies of a third-party page. Those links work in a local copy of the repository.</p>
+<p>The <code>raw/</code> folder is kept on the machine that ran the survey and is not stored in git, because it holds copies of a third-party page. Those links work in a local copy of the repository.</p>
 
 <footer>
 <p>Part of <strong>Internet Surveys</strong> by The Internet Foundation. Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: MIT. The screenshot is a copy of Google's page, kept for review; its content belongs to Google.</p>

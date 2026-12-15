@@ -19,6 +19,8 @@ These are observations from one visit. They are meant to be checked, not taken a
 
 *What the survey browser saw at 1366×768 after the page settled: no banner, no challenge, no login prompt. Copy of [raw/0001-google.com/screenshot.png](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/screenshot.png).*
 
+A second visit to google.com, made with the improved engine, is part of the [Tranco top-5 survey](../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top5/compare.html). This page describes only the first visit.
+
 ## 1. Method and conditions
 
 | Item | Value |

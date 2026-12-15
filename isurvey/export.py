@@ -79,7 +79,14 @@ def write_schema():
     (ROOT / "schema").mkdir(exist_ok=True)
     (ROOT / "schema/site-result.v1.schema.json").write_text(json.dumps(json_schema(), indent=1), encoding="utf-8")
     (ROOT / "schema/survey.v1.schema.json").write_text(json.dumps(SURVEY_SCHEMA, indent=1), encoding="utf-8")
-    print("wrote schema/site-result.v1.schema.json and schema/survey.v1.schema.json")
+    lines = ["# Fields of a site result (site-result.v1)", "",
+             "Generated from isurvey/fields.py by python -m isurvey.export --write-schema. Every field is present in every record; null means not measured.", "",
+             "| Field | Type | Unit | Description | Evidence (in raw/<dir>/) |", "|---|---|---|---|---|"]
+    for name, typ, unit, desc, ev in FIELDS:
+        lines.append(f"| {name} | {typ} | {unit} | {desc.replace('|', '/')} | {ev.replace('|', '/')} |")
+    (ROOT / "docs").mkdir(exist_ok=True)
+    (ROOT / "docs/FIELDS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print("wrote schema/site-result.v1.schema.json, schema/survey.v1.schema.json, docs/FIELDS.md")
 
 
 def build_tables(out: Path):
