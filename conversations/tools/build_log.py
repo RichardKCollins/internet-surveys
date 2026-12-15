@@ -135,7 +135,7 @@ def build(ev, args):
     ph = json.load(open(args.placeholders)) if args.placeholders else []
     order = list(ev)
     for p in ph:
-        pe = {'kind': 'placeholder', 'when': dt.datetime.fromisoformat(p['when']), 'tag': p.get('tag'), 'text': p['text']}
+        pe = {'kind': 'placeholder', 'when': dt.datetime.fromisoformat(p['when']), 'tag': p.get('tag'), 'text': p['text'], 'note': p.get('note', '')}
         idx = max([i for i, e in enumerate(order) if e['when'] <= pe['when']] or [-1])
         order.insert(idx + 1, pe)
     ev = order
@@ -161,7 +161,7 @@ def build(ev, args):
             counts['Richard Collins'] += 1
             if e['kind'] == 'user' and e.get('card_answer'): counts['card answers'] += 1
             body.append(f"### {a}**Richard Collins** · {fmt(e['when'])}\n")
-            body.append(quote(e['text']) if e['kind'] == 'user' else f"*{e['text']}*")
+            body.append(quote(e['text']) + (f"\n\n*{e['note']}*" if e.get('note') else '') if e['kind'] in ('user', 'placeholder') and e.get('note', None) is not None else quote(e['text']))
         elif e['kind'] == 'card':
             counts['Grok Bot'] += 1; counts['cards'] += 1
             body.append(f"### {a}Grok Bot · {fmt(e['when'])}\n")
@@ -236,7 +236,7 @@ def main():
     limits = open(args.limits).read().strip() if args.limits else ''
     dec = decisions_md(sel2, args.decisions)
     nph = sum(1 for e in sel2 if e['kind'] == 'placeholder')
-    summary = (f"- Richard Collins: {counts['Richard Collins']} messages, of which {counts['card answers']} answered a card" + (f" and {nph} is a placeholder because its text is missing from the export" if nph else '') + "\n"
+    summary = (f"- Richard Collins: {counts['Richard Collins']} messages, of which {counts['card answers']} answered a card" + (f" and {nph} was recovered from Grok Bot's conversation summary because it is missing from the raw export" if nph else '') + "\n"
                f"- Grok Bot: {counts['Grok Bot']} messages, of which {counts['cards']} are question cards\n"
                f"- Time range: {fmt(first)} to {fmt(last)}\n"
                f"- Messages the record shows as failed (excluded, kept in the appendix): {len(failed)}")
