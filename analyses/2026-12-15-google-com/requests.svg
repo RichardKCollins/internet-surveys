@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" font-family="system-ui,sans-serif" font-size="13">
+<text x="0" y="18" font-weight="600" font-size="14">Requests by type</text>
+<text x="112" y="49" text-anchor="end">fetch/xhr</text>
+<rect x="120" y="36" width="370.0" height="18" fill="#5a8f5a"/>
+<text x="496.0" y="49">9 </text>
+<text x="112" y="79" text-anchor="end">ping</text>
+<rect x="120" y="66" width="370.0" height="18" fill="#5a8f5a"/>
+<text x="496.0" y="79">9 </text>
+<text x="112" y="109" text-anchor="end">script</text>
+<rect x="120" y="96" width="328.9" height="18" fill="#5a8f5a"/>
+<text x="454.9" y="109">8 </text>
+<text x="112" y="139" text-anchor="end">document</text>
+<rect x="120" y="126" width="82.2" height="18" fill="#5a8f5a"/>
+<text x="208.2" y="139">2 </text>
+<text x="112" y="169" text-anchor="end">stylesheet</text>
+<rect x="120" y="156" width="82.2" height="18" fill="#5a8f5a"/>
+<text x="208.2" y="169">2 </text>
+</svg>

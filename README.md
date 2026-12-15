@@ -85,6 +85,12 @@ Each returns a value, a confidence (high, medium, low) and the evidence.
 - **Bot challenge / block**: Cloudflare, DataDome, HUMAN/PerimeterX, Akamai, Imperva, AWS WAF, Kasada, generic captcha pages, unexplained 401/403/429/503, and nearly empty pages.
 - **Login, registration and paywalls**: login redirects, visible password fields on thin pages, wall phrases, JSON-LD \`isAccessibleForFree: false\`, known paywall vendors.
 
+## Analyses
+
+Written analyses that use survey data. Each is an observation to check, not a verdict.
+
+- [One visit to google.com: what a first-time visitor receives (Dec 15, 2026)](analyses/2026-12-15-google-com/index.html) ([Markdown](analyses/2026-12-15-google-com/index.md))
+
 ## Known limits
 
 - Timings depend on the machine and network. A datacenter network is not a home connection, and sites challenge datacenter addresses more often. Each survey records where it ran.

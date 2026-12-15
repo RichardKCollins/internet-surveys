@@ -1,0 +1,119 @@
+{
+ "requests": 30,
+ "by_type": {
+  "document": {
+   "requests": 2,
+   "transfer": 66440,
+   "decoded": 215546
+  },
+  "stylesheet": {
+   "requests": 2,
+   "transfer": 4101,
+   "decoded": 12831
+  },
+  "script": {
+   "requests": 8,
+   "transfer": 812954,
+   "decoded": 2261906
+  },
+  "fetch/xhr": {
+   "requests": 9,
+   "transfer": 7076,
+   "decoded": 25763
+  },
+  "ping": {
+   "requests": 9,
+   "transfer": 1991,
+   "decoded": 0
+  }
+ },
+ "transfer": 892562,
+ "decoded": 2516046,
+ "js_transfer": 813996,
+ "js_decoded": 2272565,
+ "js_share_transfer": 91.2,
+ "js_share_decoded": 90.3,
+ "coverage": {
+  "scripts": 27,
+  "total_chars": 2386663,
+  "used_chars": 883591,
+  "unused_pct": 63.0
+ },
+ "words": 23,
+ "chars": 147,
+ "bytes_per_word_transfer": 38807,
+ "bytes_per_word_decoded": 109393,
+ "telemetry_requests": 11,
+ "telemetry_transfer": 2957,
+ "telemetry": [
+  {
+   "type": "ping",
+   "method": "POST",
+   "status": 204,
+   "url": "https://www.google.com/gen_204"
+  },
+  {
+   "type": "ping",
+   "method": "POST",
+   "status": 204,
+   "url": "https://www.google.com/client_204"
+  },
+  {
+   "type": "ping",
+   "method": "POST",
+   "status": 204,
+   "url": "https://www.google.com/gen_204"
+  },
+  {
+   "type": "ping",
+   "method": "POST",
+   "status": 204,
+   "url": "https://www.google.com/gen_204"
+  },
+  {
+   "type": "ping",
+   "method": "POST",
+   "status": 204,
+   "url": "https://www.google.com/gen_204"
+  },
+  {
+   "type": "ping",
+   "method": "POST",
+   "status": 204,
+   "url": "https://www.google.com/gen_204"
+  },
+  {
+   "type": "ping",
+   "method": "POST",
+   "status": 204,
+   "url": "https://www.google.com/gen_204"
+  },
+  {
+   "type": "fetch/xhr",
+   "method": "GET",
+   "status": 204,
+   "url": "https://www.google.com/client_204"
+  },
+  {
+   "type": "ping",
+   "method": "POST",
+   "status": 204,
+   "url": "https://www.google.com/gen_204"
+  },
+  {
+   "type": "ping",
+   "method": "POST",
+   "status": 204,
+   "url": "https://www.google.com/gen_204"
+  },
+  {
+   "type": "fetch/xhr",
+   "method": "POST",
+   "status": 200,
+   "url": "https://play.google.com/log"
+  }
+ ],
+ "first_request": "2026-12-15T17:51:37.853Z",
+ "last_request": "2026-12-15T17:51:39.723Z",
+ "redirect_ms": 112
+}

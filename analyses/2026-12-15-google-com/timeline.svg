@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" font-family="system-ui,sans-serif" font-size="13">
+<text x="0" y="18" font-weight="600" font-size="14">Page timeline (ms from navigation start)</text>
+<text x="112" y="49" text-anchor="end">TTFB</text>
+<rect x="120" y="36" width="98.7" height="18" fill="#a5713b"/>
+<text x="224.7" y="49">294 ms</text>
+<text x="112" y="79" text-anchor="end">First paint</text>
+<rect x="120" y="66" width="158.5" height="18" fill="#a5713b"/>
+<text x="284.5" y="79">472 ms</text>
+<text x="112" y="109" text-anchor="end">LCP</text>
+<rect x="120" y="96" width="161.2" height="18" fill="#a5713b"/>
+<text x="287.2" y="109">480 ms</text>
+<text x="112" y="139" text-anchor="end">DOM ready</text>
+<rect x="120" y="126" width="270.3" height="18" fill="#a5713b"/>
+<text x="396.3" y="139">805 ms</text>
+<text x="112" y="169" text-anchor="end">Load</text>
+<rect x="120" y="156" width="370.0" height="18" fill="#a5713b"/>
+<text x="496.0" y="169">1,102 ms</text>
+</svg>

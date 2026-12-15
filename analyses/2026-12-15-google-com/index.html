@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One visit to google.com: what a first-time visitor receives (Dec 15, 2026)</title>
+<meta name="description" content="A single recorded visit to google.com by the Internet Surveys tool: weight, JavaScript, cookies set before any choice, telemetry, security headers, machine-readability and openness, with the raw evidence.">
+<meta name="author" content="Richard Collins, The Internet Foundation, with GrokBot">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<style>
+:root{--ink:#1f2328;--muted:#59636e;--line:#d0d7de;--bg:#fff;--soft:#f6f8fa;--accent:#3b6ea5;--warn:#9a6700}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1,h2,h3,table,figcaption,.meta,nav,.note,code,.pill{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+h1{font-size:2rem;line-height:1.2;margin:.2rem 0 .6rem}
+h2{font-size:1.35rem;margin:2.6rem 0 .6rem;padding-top:.6rem;border-top:1px solid var(--line)}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
+.meta{color:var(--muted);font-size:.92rem}
+.kicker{font-family:system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;color:var(--accent);font-weight:600}
+nav{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:.8rem 1.1rem;font-size:.92rem;margin:1.5rem 0}
+nav ol{margin:.3rem 0 0;padding-left:1.2rem;columns:2}
+a{color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:.6rem 0 1.2rem}
+th,td{border:1px solid var(--line);padding:.35rem .55rem;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+code{font-size:.84em;background:var(--soft);padding:.05em .3em;border-radius:4px;word-break:break-word}
+figure{margin:1.2rem 0}
+figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+figcaption{font-size:.85rem;color:var(--muted);margin-top:.3rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7rem;margin:1rem 0}
+.card{border:1px solid var(--line);border-radius:8px;padding:.7rem .9rem;background:var(--soft);font-family:system-ui,sans-serif}
+.card b{display:block;font-size:1.35rem}
+.card span{font-size:.82rem;color:var(--muted)}
+.note{font-size:.9rem;background:#fff8e6;border-left:4px solid var(--warn);padding:.6rem .9rem;margin:1rem 0}
+.rec{border-left:4px solid var(--accent);padding:.2rem 0 .2rem .9rem;margin:1rem 0}
+.rec p{margin:.25rem 0}
+.ev{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted)}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted);font-family:system-ui,sans-serif}
+@media (max-width:640px){nav ol{columns:1}body{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">Internet Surveys · Analysis</p>
+<h1>One visit to google.com: what a first-time visitor receives (Dec 15, 2026)</h1>
+<p class="meta">Richard Collins, The Internet Foundation, with GrokBot · Written December 15, 2026 · Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+
+<p>This is the first written analysis from <em>Internet Surveys</em>, an open tool that records what a web page sends to a visitor who has never been there before. A browser with no history, no cookies and no logins loaded the page, clicked nothing, and saved everything it received. This page describes one such visit to <code>google.com</code>, the first domain on the Tranco top-sites list.</p>
+<p>These are observations from one visit. They are meant to be checked, not taken as verdicts. Broader surveys of the top 100 sites and other lists are a hope, not a promise. They will run once the tool has been tested on home connections.</p>
+
+<div class="cards">
+ <div class="card"><b>30</b><span>requests</span></div>
+ <div class="card"><b>893 KB</b><span>transferred (compressed bodies)</span></div>
+ <div class="card"><b>2.5 MB</b><span>after decompression</span></div>
+ <div class="card"><b>23</b><span>visible words</span></div>
+ <div class="card"><b>63%</b><span>of JavaScript never ran</span></div>
+ <div class="card"><b>3</b><span>cookies set before any choice</span></div>
+</div>
+
+<nav aria-label="Contents"><strong>Contents</strong>
+<ol>
+<li><a href="#method">Method and conditions</a></li>
+<li><a href="#weight">Weight and composition</a></li>
+<li><a href="#timing">Timing</a></li>
+<li><a href="#cookies">Cookies before any choice</a></li>
+<li><a href="#telemetry">Telemetry requests</a></li>
+<li><a href="#security">Security headers and HSTS</a></li>
+<li><a href="#machine">Machine-readability</a></li>
+<li><a href="#openness">Openness</a></li>
+<li><a href="#tech">Technologies</a></li>
+<li><a href="#recommendations">Recommendations</a></li>
+<li><a href="#limitations">Limitations</a></li>
+<li><a href="#closing">Closing note</a></li>
+<li><a href="#files">Files and evidence</a></li>
+</ol></nav>
+
+<figure>
+<img src="screenshot-google-com.png" width="1366" height="768" alt="Screenshot of the Google home page as the survey browser saw it: logo, search box, two buttons, a few links, no cookie banner.">
+<figcaption>What the survey browser saw at 1366×768 after the page settled: no banner, no challenge, no login prompt. Copy of <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/screenshot.png">raw/0001-google.com/screenshot.png</a>.</figcaption>
+</figure>
+
+<h2 id="method">1. Method and conditions</h2>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>Page</td><td><code>https://google.com/</code>, which redirected (HTTP 301) to <code>https://www.google.com/</code></td></tr>
+<tr><td>Why this site</td><td>Rank 1 on <a href="https://tranco-list.eu/list/Q2ZV4/1000000">Tranco list Q2ZV4</a>, a research ranking of popular domains</td></tr>
+<tr><td>When</td><td>December 15, 2026. The first request was at 11:51:37 AM CST and the last at 11:51:39 AM CST. The visit ended at 11:51:42 AM CST, after a 2-second settle.</td></tr>
+<tr><td>Browser</td><td>Headless Chromium 160.0.8195.19, driven by Playwright. Fresh profile, 1366×768 viewport, locale en-US, no clicks, no consent given or refused.</td></tr>
+<tr><td>User agent</td><td>Chromium's own headless string plus <code>InternetSurveys/0.1.0 (+https://github.com/RichardKCollins/internet-surveys)</code>. It does not pretend to be a person.</td></tr>
+<tr><td>Network</td><td>A cloud datacenter-style network behind a proxy with synthetic DNS (the server address recorded was 198.18.128.48). The page itself labeled the visitor as US (the About link carried <code>utm_source=google-US</code>), but the exit country was not recorded by the tool. <strong>Not representative of a home user.</strong></td></tr>
+<tr><td>Sample</td><td>One visit, one page, one moment</td></tr>
+<tr><td>Tool</td><td>internet-surveys 0.1.0, local commit <code>f5a6d04</code>. Raw data, analysis rules and this page's figures (<a href="make_figures.py">make_figures.py</a>) are all re-runnable without visiting the site again.</td></tr>
+<tr><td>robots.txt</td><td>Checked before loading. The home page <code>/</code> is allowed (no rule matches it).</td></tr>
+</table>
+
+<h2 id="weight">2. Weight and composition</h2>
+<p>Thirty requests in about two seconds delivered a page whose visible text is 147 characters, 23 words: the links <em>About, Store, Gmail, Images, Sign in, Advertising, Business, How Search works, Privacy, Terms, Settings</em> and one promotional line.</p>
+<table>
+<tr><th>Request type</th><th class="n">Requests</th><th class="n">Transferred (bytes)</th><th class="n">Decoded (bytes)</th></tr>
+<tr><td>script</td><td class="n">8</td><td class="n">812,954</td><td class="n">2,261,906</td></tr>
+<tr><td>document (redirect + page)</td><td class="n">2</td><td class="n">66,440</td><td class="n">215,546</td></tr>
+<tr><td>fetch/xhr</td><td class="n">9</td><td class="n">7,076</td><td class="n">25,763</td></tr>
+<tr><td>stylesheet</td><td class="n">2</td><td class="n">4,101</td><td class="n">12,831</td></tr>
+<tr><td>ping (beacons)</td><td class="n">9</td><td class="n">1,991</td><td class="n">0</td></tr>
+<tr><th>Total</th><th class="n">30</th><th class="n">892,562</th><th class="n">2,516,046</th></tr>
+</table>
+<figure><img src="bytes-decoded.svg" alt="Bar chart: decoded bytes by request type; script dominates at 2,261,906 bytes."><figcaption>Decoded bytes by request type, drawn from the HAR by make_figures.py.</figcaption></figure>
+<table>
+<tr><th>Measure</th><th class="n">Value</th></tr>
+<tr><td>JavaScript, transferred (by MIME type, including 1 script fetched by XHR)</td><td class="n">813,996 B, 91.2% of all bytes</td></tr>
+<tr><td>JavaScript, decoded</td><td class="n">2,272,565 B, 90.3% of decoded bytes</td></tr>
+<tr><td>JavaScript the main page parsed (27 scripts, including inline)</td><td class="n">2,386,663 characters</td></tr>
+<tr><td>Of that, never executed during the visit</td><td class="n">63.0% (883,591 characters ran)</td></tr>
+<tr><td>Images</td><td class="n">0 bytes. The logo is inline SVG; the 6 <code>&lt;img&gt;</code> tags are hidden.</td></tr>
+<tr><td>Rendered HTML</td><td class="n">255,379 characters, 357 elements, 43 style blocks</td></tr>
+<tr><td>Bytes per visible word</td><td class="n">38,807 transferred; 109,393 decoded</td></tr>
+</table>
+<p class="ev">"Never executed" comes from Chromium's precise code coverage for the main frame, measured in characters. Code that runs later, after a click or a keystroke, counts as unused here. That is normal for a search box, so the figure measures what the first view needs, not waste in the absolute sense.</p>
+
+<h2 id="timing">3. Timing</h2>
+<table>
+<tr><th>Milestone (from navigation start)</th><th class="n">ms</th></tr>
+<tr><td>Redirect google.com → www.google.com (HAR)</td><td class="n">112</td></tr>
+<tr><td>First byte of the page (includes the redirect)</td><td class="n">294</td></tr>
+<tr><td>First contentful paint</td><td class="n">472</td></tr>
+<tr><td>Largest contentful paint (element: a link)</td><td class="n">480</td></tr>
+<tr><td>DOMContentLoaded</td><td class="n">805</td></tr>
+<tr><td>Load event</td><td class="n">1,102</td></tr>
+<tr><td>Network idle (wall clock)</td><td class="n">≈1,730</td></tr>
+<tr><td>Long tasks (2) blocking the main thread</td><td class="n">347 total</td></tr>
+<tr><td>Cumulative layout shift</td><td class="n">0</td></tr>
+</table>
+<figure><img src="timeline.svg" alt="Bar chart of page milestones: TTFB 294, first paint 472, LCP 480, DOM ready 805, load 1102 ms."><figcaption>Milestones from the browser's own timing APIs. A datacenter network was used, so absolute times will differ at home.</figcaption></figure>
+<p>By ordinary web measures this page is fast. Content was painted in under half a second, and nothing moved after it appeared.</p>
+
+<h2 id="cookies">4. Cookies set before any choice</h2>
+<p>The visitor made no choice and saw no banner. Three cookies were set anyway, all by <code>.google.com</code> itself. I checked each one again against the raw <code>Set-Cookie</code> response headers in the HAR and against the browser's cookie store (<a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/meta.json">meta.json</a>).</p>
+<table>
+<tr><th>Cookie</th><th>Set by</th><th>Lifetime</th><th>Secure</th><th>HttpOnly</th><th>SameSite</th></tr>
+<tr><td><code>NID</code></td><td>www.google.com page response (re-issued twice more, by <code>/async/hpba</code> and <code>/client_204</code>)</td><td>183 days (expires Jun 16, 2027)</td><td><strong>No</strong></td><td>Yes</td><td>Not set (browser treats it as Lax)</td></tr>
+<tr><td><code>AEC</code></td><td>www.google.com page response</td><td>180 days (expires Jun 13, 2027)</td><td>Yes</td><td>Yes</td><td>Lax</td></tr>
+<tr><td><code>__Secure-STRP</code></td><td>www.google.com page response</td><td>5 minutes</td><td>Yes</td><td>Yes</td><td>Strict</td></tr>
+</table>
+<p>One localStorage key was also written. No third-party cookies were set.</p>
+<p><code>NID</code> is a long-lived identifier cookie. It was sent without the <code>Secure</code> attribute, so the browser may send it over plain HTTP to any google.com host that is not forced to HTTPS (see <a href="#security">section 6</a>). It also has no <code>SameSite</code> attribute.</p>
+<p class="note">Correction to the earlier short summary: it said "none are session cookies", which is true, but it made all three sound long-lived. <code>__Secure-STRP</code> expires five minutes after it is set. The long-lived ones are <code>NID</code> (183 days) and <code>AEC</code> (180 days).</p>
+
+<h2 id="telemetry">5. Telemetry requests</h2>
+<p>Eleven of the 30 requests were measurement beacons. Together they transferred 2,957 bytes.</p>
+<table>
+<tr><th>Endpoint</th><th class="n">Count</th><th>Method / status</th><th>What the URL itself carries</th></tr>
+<tr><td><code>www.google.com/gen_204</code></td><td class="n">8</td><td>POST beacon / 204</td><td>Event id (<code>ei</code>), timing values such as <code>rt=wsrt.294,…</code>, page section</td></tr>
+<tr><td><code>www.google.com/client_204</code></td><td class="n">2</td><td>1 POST beacon, 1 GET / 204</td><td>Viewport and pixel ratio (<code>biw=1366&amp;bih=768&amp;dpr=1</code>)</td></tr>
+<tr><td><code>play.google.com/log</code></td><td class="n">1</td><td>POST / 200</td><td>Body not recorded (the tool omits bodies)</td></tr>
+</table>
+<p>This is ordinary performance measurement. It is not documented on the page itself, and the visitor was not asked. The contents of the <code>play.google.com/log</code> body are unknown from this data.</p>
+
+<h2 id="security">6. Security headers and HSTS</h2>
+<table>
+<tr><th>Header on the www.google.com response</th><th>Value observed</th></tr>
+<tr><td>Strict-Transport-Security (HSTS)</td><td><strong>Absent</strong>, on both the google.com redirect and the www.google.com page</td></tr>
+<tr><td>Content-Security-Policy</td><td>Only <code>Content-Security-Policy-Report-Only</code>: nonce + <code>'strict-dynamic'</code>, <code>object-src 'none'</code>, <code>base-uri 'self'</code>, with <code>'unsafe-eval' 'unsafe-inline' https: http:</code> fallbacks. It reports violations but enforces nothing.</td></tr>
+<tr><td>X-Frame-Options</td><td><code>SAMEORIGIN</code></td></tr>
+<tr><td>Cross-Origin-Opener-Policy</td><td><code>same-origin-allow-popups</code></td></tr>
+<tr><td>Permissions-Policy</td><td><code>unload=()</code> only</td></tr>
+<tr><td>X-Content-Type-Options, Referrer-Policy</td><td>Absent</td></tr>
+<tr><td>X-XSS-Protection</td><td><code>0</code> (disables an obsolete filter, which is the current advice)</td></tr>
+<tr><td>P3P</td><td><code>CP="This is not a P3P policy! See g.co/p3phelp for more info."</code></td></tr>
+<tr><td>Accept-CH</td><td>Asks the browser for 12 client hints, including platform version, device model, CPU architecture, bitness and full browser version list</td></tr>
+<tr><td>TLS / protocol</td><td>TLS 1.3, HTTP/2 on all 30 requests; HTTP/3 offered via <code>alt-svc</code></td></tr>
+</table>
+<h3>Is google.com on the HSTS preload list?</h3>
+<p>A missing HSTS header matters less if the browser already forces HTTPS from its built-in preload list, so I checked that separately on December 15, 2026 at about 12:51 PM CST:</p>
+<ul>
+<li><strong>Chromium source.</strong> <code>net/http/transport_security_state_static.json</code> on the Chromium <code>main</code> branch (last changed in commit <code>1fad90b</code>, Dec 14, 2026) has <strong>no entry for <code>google.com</code> or <code>www.google.com</code></strong>. It does list about 50 individual google.com subdomains under the policy "google", forced to HTTPS with subdomains included: <code>mail</code>, <code>accounts</code>, <code>docs</code>, <code>drive</code>, <code>calendar</code> and others. <code>youtube.com</code> is preloaded as a whole domain.</li>
+<li><strong>hstspreload.org API</strong> (<code>/api/v2/status</code>) returns status <code>"unknown"</code> for both <code>google.com</code> and <code>www.google.com</code>, meaning not preloaded and not pending.</li>
+</ul>
+<p>So in Chromium, neither the bare domain nor <code>www</code> is forced to HTTPS by the preload list, and this response did not send an HSTS header to make a browser remember it. This survey requested <code>https://</code> directly and did not test what a plain <code>http://google.com</code> request does. Google may have reasons for this, such as services on google.com hosts that still need plain HTTP. This data cannot tell.</p>
+
+<h2 id="machine">7. Machine-readability</h2>
+<table>
+<tr><th>Item</th><th>Observed</th></tr>
+<tr><td>Meta description</td><td>None (re-checked in the saved HTML)</td></tr>
+<tr><td>Canonical link, OpenGraph, hreflang, RSS/Atom</td><td>None</td></tr>
+<tr><td>Structured data</td><td>No JSON-LD; one microdata item, <code>&lt;html itemscope itemtype="http://schema.org/WebPage"&gt;</code></td></tr>
+<tr><td>robots.txt</td><td>Present: 497 lines, 12,526 bytes, clear and detailed; declares one sitemap</td></tr>
+<tr><td>Sitemap</td><td><code>https://www.google.com/sitemap.xml</code>, a sitemap index with 24 entries</td></tr>
+<tr><td>security.txt</td><td>Present at <code>/.well-known/security.txt</code>, with Contact and Expires</td></tr>
+<tr><td>ads.txt</td><td>404 Not Found</td></tr>
+<tr><td>Links found on the page</td><td>Privacy, Terms, About: yes. License, Contact, Accessibility, API/developers: none on this page.</td></tr>
+</table>
+
+<h2 id="openness">8. Openness</h2>
+<ul>
+<li><strong>No wall.</strong> There was no login redirect and no password field; "Sign in" is offered, not required.</li>
+<li><strong>No bot challenge.</strong> The response was HTTP 200 and no bot-protection vendor was detected, although the visitor openly identified itself as an automated survey.</li>
+<li><strong>No consent banner</strong>, with a US exit. Visitors in Europe usually see Google's consent page, so this result is only about this location.</li>
+</ul>
+
+<h2 id="tech">9. Technologies</h2>
+<table>
+<tr><th>Technology</th><th>Evidence</th></tr>
+<tr><td>Google Front End (web server)</td><td>Header <code>server: gws</code></td></tr>
+<tr><td>Google Closure / Wiz (JavaScript framework)</td><td>Page globals <code>WIZ_global_data</code>, <code>_F_toggles</code></td></tr>
+</table>
+<p>No outside analytics, advertising, tag-manager or consent-platform code was found. Everything came from Google's own domains: google.com, play.google.com, ogads-pa.clients6.google.com and gstatic.com.</p>
+
+<h2 id="recommendations">10. Recommendations to the domain owners</h2>
+<p>Offered as suggestions to consider, each tied to its evidence above.</p>
+<div class="rec"><p><strong>Ship less JavaScript for a minimal first view.</strong> About 2.27 MB of decoded JavaScript (813,996 bytes on the wire) arrives for 23 words, and 63% of the parsed script did not run. Loading the search-assist code when the box is focused would shrink the first visit.</p><p class="ev">Evidence: <a href="#weight">section 2</a>; coverage in meta.json.</p></div>
+<div class="rec"><p><strong>Ask before setting long-lived cookies, and mark every cookie Secure.</strong> <code>NID</code> (183 days) and <code>AEC</code> (180 days) are set before any choice. <code>NID</code> lacks <code>Secure</code> and <code>SameSite</code>, and it is re-issued three times in one visit.</p><p class="ev">Evidence: <a href="#cookies">section 4</a>; Set-Cookie headers in har.json.gz.</p></div>
+<div class="rec"><p><strong>Document the telemetry.</strong> Eleven beacons (gen_204, client_204, play.google.com/log) are a normal part of the page. A short public description of what they carry and how long it is kept would let visitors and researchers understand them.</p><p class="ev">Evidence: <a href="#telemetry">section 5</a>.</p></div>
+<div class="rec"><p><strong>Add basic page metadata and structured data.</strong> A meta description, a canonical link and a small JSON-LD <code>WebSite</code> block with a <code>SearchAction</code> would describe the page to machines in the open formats Google itself recommends to others.</p><p class="ev">Evidence: <a href="#machine">section 7</a>.</p></div>
+<div class="rec"><p><strong>Finish the security headers.</strong> Since neither google.com nor www.google.com is HSTS-preloaded, an HSTS header on these responses is what would protect a returning visitor who types <code>google.com</code>, and would protect the non-Secure <code>NID</code> cookie. Moving the CSP from report-only to enforced, and adding <code>X-Content-Type-Options: nosniff</code> and a <code>Referrer-Policy</code>, would complete the set.</p><p class="ev">Evidence: <a href="#security">section 6</a>.</p></div>
+<h3>What is already good</h3>
+<ul>
+<li>Fast: content painted in under half a second, with no layout shift.</li>
+<li>Open: no wall, no challenge, and no third-party trackers from other companies.</li>
+<li>A clear, detailed robots.txt that points to a sitemap index.</li>
+<li>A security.txt with a contact and an expiry date.</li>
+<li>Modern transport: TLS 1.3, HTTP/2, with HTTP/3 offered.</li>
+</ul>
+
+<h2 id="limitations">11. Limitations</h2>
+<ul>
+<li><strong>One sample.</strong> One visit, from one place, at one moment. Google serves different pages by region, experiment and time.</li>
+<li><strong>Header bytes not counted.</strong> Playwright's HAR leaves out HTTP header sizes, so "transferred" means compressed body bytes. It is slightly below what browser DevTools would show. On the main document the HAR says 66,220 bytes and the browser's timing API says 64,750; that gap is not yet explained.</li>
+<li><strong>Who owns a domain.</strong> The tool counts any different registrable domain as third-party, so it counted gstatic.com (2 requests, 98,448 bytes) as third-party. gstatic.com belongs to Google. This page treats it as Google's own, and the tool needs an ownership map.</li>
+<li><strong>Redirect time is folded into the first-byte time.</strong> The 294 ms includes the 112 ms google.com → www redirect. The browser hides the redirect's DNS and connection details across origins.</li>
+<li><strong>Exit country not recorded.</strong> "US" is inferred from a parameter in a Google link, not measured. The consent result depends on it.</li>
+<li><strong>Beacons not yet classified by the tool.</strong> The telemetry counts in section 5 were made for this analysis from the HAR. The tool itself does not yet label them.</li>
+<li><strong>Datacenter network.</strong> Timings and bot treatment may differ from a home connection.</li>
+<li><strong>Request bodies not stored</strong>, so what the beacons sent in their bodies is unknown.</li>
+</ul>
+
+<h2 id="closing">12. Closing note</h2>
+<p>One page cannot show a pattern. Still, the cookies on this page are worth a second look. A 183-day identifier is set without the Secure flag and re-issued three times. A five-minute cookie sits beside it, and none of this is announced to a US visitor. It reads less like a designed policy and more like layers of fixes added over the years, each sensible when it was made. Our hypothesis, to be tested and not assumed, is that cookie handling across major sites has grown this way: by accretion rather than by systematic review. Internet Surveys hopes to test that across the Tranco top 100 and other lists, from home connections as well as this one. The aim is to show what is received, so that people and organizations can decide for themselves whether anything should change.</p>
+
+<h2 id="files">13. Files and evidence</h2>
+<table>
+<tr><th>File</th><th>What it is</th></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/survey.json">survey.json</a></td><td>Survey metadata: time, list ID, browser, user agent, runner and network description</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/results.jsonl">results.jsonl</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/results.csv">results.csv</a></td><td>All derived fields and classifier outputs with evidence</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/report.html">report.html</a></td><td>The tool's factual summary tables</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/har.json.gz">raw/…/har.json.gz</a></td><td>Every request and response header (bodies omitted)</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/meta.json">raw/…/meta.json</a></td><td>Page record: headers, cookies, timings, DOM counts, JS coverage</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/site.json">raw/…/site.json</a></td><td>robots.txt, sitemap, security.txt, ads.txt fetches</td></tr>
+<tr><td><a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/page.html.gz">raw/…/page.html.gz</a> · <a href="../../data/2026-12-15-grokbot-box-tranco-Q2ZV4-top1/raw/0001-google.com/text.txt.gz">text.txt.gz</a></td><td>Rendered HTML and visible text</td></tr>
+<tr><td><a href="figures.json">figures.json</a> · <a href="make_figures.py">make_figures.py</a></td><td>The numbers and charts on this page, recomputed from the raw files</td></tr>
+</table>
+<p class="ev">The <code>raw/</code> folder is kept on the machine that ran the survey and is not stored in git, because it holds copies of a third-party page. Those links work in a local copy of the repository.</p>
+
+<footer>
+<p>Part of <strong>Internet Surveys</strong> by The Internet Foundation. Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: MIT. The screenshot is a copy of Google's page, kept for review; its content belongs to Google.</p>
+</footer>
+</main>
+</body>
+</html>

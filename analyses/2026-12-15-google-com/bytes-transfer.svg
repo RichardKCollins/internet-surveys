@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" font-family="system-ui,sans-serif" font-size="13">
+<text x="0" y="18" font-weight="600" font-size="14">Bytes transferred (compressed body) by request type</text>
+<text x="112" y="49" text-anchor="end">script</text>
+<rect x="120" y="36" width="370.0" height="18" fill="#3b6ea5"/>
+<text x="496.0" y="49">812,954 B</text>
+<text x="112" y="79" text-anchor="end">document</text>
+<rect x="120" y="66" width="30.2" height="18" fill="#3b6ea5"/>
+<text x="156.2" y="79">66,440 B</text>
+<text x="112" y="109" text-anchor="end">fetch/xhr</text>
+<rect x="120" y="96" width="3.2" height="18" fill="#3b6ea5"/>
+<text x="129.2" y="109">7,076 B</text>
+<text x="112" y="139" text-anchor="end">stylesheet</text>
+<rect x="120" y="126" width="1.9" height="18" fill="#3b6ea5"/>
+<text x="127.9" y="139">4,101 B</text>
+<text x="112" y="169" text-anchor="end">ping</text>
+<rect x="120" y="156" width="1.0" height="18" fill="#3b6ea5"/>
+<text x="127.0" y="169">1,991 B</text>
+</svg>
