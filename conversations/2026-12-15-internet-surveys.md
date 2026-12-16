@@ -2,6 +2,8 @@
 
 > **A preserved conversation: a record of how the work proceeded. A plan and a hope, not a commitment.**
 > This is the exact conversation between Richard Collins and Grok Bot while the internet-surveys project was started, from Richard's first question about running Internet spiders through his request for this log. It is kept as evidence of how decisions were made, for future people and AIs studying how to do this better. Internal tool steps are omitted; every message shown was sent as written. Page content from surveyed sites is not reproduced here; see the repository's [raw data notice](../RAW-DATA-NOTICE.md).
+>
+> Continued in [the next log](2026-12-16-discussion-robots-tranco-legacy-systems.md), which starts at 2:09 PM CT on Dec 15, 2026 and runs to 1:44 AM CT on Dec 16, 2026.
 
 **Participants:** Richard Collins (@RichardKCollin2) and Grok Bot (an AI assistant).  
 **Date range:** Dec 15, 2026, 11:27 AM CT to Dec 15, 2026, 2:02 PM CT.  

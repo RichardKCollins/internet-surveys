@@ -13,9 +13,11 @@ These are plans and hopes, not promises or commitments.
 | File | Covers |
 |---|---|
 | [2026-12-15-internet-surveys.md](2026-12-15-internet-surveys.md) | Dec 15, 2026, 11:27 AM to 2:02 PM CT: from Richard's first question about running Internet spiders, through the first five sites (google.com, cloudflare.com, ezviz7.com, amazonaws.com, facebook.com) and fbcdn.net, to his request for this log. |
+| [2026-12-16-discussion-robots-tranco-legacy-systems.md](2026-12-16-discussion-robots-tranco-legacy-systems.md) | Dec 15, 2026, 2:09 PM to Dec 16, 2026, 1:44 AM CT: publishing the earlier logs, a spam text, and a discussion of sharing across AIs, classification, cost and copyright, instructions for AIs, robots.txt, Tranco, legacy systems, automated traffic, financial context and USAID. Mostly a discussion session; nothing was implemented. |
+| [x-article/2026-12-16-discussion-robots-tranco-legacy-systems.md](x-article/2026-12-16-discussion-robots-tranco-legacy-systems.md) | The same Dec 15 to Dec 16 log, without HTML anchors or raw HTML, for pasting into the X Article Editor. |
 | [tools/build_log.py](tools/build_log.py) | The program that builds a log from an exported chat record. |
 
-Each log starts with a **Decisions and outcomes** index that links to the message where each decision was made, and ends with a **Limitations** section listing anything missing or uncertain.
+Each log starts with a **Decisions and outcomes** (or **Decisions and topics**) index that links to the message where each decision was made, and ends with a **Limitations** section listing anything missing or uncertain.
 
 ## Rules the logs follow
 
