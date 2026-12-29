@@ -1,0 +1,54 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Closed (read-only) Wikipedia editions, with speakers and countries
+# license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); underlying Wikipedia statistics CC BY-SA 4.0, Wikidata CC0, World Bank CC BY 4.0
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot
+# created: 2026-12-29 13:27 CT (America/Chicago, UTC-6)
+# source: Wikipedia list: https://meta.wikimedia.org/w/api.php?action=sitematrix&format=json&smtype=language (retrieved 2026-12-29)
+# source: Live statistics: https://<code>.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json (retrieved 2026-12-29)
+# source: Dump sizes: HTTP HEAD https://dumps.wikimedia.org/<dbname>/latest/<dbname>-latest-pages-articles.xml.bz2 and -latest-all-titles-in-ns0.gz (retrieved 2026-12-29)
+# source: Edition language: Wikidata SPARQL, Wikipedia language editions (instance of Q10876391) with language of work P407 (retrieved 2026-12-29)
+# source: Speakers: Wikidata P1098 number of speakers with P518 and P585 qualifiers, rank, and references (retrieved 2026-12-29)
+# source: Countries: Wikidata UN members (P463 Q1065), sovereign states (Q3624078), countries (Q6256), official language P37 with P518, population P1082 (retrieved 2026-12-29)
+# source: Internet use: World Bank indicator IT.NET.USER.ZS, https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000 (retrieved 2026-12-29; database last updated 2026-12-16)
+# encoding: UTF-8
+# delimiter: tab
+# missing_value: NA means not available, not measured, or not applicable
+# note: Closed editions are listed in Wikimedia's closed.dblist and carry an empty closed attribute in the site matrix.
+# columns: rank, code, language, articles, speakers, speakers_basis, speakers_year, articles_per_million_speakers, activeusers, active_users_per_million_speakers, articles_dump_mb, official_countries_national, official_country_names, sole_official_country_names, official_countries_population, official_countries_internet_users_proxy, articles_per_active_user, bot_heavy_flag
+#   rank = position in this list
+#   code = Wikipedia code
+#   language = language name in English
+#   articles = articles
+#   speakers = headline speakers
+#   speakers_basis = total or L1
+#   speakers_year = year of speaker count
+#   articles_per_million_speakers = articles per million headline speakers
+#   activeusers = active users
+#   active_users_per_million_speakers = active users per million speakers
+#   articles_dump_mb = compressed articles dump size in MB
+#   official_countries_national = countries where official at national level
+#   official_country_names = their names
+#   sole_official_country_names = countries where it is the sole national official language
+#   official_countries_population = population of those countries
+#   official_countries_internet_users_proxy = Internet-user upper-bound proxy
+#   articles_per_active_user = articles per active user
+#   bot_heavy_flag = bot-heavy flag
+# rows: 16
+rank	code	language	articles	speakers	speakers_basis	speakers_year	articles_per_million_speakers	activeusers	active_users_per_million_speakers	articles_dump_mb	official_countries_national	official_country_names	sole_official_country_names	official_countries_population	official_countries_internet_users_proxy	articles_per_active_user	bot_heavy_flag
+1	kr	Kanuri	0	15000000	unqualified count (treated as total)	NA	0.00	1	0.07	0.00	0	none	none	NA	NA	0.00	no
+2	ak	Akan	0	11000000	L1 (first language); larger of L1 and unqualified counts	2007	0.00	6	0.55	0.25	0	none	none	NA	NA	0.00	no
+3	ii	Sichuan Yi	3	2000000	unqualified count (treated as total)	2000	1.50	1	0.50	0.02	0	none	none	NA	NA	3.00	no
+4	aa	Afar	0	1600000	unqualified count (treated as total)	NA	0.00	2	1.25	0.03	0	none	none	NA	NA	0.00	no
+5	lrc	Northern Luri	1	1500000	unqualified count (treated as total)	2001	0.67	4	2.67	0.01	0	none	none	NA	NA	0.25	no
+6	ng	Ndonga	8	810000	unqualified count (treated as total)	2006	9.88	1	1.23	0.08	0	none	none	NA	NA	8.00	no
+7	kj	Kuanyama	4	247000	unqualified count (treated as total)	2006	16.19	1	4.05	0.01	0	none	none	NA	NA	4.00	no
+8	hz	Herero	0	237000	unqualified count (treated as total)	NA	0.00	2	8.44	0.01	0	none	none	NA	NA	0.00	no
+9	ho	Hiri Motu	3	120000	unqualified count (treated as total)	1989	25.00	1	8.33	0.01	1	Papua New Guinea	none	8935000	1680816	3.00	no
+10	mh	Marshallese	4	61000	unqualified count (treated as total)	2001	65.57	1	16.39	0.02	1	Marshall Islands	none	54366	35835	4.00	no
+11	kl	Kalaallisut	0	56200	L1 (first language)	2007	0.00	9	160.14	0.01	0	none	none	NA	NA	0.00	no
+12	cr	Cree	0	10875	unqualified count (treated as total)	2018	0.00	12	1103.45	0.01	0	none	none	NA	NA	0.00	no
+13	na	Nauru	0	10300	estimated total = L1 + L2 of the same year	2013	0.00	7	679.61	0.13	1	Nauru	none	13650	11331	0.00	no
+14	cho	Choctaw	6	9200	unqualified count (treated as total)	NA	652.17	1	108.70	0.02	0	none	none	NA	NA	6.00	no
+15	mus	Muscogee	1	4300	unqualified count (treated as total)	NA	232.56	1	232.56	0.00	0	none	none	NA	NA	1.00	no
+16	pih	Pitcairn-Norfolk	0	532	unqualified count (treated as total); larger of L1 and unqualified counts	2011	0.00	4	7518.80	0.16	0	none	none	NA	NA	0.00	no

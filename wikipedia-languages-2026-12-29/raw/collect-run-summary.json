@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-29T19:13:10.966Z",
+  "finished_utc": "2026-12-29T19:25:59.920Z",
+  "wall_seconds": 769,
+  "wikis": 364,
+  "requests": 1097,
+  "bytes": 222425,
+  "retries": 4,
+  "errors": 0
+}

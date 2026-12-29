@@ -1,0 +1,63 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Editions with the most articles per active user, a sign of bot-created articles
+# license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); underlying Wikipedia statistics CC BY-SA 4.0, Wikidata CC0, World Bank CC BY 4.0
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot
+# created: 2026-12-29 13:27 CT (America/Chicago, UTC-6)
+# source: Wikipedia list: https://meta.wikimedia.org/w/api.php?action=sitematrix&format=json&smtype=language (retrieved 2026-12-29)
+# source: Live statistics: https://<code>.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json (retrieved 2026-12-29)
+# source: Dump sizes: HTTP HEAD https://dumps.wikimedia.org/<dbname>/latest/<dbname>-latest-pages-articles.xml.bz2 and -latest-all-titles-in-ns0.gz (retrieved 2026-12-29)
+# source: Edition language: Wikidata SPARQL, Wikipedia language editions (instance of Q10876391) with language of work P407 (retrieved 2026-12-29)
+# source: Speakers: Wikidata P1098 number of speakers with P518 and P585 qualifiers, rank, and references (retrieved 2026-12-29)
+# source: Countries: Wikidata UN members (P463 Q1065), sovereign states (Q3624078), countries (Q6256), official language P37 with P518, population P1082 (retrieved 2026-12-29)
+# source: Internet use: World Bank indicator IT.NET.USER.ZS, https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000 (retrieved 2026-12-29; database last updated 2026-12-16)
+# encoding: UTF-8
+# delimiter: tab
+# missing_value: NA means not available, not measured, or not applicable
+# note: Median articles per active user across editions: 225.2. Flag threshold: more than 10 times the median.
+# columns: rank, code, language, articles, speakers, speakers_basis, speakers_year, articles_per_million_speakers, activeusers, active_users_per_million_speakers, articles_dump_mb, official_countries_national, official_country_names, sole_official_country_names, official_countries_population, official_countries_internet_users_proxy, articles_per_active_user, bot_heavy_flag
+#   rank = position in this list
+#   code = Wikipedia code
+#   language = language name in English
+#   articles = articles
+#   speakers = headline speakers
+#   speakers_basis = total or L1
+#   speakers_year = year of speaker count
+#   articles_per_million_speakers = articles per million headline speakers
+#   activeusers = active users
+#   active_users_per_million_speakers = active users per million speakers
+#   articles_dump_mb = compressed articles dump size in MB
+#   official_countries_national = countries where official at national level
+#   official_country_names = their names
+#   sole_official_country_names = countries where it is the sole national official language
+#   official_countries_population = population of those countries
+#   official_countries_internet_users_proxy = Internet-user upper-bound proxy
+#   articles_per_active_user = articles per active user
+#   bot_heavy_flag = bot-heavy flag
+# rows: 25
+rank	code	language	articles	speakers	speakers_basis	speakers_year	articles_per_million_speakers	activeusers	active_users_per_million_speakers	articles_dump_mb	official_countries_national	official_country_names	sole_official_country_names	official_countries_population	official_countries_internet_users_proxy	articles_per_active_user	bot_heavy_flag
+1	ceb	Cebuano	6116402	15900000	L1 (first language)	2019	384679.37	190	11.95	1936.57	0	none	none	NA	NA	32191.59	yes
+2	war	Waray	1267139	3100000	unqualified count (treated as total)	NA	408754.52	79	25.48	219.94	0	none	none	NA	NA	16039.73	yes
+3	ce	Chechen	875379	1393900	unqualified count (treated as total)	2010	628007.03	82	58.83	147.37	0	none	none	NA	NA	10675.35	yes
+4	tt	Tatar	710319	5427318	unqualified count (treated as total); larger of L1 and unqualified counts	2010	130878.46	105	19.35	187.46	0	none	none	NA	NA	6764.94	yes
+5	arz	Egyptian Arabic	1634392	100542400	unqualified count (treated as total); larger of L1 and unqualified counts	2021	16255.75	285	2.83	302.90	0	none	none	NA	NA	5734.71	yes
+6	lld	Ladin	183292	30000	unqualified count (treated as total)	NA	6109733.33	44	1466.67	22.96	0	none	none	NA	NA	4165.73	yes
+7	min	Minangkabau	230457	5530000	unqualified count (treated as total)	2007	41673.96	68	12.30	40.68	0	none	none	NA	NA	3389.07	yes
+8	shn	Shan	57112	3000000	unqualified count (treated as total)	NA	19037.33	22	7.33	21.65	0	none	none	NA	NA	2596.00	yes
+9	new	Newari	75140	926200	estimated total = L1 + L2 of the same year	2011	81127.19	30	32.39	24.99	0	none	none	NA	NA	2504.67	yes
+10	nan	Minnan	434808	50100000	L1 (first language); larger of L1 and unqualified counts	2019	8678.80	177	3.53	80.99	0	none	none	NA	NA	2456.54	yes
+11	azb	South Azerbaijani	245021	14640650	unqualified count (treated as total); larger of L1 and unqualified counts	2021	16735.66	132	9.02	99.02	0	none	none	NA	NA	1856.22	no
+12	cy	Welsh	285002	724000	unqualified count (treated as total)	NA	393649.17	157	216.85	144.18	0	none	none	NA	NA	1815.30	no
+13	ur	Urdu	749379	68600000	L1 (first language)	2019	10923.89	418	6.09	490.45	1	Pakistan	none	255219554	146120214	1792.77	no
+14	pms	Piedmontese	72498	2000000	unqualified count (treated as total)	NA	36249.00	43	21.50	15.87	0	none	none	NA	NA	1686.00	no
+15	sh	Serbo-Croatian	462081	19000000	L1 (first language)	2022	24320.05	289	15.21	439.21	0	none	none	NA	NA	1598.90	no
+16	lmo	Lombard	80634	3900000	unqualified count (treated as total)	2002	20675.38	52	13.33	28.15	0	none	none	NA	NA	1550.65	no
+17	glk	Gilaki	48338	2550000	L1 (first language)	2023	18956.08	33	12.94	8.17	0	none	none	NA	NA	1464.79	no
+18	nds	Low German	86008	3000000	unqualified count (treated as total)	NA	28669.33	60	20.00	47.65	0	none	none	NA	NA	1433.47	no
+19	vec	Venetian	69646	2000000	unqualified count (treated as total)	NA	34823.00	49	24.50	27.64	0	none	none	NA	NA	1421.35	no
+20	nv	Navajo	22668	169369	unqualified count (treated as total)	2011	133837.95	16	94.47	5.08	0	none	none	NA	NA	1416.75	no
+21	vo	Volapük	59958	20	unqualified count (treated as total)	2000	2997900000.00	43	2150000.00	17.22	0	none	none	NA	NA	1394.37	no
+22	kaa	Kara-Kalpak	111209	583410	unqualified count (treated as total)	2010	190618.95	82	140.55	32.34	0	none	none	NA	NA	1356.21	no
+23	mg	Malagasy	104910	18138380	unqualified count (treated as total); larger of L1 and unqualified counts	2010	5783.87	80	4.41	40.84	1	Madagascar	none	31964956	5970382	1311.38	no
+24	avk	Kotava	29915	50	unqualified count (treated as total)	NA	598300000.00	23	460000.00	10.12	0	none	none	NA	NA	1300.65	no
+25	szl	Silesian	62123	509000	unqualified count (treated as total); larger of L1 and unqualified counts	2011	122049.12	53	104.13	14.34	1	Poland	none	37563071	33676454	1172.13	no

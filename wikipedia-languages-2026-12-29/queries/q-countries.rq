@@ -1,0 +1,16 @@
+SELECT ?country ?countryLabel ?iso3 ?iso2 ?lang ?langLabel ?pop ?popTime ?langType WHERE {
+  { ?country wdt:P31 wd:Q6256 } UNION { ?country wdt:P31 wd:Q3624078 }
+  FILTER NOT EXISTS { ?country wdt:P576 ?dissolved }
+  ?country p:P37 ?ls .
+  ?ls ps:P37 ?lang .
+  OPTIONAL { ?ls pq:P518 ?langType }
+  OPTIONAL { ?country wdt:P298 ?iso3 }
+  OPTIONAL { ?country wdt:P297 ?iso2 }
+  OPTIONAL {
+    ?country p:P1082 ?ps .
+    ?ps ps:P1082 ?pop .
+    OPTIONAL { ?ps pq:P585 ?popTime }
+    FILTER NOT EXISTS { ?ps wikibase:rank wikibase:DeprecatedRank }
+  }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

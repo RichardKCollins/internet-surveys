@@ -1,0 +1,8 @@
+SELECT ?item ?itemLabel ?class ?classLabel ?parent ?parentLabel ?iso3 ?ethnologue WHERE {
+  ?item wdt:P1098 ?n .
+  OPTIONAL { ?item wdt:P31 ?class }
+  OPTIONAL { ?item wdt:P279 ?parent }
+  OPTIONAL { ?item wdt:P220 ?iso3 }
+  OPTIONAL { ?item wdt:P1627 ?ethnologue }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

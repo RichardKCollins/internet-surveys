@@ -1,0 +1,4 @@
+SELECT ?lang ?langLabel ?wm ?iso1 ?iso2 ?iso3 WHERE {
+  { ?lang wdt:P424 ?wm } UNION { ?lang wdt:P218 ?iso1 } UNION { ?lang wdt:P220 ?iso3 } UNION { ?lang wdt:P219 ?iso2 }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

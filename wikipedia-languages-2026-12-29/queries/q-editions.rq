@@ -1,0 +1,7 @@
+SELECT ?edition ?editionLabel ?wm ?dbname ?lang ?langLabel WHERE {
+  ?edition wdt:P31 wd:Q10876391 .
+  OPTIONAL { ?edition wdt:P424 ?wm }
+  OPTIONAL { ?edition wdt:P1800 ?dbname }
+  OPTIONAL { ?edition wdt:P407 ?lang }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

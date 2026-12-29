@@ -1,0 +1,665 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Wikidata number-of-speakers statements (P1098) for the languages of Wikipedia editions
+# license: CC0 1.0 (Wikidata)
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot
+# created: 2026-12-29 13:27 CT (America/Chicago, UTC-6)
+# source: Wikidata SPARQL https://query.wikidata.org/sparql, properties P1098, P518, P585, references P248 and P854 (retrieved 2026-12-29)
+# encoding: UTF-8
+# delimiter: tab
+# missing_value: NA means not available, not measured, or not applicable
+# columns: code, lang_qid, lang_name, speakers, year, applies_to_part, kind, rank, references, statement, used_as_headline
+#   code = Wikipedia language code
+#   lang_qid = Wikidata language item
+#   lang_name = language name
+#   speakers = number of speakers
+#   year = point in time year
+#   applies_to_part = P518 qualifier
+#   kind = L1, L2, total_or_unspecified, or subset_or_other
+#   rank = statement rank
+#   references = stated in or reference URL
+#   statement = Wikidata statement URI
+#   used_as_headline = yes if this statement is the headline speaker count used in the rankings
+# rows: 641
+code	lang_qid	lang_name	speakers	year	applies_to_part	kind	rank	references	statement	used_as_headline
+en	Q1860	English	339370920	2011	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1860-7f826149-43f3-0896-ec76-551ab6c8d182	no
+en	Q1860	English	1132366680	2019	whole	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1860-74b91cae-4ed4-1196-61f2-54d4ae232fb2	yes
+en	Q1860	English	603163010	2011	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1860-1eeb12eb-4e7c-243c-8957-bd690d787832	no
+en	Q1860	English	753359540	2019	second language	L2	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q1860-7aaab84e-4572-3cf0-d214-732664722e7e	no
+en	Q1860	English	379007140	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1860-76bfbff6-4b10-ce2b-5694-65d6e978f987	no
+ceb	Q33239	Cebuano	15900000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33239-02766921-45C0-479B-93DB-3F238D41C7B3	yes
+de	Q188	German	80000000	2012	second language	L2	normal	http://de.statista.com/statistik/daten/studie/150407/umfrage/die-zehn-meistgesprochenen-sprachen-weltweit/	http://www.wikidata.org/entity/statement/Q188-95803fe1-421c-3285-1c73-b9508833aae5	no
+de	Q188	German	58452300	2019	second language	L2	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q188-7276f69d-49ca-3fb1-f020-530cf984ef6f	no
+de	Q188	German	76540740	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q188-85f0ccf4-4a7e-6844-35de-0e37c963716d	no
+de	Q188	German	105000000	2012	first language	L1	normal	http://de.statista.com/statistik/daten/studie/150407/umfrage/die-zehn-meistgesprochenen-sprachen-weltweit/	http://www.wikidata.org/entity/statement/Q188-1b0571f0-46aa-067e-dbde-a5c8c7aca15f	no
+fr	Q150	French	76795640	2016	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q150-258d347a-4e4f-0e76-d63a-ea63476299a7	no
+fr	Q150	French	153299770	2012	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q150-346a3ce7-4fbb-2596-c311-55cf011c4a67	no
+fr	Q150	French	75917870	2012	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q150-C96E4E99-004E-43B3-817F-346298863059	no
+fr	Q150	French	208157220	2016	second language	L2	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q150-f454b2fa-4459-cd9a-bb65-7060e784622c	no
+fr	Q150	French	77200000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q150-EF8442C6-11A6-40BB-9D96-3321F6BC9B75	yes
+sv	Q9027	Swedish	9244250	2012	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9027-762A18BA-55F4-4DFD-B03F-BA31285842FD	no
+sv	Q9027	Swedish	3118000	2012	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9027-cda09bc8-4055-26ec-dcfd-53df80201a6b	no
+nl	Q7411	Dutch	23100000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q7411-9991F586-A1BE-4E42-87E8-89B859D1CC23	yes
+es	Q1321	Spanish	470000000	2015	first language	L1	normal	http://www.cedro.org/docs/default-source/otros/informe_cervantes.pdf	http://www.wikidata.org/entity/statement/Q1321-e4c55442-45b3-7127-1fe2-3f0e73814116	no
+es	Q1321	Spanish	89500000	NA	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1321-0599600d-43e4-97ea-5240-4f4f6472dacc	no
+es	Q1321	Spanish	436667750	2012	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1321-01a11be6-4a71-e274-d02a-b18de4c57737	no
+es	Q1321	Spanish	70606900	2010	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1321-10e924b5-442c-9e6a-5e5d-2150a1786d9a	no
+es	Q1321	Spanish	480000000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1321-3AC4E0D4-32D5-4C2D-B81A-245C4E3FD4AA	no
+es	Q1321	Spanish	437000000	2017	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1321-d65e3e2c-4a8f-8a2f-bbd7-b30f55e111a7	no
+es	Q1321	Spanish	485000000	2023	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q1321-03cd053e-459c-99f1-f3b9-5c2c53a4ccaa	yes
+ru	Q7737	Russian	110440620	2010	second language	L2	normal	https://www.ethnologue.com/language/rus	http://www.wikidata.org/entity/statement/Q7737-8d66a238-493d-91e0-5bb5-a4ca7c50a56d	no
+ru	Q7737	Russian	153919510	2010	first language	L1	normal	https://www.ethnologue.com/language/rus	http://www.wikidata.org/entity/statement/Q7737-8b95e71d-4de3-68df-133b-ad40596ff9e1	no
+ru	Q7737	Russian	110000000	2009	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q7737-8c6ebfb2-47e0-7248-f96f-112798588fd9	no
+ru	Q7737	Russian	171428900	2010	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q7737-7762a152-4ff5-2b75-3188-88a6deb5bbae	no
+ru	Q7737	Russian	154000000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q7737-A546FFA5-770E-471F-9319-3387F944C6B2	yes
+it	Q652	Italian	64819790	2012	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q652-3714b1b3-443c-6b9f-f279-d71b2e7aa092	no
+it	Q652	Italian	64800000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q652-1E44BAB0-362A-40F9-86B3-517A46F930BC	yes
+it	Q652	Italian	3026000	2009	second language	L2	normal	https://www.ethnologue.com/language/ita	http://www.wikidata.org/entity/statement/Q652-57f1f292-42fb-ad98-a574-ba66cedc624c	no
+pl	Q809	Polish	454000	2013	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q809-ee348e39-4346-6a86-6ad7-a6b7ac44faee	no
+pl	Q809	Polish	39794740	2013	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q809-f30b0b74-4efe-94ca-ddf8-2184389de774	no
+pl	Q809	Polish	39700000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q809-A5913BBA-CA61-4283-9063-EE6FCDDAB65F	no
+pl	Q809	Polish	40200000	2007	none	total_or_unspecified	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q809-edd3614a-489a-9927-593a-ba4ca8122b6a	yes
+arz	Q29919	Egyptian Arabic	100542400	2021	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29919-82445847-4359-ff2a-7fc1-b8557d0d82d0	yes
+arz	Q29919	Egyptian Arabic	64600000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q29919-D0FD7964-F3ED-47FD-BC7E-D17A85E688B1	no
+zh	Q7850	Chinese	1299877520	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q7850-7db0f5a9-486d-a0a3-d75b-7e6bda9c9c37	yes
+ja	Q5287	Japanese	128000000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q5287-5F03C952-BD0C-4B76-A5A5-F9E848B4B830	yes
+uk	Q8798	Ukrainian	26900000	2023	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q8798-49C08664-2F69-4DE6-90FB-D5E83BFDB0C9	no
+uk	Q8798	Ukrainian	34710100	2003	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q8798-75ABB2F6-31B0-4854-BE10-0D803CF8D0A9	yes
+uk	Q8798	Ukrainian	27300000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q8798-76A692C7-83AC-4086-87BE-90E7BF3C6366	no
+ar	Q13955	Arabic	295000000	2010	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q13955-1EBE9FC5-ED8A-4357-9CA7-1B63C51112A4	no
+ar	Q13955	Arabic	422000000	2012	none	total_or_unspecified	normal	http://www.unesco.org/new/ar/unesco/events/prizes-and-celebrations/celebrations/international-days/world-arabic-language-day-2012/	http://www.wikidata.org/entity/statement/Q13955-e5acf10a-4a8f-c99c-e674-0a1d7c6be5a4	no
+ar	Q13955	Arabic	315421300	2019	sum	total_or_unspecified	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q13955-224fb3f8-4316-938e-ff31-d75c4ec632a8	yes
+vi	Q9199	Vietnamese	68058620	1999	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9199-57FAF2B6-8CC8-4D83-B9AB-9A2AEBA26DBB	no
+vi	Q9199	Vietnamese	76000000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9199-233D111A-F5F3-495D-8D44-BC0193B557E8	yes
+war	Q34279	Waray	3100000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34279-FDD7479D-1CC0-4F04-96BF-D1A439D9379B	yes
+pt	Q5146	Portuguese	221000000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q5146-4AAC450A-A6E9-47EF-A2A7-4029E0EDD19D	no
+pt	Q5146	Portuguese	202225450	2012	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q5146-E73CB529-26C5-4609-B3A7-3EEA4E498FE7	no
+pt	Q5146	Portuguese	254300000	2019	first language	L1	preferred	https://www.tsf.pt/opiniao/realisticamente-quantos-sao-os-falantes-de-portugues-no-mundo-11404078.html	http://www.wikidata.org/entity/statement/Q5146-6bee4dee-4cbf-4722-79b8-7992df31650d	yes
+pt	Q5146	Portuguese	6300000	2012	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q5146-a800ac94-4ffa-495f-9454-bd4c49abd74e	no
+fa	Q9168	Persian	45000000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q9168-D0229AD6-03AD-4152-8CBF-465AD00D5094	no
+fa	Q9168	Persian	52939220	2015	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9168-4EC834E6-8FDE-4128-BD0F-B73F71CA6FB9	no
+fa	Q9168	Persian	70000000	2019	none	total_or_unspecified	normal	https://asianstudies.unc.edu/persian/	http://www.wikidata.org/entity/statement/Q9168-09765964-462a-c5ee-a5d3-d51a1eec54ef	yes
+ce	Q33350	Chechen	1393900	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33350-db23e906-40c2-20df-e877-81ac9a16f134	yes
+ca	Q7026	Catalan	4873396	2021	first language	L1	preferred	https://llengua.gencat.cat/ca/detalls/noticia/LINE-publica-noves-dades-sobre-el-coneixement-i-us-del-catala	http://www.wikidata.org/entity/statement/Q7026-1d8f7423-4105-dfb7-a43a-26d618024ef1	yes
+ca	Q7026	Catalan	5100000	2012	second language	L2	normal	http://www.ethnologue.com/language/cat	http://www.wikidata.org/entity/statement/Q7026-4d49a555-4d63-8386-ba20-93c006a2db23	no
+ca	Q7026	Catalan	4079420	2012	first language	L1	normal	http://www.ethnologue.com/18/language/cat/	http://www.wikidata.org/entity/statement/Q7026-ACD932B7-B467-4D35-8FB7-41F416E5C175	no
+id	Q9240	Indonesian	43627550	2010	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q9240-31D95B4B-2D9F-4BC5-8371-F4EA9E0A9D91	no
+id	Q9240	Indonesian	155369000	2010	second language	L2	normal	https://www.ethnologue.com/language/ind	http://www.wikidata.org/entity/statement/Q9240-a39feaac-4250-f781-b1dd-f9d89e9c351e	no
+id	Q9240	Indonesian	198996550	2010	whole	total_or_unspecified	preferred	https://www.ethnologue.com/language/ind	http://www.wikidata.org/entity/statement/Q9240-953fee9b-4059-b119-1af6-09ba076d3f46	yes
+ko	Q9176	Korean	77300000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q9176-4D1010DE-7BD9-4CBA-AB80-E1147CB8E3BA	yes
+ko	Q9176	Korean	73233270	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9176-9066A9DF-D41C-400D-8D74-6C5422D98023	no
+ur	Q1617	Urdu	68600000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q1617-298BC4E7-F4DF-4184-9FA2-C9C27E7E0D70	yes
+ur	Q1617	Urdu	68619830	1999	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1617-76adca29-4b5b-63fe-30e8-3e4b5384442d	no
+ur	Q1617	Urdu	94022900	1999	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1617-c02ccac2-4bbc-67ca-f3af-32134d54f00c	no
+tr	Q256	Turkish	82231620	2021	first language	L1	preferred	https://www.ethnologue.com/language/tur/24	http://www.wikidata.org/entity/statement/Q256-9fc478de-4806-0bdf-4b25-e910c9cc61cb	no
+tr	Q256	Turkish	380300	2006	second language	L2	normal	https://www.ethnologue.com/language/tur	http://www.wikidata.org/entity/statement/Q256-966f5d34-451b-4603-03bb-24a04cc7f24b	no
+tr	Q256	Turkish	350000	2006	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q256-6037d93a-4c8e-1254-c42a-bbdf630548bc	no
+tr	Q256	Turkish	78527240	2012	first language	L1	normal	https://www.ethnologue.com/language/tur	http://www.wikidata.org/entity/statement/Q256-1acafcaf-4c42-3c90-bb2e-a3ff784fa0a4	no
+tr	Q256	Turkish	5870300	2021	second language	L2	preferred	https://www.ethnologue.com/language/tur/24	http://www.wikidata.org/entity/statement/Q256-32ba1422-412c-8ccc-587a-3a89aa7d71ed	no
+tr	Q256	Turkish	71435850	2006	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q256-48E106D6-C135-4AD0-8788-99DCB1C5E9F2	no
+tr	Q256	Turkish	5670300	2020	second language	L2	normal	https://www.ethnologue.com/language/tur/23	http://www.wikidata.org/entity/statement/Q256-e6a11a96-4418-55be-10a3-33b98aed9d9e	no
+tr	Q256	Turkish	79400000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q256-555A7616-56D4-44D7-B763-C8F2173EBAF5	no
+tr	Q256	Turkish	79526830	2020	first language	L1	normal	https://www.ethnologue.com/language/tur/23	http://www.wikidata.org/entity/statement/Q256-574f2914-4554-6d44-ed7d-0f867bc85c26	no
+sr	Q9299	Serbian	9000000	NA	none	total_or_unspecified	normal	Ethnologue: Languages of the World, 18th Edition; Encyclopedia of Language & Linguistics	http://www.wikidata.org/entity/statement/Q9299-9d535aeb-4c28-f246-0f2b-30b54d65a5dd	yes
+tt	Q25285	Tatar	5200000	2015	first language	L1	preferred	Ethnologue: Languages of the World, 18th Edition	http://www.wikidata.org/entity/statement/Q25285-08ac3bfa-4dfe-d557-fe19-7f4589c1b969	no
+tt	Q25285	Tatar	5427318	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q25285-23FC20A9-8A21-4C6D-9668-80E5CEFC0ABF	yes
+no	Q25167	Bokmål	4000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q25167-E0C2C299-C494-4D8A-9E78-44E49532606C	yes
+fi	Q1412	Finnish	5413380	2012	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1412-6505ae55-4446-450e-4f5b-93c41b4b5837	yes
+cs	Q9056	Czech	10700000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9056-EC096CF2-D9E1-48DB-B71D-7DFA64EEEDC0	yes
+hu	Q9067	Hungarian	12600000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9067-18C45731-5B79-4DEF-A147-CCEE09E89D76	yes
+ro	Q7913	Romanian	24300000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q7913-28F1F3BF-B38D-48AA-A2E6-FFAD531F9E7B	yes
+eu	Q8752	Basque	750000	2016	none	total_or_unspecified	preferred	http://www.mintzaira.fr/fileadmin/documents/Aktualitateak/015_VI_ENQUETE_PB__Fr.pdf	http://www.wikidata.org/entity/statement/Q8752-96651da0-4d4f-f3a5-b1e2-7958a239dc76	yes
+eu	Q8752	Basque	464000	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q8752-b7c30a51-4472-ab3c-494d-6b2afa3caa68	no
+eu	Q8752	Basque	537860	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q8752-1f72487d-4efb-5b88-a492-4a3ddccb71ea	no
+sh	Q9301	Serbo-Croatian	19000000	2022	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q9301-f91e6c9c-4af5-66c0-ff6c-a560fdae35e3	yes
+ms	Q15065	Standard Malay	12030000	2019	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q15065-E1EDD593-7619-4D7B-B9C4-CDB7D0ADAB53	yes
+nan	Q36495	Southern Min	47000000	2007	first language	L1	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q36495-7371256E-17A0-46B6-B451-9A1CCCF3CA93	no
+nan	Q36495	Southern Min	50100000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q36495-4DD56F2A-D358-401E-8204-AE5B175DB57D	yes
+nan	Q36495	Southern Min	48339200	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q36495-652CB4DF-4DD7-4623-8DC5-DE032AC84798	no
+he	Q9288	Hebrew	5353950	2014	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9288-37b7fc63-4ea5-b533-d0ca-15011866b3ce	no
+he	Q9288	Hebrew	9000000	2014	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9288-35db7778-444f-2de2-5420-035e8d852a65	no
+he	Q9288	Hebrew	9303950	2019	none	total_or_unspecified	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q9288-8628b7cd-464a-9517-b7bc-0017111ac364	yes
+he	Q9288	Hebrew	3950000	2016	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9288-e4840e4b-41b4-dbf6-ab51-2fcbb6f74a47	no
+eo	Q143	Esperanto	100000	2006	foreign language	L2	normal	http://www.linguistics.fi/julkaisut/SKY2006_1/1FK60.1.5.LINDSTEDT.pdf	http://www.wikidata.org/entity/statement/Q143-a2a47ebb-479a-59d2-d8e6-9b0135986ffa	no
+eo	Q143	Esperanto	2000000	2015	foreign language	L2	preferred	https://doaj.org/article/fdf36b2da3254f92a9871a45b863c433	http://www.wikidata.org/entity/statement/Q143-a02e0f05-482b-2391-3f82-27b642b4cc0e	no
+eo	Q143	Esperanto	2000	NA	first language	L1	normal	http://www.ibtimes.co.uk/top-10-facts-you-didnt-know-about-esperanto-1533341	http://www.wikidata.org/entity/statement/Q143-b0202866-490d-fb20-09e4-5c62fd4d2e52	no
+eo	Q143	Esperanto	60000	2017	none	total_or_unspecified	normal	http://www.liberafolio.org/2017/02/13/nova-takso-60-000-parolas-esperanton/	http://www.wikidata.org/entity/statement/Q143-39d64120-4afe-ce9a-ed33-59fa3e0f1ead	yes
+uz	Q9264	Uzbek	27000000	2015	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9264-0A2A5BF8-146F-4C84-96B9-183842E2FB1A	yes
+hy	Q181059	Eastern Armenian	4300000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q181059-86da5012-4c2d-116c-0c0f-e44344c2cb8e	yes
+da	Q9035	Danish	6000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9035-23859494-E6BA-4CF9-A12B-9BCC185AB04F	no
+da	Q9035	Danish	5520860	2012	none	total_or_unspecified	normal	https://www.ethnologue.com/18/language/dan/	http://www.wikidata.org/entity/statement/Q9035-8adf3d7e-4549-d0e4-3f1f-57f9a825f49c	no
+da	Q9035	Danish	5621380	2012	none	total_or_unspecified	normal	https://www.ethnologue.com/language/dan	http://www.wikidata.org/entity/statement/Q9035-89c010f7-455c-f9f8-d271-ea9839e887b5	yes
+bg	Q7918	Bulgarian	9000000	2014	none	total_or_unspecified	normal	Encyclopædia Britannica; Q60274719; https://www.bbc.co.uk/languages/european_languages/languages/bulgarian.shtml	http://www.wikidata.org/entity/statement/Q7918-1231062E-B952-4CAD-8F2C-EF89743AC19F	yes
+simple	Q21480034	Simple English	0	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q21480034-b9baa59c-440e-0b3c-a149-7896b0496471	yes
+cy	Q9309	Welsh	542425	1971	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9309-4B67EFD9-AF93-48CB-AA2B-64E52E4C32B9	no
+cy	Q9309	Welsh	909261	1931	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9309-ECC13756-F8C3-489F-8C69-81C0FA08C02D	no
+cy	Q9309	Welsh	977366	1911	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9309-60A507DB-EE24-4F80-9D86-29F02809E3F7	no
+cy	Q9309	Welsh	656002	1961	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9309-9E478E53-FE8F-4924-8405-A3E0627A64D5	no
+cy	Q9309	Welsh	910289	1891	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9309-C28BA832-171B-40D3-A1A9-851ED8E19FA1	no
+cy	Q9309	Welsh	714686	1951	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9309-E5D34A88-D988-4915-B1DA-DBB51794D725	no
+cy	Q9309	Welsh	724000	NA	none	total_or_unspecified	preferred	none recorded	http://www.wikidata.org/entity/statement/Q9309-adddb29d-414d-0c18-2f52-68e5519562e7	yes
+cy	Q9309	Welsh	929824	1901	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9309-7DA855E8-E7CF-4CEC-A032-A64B078D66FB	no
+cy	Q9309	Welsh	562016	2011	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9309-dd6fd2aa-44f3-bdea-f893-a896a5ea8847	no
+cy	Q9309	Welsh	922092	1921	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9309-5E8A029E-5ED5-4EA0-86A0-9F1CCEADCE01	no
+be	Q9091	Belarusian	7900000	2009	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9091-1e9de326-4553-7902-e64b-9b08aa91832c	yes
+be	Q9091	Belarusian	7600000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q9091-9A7DF439-BA42-410C-BAD2-FA912FCB1D2D	no
+be	Q9091	Belarusian	5058400	2009	first language	L1	normal	http://belstat.gov.by/en/perepis-naseleniya/perepis-naseleniya-2009-goda/main-demographic-and-social-characteristics-of-population-of-the-republic-of-belarus/population-classified-by-knowledge-of-the-belarusian-and-russian-languages-by-region-and-minsk-city	http://www.wikidata.org/entity/statement/Q9091-55a4db72-4f71-9a41-64f7-946fc193e7f5	no
+be	Q9091	Belarusian	5094928	2019	first language	L1	normal	https://www.sb.by/articles/strana-otrazhaetsya-v-tsifrakh.html	http://www.wikidata.org/entity/statement/Q9091-9d032f98-4aa6-db22-8c24-ddd0b0a671aa	no
+el	Q36510	Modern Greek	15000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36510-3E61C5A4-843E-4AAE-8EFA-F630914AA0BD	yes
+et	Q12361545	Standard Estonian	1050000	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q12361545-16126a50-4b0f-f289-7154-638429a12959	no
+et	Q12361545	Standard Estonian	1164770	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q12361545-bcc65254-4c7e-4ad0-abfd-a71a1278e53c	yes
+sk	Q9058	Slovak	6000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9058-1B1F2151-F1FA-4A24-8485-AE62BC1D66B4	yes
+gl	Q9307	Galician	2400000	2012	none	total_or_unspecified	normal	https://www.ethnologue.com/language/glg/	http://www.wikidata.org/entity/statement/Q9307-a31c0618-4890-bf0b-d97e-81b1c223d8da	yes
+kk	Q9252	Kazakh	13161980	2009	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9252-A0735FB8-5ABB-46F9-954B-20FDDA152F76	yes
+kk	Q9252	Kazakh	12900000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q9252-8801B50F-3A97-41CC-984F-681F9B3A4C28	no
+azb	Q3449805	South Azerbaijani	15000000	2014	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q3449805-f441745c-41df-59a7-e7af-4b08cb4c3510	no
+azb	Q3449805	South Azerbaijani	14640650	2021	none	total_or_unspecified	normal	https://www.ethnologue.com/language/azb/24	http://www.wikidata.org/entity/statement/Q3449805-1dba8239-4e19-1d50-8c02-36fe1b206a2f	yes
+azb	Q3449805	South Azerbaijani	13800000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q3449805-9441A744-D582-41EE-BD0F-4B0D4E9445B6	no
+hr	Q6654	Croatian	7000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q6654-86029C10-EE7D-4EC5-8C6B-BDB347B0AF9E	yes
+min	Q13324	Minangkabau	5530000	2007	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q13324-2904F686-7D0B-4FCF-A629-17B2F88BEC07	yes
+lt	Q9083	Lithuanian	4000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9083-015F9FB1-7D9B-43EE-8522-A1774588D661	yes
+az	Q9292	Azerbaijani	35000000	2000	none	total_or_unspecified	normal	https://bigenc.ru/linguistics/text/5199683	http://www.wikidata.org/entity/statement/Q9292-C6C38A34-51CC-4434-8C59-52DA7BF3919E	yes
+az	Q9292	Azerbaijani	23000000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q9292-9E9775E2-F775-4AA2-86E9-3213DA6EAE2E	no
+ka	Q8108	Georgian	3700000	2014	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q8108-7E4597DF-3631-471C-9F37-E108A846CD14	yes
+sl	Q9063	Slovene	2400000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9063-EBDFB403-3370-4E94-B0EE-1D4BF8E7C711	yes
+bn	Q9610	Bangla	19200000	2011	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9610-66bac442-47ea-0ce8-4ff3-95962ce0fef5	no
+bn	Q9610	Bangla	106000000	2011	none	total_or_unspecified	normal	http://www.ethnologue.com/18/language/ben/	http://www.wikidata.org/entity/statement/Q9610-6e3d5091-43e2-db9f-07fe-f8c0ae875cd1	no
+bn	Q9610	Bangla	300000000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q9610-6DA07C22-7DF1-4DD5-87A8-105CD3B67E3E	yes
+bn	Q9610	Bangla	242659750	2015	first language	L1	normal	https://www.ethnologue.com/language/ben	http://www.wikidata.org/entity/statement/Q9610-be119e39-4776-3a10-d1b0-cccdd3d347ba	no
+bn	Q9610	Bangla	19202880	2011	second language	L2	normal	https://www.ethnologue.com/language/ben	http://www.wikidata.org/entity/statement/Q9610-8641c3f4-4c41-e891-b540-d90e4f31b29a	no
+bn	Q9610	Bangla	189261200	2011	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9610-e85f1648-4453-9975-6af7-d65b96ce6b71	no
+ta	Q5885	Tamil	75000000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q5885-F31565C9-C04B-45BB-8B95-1AB9F60098E5	yes
+ta	Q5885	Tamil	8000000	2001	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q5885-f8ffd42c-40d0-e554-0a30-4ae0d6050f81	no
+ta	Q5885	Tamil	67832790	2001	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q5885-7E12C5CE-3F19-4D9C-8228-49EF02191DC0	no
+th	Q9217	Thai	20490000	2000	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9217-24e2ba74-45d9-fc3d-7264-66087d2361a5	no
+th	Q9217	Thai	20700000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q9217-EF5FFFEC-07D8-409B-9094-6DAC58CF12E6	yes
+th	Q9217	Thai	40000000	2001	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9217-8ce54ca7-4dbf-2b35-f70c-a46a1cab6094	no
+lld	Q36202	Ladin	30000	NA	none	total_or_unspecified	normal	http://www.unesco.org/languages-atlas/en/atlasmap/language-id-565.html	http://www.wikidata.org/entity/statement/Q36202-F460D292-9962-4B38-850D-F75266174A6C	yes
+nn	Q25164	Nynorsk	500000	NA	none	total_or_unspecified	normal	https://snl.no/nynorsk	http://www.wikidata.org/entity/statement/Q25164-a4b33ae6-4903-4a36-4664-5998ef403e6c	yes
+hi	Q1568	Hindi	322230097	2011	first language	L1	normal	http://www.censusindia.gov.in/2011Census/Language-2011/Statement-1.pdf	http://www.wikidata.org/entity/statement/Q1568-63145a8d-41f1-38e1-cded-eea8a8ab68df	no
+hi	Q1568	Hindi	341000000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q1568-1DF08030-A1CE-489C-BD32-DC1664664E9F	yes
+hi	Q1568	Hindi	274266900	2016	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1568-12d09c10-4b86-f551-6694-5f47cf128309	no
+hi	Q1568	Hindi	120490000	2001	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1568-1ae7714c-42a6-d671-f529-b61ad8dcd203	no
+hi	Q1568	Hindi	260123420	2001	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1568-c21ef052-4651-e991-cfdf-04ebef050338	no
+mk	Q9296	Macedonian	2000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9296-10EA4BA4-274C-45CD-9BB4-1D0F6FB617F7	yes
+yue	Q9186	Cantonese	72893210	2007	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9186-4510EF23-0E35-4429-AA40-8CBE3B8E4A88	yes
+lv	Q9078	Latvian	1500000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9078-FB162D8D-5942-45F6-92BA-CCA11683A024	yes
+af	Q14196	Afrikaans	7200000	2016	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q14196-9a319ca2-4d9f-e2e7-d725-58f99d36d364	yes
+af	Q14196	Afrikaans	10300000	2002	second language	L2	normal	none recorded	http://www.wikidata.org/entity/statement/Q14196-41c4fe8b-45f0-ded5-d8ca-21f771a02971	no
+sw	Q7838	Swahili	15437390	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q7838-e981ab6f-407b-1b79-0c46-b1c2e7608e51	yes
+la	Q397	Latin	7500000	1	first language	L1	normal	https://academic.oup.com/book/55330/chapter/428804060?login=false	http://www.wikidata.org/entity/statement/Q397-72bf726d-4ef5-b6c2-e67f-aa7b40edaa22	no
+la	Q397	Latin	0	2026	first language	L1	preferred	Glottolog	http://www.wikidata.org/entity/statement/Q397-bf7beb01-4ee0-03ea-817c-a192dd1af849	no
+la	Q397	Latin	0	800	first language	L1	normal	https://www.britannica.com/topic/Romance-languages/The-language-of-religion-and-culture#ref603672; https://www.britannica.com/topic/Latin-language; https://openlibrary.org/books/OL42565M/Vulgar_Latin	http://www.wikidata.org/entity/statement/Q397-1fcad12d-412c-3f2d-1e9f-0da8b908114b	no
+la	Q397	Latin	3500	2026	second language	L2	normal	https://www.trinityacademymeadowview.org/the-commons-blog/why-latin	http://www.wikidata.org/entity/statement/Q397-6eda08dd-43bc-682a-10a9-32f4b74c1344	no
+la	Q397	Latin	100	2013	second language	L2	normal	https://www.dictionary.com/articles/popebenedict; https://www.bbc.com/news/magazine-21412604	http://www.wikidata.org/entity/statement/Q397-e3b8e5ea-4103-cd83-6ebd-ea0245198292	no
+ast	Q29507	Asturian	100000	2007	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29507-f943bd49-4a86-c99e-0bc8-b067743e81a6	no
+ast	Q29507	Asturian	450000	2007	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29507-c2785b23-4032-8c9d-c329-8dfd33465b9f	no
+ast	Q29507	Asturian	450000	1994	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29507-c3df1f7a-4432-d4fb-58c8-8747831394a3	no
+ast	Q29507	Asturian	110000	2007	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29507-8080db53-4757-f32b-1a91-ee0ba412df97	no
+te	Q8097	Telugu	74244300	2001	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q8097-074D2CC8-6BED-41B9-8875-B5B56143B5C7	no
+te	Q8097	Telugu	5000000	2001	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q8097-73ed43dd-4281-dbf8-18cf-44d676b6c8ed	no
+te	Q8097	Telugu	82000000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q8097-B7900D2A-5124-4CF6-BEBC-0834C1B80C89	yes
+te	Q8097	Telugu	50000000	1987	none	total_or_unspecified	normal	The Cambridge Encyclopedia of Language	http://www.wikidata.org/entity/statement/Q8097-b61a5894-46ba-586d-46fc-de616a17ccb5	no
+ha	Q56475	Hausa	43900000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q56475-BAFD3230-C19B-44CC-A696-CED37E71E251	yes
+tg	Q9260	Tajik	14000000	2018	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9260-ADC43043-D197-4DDD-B802-86D5A4D765A9	yes
+my	Q9228	Burmese	10000000	2000	second language	L2	normal	none recorded	http://www.wikidata.org/entity/statement/Q9228-2d0e2542-4fb6-230a-8f9e-b7fabd9e6e5c	no
+my	Q9228	Burmese	32900000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q9228-0F594212-93FA-4B0E-A5AF-C0C560B6D519	yes
+my	Q9228	Burmese	32035300	2000	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9228-08d123c0-4582-2782-aef8-b2d01e523e29	no
+kaa	Q33541	Karakalpak	583410	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33541-42FE0ED6-4ABA-4728-B1AF-31127312FBE4	yes
+sq	Q8748	Albanian	6200000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q8748-D6EAF713-ECA9-4A75-99D9-81BD0ACE9F38	yes
+mr	Q1571	Marathi	83100000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q1571-B104C84B-A607-407D-9133-B2BF153E6FF3	yes
+mr	Q1571	Marathi	77000000	2010	none	total_or_unspecified	normal	Världens 100 största språk 2010	http://www.wikidata.org/entity/statement/Q1571-56c249e5-42f2-bbcc-4bf1-3a04c4e3ae0e	no
+mr	Q1571	Marathi	72900000	2007	none	total_or_unspecified	normal	The World's 100 Largest Languages in 2007	http://www.wikidata.org/entity/statement/Q1571-63decc57-46a7-99f1-8b67-0583f0630b1f	no
+mr	Q1571	Marathi	3000000	2001	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1571-5d5af0c0-4c40-5c02-753a-283daa617c5c	no
+mr	Q1571	Marathi	71775760	2001	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q1571-E5BB6C02-6221-4C21-83A5-7736E94CAAB0	no
+mg	Q7930	Malagasy	18000000	2007	none	total_or_unspecified	normal	The World's 100 Largest Languages in 2007	http://www.wikidata.org/entity/statement/Q7930-586d0662-4194-6073-449c-ddf9b64195f1	no
+mg	Q7930	Malagasy	18000000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q7930-8CDFD8DD-71A5-455B-984F-A4BEDDA43CA5	no
+mg	Q7930	Malagasy	18138380	2010	none	total_or_unspecified	normal	https://www.ethnologue.com/language/mlg	http://www.wikidata.org/entity/statement/Q7930-af3309f3-4182-b687-d042-0e9bd9a6c181	yes
+mg	Q7930	Malagasy	17604640	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q7930-03d8b5a5-4e4d-3975-86a0-a4b7c3bd4838	no
+bs	Q9303	Bosnian	3500000	2008	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9303-BA054FE7-B66D-4D68-931D-85E1AE9DDA9C	yes
+ku	Q36163	Kurmanji	14600000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q36163-CC1B55A8-816E-465B-A0EC-6FA6AB273E53	yes
+br	Q12107	Breton	206000	2007	none	total_or_unspecified	normal	http://www.fr.brezhoneg.bzh/6-situation-sociolinguistique.htm	http://www.wikidata.org/entity/statement/Q12107-DC7FB0F6-55B1-4EF4-807C-24F4367E9F58	no
+br	Q12107	Breton	107000	2025	none	total_or_unspecified	preferred	https://www.francebleu.fr/infos/societe/langue-bretonne-le-nombre-de-locuteurs-divise-par-deux-en-six-ans-9682960	http://www.wikidata.org/entity/statement/Q12107-23e6bd9c-4368-cb79-cc2b-2e1dd1c52a69	yes
+br	Q12107	Breton	1200000	1928	none	total_or_unspecified	normal	https://www.britannica.com/topic/Breton-language	http://www.wikidata.org/entity/statement/Q12107-9C7C63CB-6B52-4110-B724-CA7747BD6C65	no
+be-tarask	Q9091	Belarusian	7900000	2009	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9091-1e9de326-4553-7902-e64b-9b08aa91832c	yes
+be-tarask	Q9091	Belarusian	7600000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q9091-9A7DF439-BA42-410C-BAD2-FA912FCB1D2D	no
+be-tarask	Q9091	Belarusian	5058400	2009	first language	L1	normal	http://belstat.gov.by/en/perepis-naseleniya/perepis-naseleniya-2009-goda/main-demographic-and-social-characteristics-of-population-of-the-republic-of-belarus/population-classified-by-knowledge-of-the-belarusian-and-russian-languages-by-region-and-minsk-city	http://www.wikidata.org/entity/statement/Q9091-55a4db72-4f71-9a41-64f7-946fc193e7f5	no
+be-tarask	Q9091	Belarusian	5094928	2019	first language	L1	normal	https://www.sb.by/articles/strana-otrazhaetsya-v-tsifrakh.html	http://www.wikidata.org/entity/statement/Q9091-9d032f98-4aa6-db22-8c24-ddd0b0a671aa	no
+oc	Q14185	Occitan	10000000	1920	none	total_or_unspecified	normal	https://www.culture.gouv.fr/content/download/93537/file/lc_10_occitan_def.pdf	http://www.wikidata.org/entity/statement/Q14185-C71571EE-695C-4722-BAE3-B8228C970A42	no
+oc	Q14185	Occitan	30000	2030	none	total_or_unspecified	normal	Linguistique romane 2012	http://www.wikidata.org/entity/statement/Q14185-a8332e06-40f3-669d-925d-909224718f36	yes
+oc	Q14185	Occitan	542000	2020	none	total_or_unspecified	normal	https://www.ofici-occitan.eu/fr/les-enjeux/; https://france3-regions.blog.francetvinfo.fr/le-blog-de-viure-al-pais-france3/2013/06/04/occitan-une-langue-parlee-par-110-000-personnes.html	http://www.wikidata.org/entity/statement/Q14185-9ba9c2f1-4dd2-927f-082c-ac47bb915a49	no
+oc	Q14185	Occitan	110000	2012	none	total_or_unspecified	normal	https://france3-regions.blog.francetvinfo.fr/le-blog-de-viure-al-pais-france3/2013/06/04/occitan-une-langue-parlee-par-110-000-personnes.html; Linguistique romane 2012	http://www.wikidata.org/entity/statement/Q14185-ce98b43d-4ff3-6b80-1098-b759ce9b8608	no
+oc	Q14185	Occitan	526000	2002	none	total_or_unspecified	normal	Études de langue et d'histoire occitanes 2015	http://www.wikidata.org/entity/statement/Q14185-46d54308-4bb1-15dd-16d5-f4c81f93afba	no
+ml	Q36236	Malayalam	37100000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q36236-6FB34D9F-B466-4153-8675-90B54DE03FEC	yes
+an	Q8765	Aragonese	8500	2022	first language	L1	preferred	https://www.pensem.cat/noticia/273/Gimeno-Sorolla/aragones-nous-parlants-urbans-empoderament-practiques-inclusives	http://www.wikidata.org/entity/statement/Q8765-1254d102-4b66-26f0-9d56-681bf1860585	yes
+an	Q8765	Aragonese	20000	1993	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q8765-97bdecc4-49f8-3876-1969-7c170f1d6585	no
+nds	Q168446	Low Saxon	3000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q168446-810B1FEC-733B-487A-9884-80F9E357B1E4	yes
+ckb	Q36811	Sorani	7250000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36811-5FA19A17-1D76-40E1-AB7B-EF0DBAD337E4	yes
+ky	Q9255	Kyrgyz	4568480	2009	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9255-CE4EADC7-4F74-4771-97E6-AA99158B9E99	yes
+lmo	Q33754	Lombard	3900000	2002	none	total_or_unspecified	normal	https://www.ethnologue.com/18/language/lmo/	http://www.wikidata.org/entity/statement/Q33754-12F03BF0-CEB5-48BA-A777-6F7EFB355270	yes
+mzn	Q13356	Mazanderani	3270000	1993	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13356-ca91e1b0-47fb-a316-ab51-1030eaaa6fdc	yes
+pnb	Q58635	Punjabi	125000000	2021	first language	L1	normal	https://m.tribuneindia.com/news/punjab/12-5-crore-people-are-speaking-punjabi-worldwide-today-220786	http://www.wikidata.org/entity/statement/Q58635-a9c21b7b-4c54-ef8b-5a3a-2e3fcfe06c8f	yes
+jv	Q33549	Javanese	84308740	2000	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33549-A2D30281-C24E-42B1-A2D2-6F52A6F93D31	yes
+jv	Q33549	Javanese	68300000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33549-839097C4-90B4-403E-8D1A-7C829C704C0A	no
+new	Q33979	Newar	1000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33979-9C87B200-C3F4-4416-83A9-211ECB4FEFF1	no
+new	Q33979	Newar	32600	2011	second language	L2	normal	none recorded	http://www.wikidata.org/entity/statement/Q33979-2da7dd7a-4a1c-1658-79e3-8f530a1d1aa1	no
+new	Q33979	Newar	893600	2011	first language	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q33979-3b3336cc-4965-0f98-13aa-3f0cfa8052f3	no
+pms	Q15085	Piedmontese	2000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q15085-3EFEB3C8-5CC8-4E7F-A1A9-DDCD5309C877	yes
+ht	Q33491	Haitian Creole	9600000	2007	first language	L1	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q33491-6D4594E5-7A21-491B-AE4C-7995DE6D5475	yes
+vec	Q32724	Venetian	2000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q32724-C4FCDB98-C56E-4334-BDF3-5AB24F463532	yes
+lb	Q9051	Luxembourgish	391200	2012	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9051-E704EEA9-9F70-4631-B91A-40C951801FA0	yes
+lb	Q9051	Luxembourgish	79000	2016	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9051-77e92a51-4db2-0299-4a34-e9824a8b9793	no
+lb	Q9051	Luxembourgish	79000	2016	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9051-baf7237a-45cf-f1c4-447f-04e4fde8c588	no
+lb	Q9051	Luxembourgish	303000	2012	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9051-4581b881-4f11-fec0-19fd-ab8e4200b1c5	no
+io	Q35224	Ido	150	2000	second language	L2	normal	https://books.google.it/books?id=CAIZ9BHOkBwC&pg=PA779&redir_esc=y#v=onepage&q&f=false	http://www.wikidata.org/entity/statement/Q35224-eb7ce6a4-416c-4502-19dc-20d04eef2684	no
+io	Q35224	Ido	0	NA	first language	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q35224-7cf7fc80-4589-3a23-537b-5b6b29da1abf	yes
+ga	Q9142	Irish	276310	2012	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9142-466da878-4aaf-8dbe-c11b-c0104be60b2b	no
+ga	Q9142	Irish	4100000	1841	none	total_or_unspecified	normal	https://www.researchgate.net/publication/362017221_Cultural_conceptualizations_in_Irish_English	http://www.wikidata.org/entity/statement/Q9142-7088A59A-FC5A-4C31-9CB9-1B41FC4DDBE7	yes
+ga	Q9142	Irish	141000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q9142-d9a90738-42bd-f614-ddfc-049c283775f7	no
+ga	Q9142	Irish	1030000	2012	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9142-101bfc0e-4eb5-4fbf-d3c7-59b714c56489	no
+ba	Q13389	Bashkir	1200000	2010	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13389-3E1B7F2F-346A-45E4-A493-5F70CE4F3773	yes
+su	Q34002	Sundanese	32400000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34002-874B1415-5D5A-4B33-8ADE-CE903A6641A9	yes
+szl	Q30319	Silesian	509000	2011	none	total_or_unspecified	normal	https://www.researchgate.net/publication/341756464_-_Lodzinski_Slawomir_2020_Equal_and_More_Equal_Ethnic_Communities_and_Polish_Public_Policy_1989-2018_w_Michna_Ewa_Warminska_Katarzyna_eds_Identity_Strategies_of_Stateless_Ethnic_Minority_Groups_in_Con	http://www.wikidata.org/entity/statement/Q30319-C6B39B4C-4E0C-4C24-B09E-D58CEE33FFBD	yes
+szl	Q30319	Silesian	457900	2021	first language	L1	normal	https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/6494/10/1/1/wstepne_wyniki_nsp_2021_w_zakresie_struktury_narodowo-etnicznej_oraz_jezyka_kontaktow_domowych.pdf	http://www.wikidata.org/entity/statement/Q30319-1D01F71F-1C09-4B12-A21B-14F8A74C9D68	no
+fy	Q27175	West Frisian	845100	2014	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q27175-BD7C28F9-EC57-47DC-8E3A-84F21014CF3B	yes
+fy	Q27175	West Frisian	843000	2014	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q27175-abfdfa0b-4ca9-fff1-ad53-512b727425e6	no
+is	Q294	Icelandic	321040	2015	none	total_or_unspecified	preferred	https://www.ethnologue.com/language/isl	http://www.wikidata.org/entity/statement/Q294-C2FF9270-3824-48C3-9AB8-E2AB5AB4A4E8	no
+is	Q294	Icelandic	358000	2013	first language	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q294-33759773-4750-e8b0-9159-ea72212a48a2	yes
+vo	Q36986	Volapük	20	2000	none	total_or_unspecified	normal	http://www.villagevoice.com/arts/pk-memory-7143392	http://www.wikidata.org/entity/statement/Q36986-d675a198-43f9-a89a-8838-ac6300c02f9b	yes
+pa	Q58635	Punjabi	125000000	2021	first language	L1	normal	https://m.tribuneindia.com/news/punjab/12-5-crore-people-are-speaking-punjabi-worldwide-today-220786	http://www.wikidata.org/entity/statement/Q58635-a9c21b7b-4c54-ef8b-5a3a-2e3fcfe06c8f	yes
+cv	Q33348	Chuvash	1000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33348-0459C38D-104E-4105-BDC5-6B5809948D19	no
+cv	Q33348	Chuvash	1279650	2021	none	total_or_unspecified	normal	https://www.ethnologue.com/language/chv/24	http://www.wikidata.org/entity/statement/Q33348-7d6f2014-4b85-1f65-f9c3-4049cf80878b	no
+cv	Q33348	Chuvash	738070	2024	none	total_or_unspecified	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33348-5d3194db-4187-5cb4-6496-2f919b4fc1b7	yes
+shn	Q56482	Shan	3000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q56482-42FFA7A9-8E48-45AB-AE2D-57328BBB4CC1	yes
+tl	Q34057	Tagalog	45000000	2013	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34057-7a54722a-4f30-7a63-7443-76aee5f1d7d5	no
+tl	Q34057	Tagalog	28000000	2007	first language	L1	normal	The World's 100 Largest Languages in 2007	http://www.wikidata.org/entity/statement/Q34057-7b065f7f-4d19-5f3f-a684-9e3b4ec198f6	no
+tl	Q34057	Tagalog	23600000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q34057-E49E53EF-BE2B-41F5-95F7-A6C78EB11A84	yes
+ig	Q33578	Igbo	27000000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33578-F99DDEE9-3229-476C-A027-0F945AFCE0FC	yes
+wuu	Q34290	Wu Chinese	81400000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q34290-EED7E954-B0DE-4FA4-9813-1CDCC9150CF8	yes
+wuu	Q34290	Wu Chinese	80700000	2015	none	total_or_unspecified	normal	https://www.ethnologue.com/language/wuu	http://www.wikidata.org/entity/statement/Q34290-7730c073-4548-d7f0-4e3a-1ff850936958	no
+wuu	Q34290	Wu Chinese	79520000	2007	none	total_or_unspecified	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q34290-0627931c-4a33-4801-3629-e22bf0a646c9	no
+wuu	Q34290	Wu Chinese	80102480	2013	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34290-F0A0329C-28EB-45F1-9360-DDD411A14B4C	no
+wuu	Q34290	Wu Chinese	77170000	1997	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34290-62a8b595-43f9-09b6-bf18-59a44185d3a1	no
+glk	Q33657	Gilaki	2550000	2023	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33657-EE37B2F7-4E95-4403-A643-D84378C8DE13	yes
+diq	Q10199	Zaza language	1640000	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q10199-7b884d61-4872-9d9a-d0b7-30c6bc93c0a1	yes
+yo	Q34311	Yoruba	40000000	2015	none	total_or_unspecified	normal	https://www.ethnologue.com/language/yor	http://www.wikidata.org/entity/statement/Q34311-0a2223b8-42f2-0348-89c0-221fc96dd850	yes
+yo	Q34311	Yoruba	37800000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q34311-84E12A03-4545-4202-BF33-2854AFEFEBFD	no
+ban	Q33070	Balinese	3300000	2000	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33070-d1a05366-4a0a-44c9-ce95-5e13e9509041	no
+ban	Q33070	Balinese	4000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33070-D81883ED-4511-4C8D-B50E-5C389879E9F4	yes
+kn	Q33673	Kannada	43600000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33673-841330B4-7DD1-43B1-AFD1-AF0B60D80394	yes
+kn	Q33673	Kannada	43506272	2011	first language	L1	normal	http://www.censusindia.gov.in/2011Census/Language-2011/Statement-1.pdf	http://www.wikidata.org/entity/statement/Q33673-9b902fda-49b6-7405-dad3-fd4a96a02655	no
+sco	Q14549	Scots	90000	1999	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q14549-80293dd4-4f91-b80d-9a49-3ff9c6cc1cfc	no
+sco	Q14549	Scots	99200	2011	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q14549-099a67c4-42ff-20f1-b27a-9a95956ad0b9	yes
+sco	Q14549	Scots	1500000	NA	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q14549-b3e08787-416c-7638-ab09-0bf42925ec2c	no
+gsw	Q131339	Alemannic	10000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q131339-B7FDD2EA-9490-49EC-88B9-02695D1636AD	yes
+gu	Q5137	Gujarati	46857670	2001	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q5137-E6257209-0BF7-4C50-9164-A6FC4CD30503	no
+gu	Q5137	Gujarati	56400000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q5137-B9FDE010-5612-43D9-956A-D569FEEF80BB	yes
+ia	Q35934	Interlingua	1500	2000	second language	L2	normal	none recorded	http://www.wikidata.org/entity/statement/Q35934-731900F4-1112-46FB-8507-F462C15B23CB	yes
+ne	Q33823	Nepali	15451000	2011	first language	L1	normal	https://www.ethnologue.com/language/npi	http://www.wikidata.org/entity/statement/Q33823-20495b30-4f2e-da13-8178-714f5136fc36	no
+ne	Q33823	Nepali	24131000	2011	none	total_or_unspecified	normal	https://www.ethnologue.com/language/npi	http://www.wikidata.org/entity/statement/Q33823-fac8bee6-4cd2-17a2-c399-ce6c73d4b14e	yes
+ne	Q33823	Nepali	8680000	2011	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33823-a1eafbd1-4c2d-58c7-49fd-1ba5d19217f2	no
+ne	Q33823	Nepali	2926168	2011	first language	L1	normal	http://censusindia.gov.in/2011Census/C-16_25062018_NEW.pdf	http://www.wikidata.org/entity/statement/Q33823-581a3fd6-4e95-8ed6-8000-6bf7f16bf78b	no
+ne	Q33823	Nepali	11826953	2011	first language	L1	normal	https://web.archive.org/web/20130717170017/http://cbs.gov.np/wp-content/uploads/2012/11/Major-Finding.pdf	http://www.wikidata.org/entity/statement/Q33823-c56da126-46f6-52fa-d133-844d90ac6e70	no
+ne	Q33823	Nepali	15800000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33823-B5318323-9D70-451F-B20D-617227106048	no
+crh	Q33357	Crimean Tatar	541540	2001	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33357-351982C1-5C9C-48B2-B216-9D1814842A6D	no
+crh	Q33357	Crimean Tatar	552740	2021	none	total_or_unspecified	preferred	https://www.ethnologue.com/language/crh/24	http://www.wikidata.org/entity/statement/Q33357-af7e98b4-4dba-2d7b-78f1-176c2ad735b6	yes
+crh	Q33357	Crimean Tatar	228000	2001	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33357-f89ea9ce-403e-2c55-719a-91f4126b6594	no
+avk	Q1377116	Kotava	50	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q1377116-ac75bd2e-4310-7524-9b67-b68e9bd898ef	yes
+mn	Q9246	Mongolian	7000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9246-E3415E8E-83A3-4EEE-9E98-1AF670563DE3	yes
+mn	Q9246	Mongolian	5200000	2005	first language	L1	preferred	none recorded	http://www.wikidata.org/entity/statement/Q9246-fe2d0f60-4972-206a-8c3b-4ea67d78b6d1	no
+as	Q29401	Assamese	15300000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q29401-73CFC661-E61F-40B9-B783-0CFAB11C8F4D	yes
+bar	Q29540	Bavarian	14089000	2016	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29540-C0E1577F-1FC6-45E7-B321-6656A5FEA59A	no
+bar	Q29540	Bavarian	14100000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q29540-FB51B6EC-9EE8-4706-9ACE-C8B9D4386E02	yes
+scn	Q33973	Sicilian	5000000	2023	none	total_or_unspecified	normal	https://www.researchgate.net/publication/392401730_See_Your_Grandma_Has_Two_Mother_Tonguesor_Only_One_Shame_Dialect_and_Shifting_Mother_Tongues_in_Sicily	http://www.wikidata.org/entity/statement/Q33973-7D09892E-0D72-4EA7-8209-4BB27B1C10C9	yes
+scn	Q33973	Sicilian	4700000	2002	first language	L1	preferred	none recorded	http://www.wikidata.org/entity/statement/Q33973-D65F1CBD-6934-4047-BAD5-A09ECCB8B3C7	no
+si	Q13267	Sinhala	15300000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13267-CA08A2AD-90CF-465C-81FC-7535793427A2	yes
+bpy	Q37059	Bishnupriya Manipuri	117500	2001	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q37059-52DC7F91-9562-407F-95FE-6C638778D9D3	yes
+skr	Q33902	Saraiki	20009000	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33902-A96D1A6C-2868-4F28-BAF9-6927AA368312	yes
+qu	Q36806	Southern Quechua	6000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36806-877a2e1f-4cb7-734e-ea04-20fe85d87b8a	yes
+sd	Q33997	Sindhi	24600000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33997-0BB8FFB8-E097-4161-8221-37C102E3EF32	yes
+sd	Q33997	Sindhi	23845500	2014	none	total_or_unspecified	normal	The World Factbook	http://www.wikidata.org/entity/statement/Q33997-af225f1b-47ed-1974-d162-d83e754c19e4	no
+sd	Q33997	Sindhi	21000000	2005	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33997-D67EABB8-8C1D-4BCB-B9AD-7B0ACD90C6E6	no
+sd	Q33997	Sindhi	25000000	2010	none	total_or_unspecified	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q33997-74e2efbc-40c5-18b7-62b3-6845930dbe82	no
+ff	Q33454	Fula	24000000	2007	none	total_or_unspecified	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q33454-f323ad48-40bf-1009-ea94-150e27ca5221	yes
+bcl	Q33284	Central Bikol	2500000	1990	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33284-d822b384-4823-0f52-c976-4b6f3e48ddbe	yes
+nv	Q13310	Navajo	169369	2011	none	total_or_unspecified	normal	https://www.census.gov/prod/2013pubs/acs-22.pdf	http://www.wikidata.org/entity/statement/Q13310-4599EE34-9961-4817-A353-FD88715922AE	yes
+xmf	Q13359	Mingrelian	345530	2015	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13359-D48B3BFD-B001-4D6F-8868-47AF9EF57C5A	yes
+frr	Q28224	North Frisian	10000	1976	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q28224-371b035e-4433-44fc-ad41-b0c15973d406	yes
+os	Q33968	Ossetian	599250	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33968-15C68185-4599-445C-AE7F-AB7D10112DBA	yes
+ps	Q58680	Pashto	39000000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q58680-983F6A80-1E8C-47C7-8105-D879D66F4FF1	no
+ps	Q58680	Pashto	38600000	2007	none	total_or_unspecified	normal	The World's 100 Largest Languages in 2007	http://www.wikidata.org/entity/statement/Q58680-215fa525-4ed0-0437-9b97-dcaab986e57b	no
+ps	Q58680	Pashto	50000000	2009	none	total_or_unspecified	normal	https://books.google.com/?id=zvRePgAACAAJ; Ethnologue	http://www.wikidata.org/entity/statement/Q58680-e354d57d-498c-f320-725b-4823fdf610a5	yes
+tum	Q34138	Tumbuka	7000000	NA	none	total_or_unspecified	normal	https://lughayangu.com/index.php/tumbuka	http://www.wikidata.org/entity/statement/Q34138-B8665DF9-B4AE-4FD8-91DF-46433D6EAFDD	yes
+or	Q33810	Odia	32137870	2001	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33810-42A07525-9950-4E7F-9580-C4B44B4DABDC	no
+or	Q33810	Odia	34500000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33810-A0936070-49E5-4493-BB32-20CC843AAFD4	yes
+ary	Q56426	Moroccan Arabic	27500000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q56426-28B87113-BE18-47F9-8893-40B6C127F336	yes
+sah	Q34299	Yakut	450000	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34299-1B033F2B-6E64-429D-B96F-CCD003ACB0CD	yes
+sgs	Q213434	Samogitian	500000	2009	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q213434-A7024639-A51F-4DA6-B7BE-F8270E948B2A	yes
+sat	Q33965	Santali	7200000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33965-5BB17A2D-7488-4CFD-BE2A-5BB73CBB24CD	yes
+cdo	Q36455	Eastern Min	10300000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q36455-9E4E27D9-6244-47B7-BA41-2BA1246FA945	yes
+bug	Q33190	Bugis	500000	2000	second language	L2	normal	none recorded	http://www.wikidata.org/entity/statement/Q33190-4eca3f0e-4751-06a8-7e2a-8981ad3b0890	no
+bug	Q33190	Bugis	5017800	2000	first language	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q33190-A41ECF22-C3EF-4D67-8181-8CC6484F3591	no
+gd	Q9314	Scottish Gaelic	254415	1891	none	total_or_unspecified	normal	https://www.gla.ac.uk/schools/critical/aboutus/resources/stella/projects/starn/language/gaelic-and-scots-in-harmony/a-century-on-the-census/	http://www.wikidata.org/entity/statement/Q9314-66565D5E-2806-4660-A2A1-3BCC61B19455	no
+gd	Q9314	Scottish Gaelic	60130	2011	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9314-f5bf3388-461e-c1ce-9070-cd938280cd3f	yes
+gd	Q9314	Scottish Gaelic	57000	2011	none	total_or_unspecified	normal	Ethnologue; United Kingdom Census 2011	http://www.wikidata.org/entity/statement/Q9314-D281F5AD-D73E-4FE6-B198-E0764AC88DF9	no
+rw	Q33573	Kinyarwanda	9800000	2007	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33573-177b1379-466b-6d2b-daee-6292579b286d	no
+rw	Q33573	Kinyarwanda	9300000	1996	none	total_or_unspecified	normal	http://www.davidpbrown.co.uk/help/top-100-languages-by-population.html	http://www.wikidata.org/entity/statement/Q33573-6ea1c542-48c1-8a1c-8d32-12c63dfc5c6f	no
+rw	Q33573	Kinyarwanda	12100000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33573-ECDC2B1C-A73A-45DD-B022-ABD675237DA5	yes
+yi	Q8641	Yiddish	1000000	2010	none	total_or_unspecified	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q8641-5be9f52c-4157-6260-193c-3ed3300dcb3e	yes
+yi	Q8641	Yiddish	11000000	1910	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q8641-4df9e9b9-4d6a-f780-6a4a-c4d727b73178	no
+am	Q28244	Amharic	25000000	2003	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q28244-7787D4C8-B823-4751-8A82-BC8EFE42A0CC	yes
+am	Q28244	Amharic	21900000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q28244-AF9F3A6B-E2BE-49FB-88E6-EE24FFF0CBB0	no
+ilo	Q35936	Ilocano	9100000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q35936-B3B1AB95-6362-4615-A84B-E1BD3DBC662D	yes
+li	Q102172	Limburgish	1600000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q102172-24D97528-EE35-40CA-AB00-BE65B59EA97B	yes
+hyw	Q180945	Western Armenian	1395240	2018	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q180945-eff1141f-4f09-59ad-b2bf-6b60a14c8ba2	yes
+gor	Q2501174	Gorontalo	1000000	2000	none	total_or_unspecified	normal	http://www.ethnologue.com/18/language/gor/	http://www.wikidata.org/entity/statement/Q2501174-77bbb938-4591-3938-bd84-41417163de52	yes
+nap	Q33845	Neapolitan	7500000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33845-9355D1CE-25F5-4A55-9B6B-383D41C46B7C	yes
+lzh	Q37041	Classical Chinese	0	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q37041-93aa46f4-4297-47a2-ff82-ed2f07a70132	yes
+dag	Q32238	Dagbanli	1000000	2013	second language	L2	normal	none recorded	http://www.wikidata.org/entity/statement/Q32238-6bf0250e-430c-adfa-a38b-f89e84414c44	no
+dag	Q32238	Dagbanli	3160000	2013	first language	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q32238-0b02344b-4ee2-94a7-065e-60e3591dc030	no
+mai	Q36109	Maithili	195000	2001	second language	L2	normal	none recorded	http://www.wikidata.org/entity/statement/Q36109-5f95cf90-441b-0477-3f4d-421a55f485eb	no
+mai	Q36109	Maithili	33890000	2001	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q36109-9AB78C38-1C28-4A07-9FBF-DE4E02D5BDB4	no
+mai	Q36109	Maithili	33900000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q36109-EA39CB94-4242-4B58-8B17-95C806879C98	yes
+mai	Q36109	Maithili	3092530	2011	first language	L1	normal	https://web.archive.org/web/20130717170017/http://cbs.gov.np/wp-content/uploads/2012/11/Major-Finding.pdf	http://www.wikidata.org/entity/statement/Q36109-86778e73-46a5-6fad-e29b-2a1b3a2f8929	no
+mai	Q36109	Maithili	13583464	2011	first language	L1	normal	http://censusindia.gov.in/2011Census/C-16_25062018_NEW.pdf	http://www.wikidata.org/entity/statement/Q36109-76e39c66-425f-5965-f822-66f56cc0870d	no
+eml	Q242648	Emilian–Romagnol	4400000	2010	native speaker	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q242648-F76353B4-B2FB-4100-AECA-9A296D8C9CF2	yes
+hsb	Q13248	Upper Sorbian	13300	2007	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13248-DC0E37BE-4835-4D13-9F61-6D3333DA6C27	yes
+fo	Q25258	Faroese	69150	2015	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q25258-70294C55-9DF1-45DC-8AD9-99368D88638A	yes
+so	Q13275	Somali	16200000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13275-155BE8B1-FBCA-47A9-A1A7-7196CB812B87	yes
+map-bms	Q33219	Banyumasan	13500000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33219-09b3caa5-4827-96ba-e249-3207f69c225f	yes
+ie	Q35850	Interlingue	50	2019	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q35850-265c44f9-40ce-117e-6193-58a7fe0a44fc	yes
+km	Q9205	Khmer	1000000	2015	second language	L2	normal	https://www.ethnologue.com/language/khm	http://www.wikidata.org/entity/statement/Q9205-13519480-4628-b853-8331-0037694d8a8f	no
+km	Q9205	Khmer	14224500	2008	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9205-b6e3a251-41d8-0f90-6dbb-50eb30b15021	no
+km	Q9205	Khmer	16600000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q9205-C4BC4EE7-1B69-479B-8C04-FDEF132B8970	yes
+km	Q9205	Khmer	16388040	2015	first language	L1	normal	https://www.ethnologue.com/language/khm	http://www.wikidata.org/entity/statement/Q9205-d0b818a9-41b1-32bd-cd00-19efeb501fa4	no
+zu	Q10179	Zulu	15700000	2011	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q10179-66edf60f-4290-0890-4635-55ea5b397990	no
+zu	Q10179	Zulu	11969100	2011	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q10179-07e91411-40fe-d2bc-fc43-225a28daf23c	no
+zu	Q10179	Zulu	12100000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q10179-F167C9B6-1D9C-4FBF-8413-622C8D93E699	yes
+ace	Q27683	Acehnese	3500032	2000	none	total_or_unspecified	normal	https://www.ethnologue.com/language/ace	http://www.wikidata.org/entity/statement/Q27683-F5B863E0-CB79-430C-87C9-14306BB62B31	yes
+wa	Q34219	Walloon	600000	2007	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34219-6326ebb0-4698-e490-5786-4b84313aa67d	yes
+bjn	Q33151	Banjar	3500000	2000	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33151-003785E4-A8D8-46D3-AAA6-D52BF5A7F073	yes
+sa	Q11059	Sanskrit	6106	1981	none	total_or_unspecified	normal	https://web.archive.org/web/20090411183701/http://www.censusindia.gov.in/Census_Data_2001/Census_Data_Online/Language/Statement5.htm	http://www.wikidata.org/entity/statement/Q11059-4ffbf863-443b-6951-6bb4-a5abd733cd76	no
+sa	Q11059	Sanskrit	49736	1991	none	total_or_unspecified	normal	https://web.archive.org/web/20090411183701/http://www.censusindia.gov.in/Census_Data_2001/Census_Data_Online/Language/Statement5.htm	http://www.wikidata.org/entity/statement/Q11059-4b035d41-4fa4-5f01-ea34-f3011e765713	no
+sa	Q11059	Sanskrit	2212	1971	none	total_or_unspecified	normal	https://web.archive.org/web/20090411183701/http://www.censusindia.gov.in/Census_Data_2001/Census_Data_Online/Language/Statement5.htm	http://www.wikidata.org/entity/statement/Q11059-1e65d44c-4e25-fd7d-fcae-88e6a246b579	no
+sa	Q11059	Sanskrit	14135	2001	none	total_or_unspecified	normal	https://web.archive.org/web/20090411183701/http://www.censusindia.gov.in/Census_Data_2001/Census_Data_Online/Language/Statement5.htm	http://www.wikidata.org/entity/statement/Q11059-2a221f16-4d23-b1e6-d660-61de3f8bcb3e	no
+sa	Q11059	Sanskrit	26490	2011	first language	L1	normal	http://cbs.gov.np/image/data/Population/Population%20Monograph%20of%20Nepal%202014/Population%20Monograph%20V02.pdf; http://www.censusindia.gov.in/2011Census/Language-2011/Statement-1.pdf	http://www.wikidata.org/entity/statement/Q11059-80fe69b6-4781-ca21-de75-f6bee455f7c4	yes
+hif	Q46728	Fiji Hindi	380000	1991	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q46728-A9F1C04F-6643-4BBB-A63E-376EA8423756	yes
+zgh	Q7598268	Standard Moroccan Tamazight	2700000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q7598268-b8792854-4eab-6c63-6c76-19f9b42533d2	yes
+ks	Q33552	Kashmiri	6900000	2011	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33552-D3A7C85A-E86C-43CB-B312-9352E801F718	yes
+sn	Q34004	Shona	9023000	NA	none	total_or_unspecified	normal	https://www.ethnologue.com/language/sna	http://www.wikidata.org/entity/statement/Q34004-A5A0E20E-75E9-4857-A60E-74C9EEC0560D	yes
+sn	Q34004	Shona	8300000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q34004-D23C041B-03C2-4DF2-BDCB-E1D6003EBB93	no
+lij	Q36106	Ligurian	500000	NA	none	total_or_unspecified	normal	https://www.ethnologue.com/language/lij	http://www.wikidata.org/entity/statement/Q36106-5F9DDE1E-D786-4517-8719-BE0926650B65	yes
+mhr	Q3906614	Meadow Mari	482000	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q3906614-2aa00295-4c87-5d6c-6481-4238ea9465f1	yes
+mhr	Q3906614	Meadow Mari	470000	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q3906614-b62e4bbf-4461-2223-e1a0-a1c1a9715c11	no
+mhr	Q3906614	Meadow Mari	365316	2010	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q3906614-1ff8d8e9-4564-cbc3-a32a-50458bfa8c1b	no
+shi	Q34152	Tashelhit	8000000	NA	none	total_or_unspecified	normal	http://www.centrederechercheberbere.fr/chleuh.html	http://www.wikidata.org/entity/statement/Q34152-E0A49173-8A36-4D2E-8EC1-10FB8BC7D4D5	yes
+hak	Q33375	Hakka Chinese	48200000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33375-558942C9-0AE9-4507-8835-82A1E4DFE526	yes
+mni	Q33868	Meitei	1470000	2001	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33868-057AEC9C-9161-4744-945A-73EFDE2C099A	yes
+mrj	Q1776032	Hill Mari	30000	2012	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q1776032-4ee53813-4d6a-3a9f-6858-4a9623a8f11b	yes
+mrj	Q1776032	Hill Mari	23062	NA	none	total_or_unspecified	normal	http://www.gks.ru/free_doc/new_site/population/demo/per-itog/tab6.xls	http://www.wikidata.org/entity/statement/Q1776032-a789f743-4468-7601-c7de-dd9f8cf3917a	no
+tly	Q34318	Talysh	764400	NA	none	total_or_unspecified	normal	https://www.joshuaproject.net/people_groups/15220	http://www.wikidata.org/entity/statement/Q34318-f2b6bff4-4668-cebd-2603-593179b9c1e1	yes
+pam	Q36121	Kapampangan	2400000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36121-8442DFCE-1EC6-4ADC-995A-B8AC0A424CF6	yes
+ug	Q13263	Uyghur	10400000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q13263-F2F00703-9323-4588-9A83-59135FBD4432	yes
+ug	Q13263	Uyghur	10389840	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13263-6FA6A326-9A1D-41E7-A013-DE7AFBA1EFFE	no
+co	Q33111	Corsican	151000	2013	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33111-ED95CF10-0ACE-42D6-BD5F-213CE17AE1A0	yes
+roa-tara	Q695526	Tarantino	900000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q695526-F986D6A3-09D7-4AF6-9AE3-826AA4FAB3E6	yes
+bh	Q33268	Bhojpuri	52200000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33268-F1CD01DC-59E8-4D82-BEF5-4E3B88A9D03A	yes
+nso	Q33890	Northern Sotho	4100000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33890-4142BE3B-6E08-4C02-88C5-AF0B338CD77F	yes
+vls	Q100103	West Flemish	1400000	1998	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q100103-bc60ac91-4489-6eef-4005-16511b924805	yes
+mt	Q9166	Maltese	570000	2012	first language	L1	preferred	Ethnologue: Languages of the World, 27th Edition	http://www.wikidata.org/entity/statement/Q9166-6c5a6aac-4ed3-4662-bb8a-4c8db2e5d6ce	yes
+mt	Q9166	Maltese	482880	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9166-efaec839-41a0-ed29-ad53-0f2bd0c0bd8b	no
+mt	Q9166	Maltese	403000	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q9166-ebe592bf-471e-9eeb-56f0-01b8ac810249	no
+bo	Q34271	Tibetan	1200000	1990	first language	L1	preferred	Ethnologue: Languages of the World, 18th Edition	http://www.wikidata.org/entity/statement/Q34271-70A71B6D-C227-4726-9226-0A0416C2CDCA	yes
+nds-nl	Q516137	Dutch Low Saxon	2150000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q516137-595bc253-4735-a74f-4b1c-4b94a055a94f	yes
+mi	Q36451	Māori	160000	2006	none	total_or_unspecified	normal	Māori, A Linguistic Introduction	http://www.wikidata.org/entity/statement/Q36451-C2C7F7CC-5311-4461-A53A-F1465B180AAE	no
+mi	Q36451	Māori	213849	2023	none	total_or_unspecified	preferred	https://www.stats.govt.nz/news/census-results-reflect-aotearoa-new-zealands-diversity	http://www.wikidata.org/entity/statement/Q36451-19ba52ed-4898-a654-e461-fbb175944328	yes
+se	Q33947	Northern Sami	4000	1992	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33947-c91f181a-4048-da3d-4ca8-229210770956	no
+se	Q33947	Northern Sami	20000	2013	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33947-01380291-B84E-4789-92C6-8CF461F26EDD	no
+se	Q33947	Northern Sami	1700	2001	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33947-01b0a70f-4694-036a-3e25-5a4614715333	no
+se	Q33947	Northern Sami	25700	2009	none	total_or_unspecified	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33947-57f7f700-4ddc-1102-3db0-af0a0afcd6df	yes
+myv	Q29952	Erzya	96860	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29952-A1BA90D4-666F-4852-BA40-0077521F240B	yes
+myv	Q29952	Erzya	36700	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29952-5617f80f-41bb-95d9-a052-dcb361d39573	no
+sc	Q33976	Sardinian	1300000	2017	none	total_or_unspecified	normal	http://www.unesco.org/languages-atlas/index.php	http://www.wikidata.org/entity/statement/Q33976-7F8080BD-67E2-4BA6-B696-15B03D66185C	yes
+mdf	Q13343	Moksha	2025	2010	none	total_or_unspecified	normal	http://www.gks.ru/free_doc/new_site/population/demo/per-itog/tab6.xls	http://www.wikidata.org/entity/statement/Q13343-EBCAD358-D1C5-4F0C-B87F-FF8AA0FF7BBB	yes
+rue	Q26245	Rusyn	610000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q26245-0C2B7863-5A2E-4B8D-A715-5FF17BE81F79	yes
+zea	Q237409	Zeelandic	220000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q237409-2f0086d4-4a2e-7c18-4e35-db531d6e93a7	yes
+tk	Q9267	Turkmen	6975120	NA	none	total_or_unspecified	normal	https://www.ethnologue.com/language/tuk/23	http://www.wikidata.org/entity/statement/Q9267-9b9b8cf2-410e-73bc-ffff-8206e675c5cf	no
+tk	Q9267	Turkmen	16000000	2007	first language	L1	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q9267-FB6CB1D9-9E9D-4CAA-A9A2-150E17FA6AC7	yes
+kw	Q25289	Cornish	600	2011	second language	L2	normal	https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/language/articles/languageinenglandandwales/2013-03-04; Ethnologue	http://www.wikidata.org/entity/statement/Q25289-0F1C2A1D-5F65-4D85-94D6-802CAC1933C8	no
+kw	Q25289	Cornish	0	2011	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q25289-8b314974-42a8-f61b-fca6-48d75c20af5d	no
+kab	Q35853	Kabyle	5586000	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q35853-a4af0c2a-4a21-df1f-4106-c13d8404c2c7	yes
+gv	Q12175	Manx	20	1946	none	total_or_unspecified	normal	https://www.gov.im/lib/docs/mnh/education/factfiles/manxlang.pdf	http://www.wikidata.org/entity/statement/Q12175-6e5c982e-4ada-00af-4ceb-1974554efb15	no
+gv	Q12175	Manx	1527	2001	second language	L2	normal	https://www.gov.im/lib/docs/mnh/education/factfiles/manxlang.pdf	http://www.wikidata.org/entity/statement/Q12175-521a2427-46e2-b8f3-3f03-fa366763df74	no
+gv	Q12175	Manx	1823	2011	second language	L2	preferred	none recorded	http://www.wikidata.org/entity/statement/Q12175-a34aeba0-494a-207c-d1ab-464aea172e4b	no
+gv	Q12175	Manx	2382	1911	none	total_or_unspecified	normal	https://www.gov.im/lib/docs/mnh/education/factfiles/manxlang.pdf	http://www.wikidata.org/entity/statement/Q12175-de77040e-4aeb-efc9-2ea9-3a60723aaa4b	no
+gv	Q12175	Manx	12350	1875	none	total_or_unspecified	normal	https://www.gov.im/lib/docs/mnh/education/factfiles/manxlang.pdf	http://www.wikidata.org/entity/statement/Q12175-cdc07435-4661-f2c0-fc9e-cb233c9fae58	no
+gv	Q12175	Manx	284	1971	none	total_or_unspecified	normal	https://www.gov.im/lib/docs/mnh/education/factfiles/manxlang.pdf	http://www.wikidata.org/entity/statement/Q12175-f42cef49-4af7-1821-cddd-8c08a7b12e73	yes
+gv	Q12175	Manx	0	1974	first language	L1	normal	http://www.bbc.com/news/magazine-21242667	http://www.wikidata.org/entity/statement/Q12175-69c471a7-4de5-1204-be34-8fb4f2952c5d	no
+vep	Q32747	Veps	1276	2021	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q32747-82bf941c-4af3-7f53-fa02-af9c7569822c	yes
+smn	Q33462	Inari Sami	300	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33462-1F8F7159-3FEF-4EC5-84D2-5916D299396D	yes
+vro	Q32762	Võro	74499	2011	none	total_or_unspecified	normal	2011 Population and Housing Census	http://www.wikidata.org/entity/statement/Q32762-BD7E2555-97BF-4088-9E2A-B60AA2AC527F	yes
+gan	Q33475	Gan Chinese	22100000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33475-1D5199ED-5613-4620-96A7-970B81643BDA	yes
+ab	Q5111	Abkhaz	190110	2015	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q5111-3E258D97-5D0C-4322-90F8-5E0650A165F9	yes
+lg	Q33368	Luganda	1000000	1999	second language	L2	normal	none recorded	http://www.wikidata.org/entity/statement/Q33368-eb7c1df5-4d9d-5527-a535-dd4dff708069	no
+lg	Q33368	Luganda	4100000	2002	first language	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q33368-96cd8b52-4c69-b0b2-091e-12aa1d5ef82b	yes
+gpe	Q5555465	Ghanaian Pidgin English	5000000	2011	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q5555465-b80540b3-4715-50ca-9ed0-2f07a9dedc95	yes
+pcd	Q34024	Picard	700000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34024-2E7500A1-BD9C-48B8-9E63-367FFCCE8DF3	yes
+pcd	Q34024	Picard	500000	NA	none	total_or_unspecified	normal	http://www.unesco.org/languages-atlas/en/atlasmap/language-id-398.html	http://www.wikidata.org/entity/statement/Q34024-e1ad09ef-4279-491e-b2f9-a794302de6a7	no
+pcd	Q34024	Picard	200000	NA	none	total_or_unspecified	normal	http://www.unesco.org/languages-atlas/en/atlasmap/language-id-398.html	http://www.wikidata.org/entity/statement/Q34024-1a0ad0f4-4073-c100-581d-10988b95879e	no
+tn	Q34137	Tswana	4500000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34137-F0748CBF-C98E-4269-911D-874FE3ABD5BE	yes
+fur	Q33441	Friulian	300000	2002	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33441-28C6BEB8-6407-419D-9576-3A9A26B990C5	yes
+fur	Q33441	Friulian	800000	NA	none	total_or_unspecified	normal	https://www.britannica.com/topic/Rhaetian-dialects	http://www.wikidata.org/entity/statement/Q33441-E2344A52-82BB-4040-A4DE-A9F76CBB070B	no
+gn	Q35876	Guarani	4500000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q35876-970e4cee-4a01-2317-c36a-e68959f20057	yes
+csb	Q33690	Kashubian	108000	2011	none	total_or_unspecified	normal	Polish census of 2011	http://www.wikidata.org/entity/statement/Q33690-209AAF4F-EA3B-4C95-8AEE-E1606B21919D	yes
+udm	Q13238	Udmurt	270000	2020	first language	L1	preferred	Federal State Statistics Service	http://www.wikidata.org/entity/statement/Q13238-10897320-4a4d-da8e-3d3f-79757e0f1f3f	yes
+udm	Q13238	Udmurt	324000	2010	Russia	subset_or_other	normal	2010 Russian census	http://www.wikidata.org/entity/statement/Q13238-402EC349-DC01-4B18-A875-D3376CAD8CC6	no
+pap	Q33856	Papiamento	20000	2011	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33856-ff42b4c1-4bae-d0b3-9767-4516aa38e3d2	no
+pap	Q33856	Papiamento	321300	2011	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33856-fddc52d6-4456-f159-5472-7202ca29bc8d	no
+pap	Q33856	Papiamento	115000	2011	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33856-f6940258-4726-95ab-ada3-7026f8a744e6	no
+pap	Q33856	Papiamento	319000	1999	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33856-2056C0A0-B0E9-4EFD-8BCC-07D6C1C79412	no
+mad	Q36213	Madurese	15000000	2007	first language	L1	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q36213-89C5FF2A-668F-4999-B899-4AD73734D266	yes
+frp	Q15087	Franco-Provençal language	227000	2013	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q15087-5A7866F6-52BA-4AA9-9B77-F3C587032078	yes
+kv	Q34114	Komi-Zyryan	156000	2010	none	total_or_unspecified	normal	Ethnologue; http://www.gks.ru/free_doc/new_site/population/demo/per-itog/tab6.xls	http://www.wikidata.org/entity/statement/Q34114-8b36b6e1-41ca-ab81-15de-416688d37a6d	yes
+lo	Q9211	Lao	5225552	2006	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q9211-09F51C33-A8FE-4348-8296-537215205807	yes
+fon	Q33291	Fon	1935500	2016	none	total_or_unspecified	normal	https://www.ethnologue.com/language/fon	http://www.wikidata.org/entity/statement/Q33291-8337D248-5C39-4F59-AF37-B637B95D768A	yes
+mnw	Q13349	Mon	850000	2004	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q13349-1E5F8739-D6FE-4651-B4CE-59D3DEAC6BEE	yes
+ang	Q42365	Old English	0	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q42365-E7D756BE-F4FC-426D-B88A-43202673445C	yes
+olo	Q36584	Livvi-Karelian	30770	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q36584-2ab41727-4d14-5387-9ec9-935d1473698b	yes
+ln	Q36217	Lingala	20000000	2020	none	total_or_unspecified	normal	A Grammatical Overview of Lingala	http://www.wikidata.org/entity/statement/Q36217-D164A1A8-47C1-46D2-91B1-0327EC338197	yes
+ay	Q4627	Aymara	4000000	2020	none	total_or_unspecified	normal	http://www.unesco.org/languages-atlas/en/atlasmap/language-id-755.html	http://www.wikidata.org/entity/statement/Q4627-2B872820-FB19-4E8E-9CAD-80627BCE04A6	yes
+nrm	Q33850	Norman	100000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33850-7660c583-4b84-fdbc-f4cf-4e35ea567a84	yes
+tok	Q36846	Toki Pona	759	2021	foreign language	L2	normal	https://tokiponacensus.github.io/results/	http://www.wikidata.org/entity/statement/Q36846-a227a7d4-45a1-9d8f-01ba-4da19f909fcb	no
+tok	Q36846	Toki Pona	1696	2022	foreign language	L2	normal	https://tokiponacensus.github.io/results2022/	http://www.wikidata.org/entity/statement/Q36846-32daba76-4fc9-ce13-7c18-46e94289780e	no
+tok	Q36846	Toki Pona	3100	2016	foreign language	L2	preferred	Memrise	http://www.wikidata.org/entity/statement/Q36846-bb8321ce-4dce-7814-9b43-6d0be8beb124	yes
+tw	Q36850	Twi	3000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36850-FD6B0619-CB69-4A74-A027-1E904FC58D11	yes
+lfn	Q146803	Lingua Franca Nova	200	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q146803-9d4ce1b2-4fc9-13db-3f64-5e1e225be4c8	yes
+lez	Q31746	Lezgian	633610	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q31746-81B4A11D-1B23-4EB1-9F69-FAD3D365BBBD	yes
+mwl	Q13330	Mirandese	15000	2000	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13330-eda53cae-4059-119f-40d0-837e663cde8c	yes
+ext	Q30007	Extremaduran	201500	100	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q30007-91465DB1-BCC5-4B33-A24D-FA64E6FFAE24	yes
+tcy	Q34251	Tulu	2000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34251-4B3F9342-94FC-40D6-B023-0DD9DC82BF5D	yes
+stq	Q27154	Saterland Frisian	1000	NA	none	total_or_unspecified	normal	Red Book of Endangered Languages	http://www.wikidata.org/entity/statement/Q27154-08E9B466-BB54-47C7-927B-09D4624C2078	yes
+av	Q29561	Avar	715000	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29561-65e9c479-4c6c-123b-e63b-7d7e6b90d29f	no
+av	Q29561	Avar	766500	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29561-ED4E9DB2-7855-4545-9302-9D65739C8627	yes
+tyv	Q34119	Tuvan	297000	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34119-84BFE784-2D2E-4DE7-B27F-2C6A5E2F0BF8	yes
+lad	Q36196	Judaeo-Spanish	137000	2016	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q36196-D396C75E-A6A4-40DD-A3DA-82DD7D4BEF80	yes
+lad	Q36196	Judaeo-Spanish	200000	NA	none	total_or_unspecified	normal	https://www.britannica.com/topic/Spanish-language	http://www.wikidata.org/entity/statement/Q36196-12BAA950-7876-4177-AC83-8C80ED2BB479	no
+rm	Q13199	Romansh	104000	2021	none	total_or_unspecified	normal	https://www.rtr.ch/emissiuns/decodar-nossa-cultura/raetoromanisch/fakten-geschichte/fakten-und-zahlen-raetoromanische-sprache	http://www.wikidata.org/entity/statement/Q13199-443B0C1A-0D97-43F5-ADC0-64B00EE97595	yes
+rm	Q13199	Romansh	40039	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13199-246efed2-4110-8111-c339-05d2060d0dec	no
+dty	Q18415595	Doteli	790000	2011	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q18415595-8baef2ad-48b1-12a4-bb25-6edc1b7526d4	yes
+mag	Q33728	Magahi	20700000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33728-F085EF36-1BB2-42C3-9DE7-78178C1C6CCD	yes
+gom	Q5575236	Goan Konkani	3633900	2000	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q5575236-435e12c4-4068-32f2-1442-e2fdf8b448bb	yes
+dga	Q35159	Dagaare	1100000	NA	none	total_or_unspecified	normal	http://www.ethnologue.com/18/language/dgi/; http://www.ethnologue.com/18/language/dga/; http://www.ethnologue.com/18/language/dgd/	http://www.wikidata.org/entity/statement/Q35159-af51874f-4254-6da8-be19-1913c9d0da74	yes
+koi	Q56318	Komi-Permyak	63100	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q56318-0e38ab11-405c-58f7-4f56-c2a9e8f1ec34	yes
+dsb	Q13286	Lower Sorbian	6670	2007	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13286-EC706A8D-A457-4DE3-90FC-EFC8B4D8F4DD	yes
+awa	Q29579	Awadhi	22000000	2007	first language	L1	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q29579-C354B5C0-370A-4B1B-9BEC-9B59BC145048	yes
+bew	Q33014	Betawi	5000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33014-9c13f6f1-4d94-fdcd-0a01-0cc7fc1bb9cc	yes
+dv	Q32656	Maldivian	340500	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q32656-0AFCCA5E-83C2-4968-AF57-97A6D4A5E598	yes
+ki	Q33587	Gikuyu	6623000	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33587-10CE5B67-5AA4-4E1D-9AE8-F46ECB8B9381	yes
+blk	Q7121294	Pa'O	860000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q7121294-e8174f35-4d48-7650-d375-743e7d612224	yes
+krc	Q33714	Karachay-Balkar	310400	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33714-9de47fae-4edf-d2ab-5174-a48e9392d089	yes
+krc	Q33714	Karachay-Balkar	305364	2010	Russia	subset_or_other	normal	2010 Russian census	http://www.wikidata.org/entity/statement/Q33714-63A0BD2F-E8D8-47A0-B2C6-1759DFE1E68A	no
+ksh	Q32145	Ripuarian	250000	1997	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q32145-1DC83B09-D600-45D3-8111-21BD6543DA52	yes
+za	Q13216	Zhuang	16000000	2007	first language	L1	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q13216-6EE09110-7ED1-45D3-B3E4-96103470CF09	yes
+gag	Q33457	Gagauz	148720	2014	none	total_or_unspecified	preferred	https://www.ethnologue.com/language/gag/23; Ethnologue	http://www.wikidata.org/entity/statement/Q33457-a76450cc-4407-e84f-3904-1841750160d8	yes
+gag	Q33457	Gagauz	115000	2014	none	total_or_unspecified	normal	https://www.ethnologue.com/language/gag/23; Ethnologue	http://www.wikidata.org/entity/statement/Q33457-A7F929D2-B8F9-4AF3-AF81-64A3B3B1BA59	no
+tet	Q34125	Tetum	463500	2011	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34125-D0FA3D0A-976C-4861-9A59-A2B9F8BC264E	yes
+tet	Q34125	Tetum	400000	2011	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34125-6981e019-463e-cb55-8781-eb93e977b6ee	no
+bxr	Q33120	Buryat	329000	2010	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33120-1EDE50DC-BA8E-407A-8970-68F25EC4DC35	yes
+kge	Q49224	Komering	470000	2000	first language	L1	normal	https://www.ethnologue.com/18/language/kge/	http://www.wikidata.org/entity/statement/Q49224-e07c4d2f-4c8b-55bf-ff3a-618fe409d8e5	yes
+haw	Q33569	Hawaiian	100000	NA	none	total_or_unspecified	normal	https://www.britannica.com/topic/Tahitian-language	http://www.wikidata.org/entity/statement/Q33569-FE84180D-02B4-4AD2-B4F1-B317037E30ED	no
+haw	Q33569	Hawaiian	27200	2000	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33569-ee675488-4624-ce87-ed7d-f873616478b5	no
+haw	Q33569	Hawaiian	26205	2010	none	total_or_unspecified	normal	2010 United States Census	http://www.wikidata.org/entity/statement/Q33569-19e3559b-41b8-994c-8623-a10452473a5a	yes
+pfl	Q23014	Palatinate German	1000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q23014-53C65795-B3ED-4D12-B6B7-2A0DA3F8BDF3	yes
+cbk-zam	Q32174903	Zamboanga Chavacano	700000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q32174903-1188ac07-4435-7d6b-9263-3d348f50257d	yes
+iba	Q33424	Iban	2300000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33424-68956E7A-B59F-40B9-9EFE-422B5C2B6B0B	yes
+szy	Q718269	Sakizaya	958	2018	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q718269-58d09ca7-416f-02fa-58fe-fb3f2376dd7d	yes
+pag	Q33879	Pangasinan	1100000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33879-7A43EE6B-DD27-4A0F-842C-6D4B61E00D95	yes
+xh	Q13218	Xhosa	7600000	2007	first language	L1	normal	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q13218-AAFC4427-3DFB-431F-9999-BA26BCC91D56	no
+xh	Q13218	Xhosa	11000000	2002	second language	L2	normal	https://www.ethnologue.com/language/xho; https://www.ethnologue.com/18/language/xho/	http://www.wikidata.org/entity/statement/Q13218-4981a6d4-4410-4896-3df4-8d2dc01b12d3	no
+xh	Q13218	Xhosa	8177300	2011	first language	L1	preferred	https://www.ethnologue.com/18/language/xho/	http://www.wikidata.org/entity/statement/Q13218-a4df9cef-467d-93e3-5b26-baaa3acedcc4	yes
+nov	Q36738	Novial	20	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36738-33cd1b64-4c6d-47a1-bd7b-24af23d88140	yes
+tay	Q715766	Atayal	80000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q715766-e0c059f7-49e0-bccf-0769-0fccc46f5416	yes
+inh	Q33509	Ingush	322900	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33509-c6ea258c-48e2-cb59-3f08-fc77d984cd8c	yes
+tig	Q34129	Tigre	800000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34129-6CAD366D-180E-44EF-B558-F821DFA11758	yes
+rki	Q3450749	Arakanese	765000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q3450749-AA1E500E-BA5A-48FF-8DF7-D41EDC6F9E59	yes
+st	Q34340	Sesotho	6000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34340-58015386-9CFE-4269-B02C-043B592B6564	yes
+kg	Q33702	Kongo	5016500	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33702-8183928a-43ec-747e-2815-c85555d6553f	yes
+kcg	Q3912765	Tyap	255000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q3912765-e90d7fcd-45a3-5636-5190-a69fce2e36e9	yes
+knc	Q15637215	Central Kanuri	9270000	2024	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q15637215-7d24d432-4730-66f5-4759-d6f29f2f9529	yes
+pdc	Q22711	Pennsylvania German	148000	2015	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q22711-58585BCC-C2FD-4232-A5C1-5F1A4A482F1C	yes
+dtp	Q5317225	Kadazandusun	180000	1991	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q5317225-90ef6f9e-454f-988e-9f15-2ed9b3387dd0	yes
+atj	Q56590	Atikamekw	6160	2016	none	total_or_unspecified	normal	https://www.ethnologue.com/language/atj	http://www.wikidata.org/entity/statement/Q56590-458913da-4a55-ec7b-c590-0cfbf6c89fb9	yes
+kai	Q3438770	Karai-karai	1800000	NA	none	total_or_unspecified	normal	https://www.ethnologue.com/language/kai/17	http://www.wikidata.org/entity/statement/Q3438770-2537b234-4ee0-e719-e756-d1162d17e0f5	yes
+to	Q34094	Tongan	186010	2015	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34094-33F6592A-107A-45CE-894D-AF492E465C25	yes
+om	Q33864	Oromo	36000000	NA	none	total_or_unspecified	normal	https://www.cia.gov/the-world-factbook/countries/ethiopia/	http://www.wikidata.org/entity/statement/Q33864-30EA4FDE-B1A0-4278-8598-053029305EB7	yes
+om	Q33864	Oromo	24000000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q33864-76722837-F943-4948-841C-43C9287D3A80	no
+arc	Q33538	Syriac	575000	NA	none	total_or_unspecified	normal	https://en.wikipedia.org/wiki/Neo-Aramaic_languages	http://www.wikidata.org/entity/statement/Q33538-fc097bbc-4f6e-3c48-96a3-a06cc42af5f4	yes
+igl	Q35513	Igala	1600000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q35513-c63042e9-4fda-228d-446f-7a8b21c555ef	yes
+nia	Q2407831	Nias	825768	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q2407831-1f258365-4782-06a3-f85b-eb849d0c543d	yes
+isv	Q148971	Interslavic	7000	2020	none	total_or_unspecified	preferred	https://ptujinfo.com/novica/globalno/ste-vedeli-da-obstaja-jezik-ki-ga-brez-tezav-razumejo-vsi-slovani-imenuje-se	http://www.wikidata.org/entity/statement/Q148971-82562b05-427f-13fb-7876-6e38f1cce4f7	yes
+isv	Q148971	Interslavic	2000	2017	none	total_or_unspecified	normal	https://www.researchgate.net/publication/321116664_Zonal_Constructed_Language_and_Education_Support_of_e-Democracy_-_The_Interslavic_Experience	http://www.wikidata.org/entity/statement/Q148971-af148d6e-4af4-33b8-e121-833b2195e9b7	no
+fat	Q35570	Fante	2800000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q35570-1e8c411a-4ddf-9681-a033-441cd904e3c8	yes
+wo	Q34257	Wolof	3700000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34257-4812D1BF-4215-4866-91B4-D5C05CD4B648	yes
+pcm	Q33655	Nigerian Pidgin	47500000	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33655-6b09beff-4f7f-a27a-fda3-8ca544dbfa50	yes
+pcm	Q33655	Nigerian Pidgin	4700000	2020	first language	L1	normal	Ethnologue: Languages of the World, 26th Edition	http://www.wikidata.org/entity/statement/Q33655-4a54c0b3-4b3d-c5d4-dce8-55e893f82038	no
+rsk	Q35660	Pannonian Rusyn	14185	2011	none	total_or_unspecified	normal	http://testdata.gov.hr/dataset/popis-stanovni-tva-1991-2001-i-2011-stanovni-tvo-prema-materinskom-jeziku/resource/f9520190-cff9-4c09-a969-f16fa7182bd9	http://www.wikidata.org/entity/statement/Q35660-23fdaa22-4f23-29a2-1ac9-db10ad2ab531	yes
+fj	Q33295	Fijian	20000	1996	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33295-1428efec-42ac-f11e-0004-8aafbc6a1ea9	no
+fj	Q33295	Fijian	1500	1996	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33295-559b78ed-4f64-7d70-9369-fb91e4173cb6	no
+fj	Q33295	Fijian	320000	1996	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33295-29d98cc3-4d08-1bbd-a249-f84726cf8469	no
+fj	Q33295	Fijian	320000	1991	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33295-b77ec2d3-42a1-c25f-20e5-4d4d7a38571b	no
+fj	Q33295	Fijian	10000	1996	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33295-98c7066c-4f2e-c957-f8bf-09458c61d0c5	no
+fj	Q33295	Fijian	341270	1996	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33295-9C4A8798-0747-4A73-910B-0EE7D4B32F9F	no
+fj	Q33295	Fijian	330000	1996	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33295-00257ff3-4749-abd1-c1ca-231b32f415db	no
+jam	Q35939	Jamaican Patois	3200000	2000	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q35939-976CEE77-D31E-4793-AA80-0371B449F92E	yes
+kbp	Q35475	Kabiye	1000000	2012	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q35475-a5280464-40af-b3a8-e53f-3cea9079fa00	yes
+guw	Q3111668	Gun	1539000	2021	none	total_or_unspecified	normal	https://www.ethnologue.com/language/guw	http://www.wikidata.org/entity/statement/Q3111668-be283379-4138-37fe-04bc-d0dac00751c8	yes
+anp	Q28378	Angika	740000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q28378-a918dcbe-4070-2b51-0441-002a02ea483b	yes
+kbd	Q33522	Kabardian	1600000	2007	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33522-c1ffadb0-43e9-3ca7-1c55-33a817a29c45	yes
+nqo	Q18546266	N’Ko	27000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q18546266-11718af9-491d-fa0b-8efc-409425a5ea8e	yes
+xal	Q56959	Oirat	780000	2010	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q56959-6f2bf8ba-4cd0-aaee-1fc4-919ef698a257	yes
+ee	Q30005	Ewe	3000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q30005-782C2053-60DF-4DF5-959D-7B86A50F2B85	yes
+bbc	Q33017	Toba Batak	2000000	1991	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33017-78063186-4d5b-48b2-afcf-ab9bfdbb193f	yes
+bi	Q35452	Bislama	10000	2011	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q35452-0076c4b8-4df0-e0d9-86fa-dd2f20cd00a0	yes
+nah	Q13300	Nahuatl	1651958	2020	none	total_or_unspecified	preferred	https://www.inegi.org.mx/contenidos/programas/ccpv/2020/doc/Censo2020_Principales_resultados_EUM.pdf	http://www.wikidata.org/entity/statement/Q13300-3DA9B5B2-B575-42AA-BE99-88EC84A7B0F7	no
+nah	Q13300	Nahuatl	1925620	2015	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13300-C2C7E0CB-37F6-4936-AC80-A8878490B0B1	yes
+nah	Q13300	Nahuatl	1725620	2015	none	total_or_unspecified	normal	https://site.inali.gob.mx/Micrositios/estadistica_basica/estadisticas2015/pdf/agrupaciones/nahuatl.pdf	http://www.wikidata.org/entity/statement/Q13300-16A11EDE-A5FD-400A-B701-38B9A9ECBD0A	no
+tpi	Q34159	Tok Pisin	4000000	NA	second language	L2	normal	none recorded	http://www.wikidata.org/entity/statement/Q34159-93f01a9e-4534-b677-7b73-4a5a6af243ae	no
+tpi	Q34159	Tok Pisin	122000	2004	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34159-88a1a89c-4cf3-17f0-aaea-aed20d3b1bf1	yes
+jbo	Q36350	Lojban	0	2018	first language	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q36350-de030f53-401d-eca0-6400-176c1a4b602a	yes
+gur	Q35331	Farefare	820000	2011	speaker	total_or_unspecified	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q35331-581c8fa7-4d77-df32-4c3c-23596df67a87	yes
+gur	Q35331	Farefare	720000	2003	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q35331-7364a2c1-47ad-19f3-0521-d5bb97193c8d	no
+rup	Q29316	Aromanian	112960	1999	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q29316-FC3D1A5E-C368-4F11-8A11-4C5A9228111C	yes
+kus	Q35708	Kusaal	121000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q35708-3da45aee-423a-0f05-e19b-a323369f54e0	yes
+mos	Q36096	Mooré	7600000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q36096-78860ACF-082F-4733-A26A-4AFF44B8547B	yes
+ts	Q34327	Tsonga	13000000	2011	first language	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q34327-7e1fd3b3-4e93-4277-d404-a48b9185d39c	yes
+ts	Q34327	Tsonga	3400000	2002	second language	L2	normal	none recorded	http://www.wikidata.org/entity/statement/Q34327-d0c588c7-4c0f-9bfd-7dbb-54f7475a59b6	no
+ts	Q34327	Tsonga	4009000	2015	none	total_or_unspecified	normal	http://www.ethnologue.com/language/tso	http://www.wikidata.org/entity/statement/Q34327-728f345c-45ee-e32e-bcc1-1533fc22707d	no
+nup	Q36720	Nupe	800000	1990	first language	L1	normal	https://www.ethnologue.com/18/language/nup/	http://www.wikidata.org/entity/statement/Q36720-1c78670f-4128-35e9-6836-b150f9e12263	yes
+syl	Q2044560	Sylheti	1000	2023	Chakma people	subset_or_other	normal	https://joshuaproject.net/people_groups/11293/BG	http://www.wikidata.org/entity/statement/Q2044560-8640c7da-47d0-5452-1c27-1462167777e6	no
+syl	Q2044560	Sylheti	7000000	2003	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q2044560-5fe38195-42ef-e498-5db5-1e124a88db8b	no
+syl	Q2044560	Sylheti	10000000	2020	second language	L2	normal	https://www.visualcapitalist.com/100-most-spoken-languages/	http://www.wikidata.org/entity/statement/Q2044560-946855f1-4316-66e3-eb86-1467ace322a3	no
+syl	Q2044560	Sylheti	10000000	2022	worldwide	total_or_unspecified	normal	https://link.springer.com/article/10.1007/s10772-022-09976-7	http://www.wikidata.org/entity/statement/Q2044560-e8bd582d-450e-d758-5d94-42e52f998534	no
+syl	Q2044560	Sylheti	12000000	2020	first language	L1	normal	https://www.visualcapitalist.com/100-most-spoken-languages/	http://www.wikidata.org/entity/statement/Q2044560-d28aaac6-4c0b-7c1a-31b3-c8cd28186965	no
+syl	Q2044560	Sylheti	300000	2005	Bengaluru	subset_or_other	normal	https://www.news18.com/news/india/sylhetis-in-bengaluru-organise-their-first-community-durga-puja-2322971.html	http://www.wikidata.org/entity/statement/Q2044560-4e99d238-4cca-a56d-a3ee-82da854348bb	no
+syl	Q2044560	Sylheti	300000	2000	none	total_or_unspecified	normal	https://www.wolframalpha.com/input?i=Entity%5B%22Language%22%2C+%22Sylheti%3A%3A8zx8h%22%5D	http://www.wikidata.org/entity/statement/Q2044560-bf174602-404e-5971-cc6a-efc1bf5026e4	no
+syl	Q2044560	Sylheti	3000000	2003	none	total_or_unspecified	normal	https://www.wolframalpha.com/input?i=Entity%5B%22Language%22%2C+%22Sylheti%3A%3A8zx8h%22%5D	http://www.wikidata.org/entity/statement/Q2044560-ef0c477e-4341-d9b0-539e-209b651c8191	no
+syl	Q2044560	Sylheti	151000	2023	Maimal caste	subset_or_other	normal	https://joshuaproject.net/languages/syl	http://www.wikidata.org/entity/statement/Q2044560-eb040455-40a0-24bc-9b74-447fd327362e	no
+syl	Q2044560	Sylheti	11300000	2017	none	total_or_unspecified	normal	https://www.wolframalpha.com/input?i=Entity%5B%22Language%22%2C+%22Sylheti%3A%3A8zx8h%22%5D	http://www.wikidata.org/entity/statement/Q2044560-83562d69-458f-7050-f596-de40f06524c9	no
+syl	Q2044560	Sylheti	10300000	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q2044560-9B156B1C-97FF-4847-BFAC-0538692EF8CF	no
+syl	Q2044560	Sylheti	100	2024	Nagarchi	subset_or_other	normal	https://joshuaproject.net/people_groups/17629/BG	http://www.wikidata.org/entity/statement/Q2044560-58865403-43fa-911c-9913-f11701068bca	no
+syl	Q2044560	Sylheti	400000	2011	none	total_or_unspecified	normal	https://api.semanticscholar.org/CorpusID:211140920	http://www.wikidata.org/entity/statement/Q2044560-4b09b8f2-4277-2354-2cd4-21f1639be84d	no
+syl	Q2044560	Sylheti	13980000	2023	worldwide	total_or_unspecified	preferred	https://joshuaproject.net/languages/syl	http://www.wikidata.org/entity/statement/Q2044560-8805cb8b-4690-2bec-fafb-b7bc9a838f71	yes
+syl	Q2044560	Sylheti	0	2021	Myanmar	subset_or_other	normal	https://en.wal.unesco.org/countries/myanmar; https://en.wal.unesco.org/countries/myanmar/languages/sylheti	http://www.wikidata.org/entity/statement/Q2044560-b4bbc411-4dd0-728d-0af2-d009cd4f994b	no
+syl	Q2044560	Sylheti	0	2021	Rohingya conflict	subset_or_other	normal	https://en.wal.unesco.org/countries/myanmar; https://en.wal.unesco.org/countries/myanmar/languages/sylheti	http://www.wikidata.org/entity/statement/Q2044560-b4bbc411-4dd0-728d-0af2-d009cd4f994b	no
+ty	Q34128	Tahitian	68000	2007	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34128-DB4D2644-593A-4DB0-9CF3-553A8EA82DEF	yes
+btm	Q2891049	Mandailing Batak	1100000	NA	none	total_or_unspecified	normal	http://www.ethnologue.com/language/btm	http://www.wikidata.org/entity/statement/Q2891049-EB815BE7-D923-42EC-A633-00B86DFEBB19	yes
+sm	Q34011	Samoan	413257	1999	none	total_or_unspecified	normal	http://www.ethnologue.com/language/smo	http://www.wikidata.org/entity/statement/Q34011-79828b3a-4e6f-b715-a799-5f618f8eaeb2	no
+sm	Q34011	Samoan	169000	2015	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34011-3ceafae0-4e77-d85f-1d1b-856092022c93	no
+sm	Q34011	Samoan	415720	2015	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34011-5E47AE60-0450-4841-B293-B185481E20C8	yes
+trv	Q716686	Seediq	20000	2008	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q716686-6b44bdbc-4976-7f64-133d-04e9225092e0	yes
+ss	Q34014	Swazi	2034200	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34014-9F58E70A-DBAE-4BE8-832C-7526B1FD799D	yes
+ny	Q33273	Chewa	12000000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q33273-45BA12E4-820E-4112-A0B9-3993EAA41EAC	yes
+ltg	Q36212	Latgalian	200000	2009	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q36212-7901dc3f-4f8a-c37a-a602-c11b028e04b1	yes
+ami	Q35132	Amis	215000	2020	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q35132-78f38095-4336-41fe-ebd5-fd23cead0b60	yes
+srn	Q33989	Sranan Tongo	300000	2016	second language	L2	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33989-64f13e6a-475c-cea5-0108-97e560dab396	no
+srn	Q33989	Sranan Tongo	415700	2016	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33989-d77234de-4815-14d3-a22a-9bc72ef4ec71	no
+srn	Q33989	Sranan Tongo	126000	1993	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33989-344C23DD-96C6-4CD0-9FA8-8676C649F322	no
+alt	Q1991779	Southern Altai	55720	NA	none	total_or_unspecified	normal	http://www.gks.ru/free_doc/new_site/population/demo/per-itog/tab6.xls	http://www.wikidata.org/entity/statement/Q1991779-8c09f8f8-44c3-8ff8-c09c-a9688c6b2755	yes
+gcr	Q1363072	Guianan Creole	300000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q1363072-3EFDAB65-1775-4CC2-B96B-6FBA3AEA738E	yes
+lbe	Q36206	Lak	154820	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q36206-8eb675cc-4008-1f0c-b3e3-10212e5f11ea	yes
+got	Q35722	Gothic	0	2019	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q35722-0A4B773B-FB21-47DA-8D34-542BB3948F0A	yes
+chr	Q33388	Cherokee	12300	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33388-D4653862-D0B0-44BE-B9D7-BC9C239A404E	yes
+bm	Q33243	Bambara	4200000	2012	first language	L1	normal	Ethnologue: Languages of the World, 27th Edition	http://www.wikidata.org/entity/statement/Q33243-248BDC0D-363B-4B41-BE68-C7CBBFF6803A	yes
+ve	Q32704	Venda	1300000	2011	first language	L1	normal	Ethnologue: Languages of the World, 18th Edition	http://www.wikidata.org/entity/statement/Q32704-7AA0CF8F-E8B0-4DC1-83A5-BE88B6AC6AB6	yes
+rmy	Q13201	Romani	4600000	NA	none	total_or_unspecified	normal	Rombase	http://www.wikidata.org/entity/statement/Q13201-093D6481-8A43-4A7F-8BF8-3BDBA1391E7C	yes
+rn	Q33583	Kirundi	8800000	2007	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33583-F3CC316B-4929-43DC-A5E3-D9511646240D	no
+rn	Q33583	Kirundi	10800000	2019	first language	L1	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q33583-9A4E000D-CCE9-4EC7-A8D8-7CA53F8450A2	yes
+guc	Q891085	Wayuu	300000	NA	none	total_or_unspecified	normal	https://www.ethnologue.com/language/guc/	http://www.wikidata.org/entity/statement/Q891085-c7b14cf7-4624-7d58-9dbc-d1bb377c1c5f	yes
+chy	Q33265	Cheyenne	2400	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33265-366CC9A1-BA8C-4AE1-9EAC-A10EE8C69EEE	yes
+pnt	Q36748	Pontic Greek	778000	2012	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q36748-3F968D93-0FE9-44B2-803B-4F5AD169C986	yes
+ady	Q27776	Adyghe	117500	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q27776-00de6b58-41c1-5a57-f781-6ba99a114740	no
+ady	Q27776	Adyghe	575900	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q27776-5FB237C6-6820-42F3-92F3-738275C6A84C	yes
+ik	Q27183	Iñupiaq	5580	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q27183-2940752C-1BEA-4564-A4AE-02DCBE81C450	yes
+ch	Q33262	Chamorro	64300	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33262-585CC34B-8611-453D-9543-9D9DBD5B9E6A	yes
+tdd	Q36556	Tai Nüa	650000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36556-1853B470-068E-4092-899F-BF94F2E219BB	yes
+ann	Q36614	Obolo	318000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36614-218888aa-4391-a709-7998-8efc120021c8	yes
+iu	Q29921	Inuktitut	39770	2016	none	total_or_unspecified	normal	Canada 2016 Census	http://www.wikidata.org/entity/statement/Q29921-CB7E82A7-1E94-47F8-A1EC-8B5A0CAB6E2F	yes
+dz	Q33081	Dzongkha	237080	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33081-3f13f4fc-49dc-8418-8a45-e8114316b933	yes
+dz	Q33081	Dzongkha	171000	2006	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33081-482a9ff5-47ba-d2f5-07cd-6ab53b49a836	no
+ti	Q34124	Tigrinya	7507780	2019	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34124-d52bded8-4c81-71c3-d9c4-973503e2c505	no
+ti	Q34124	Tigrinya	152000	2019	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q34124-1f65c6df-4c0b-a4ec-f8cc-fd524ab0cfed	no
+ti	Q34124	Tigrinya	5800000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34124-880B3A30-4356-47C6-A0FA-D990A04B0887	no
+pwn	Q715755	Paiwan	96000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q715755-a90886e0-4a12-3fb2-c810-8a144eb349e1	yes
+sg	Q33954	Sango	599000	2017	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33954-89D0D04C-A0B8-46D1-872C-EAD80B3E50D1	no
+sg	Q33954	Sango	4600000	2017	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33954-11565646-43f4-1b5c-ad50-13b6abf5e6ae	no
+sg	Q33954	Sango	500000	2017	2017	subset_or_other	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33954-63e57b49-48ea-1cca-4210-9fc921fd31af	no
+nr	Q36785	Southern Ndebele	640000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36785-069CB4CE-91AF-4191-A3AA-79ACADBEF742	yes
+din	Q56466	Dinka	1365900	NA	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q56466-25b238cf-4f4a-4675-8207-d9325e739bef	yes
+bdr	Q2880037	West Coast Bajau	210000	2010	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q2880037-aaad2562-4509-fda2-44c3-64e3e1c9c5f8	yes
+kaj	Q35401	Jju	600000	2020	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q35401-3501f6a3-4824-4f73-e790-37c401dd01b1	yes
+pi	Q36727	Pali	0	NA	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q36727-0d500afd-4242-b29a-ec61-598261d0baaf	yes
+ppl	Q1186896	Nawat	1135	2024	none	total_or_unspecified	normal	http://www.ethnologue.com/show_language.asp?code=ppl	http://www.wikidata.org/entity/statement/Q1186896-31b77f04-4824-2f18-9036-fc0d661e11b9	yes
+ng	Q33900	Ndonga	810000	2006	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33900-6fb3038f-4ff5-4fca-5a1b-639789831336	yes
+cho	Q32979	Choctaw	9200	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q32979-19A5FDD3-6BBA-48DC-8574-E11D3B6B07D7	yes
+kj	Q1405077	Kwanyama	247000	2006	none	total_or_unspecified	normal	http://www.ethnologue.com/language/kua	http://www.wikidata.org/entity/statement/Q1405077-d07a8ee6-46d5-a062-54b1-9c799c2c3727	yes
+mh	Q36280	Marshallese	61000	2001	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36280-a0614e97-4c50-26e5-6a8d-52e470274d95	yes
+mh	Q36280	Marshallese	43900	1979	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36280-42124EC3-10AE-4D4A-8DDC-EBA81C079C53	no
+ho	Q33617	Hiri Motu	180000	2000	second language	L2	normal	Ethnologue; census	http://www.wikidata.org/entity/statement/Q33617-e81e4584-4179-e6ac-5ed1-cf47cc535f70	no
+ho	Q33617	Hiri Motu	120000	1989	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33617-137faa9f-4994-d88f-f0b1-c6e71caee2c4	yes
+ii	Q34235	Nuosu	2000000	2000	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q34235-64CAE44F-3F14-4607-BA62-F0E1A3891E31	yes
+lrc	Q19933293	Northern Luri	1500000	2001	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q19933293-b42b4c9e-4ed1-a12c-fd97-9bb624f2640a	yes
+mus	Q523014	Muscogee	4300	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q523014-F60533D6-F3E2-4880-8358-7820274C91A8	yes
+aa	Q27811	Afar	1600000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q27811-BDFB36CE-4D2B-411C-A968-5CB7A4A6AF1A	yes
+ak	Q28026	Akan	8314600	2004	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q28026-a36b7524-40fc-860b-03ce-d4d6bd26fa29	no
+ak	Q28026	Akan	11000000	2007	first language	L1	preferred	Nationalencyklopedin	http://www.wikidata.org/entity/statement/Q28026-0F7E2DC5-D6F3-44A4-941E-E7A73EEA19E6	yes
+cr	Q33390	Cree	8040	2016	none	total_or_unspecified	normal	Canada 2016 Census	http://www.wikidata.org/entity/statement/Q33390-01CACFF4-811D-4E42-8F65-293704F311E6	no
+cr	Q33390	Cree	10875	2018	none	total_or_unspecified	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q33390-8ebeae5e-45a4-f2f5-0057-353d02b6163a	yes
+hz	Q33315	Herero	237000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q33315-8ED9494A-3A3F-4D3F-898F-E51BCBBBA426	yes
+kl	Q25355	Greenlandic	56200	2007	first language	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q25355-3fee3c4b-460f-8b4d-4c5a-e2722386fb36	yes
+kr	Q36094	Kanuri	15000000	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36094-f6c01620-4367-f602-719f-0c37cba39d94	yes
+na	Q13307	Nauruan	1000	2013	second language	L2	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13307-b10547be-46fa-90a1-b57a-ac1958820137	no
+na	Q13307	Nauruan	9300	2013	first language	L1	normal	Ethnologue	http://www.wikidata.org/entity/statement/Q13307-CC847C85-94C6-4844-9ECC-EA3CC60643EF	no
+pih	Q36554	Pitkern	400	2008	first language	L1	normal	none recorded	http://www.wikidata.org/entity/statement/Q36554-00b52ea5-42d3-2e71-d909-04dc04c7621d	no
+pih	Q36554	Pitkern	532	2011	none	total_or_unspecified	preferred	Ethnologue	http://www.wikidata.org/entity/statement/Q36554-6F9742AB-5BBE-45B8-9E61-DDF6FFB4236E	yes
+pih	Q36554	Pitkern	436	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36554-1560671B-0BEE-4678-9288-6474655E143A	no
+pih	Q36554	Pitkern	100	NA	none	total_or_unspecified	normal	none recorded	http://www.wikidata.org/entity/statement/Q36554-f6a4a396-431a-545f-46c8-f7d096c01a6b	no

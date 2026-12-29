@@ -1,0 +1,9 @@
+SELECT ?lang ?langLabel ?wm ?st ?rank ?edition ?editionLabel ?iso1 ?iso3 WHERE {
+  ?lang p:P424 ?st .
+  ?st ps:P424 ?wm .
+  ?st wikibase:rank ?rank .
+  OPTIONAL { ?st pq:P31 ?edition }
+  OPTIONAL { ?lang wdt:P218 ?iso1 }
+  OPTIONAL { ?lang wdt:P220 ?iso3 }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

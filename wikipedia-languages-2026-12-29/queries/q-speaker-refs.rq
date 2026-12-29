@@ -1,0 +1,8 @@
+SELECT ?st ?ref ?refLabel ?statedIn ?statedInLabel ?refDate ?refUrl WHERE {
+  ?lang p:P1098 ?st .
+  ?st prov:wasDerivedFrom ?ref .
+  OPTIONAL { ?ref pr:P248 ?statedIn }
+  OPTIONAL { ?ref pr:P813 ?refDate }
+  OPTIONAL { ?ref pr:P854 ?refUrl }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

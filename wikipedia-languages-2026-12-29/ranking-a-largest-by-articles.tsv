@@ -1,0 +1,67 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Ranking (a): the 30 largest Wikipedia editions by article count
+# license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); underlying Wikipedia statistics CC BY-SA 4.0, Wikidata CC0, World Bank CC BY 4.0
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot
+# created: 2026-12-29 13:27 CT (America/Chicago, UTC-6)
+# source: Wikipedia list: https://meta.wikimedia.org/w/api.php?action=sitematrix&format=json&smtype=language (retrieved 2026-12-29)
+# source: Live statistics: https://<code>.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json (retrieved 2026-12-29)
+# source: Dump sizes: HTTP HEAD https://dumps.wikimedia.org/<dbname>/latest/<dbname>-latest-pages-articles.xml.bz2 and -latest-all-titles-in-ns0.gz (retrieved 2026-12-29)
+# source: Edition language: Wikidata SPARQL, Wikipedia language editions (instance of Q10876391) with language of work P407 (retrieved 2026-12-29)
+# source: Speakers: Wikidata P1098 number of speakers with P518 and P585 qualifiers, rank, and references (retrieved 2026-12-29)
+# source: Countries: Wikidata UN members (P463 Q1065), sovereign states (Q3624078), countries (Q6256), official language P37 with P518, population P1082 (retrieved 2026-12-29)
+# source: Internet use: World Bank indicator IT.NET.USER.ZS, https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000 (retrieved 2026-12-29; database last updated 2026-12-16)
+# encoding: UTF-8
+# delimiter: tab
+# missing_value: NA means not available, not measured, or not applicable
+# columns: rank, code, language, articles, speakers, speakers_basis, speakers_year, articles_per_million_speakers, activeusers, active_users_per_million_speakers, articles_dump_mb, official_countries_national, official_country_names, sole_official_country_names, official_countries_population, official_countries_internet_users_proxy, articles_per_active_user, bot_heavy_flag
+#   rank = position in this list
+#   code = Wikipedia code
+#   language = language name in English
+#   articles = articles
+#   speakers = headline speakers
+#   speakers_basis = total or L1
+#   speakers_year = year of speaker count
+#   articles_per_million_speakers = articles per million headline speakers
+#   activeusers = active users
+#   active_users_per_million_speakers = active users per million speakers
+#   articles_dump_mb = compressed articles dump size in MB
+#   official_countries_national = countries where official at national level
+#   official_country_names = their names
+#   sole_official_country_names = countries where it is the sole national official language
+#   official_countries_population = population of those countries
+#   official_countries_internet_users_proxy = Internet-user upper-bound proxy
+#   articles_per_active_user = articles per active user
+#   bot_heavy_flag = bot-heavy flag
+# rows: 30
+rank	code	language	articles	speakers	speakers_basis	speakers_year	articles_per_million_speakers	activeusers	active_users_per_million_speakers	articles_dump_mb	official_countries_national	official_country_names	sole_official_country_names	official_countries_population	official_countries_internet_users_proxy	articles_per_active_user	bot_heavy_flag
+1	en	English	7282639	1132366680	total (qualified whole, worldwide, or sum)	2019	6431.34	237373	209.63	26008.89	64	Antigua and Barbuda; Australia; Barbados; Belize; Botswana; Burundi; Cameroon; Canada; Cook Islands; Curaçao; Dominica; Eritrea; Eswatini; Federated States of Micronesia; Fiji; Ghana; Grenada; Guyana; India; Jamaica; Kenya; Kiribati; Lesotho; Liberia; Malawi; Malta; Marshall Islands; Mauritius; Namibia; Nauru; New Zealand; Nigeria; Niue; Pakistan; Palau; Papua New Guinea; Philippines; Republic of Ireland; Rwanda; Saint Kitts and Nevis; Saint Lucia; Saint Vincent and the Grenadines; Samoa; Seychelles; Sierra Leone; Singapore; Sint Maarten; Solomon Islands; Somaliland; South Africa; South Sudan; Sudan; Tanzania; The Bahamas; The Gambia; Tonga; Trinidad and Tobago; Tuvalu; Uganda; United Kingdom; United States; Vanuatu; Zambia; Zimbabwe	Belize; Botswana; Dominica; Federated States of Micronesia; Ghana; Guyana; Liberia; Namibia; Nigeria; Saint Kitts and Nevis; Saint Lucia; Saint Vincent and the Grenadines; Solomon Islands; South Sudan; The Bahamas; The Gambia; Trinidad and Tobago; United States; Zambia	2874547186	1882949095	30.68	no
+2	ceb	Cebuano	6116402	15900000	L1 (first language)	2019	384679.37	190	11.95	1936.57	0	none	none	NA	NA	32191.59	yes
+3	de	German	3176483	134993040	estimated total = L1 + L2 of the same year	2019	23530.72	31171	230.91	8040.01	5	Austria; Germany; Liechtenstein; Luxembourg; Switzerland	Germany; Liechtenstein	102280053	96781610	101.91	no
+4	fr	French	2797018	77200000	L1 (first language)	2019	36230.80	32731	423.98	7097.07	29	Benin; Burundi; Cameroon; Canada; Central African Republic; Chad; Comoros; Democratic Republic of the Congo; Djibouti; Equatorial Guinea; France; Gabon; Guinea; Haiti; Ivory Coast; Lebanon; Luxembourg; Madagascar; Mauritania; Mauritius; Monaco; Republic of the Congo; Rwanda; Senegal; Seychelles; Switzerland; Togo; Vanuatu; Vatican City	Benin; Democratic Republic of the Congo; France; Gabon; Ivory Coast; Monaco; Republic of the Congo; Togo	467586384	218578250	85.45	no
+5	sv	Swedish	2631923	12362250	estimated total = L1 + L2 of the same year	2012	212900.00	4339	350.99	1583.00	2	Finland; Sweden	none	16262341	15481227	606.57	no
+6	nl	Dutch	2236905	23100000	L1 (first language)	2019	96835.71	7368	318.96	2069.88	5	Aruba; Curaçao; Kingdom of the Netherlands; Sint Maarten; Suriname	Kingdom of the Netherlands; Suriname	17967552	17289119	303.60	no
+7	es	Spanish	2159397	485000000	L1 (first language)	2023	4452.36	30675	63.25	5272.79	20	Antigua and Barbuda; Argentina; Bolivia; Chile; Colombia; Costa Rica; Cuba; Dominican Republic; Ecuador; El Salvador; Equatorial Guinea; Guatemala; Honduras; Mexico; Nicaragua; Panama; Paraguay; Peru; Spain; Venezuela	Argentina; Chile; Colombia; Costa Rica; Cuba; Dominican Republic; El Salvador; Guatemala; Honduras; Nicaragua; Panama; Spain	476208447	393338900	70.40	no
+8	ru	Russian	2137581	154000000	L1 (first language); larger of L1 and unqualified counts	2019	13880.40	16038	104.14	6080.23	5	Belarus; Kazakhstan; Kyrgyzstan; Russia; Tajikistan	Russia	192101722	179105222	133.28	no
+9	it	Italian	2001775	64800000	L1 (first language)	2019	30891.59	22809	351.99	4309.57	4	Italy; San Marino; Switzerland; Vatican City	Italy; San Marino	67989896	62045108	87.76	no
+10	pl	Polish	1719516	40200000	unqualified count (treated as total); larger of L1 and unqualified counts	2007	42774.03	8513	211.77	2777.98	1	Poland	none	37563071	33676454	201.99	no
+11	arz	Egyptian Arabic	1634392	100542400	unqualified count (treated as total); larger of L1 and unqualified counts	2021	16255.75	285	2.83	302.90	0	none	none	NA	NA	5734.71	yes
+12	zh	Chinese	1573092	1299877520	unqualified count (treated as total)	NA	1210.18	12950	9.96	3473.13	1	People's Republic of China	none	1404890000	1289689020	121.47	no
+13	ja	Japanese	1536497	128000000	L1 (first language)	2019	12003.88	22628	176.78	4810.20	1	Japan	Japan	123802000	105902125	67.90	no
+14	uk	Ukrainian	1450507	34710100	unqualified count (treated as total); larger of L1 and unqualified counts	2003	41789.19	4765	137.28	2752.98	1	Ukraine	Ukraine	41167335	33952718	304.41	no
+15	ar	Arabic	1347936	315421300	total (qualified whole, worldwide, or sum)	2019	4273.45	6332	20.07	2049.90	27	Algeria; Bahrain; Chad; Comoros; Djibouti; Egypt; Eritrea; Iraq; Israel; Jordan; Kuwait; Lebanon; Libya; Libya; Mauritania; Morocco; Oman; Palestine; Qatar; Saudi Arabia; Somalia; Somaliland; Sudan; Syria; Tunisia; United Arab Emirates; Yemen	Bahrain; Egypt; Jordan; Kuwait; Oman; Palestine; Qatar; Saudi Arabia; Syria; Tunisia; United Arab Emirates; Yemen	547897537	355311977	212.88	no
+16	vi	Vietnamese	1307393	76000000	L1 (first language)	2019	17202.54	3594	47.29	1172.94	1	Vietnam	Vietnam	96208984	83817266	363.77	no
+17	war	Waray	1267139	3100000	unqualified count (treated as total)	NA	408754.52	79	25.48	219.94	0	none	none	NA	NA	16039.73	yes
+18	pt	Portuguese	1195719	254300000	L1 (first language)	2019	4702.00	7281	28.63	2836.57	9	Angola; Brazil; Cape Verde; Equatorial Guinea; Guinea-Bissau; Mozambique; Portugal; São Tomé and Príncipe; Timor-Leste	Angola; Guinea-Bissau; Mozambique; São Tomé and Príncipe	296848368	214971931	164.22	no
+19	fa	Persian	1135370	70000000	unqualified count (treated as total); larger of L1 and unqualified counts	2019	16219.57	9763	139.47	1505.24	1	Iran	Iran	92417700	78869635	116.29	no
+20	ce	Chechen	875379	1393900	unqualified count (treated as total)	2010	628007.03	82	58.83	147.37	0	none	none	NA	NA	10675.35	yes
+21	ca	Catalan	811180	4873396	L1 (first language)	2021	166450.66	2173	445.89	1423.78	1	Andorra	Andorra	89752	84723	373.30	no
+22	id	Indonesian	808934	198996550	total (qualified whole, worldwide, or sum)	2010	4065.07	4762	23.93	1292.18	1	Indonesia	Indonesia	275439000	213829802	169.87	no
+23	ko	Korean	779498	77300000	L1 (first language); larger of L1 and unqualified counts	2019	10084.06	4711	60.94	1447.28	2	North Korea; South Korea	none	78046321	49610398	165.46	no
+24	ur	Urdu	749379	68600000	L1 (first language)	2019	10923.89	418	6.09	490.45	1	Pakistan	none	255219554	146120214	1792.77	no
+25	tr	Turkish	717639	88101920	estimated total = L1 + L2 of the same year	2021	8145.55	4078	46.29	1074.87	3	Cyprus; Northern Cyprus; Turkey	Northern Cyprus; Turkey	87206661	77844099	175.98	no
+26	sr	Serbian	712980	9000000	unqualified count (treated as total)	NA	79220.00	1945	216.11	1187.96	4	Bosnia and Herzegovina; Kosovo; Montenegro; Serbia	Serbia	12625499	9967349	366.57	no
+27	tt	Tatar	710319	5427318	unqualified count (treated as total); larger of L1 and unqualified counts	2010	130878.46	105	19.35	187.46	0	none	none	NA	NA	6764.94	yes
+28	no	Norwegian	698719	4000000	unqualified count (treated as total)	NA	174679.75	1733	433.25	839.87	1	Norway	none	5627400	5571126	403.18	no
+29	fi	Finnish	631078	5413380	L1 (first language)	2012	116577.44	3110	574.50	995.41	2	Finland; Sweden	none	16262341	15481227	202.92	no
+30	cs	Czech	605766	10700000	L1 (first language)	2019	56613.64	4192	391.78	1321.20	1	Czech Republic	Czech Republic	10909500	9651203	144.51	no

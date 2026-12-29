@@ -1,0 +1,137 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Ranking (d), tentative: Wikidata languages with at least 5 million speakers and no Wikipedia edition matched to them
+# license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); underlying Wikipedia statistics CC BY-SA 4.0, Wikidata CC0, World Bank CC BY 4.0
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot
+# created: 2026-12-29 13:27 CT (America/Chicago, UTC-6)
+# source: Edition language: Wikidata SPARQL, Wikipedia language editions (instance of Q10876391) with language of work P407 (retrieved 2026-12-29)
+# source: Speakers: Wikidata P1098 number of speakers with P518 and P585 qualifiers, rank, and references (retrieved 2026-12-29)
+# encoding: UTF-8
+# delimiter: tab
+# missing_value: NA means not available, not measured, or not applicable
+# note: Tentative: the list includes language families, macrolanguages, dialect groups, and varieties whose speakers are also counted under a language that does have a Wikipedia. Each row needs a human check.
+# columns: lang_qid, language, speakers, speakers_basis, speakers_year, speakers_references, wikimedia_codes_on_item, wikidata_classes, assessment, official_countries_national, official_country_names
+#   lang_qid = Wikidata item
+#   language = English label
+#   speakers = headline speakers
+#   speakers_basis = total or L1
+#   speakers_year = year
+#   speakers_references = references
+#   wikimedia_codes_on_item = Wikimedia language codes recorded on the item
+#   wikidata_classes = instance-of classes on Wikidata
+#   assessment = whether the item is a family, is served by a related edition, or appears to have no Wikipedia
+#   official_countries_national = countries where official at national level
+#   official_country_names = their names
+# rows: 111
+lang_qid	language	speakers	speakers_basis	speakers_year	speakers_references	wikimedia_codes_on_item	wikidata_classes	assessment	official_countries_national	official_country_names
+Q19860	Indo-European	3390000000	unqualified count (treated as total)	2025	Ethnologue	none	language family	language family or group, not a single language	0	none
+Q45961	Sino-Tibetan	1470000000	unqualified count (treated as total)	2025	Ethnologue	none	language family	language family or group, not a single language	0	none
+Q9192	Mandarin	1074000000	unqualified count (treated as total); larger of L1 and unqualified counts	NA	https://www.ethnologue.com/language/cmn	none	language	served by a related edition: variety or part of Chinese (zh)	0	none
+Q727694	Standard Chinese	897071810	unqualified count (treated as total)	2013	Ethnologue	none	modern language; pluricentric language; standard language; technical standard	served by a related edition: variety or part of Chinese (zh)	2	People's Republic of China; Singapore
+Q11051	Hindustani	490100000	unqualified count (treated as total)	2006	https://archive.today/20120525125610/www.bbc.co.uk/languages/other/guide/urdu/steps.shtml	none	common language; modern language; natural language	served by a related edition: includes Hindi (hi); includes Fiji Hindi (hif)	0	none
+Q25268	Afroasiatic	400000000	unqualified count (treated as total)	NA	https://www.languagesgulper.com/eng/Afroasiatic.html	none	language family; macrofamily	language family or group, not a single language	0	none
+Q33253	Benue–Congo	380000000	unqualified count (treated as total)	2004	none recorded	none	language family	language family or group, not a single language	0	none
+Q56467	Modern Standard Arabic	335000000	L1 (first language)	2023	https://www.ethnologue.com/language/arb	none	standard language	served by a related edition: variety or part of Arabic (ar)	0	none
+Q122602987	Standard Arabic	335000000	L1 (first language)	2023	https://www.ethnologue.com/language/arb	none	standard language	served by a related edition: variety or part of Arabic (ar)	0	none
+Q23526	Slavic	315000000	unqualified count (treated as total)	2001	https://www.britannica.com/topic/Slavic-languages	none	language family; language group	language family or group, not a single language	0	none
+Q38638470	Indonesian languages	300000000	unqualified count (treated as total); larger of L1 and unqualified counts	2022	Ethnologue	none	language family	language family or group, not a single language	0	none
+Q34090	Turkic	300000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q49228	Austronesian	300000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q7976	American English	300000000	unqualified count (treated as total)	NA	none recorded	en-us	dialect; ethnolect; natural language	served by a related edition: English (en) (manual check)	0	none
+Q110620923	Standard Indonesian	270200000	total (qualified whole, worldwide, or sum)	NA	none recorded	none	national language; official language; standard language; working language	served by a related edition: Indonesian (id) (manual check)	0	none
+Q144713	East Slavic	240000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q750553	Brazilian Portuguese	204000000	unqualified count (treated as total)	NA	none recorded	pt-br	dialect	served by a related edition: variety or part of Portuguese (pt)	0	none
+Q33311	Dravidian	200000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q17993025	Standard Persian	180000000	estimated total = L1 + L2 of the same year	2019	https://asianstudies.unc.edu/persian/; https://asianstudies.unc.edu/persian/	none	dialect; standard language	served by a related edition: variety or part of Persian (fa)	0	none
+Q3197533	Kiswahili	98310110	estimated total = L1 + L2 of the same year	2010	https://www.ethnologue.com/language/swh	none	dialect; modern language; standard language	served by a related edition: variety or part of Swahili (sw)	0	none
+Q56356571	New Persian	96308080	unqualified count (treated as total)	NA	Ethnologue	none	chronolect; modern language; natural language	served by a related edition: includes Persian (fa)	0	none
+Q33298	Filipino	90000000	unqualified count (treated as total)	NA	none recorded	none	standard variety	served by a related edition: variety or part of Tagalog (tl)	0	none
+Q9237	Malay	77000000	L1 (first language)	2007	Nationalencyklopedin	ms	human language; literary language; macrolanguage; modern language; natural language; standard language	served by a related edition: includes Indonesian (id); Wikimedia code ms is the Malay edition	3	Brunei; Malaysia; Singapore
+Q2355546	Vietic	75000000	unqualified count (treated as total)	2005	none recorded	none	language family	language family or group, not a single language	0	none
+Q1194795	Maghrebi Arabic	73212000	unqualified count (treated as total)	NA	none recorded	none	dialect group; language family	language family or group, not a single language	0	none
+Q7033959	Yue Chinese	73100000	L1 (first language); larger of L1 and unqualified counts	2019	Ethnologue	yue	modern language; varieties of Chinese	served by a related edition: Wikimedia code yue is the Cantonese edition	0	none
+Q135305	Bihari	63000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q145852	West Slavic	60000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q3513637	Iranian Persian	52800000	L1 (first language)	2019	Ethnologue	none	Persian dialect; modern language	served by a related edition: variety or part of Persian (fa)	0	none
+Q34064	Tibeto-Burman	50000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q12632162	Hausa–Gwandara	47000000	unqualified count (treated as total)	NA	https://www.ethnologue.com/subgroups/a1-1	none	language family	language family or group, not a single language	0	none
+Q56479	Jin	46900000	L1 (first language)	2019	Ethnologue	none	modern language	served by a related edition: variety or part of Chinese (zh)	0	none
+Q56593	Levantine Arabic	44000000	unqualified count (treated as total)	2022	Ethnologue	apc	modern language; natural language	served by a related edition: variety or part of Arabic (ar)	0	none
+Q56499	Algerian Arabic	42252851	L1 (first language)	2024	https://www.ons.dz/IMG/pdf/Demographie_Algerienne2020_2023.pdf; Ethnologue	arq	dialect; modern language; natural language	served by a related edition: variety or part of Arabic (ar)	0	none
+Q742782	Lechitic	40000000	unqualified count (treated as total)	2001	none recorded	none	language family	language family or group, not a single language	0	none
+Q13220	Xiang Chinese	37300000	L1 (first language); larger of L1 and unqualified counts	2019	Ethnologue	none	modern language; natural language	served by a related edition: variety or part of Chinese (zh)	0	none
+Q13196	Rajasthani	36000000	unqualified count (treated as total)	2001	none recorded	none	dialect cluster; macrolanguage; modern language; natural language	language family or group, not a single language	0	none
+Q56573	Sudanese Arabic	31900000	L1 (first language)	2019	Ethnologue	none	dialect; modern language; natural language	served by a related edition: Arabic (ar), as an Arabic variety (manual check)	0	none
+Q946077	Northern Indo-Aryan	29000000	unqualified count (treated as total)	2001	none recorded	none	language family	language family or group, not a single language	0	none
+Q1066766	Northern Uzbek	26912410	unqualified count (treated as total); larger of L1 and unqualified counts	2021	https://www.ethnologue.com/language/uzn/24	none	dialect	served by a related edition: variety or part of Uzbek (uz)	0	none
+Q22809485	North Levantine Arabic	24600000	L1 (first language)	2019	Ethnologue	none	modern language	served by a related edition: variety or part of Arabic (ar)	0	none
+Q56592	Sa'idi Arabic	22400000	L1 (first language)	2019	Ethnologue	none	dialect; modern language	served by a related edition: Arabic (ar) or Egyptian Arabic (arz), as an Arabic variety (manual check)	0	none
+Q36368	Kurdish	21000000	L1 (first language)	2007	Nationalencyklopedin	ckb; ku	macrolanguage; modern language	served by a related edition: includes Kurmanji (ku); includes Sorani (ckb); Wikimedia code ckb is the Central Kurdish edition; Wikimedia code ku is the Kurdish edition	1	Iraq
+Q12642194	Northern Pashto	20900000	L1 (first language)	2019	Ethnologue	none	dialect; modern language; sociolect	served by a related edition: variety or part of Pashto (ps)	0	none
+Q6429269	Kongu Tamil	20000000	unqualified count (treated as total)	NA	none recorded	none	accent; dialect; language; slang	served by a related edition: variety or part of Tamil (ta)	0	none
+Q2334789	Czech–Slovak languages	18000000	unqualified count (treated as total)	NA	none recorded	none	dialect continuum; language group	language family or group, not a single language	0	none
+Q36778	Taiwanese Hokkien	18000000	unqualified count (treated as total)	NA	none recorded	none	dialect; modern language; natural language; regiolect; varieties of Chinese	served by a related edition: Southern Min / Minnan (zh-min-nan) (manual check)	1	Taiwan
+Q25448	Berber	17000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q49741	Central Atlas Tamazight	17000000	unqualified count (treated as total)	2025	none recorded	tzm	dialect; modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q33158	Chhattisgarhi	16300000	L1 (first language)	2019	Ethnologue	none	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q56232	Iraqi Arabic	15700000	L1 (first language)	2019	Ethnologue	acm	dialect; modern language; natural language	served by a related edition: variety or part of Arabic (ar)	0	none
+Q33417	Isan	15000000	unqualified count (treated as total)	NA	none recorded	none	modern language; natural language	served by a related edition: variety or part of Lao (lo)	0	none
+Q262828	Standard Taiwanese Mandarin	15000000	unqualified count (treated as total)	2000	http://www.ethnologue.com/18/language/cmn/	zh-tw	dialect; official language	served by a related edition: Chinese (zh) (manual check)	1	Taiwan
+Q36129	Nigerian Fulfulde	14500000	L1 (first language)	2019	Ethnologue	none	modern language	no related Wikipedia edition found (tentative)	0	none
+Q56608	Hijazi Saudi	14500000	L1 (first language); larger of L1 and unqualified counts	2019	Ethnologue	none	dialect	served by a related edition: Arabic (ar), as an Arabic variety (manual check)	0	none
+Q56312	Marwari	14000000	L1 (first language); larger of L1 and unqualified counts	2007	Nationalencyklopedin	mwr	macrolanguage; modern language	no related Wikipedia edition found (tentative)	0	none
+Q3123021	Atlas (Amazigh)	14000000	unqualified count (treated as total)	2020	none recorded	none	language family	language family or group, not a single language	0	none
+Q33410	Haryanvi	14000000	L1 (first language)	2007	Nationalencyklopedin	none	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q9129	Greek	13156880	unqualified count (treated as total); larger of L1 and unqualified counts	2018	https://www.ethnologue.com/language/ell	el	language family; modern language; natural language	language family or group, not a single language	1	Greece
+Q33173	Chittagonian	13000000	L1 (first language)	2019	Ethnologue	ctg	modern language	no related Wikipedia edition found (tentative)	0	none
+Q669431	Dakhanī	12800000	L1 (first language); larger of L1 and unqualified counts	2019	Ethnologue	none	dialect group; modern language	language family or group, not a single language	0	none
+Q56240	Tunisian Arabic	11600000	L1 (first language); larger of L1 and unqualified counts	2019	Ethnologue	tu	dialect; modern language; natural language	served by a related edition: variety or part of Arabic (ar)	0	none
+Q55633582	South Levantine Arabic	11600000	L1 (first language)	2019	Ethnologue	ajp	dialect; modern language	served by a related edition: variety or part of Arabic (ar)	0	none
+Q56578	Sanʽani Arabic	11400000	L1 (first language)	2019	Ethnologue	none	dialect; modern language; natural language	served by a related edition: Arabic (ar), as an Arabic variety (manual check)	0	none
+Q36457	Northern Min	11000000	L1 (first language)	2019	Ethnologue	none	modern language	no related Wikipedia edition found (tentative)	0	none
+Q16112855	Southern Pashto	10900000	L1 (first language)	2019	Ethnologue	none	dialect; modern language	served by a related edition: variety or part of Pashto (ps)	0	none
+Q56579	Taʽizzi-Adeni Arabic	10500000	L1 (first language)	2019	Ethnologue	none	modern language; natural language	served by a related edition: Arabic (ar), as an Arabic variety (manual check)	0	none
+Q33413	Malvi	10000000	unqualified count (treated as total)	2003	none recorded	none	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q178440	Dari	9600000	L1 (first language)	2011	https://www.ethnologue.com/18/language/prs/	fa-af	Persian dialect; modern language; natural language	served by a related edition: variety or part of Persian (fa)	1	Afghanistan
+Q633359	Dhundari	9600000	L1 (first language)	2007	Nationalencyklopedin	none	dialect; modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q3515311	North Azerbaijani	9220610	L1 (first language)	2021	https://www.ethnologue.com/language/azj/24	none	dialect group; modern language; natural language	language family or group, not a single language	0	none
+Q10961696	Congo Swahili	9101000	estimated total = L1 + L2 of the same year	1991	Ethnologue; Ethnologue	none	dialect; modern language	served by a related edition: variety or part of Swahili (sw)	0	none
+Q33892	Munda	9000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q5218	Quechua	8900000	L1 (first language); larger of L1 and unqualified counts	2007	Nationalencyklopedin	qu	human language; language family; macrolanguage; modern language; natural language	language family or group, not a single language	2	Bolivia; Peru
+Q306626	Austrian German	8500000	unqualified count (treated as total)	NA	none recorded	de-at	dialect; modern language; variety of German	served by a related edition: variety or part of German (de)	0	none
+Q35978	Hiligaynon	8200000	L1 (first language); larger of L1 and unqualified counts	2007	Nationalencyklopedin	hil	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q2356364	Bagheli	8000000	unqualified count (treated as total)	2004	none recorded	none	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q33322	Hmong–Mien	8000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q65455884	Marwari	7856410	estimated total = L1 + L2 of the same year	2011	none recorded	rwr	modern language	no related Wikipedia edition found (tentative)	0	none
+Q1468146	Quechua II	7800000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q33049	Balochi	7600000	L1 (first language); larger of L1 and unqualified counts	2007	Nationalencyklopedin	bal	macrolanguage; modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q33882	Makhuwa	7430000	unqualified count (treated as total)	NA	Ethnologue	none	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q34239	Konkani	7400000	L1 (first language); larger of L1 and unqualified counts	2007	Nationalencyklopedin	none	macrolanguage; modern language; natural language	served by a related edition: includes Goan Konkani (gom)	0	none
+Q979914	Quebec French	7303740	L1 (first language)	2016	https://www150.statcan.gc.ca/n1/daily-quotidien/180221/dq180221g-fra.htm	none	dialect	served by a related edition: French (fr) (manual check)	0	none
+Q2293952	Zenati languages	7247800	unqualified count (treated as total)	2020	https://www.ethnologue.com/subgroups/zenati	none	language family	language family or group, not a single language	0	none
+Q107548681	Noakhali	7000000	unqualified count (treated as total)	NA	https://www.omniglot.com/writing/noakhailla.htm; https://dbpedia.org/page/Noakhailla_language	oak	dialect; language	no related Wikipedia edition found (tentative)	0	none
+Q33328	Finnic	7000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q765922	Nagpuri	7000000	unqualified count (treated as total)	2001	https://www.indiamapped.com/languages-in-india/jharkhand-nagpuri-language/	none	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q665624	Hiberno-English	6800000	L1 (first language)	2015	Ethnologue: Languages of the World, 18th Edition	none	dialect; ethnolect	served by a related edition: English (en) (manual check)	0	none
+Q8785	Armenian	6700000	unqualified count (treated as total)	2100	http://www.britannica.com/EBchecked/topic/35305/Armenian-language	hy	modern language; natural language	served by a related edition: includes Western Armenian (hyw); includes Eastern Armenian (hy); Wikimedia code hy is the Armenian edition	1	Armenia
+Q5061628	Central Pashto	6520000	L1 (first language)	2013	https://www.ethnologue.com/18/language/pst/	none	dialect; modern language	served by a related edition: variety or part of Pashto (ps)	0	none
+Q34173	Luba-Kasai	6300000	unqualified count (treated as total)	1991	none recorded	lua	modern language	no related Wikipedia edition found (tentative)	0	none
+Q36983	Umbundu	6260000	unqualified count (treated as total)	NA	https://www.ine.gov.ao/Arquivos/arquivosCarregados//Carregados/Publicacao_638992698392586291.pdf	none	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q5972874	Q5972874	6200000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q1641150	Tibetic	6000000	unqualified count (treated as total)	NA	none recorded	none	language group	language family or group, not a single language	0	none
+Q33474	Lambadi	6000000	unqualified count (treated as total)	2004	none recorded	none	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q565110	Lanna	6000000	unqualified count (treated as total)	1983	https://www.ethnologue.com/language/nod	nod	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q7258609	Puerto Rican Spanish	6000000	L1 (first language)	2011	Ethnologue: Languages of the World, 18th Edition	none	dialect	served by a related edition: Spanish (es) (manual check)	0	none
+Q33860	Omotic	5900000	unqualified count (treated as total)	2007	none recorded	none	language family	language family or group, not a single language	0	none
+Q36943	Wolayttattuwa	5830000	unqualified count (treated as total)	2023	https://indigpeople.wordpress.com/2023/01/14/mythologies-of-the-wolayta-tribe/	wal	modern language	no related Wikipedia edition found (tentative)	0	none
+Q2638144	Sukuma	5430000	unqualified count (treated as total)	NA	none recorded	none	modern language	no related Wikipedia edition found (tentative)	0	none
+Q9043	Norwegian	5200000	unqualified count (treated as total)	2015	none recorded	no	macrolanguage; modern language	served by a related edition: includes Nynorsk (nn); includes Bokmål (no); Wikimedia code no is the Norwegian edition	1	Norway
+Q382273	Hindko	5065879	unqualified count (treated as total)	2017	2017 Census in Pakistan	hno	dialect continuum; modern language; natural language	language family or group, not a single language	0	none
+Q34070	Tupian	5040000	unqualified count (treated as total)	2009	http://www.ethnologue.com/ethno_docs/distribution.asp?by=family	yrl	language family	language family or group, not a single language	0	none
+Q122191294	Western Azerbaijani dialects	5000000	unqualified count (treated as total)	NA	none recorded	none	dialect group	language family or group, not a single language	0	none
+Q25433	Low German	5000000	unqualified count (treated as total)	NA	none recorded	nds	dialect group; modern language; natural language	language family or group, not a single language	0	none
+Q2605943	Mewati	5000000	unqualified count (treated as total)	2002	none recorded	none	modern language	no related Wikipedia edition found (tentative)	0	none
+Q27387	Northeast Caucasian	5000000	unqualified count (treated as total)	NA	none recorded	none	language family	language family or group, not a single language	0	none
+Q2992857	Mewari	5000000	unqualified count (treated as total)	NA	none recorded	none	modern language; natural language	no related Wikipedia edition found (tentative)	0	none
+Q710218	Wenzhounese	5000000	unqualified count (treated as total)	NA	none recorded	none	dialect	served by a related edition: variety or part of Wu Chinese (wuu); variety or part of Chinese (zh)	0	none
+Q4701277	Luri	5000000	unqualified count (treated as total)	NA	none recorded	none	dialect group; modern language; natural language	language family or group, not a single language	0	none

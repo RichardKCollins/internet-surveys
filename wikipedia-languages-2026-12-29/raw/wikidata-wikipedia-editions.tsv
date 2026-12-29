@@ -1,0 +1,354 @@
+?edition	?editionLabel	?wm	?dbname	?lang	?langLabel
+<http://www.wikidata.org/entity/Q328>	"English Wikipedia"@en	"en"	"enwiki"	<http://www.wikidata.org/entity/Q1860>	"English"@en
+<http://www.wikidata.org/entity/Q8447>	"French Wikipedia"@en	"fr"	"frwiki"	<http://www.wikidata.org/entity/Q150>	"French"@en
+<http://www.wikidata.org/entity/Q8449>	"Spanish Wikipedia"@en	"es"	"eswiki"	<http://www.wikidata.org/entity/Q1321>	"Spanish"@en
+<http://www.wikidata.org/entity/Q10000>	"Dutch Wikipedia"@en	"nl"	"nlwiki"	<http://www.wikidata.org/entity/Q7411>	"Dutch"@en
+<http://www.wikidata.org/entity/Q11913>	"Bulgarian Wikipedia"@en	"bg"	"bgwiki"	<http://www.wikidata.org/entity/Q7918>	"Bulgarian"@en
+<http://www.wikidata.org/entity/Q11918>	"Greek Wikipedia"@en	"el"	"elwiki"	<http://www.wikidata.org/entity/Q36510>	"Modern Greek"@en
+<http://www.wikidata.org/entity/Q11920>	"Italian Wikipedia"@en	"it"	"itwiki"	<http://www.wikidata.org/entity/Q652>	"Italian"@en
+<http://www.wikidata.org/entity/Q11921>	"Portuguese Wikipedia"@en	"pt"	"ptwiki"	<http://www.wikidata.org/entity/Q5146>	"Portuguese"@en
+<http://www.wikidata.org/entity/Q12237>	"Latin Wikipedia"@en	"la"	"lawiki"	<http://www.wikidata.org/entity/Q397>	"Latin"@en
+<http://www.wikidata.org/entity/Q14380>	"Slovene Wikipedia"@en	"sl"	"slwiki"	<http://www.wikidata.org/entity/Q9063>	"Slovene"@en
+<http://www.wikidata.org/entity/Q17985>	"Korean Wikipedia"@en	"ko"	"kowiki"	<http://www.wikidata.org/entity/Q9176>	"Korean"@en
+<http://www.wikidata.org/entity/Q30239>	"Chinese Wikipedia"@en	"zh"	"zhwiki"	<http://www.wikidata.org/entity/Q7850>	"Chinese"@en
+<http://www.wikidata.org/entity/Q38288>	"Zazaki Wikipedia"@en	"diq"	"diqwiki"	<http://www.wikidata.org/entity/Q10199>	"Zaza language"@en
+<http://www.wikidata.org/entity/Q45041>	"Lezgian Wikipedia"@en	"lez"	"lezwiki"	<http://www.wikidata.org/entity/Q31746>	"Lezgian"@en
+<http://www.wikidata.org/entity/Q48183>	"German Wikipedia"@en	"de"	"dewiki"	<http://www.wikidata.org/entity/Q188>	"German"@en
+<http://www.wikidata.org/entity/Q48952>	"Persian Wikipedia"@en	"fa"	"fawiki"	<http://www.wikidata.org/entity/Q9168>	"Persian"@en
+<http://www.wikidata.org/entity/Q53464>	"Hungarian Wikipedia"@en	"hu"	"huwiki"	<http://www.wikidata.org/entity/Q9067>	"Hungarian"@en
+<http://www.wikidata.org/entity/Q58172>	"Kazakh Wikipedia"@en	"kk"	"kkwiki"	<http://www.wikidata.org/entity/Q9252>	"Kazakh"@en
+<http://www.wikidata.org/entity/Q58209>	"Bashkir Wikipedia"@en	"ba"	"bawiki"	<http://www.wikidata.org/entity/Q13389>	"Bashkir"@en
+<http://www.wikidata.org/entity/Q58215>	"Chuvash Wikipedia"@en	"cv"	"cvwiki"	<http://www.wikidata.org/entity/Q33348>	"Chuvash"@en
+<http://www.wikidata.org/entity/Q58251>	"Azerbaijani Wikipedia"@en	"az"	"azwiki"	<http://www.wikidata.org/entity/Q9292>	"Azerbaijani"@en
+<http://www.wikidata.org/entity/Q58255>	"Turkish Wikipedia"@en	"tr"	"trwiki"	<http://www.wikidata.org/entity/Q256>	"Turkish"@en
+<http://www.wikidata.org/entity/Q58679>	"Serbo-Croatian Wikipedia"@en	"sh"	"shwiki"	<http://www.wikidata.org/entity/Q9301>	"Serbo-Croatian"@en
+<http://www.wikidata.org/entity/Q58781>	"Rusyn Wikipedia"@en	"rue"	"ruewiki"	<http://www.wikidata.org/entity/Q26245>	"Rusyn"@en
+<http://www.wikidata.org/entity/Q60786>	"Crimean Tatar Wikipedia"@en	"crh"	"crhwiki"	<http://www.wikidata.org/entity/Q33357>	"Crimean Tatar"@en
+<http://www.wikidata.org/entity/Q60799>	"Kyrgyz Wikipedia"@en	"ky"	"kywiki"	<http://www.wikidata.org/entity/Q9255>	"Kyrgyz"@en
+<http://www.wikidata.org/entity/Q60819>	"Tatar Wikipedia"@en	"tt"	"ttwiki"	<http://www.wikidata.org/entity/Q25285>	"Tatar"@en
+<http://www.wikidata.org/entity/Q60856>	"Uyghur Wikipedia"@en	"ug"	"ugwiki"	<http://www.wikidata.org/entity/Q13263>	"Uyghur"@en
+<http://www.wikidata.org/entity/Q79633>	"Gagauz Wikipedia"@en	"gag"	"gagwiki"	<http://www.wikidata.org/entity/Q33457>	"Gagauz"@en
+<http://www.wikidata.org/entity/Q79636>	"Karakalpak Wikipedia"@en	"kaa"	"kaawiki"	<http://www.wikidata.org/entity/Q33541>	"Karakalpak"@en
+<http://www.wikidata.org/entity/Q155214>	"Indonesian Wikipedia"@en	"id"	"idwiki"	<http://www.wikidata.org/entity/Q9240>	"Indonesian"@en
+<http://www.wikidata.org/entity/Q169514>	"Swedish Wikipedia"@en	"sv"	"svwiki"	<http://www.wikidata.org/entity/Q9027>	"Swedish"@en
+<http://www.wikidata.org/entity/Q175482>	"Finnish Wikipedia"@en	"fi"	"fiwiki"	<http://www.wikidata.org/entity/Q1412>	"Finnish"@en
+<http://www.wikidata.org/entity/Q177837>	"Japanese Wikipedia"@en	"ja"	"jawiki"	<http://www.wikidata.org/entity/Q5287>	"Japanese"@en
+<http://www.wikidata.org/entity/Q181163>	"Danish Wikipedia"@en	"da"	"dawiki"	<http://www.wikidata.org/entity/Q9035>	"Danish"@en
+<http://www.wikidata.org/entity/Q190551>	"Esperanto Wikipedia"@en	"eo"	"eowiki"	<http://www.wikidata.org/entity/Q143>	"Esperanto"@en
+<http://www.wikidata.org/entity/Q191168>	"Czech Wikipedia"@en	"cs"	"cswiki"	<http://www.wikidata.org/entity/Q9056>	"Czech"@en
+<http://www.wikidata.org/entity/Q192582>	"Slovak Wikipedia"@en	"sk"	"skwiki"	<http://www.wikidata.org/entity/Q9058>	"Slovak"@en
+<http://www.wikidata.org/entity/Q199693>	"Catalan Wikipedia"@en	"ca"	"cawiki"	<http://www.wikidata.org/entity/Q7026>	"Catalan"@en
+<http://www.wikidata.org/entity/Q199698>	"Ukrainian Wikipedia"@en	"uk"	"ukwiki"	<http://www.wikidata.org/entity/Q8798>	"Ukrainian"@en
+<http://www.wikidata.org/entity/Q199700>	"Arabic Wikipedia"@en	"ar"	"arwiki"	<http://www.wikidata.org/entity/Q13955>	"Arabic"@en
+<http://www.wikidata.org/entity/Q199700>	"Arabic Wikipedia"@en	"ar"	"arwiki"	<http://www.wikidata.org/entity/Q56467>	"Modern Standard Arabic"@en
+<http://www.wikidata.org/entity/Q199864>	"Romanian Wikipedia"@en	"ro"	"rowiki"	<http://www.wikidata.org/entity/Q7913>	"Romanian"@en
+<http://www.wikidata.org/entity/Q199913>	"Hebrew Wikipedia"@en	"he"	"hewiki"	<http://www.wikidata.org/entity/Q9288>	"Hebrew"@en
+<http://www.wikidata.org/entity/Q200060>	"Estonian Wikipedia"@en	"et"	"etwiki"	<http://www.wikidata.org/entity/Q12361545>	"Standard Estonian"@en
+<http://www.wikidata.org/entity/Q200180>	"Vietnamese Wikipedia"@en	"vi"	"viwiki"	<http://www.wikidata.org/entity/Q9199>	"Vietnamese"@en
+<http://www.wikidata.org/entity/Q200183>	"Simple English Wikipedia"@en	"simple"	"simplewiki"	<http://www.wikidata.org/entity/Q21480034>	"Simple English"@en
+<http://www.wikidata.org/entity/Q200386>	"Serbian Wikipedia"@en	"sr"	"srwiki"	<http://www.wikidata.org/entity/Q9299>	"Serbian"@en
+<http://www.wikidata.org/entity/Q202472>	"Lithuanian Wikipedia"@en	"lt"	"ltwiki"	<http://www.wikidata.org/entity/Q9083>	"Lithuanian"@en
+<http://www.wikidata.org/entity/Q203488>	"Croatian Wikipedia"@en	"hr"	"hrwiki"	<http://www.wikidata.org/entity/Q6654>	"Croatian"@en
+<http://www.wikidata.org/entity/Q206855>	"Russian Wikipedia"@en	"ru"	"ruwiki"	<http://www.wikidata.org/entity/Q7737>	"Russian"@en
+<http://www.wikidata.org/entity/Q207260>	"Basque Wikipedia"@en	"eu"	"euwiki"	<http://www.wikidata.org/entity/Q8752>	"Basque"@en
+<http://www.wikidata.org/entity/Q208533>	"Albanian Wikipedia"@en	"sq"	"sqwiki"	<http://www.wikidata.org/entity/Q8748>	"Albanian"@en
+<http://www.wikidata.org/entity/Q221444>	"Udmurt Wikipedia"@en	"udm"	"udmwiki"	<http://www.wikidata.org/entity/Q13238>	"Udmurt"@en
+<http://www.wikidata.org/entity/Q225594>	"Yakut Wikipedia"@en	"sah"	"sahwiki"	<http://www.wikidata.org/entity/Q34299>	"Yakut"@en
+<http://www.wikidata.org/entity/Q226150>	"Ossetian Wikipedia"@en	"os"	"oswiki"	<http://www.wikidata.org/entity/Q33968>	"Ossetian"@en
+<http://www.wikidata.org/entity/Q427715>	"Bangla Wikipedia"@en	"bn"	"bnwiki"	<http://www.wikidata.org/entity/Q9610>	"Bangla"@en
+<http://www.wikidata.org/entity/Q511754>	"Turkmen Wikipedia"@en	"tk"	"tkwiki"	<http://www.wikidata.org/entity/Q9267>	"Turkmen"@en
+<http://www.wikidata.org/entity/Q547271>	"Old Church Slavonic Wikipedia"@en	"cu"	"cuwiki"	<http://www.wikidata.org/entity/Q35499>	"Old Church Slavonic"@en
+<http://www.wikidata.org/entity/Q565074>	"Thai Wikipedia"@en	"th"	"thwiki"	<http://www.wikidata.org/entity/Q9217>	"Thai"@en
+<http://www.wikidata.org/entity/Q571001>	"Tok Pisin Wikipedia"@en	"tpi"	"tpiwiki"	<http://www.wikidata.org/entity/Q34159>	"Tok Pisin"@en
+<http://www.wikidata.org/entity/Q588620>	"Kapampangan Wikipedia"@en	"pam"	"pamwiki"	<http://www.wikidata.org/entity/Q36121>	"Kapampangan"@en
+<http://www.wikidata.org/entity/Q595628>	"Occitan Wikipedia"@en	"oc"	"ocwiki"	<http://www.wikidata.org/entity/Q14185>	"Occitan"@en
+<http://www.wikidata.org/entity/Q714826>	"Volapük Wikipedia"@en	"vo"	"vowiki"	<http://www.wikidata.org/entity/Q36986>	"Volapük"@en
+<http://www.wikidata.org/entity/Q718394>	"Icelandic Wikipedia"@en	"is"	"iswiki"	<http://www.wikidata.org/entity/Q294>	"Icelandic"@en
+<http://www.wikidata.org/entity/Q722040>	"Hindi Wikipedia"@en	"hi"	"hiwiki"	<http://www.wikidata.org/entity/Q1568>	"Hindi"@en
+<http://www.wikidata.org/entity/Q722243>	"Swahili Wikipedia"@en	"sw"	"swwiki"	<http://www.wikidata.org/entity/Q7838>	"Swahili"@en
+<http://www.wikidata.org/entity/Q728945>	"Latvian Wikipedia"@en	"lv"	"lvwiki"	<http://www.wikidata.org/entity/Q9078>	"Latvian"@en
+<http://www.wikidata.org/entity/Q766705>	"Afrikaans Wikipedia"@en	"af"	"afwiki"	<http://www.wikidata.org/entity/Q14196>	"Afrikaans"@en
+<http://www.wikidata.org/entity/Q824297>	"Meadow Mari Wikipedia"@en	"mhr"	"mhrwiki"	<http://www.wikidata.org/entity/Q3906614>	"Meadow Mari"@en
+<http://www.wikidata.org/entity/Q837615>	"Cebuano Wikipedia"@en	"ceb"	"cebwiki"	<http://www.wikidata.org/entity/Q33239>	"Cebuano"@en
+<http://www.wikidata.org/entity/Q841208>	"Galician Wikipedia"@en	"gl"	"glwiki"	<http://www.wikidata.org/entity/Q9307>	"Galician"@en
+<http://www.wikidata.org/entity/Q842341>	"Macedonian Wikipedia"@en	"mk"	"mkwiki"	<http://www.wikidata.org/entity/Q9296>	"Macedonian"@en
+<http://www.wikidata.org/entity/Q844491>	"Tamil Wikipedia"@en	"ta"	"tawiki"	<http://www.wikidata.org/entity/Q5885>	"Tamil"@en
+<http://www.wikidata.org/entity/Q845993>	"Malay Wikipedia"@en	"ms"	"mswiki"	<http://www.wikidata.org/entity/Q15065>	"Standard Malay"@en
+<http://www.wikidata.org/entity/Q846630>	"Min Dong Wikipedia"@en	"cdo"	"cdowiki"	<http://www.wikidata.org/entity/Q36455>	"Eastern Min"@en
+<http://www.wikidata.org/entity/Q846871>	"Breton Wikipedia"@en	"br"	"brwiki"	<http://www.wikidata.org/entity/Q12107>	"Breton"@en
+<http://www.wikidata.org/entity/Q848046>	"Telugu Wikipedia"@en	"te"	"tewiki"	<http://www.wikidata.org/entity/Q8097>	"Telugu"@en
+<http://www.wikidata.org/entity/Q848525>	"Welsh Wikipedia"@en	"cy"	"cywiki"	<http://www.wikidata.org/entity/Q9309>	"Welsh"@en
+<http://www.wikidata.org/entity/Q848974>	"Georgian Wikipedia"@en	"ka"	"kawiki"	<http://www.wikidata.org/entity/Q8108>	"Georgian"@en
+<http://www.wikidata.org/entity/Q856881>	"Erzyan Wikipedia"@en	"myv"	"myvwiki"	<http://www.wikidata.org/entity/Q29952>	"Erzya"@en
+<http://www.wikidata.org/entity/Q874555>	"Malayalam Wikipedia"@en	"ml"	"mlwiki"	<http://www.wikidata.org/entity/Q36236>	"Malayalam"@en
+<http://www.wikidata.org/entity/Q875631>	"Irish Wikipedia"@en	"ga"	"gawiki"	<http://www.wikidata.org/entity/Q9142>	"Irish"@en
+<http://www.wikidata.org/entity/Q877583>	"Belarusian Wikipedia"@en	"be"	"bewiki"	<http://www.wikidata.org/entity/Q9091>	"Belarusian"@en
+<http://www.wikidata.org/entity/Q877685>	"Tagalog Wikipedia"@en	"tl"	"tlwiki"	<http://www.wikidata.org/entity/Q33298>	"Filipino"@en
+<http://www.wikidata.org/entity/Q877685>	"Tagalog Wikipedia"@en	"tl"	"tlwiki"	<http://www.wikidata.org/entity/Q34057>	"Tagalog"@en
+<http://www.wikidata.org/entity/Q925661>	"Komi Wikipedia"@en	"kv"	"kvwiki"	<http://www.wikidata.org/entity/Q34114>	"Komi-Zyryan"@en
+<http://www.wikidata.org/entity/Q928808>	"Maldivian Wikipedia"@en	"dv"	"dvwiki"	<http://www.wikidata.org/entity/Q32656>	"Maldivian"@en
+<http://www.wikidata.org/entity/Q940309>	"Silesian Wikipedia"@en	"szl"	"szlwiki"	<http://www.wikidata.org/entity/Q30319>	"Silesian"@en
+<http://www.wikidata.org/entity/Q950058>	"Luxembourgish Wikipedia"@en	"lb"	"lbwiki"	<http://www.wikidata.org/entity/Q9051>	"Luxembourgish"@en
+<http://www.wikidata.org/entity/Q966609>	"Sundanese Wikipedia"@en	"su"	"suwiki"	<http://www.wikidata.org/entity/Q34002>	"Sundanese"@en
+<http://www.wikidata.org/entity/Q1034940>	"Hill Mari Wikipedia"@en	"mrj"	"mrjwiki"	<http://www.wikidata.org/entity/Q1776032>	"Hill Mari"@en
+<http://www.wikidata.org/entity/Q1047829>	"Bosnian Wikipedia"@en	"bs"	"bswiki"	<http://www.wikidata.org/entity/Q9303>	"Bosnian"@en
+<http://www.wikidata.org/entity/Q1047851>	"Neapolitan Wikipedia"@en	"nap"	"napwiki"	<http://www.wikidata.org/entity/Q33845>	"Neapolitan"@en
+<http://www.wikidata.org/entity/Q1055841>	"Venetian Wikipedia"@en	"vec"	"vecwiki"	<http://www.wikidata.org/entity/Q32724>	"Venetian"@en
+<http://www.wikidata.org/entity/Q1058430>	"Sicilian Wikipedia"@en	"scn"	"scnwiki"	<http://www.wikidata.org/entity/Q33973>	"Sicilian"@en
+<http://www.wikidata.org/entity/Q1066461>	"Haitian Creole Wikipedia"@en	"ht"	"htwiki"	<http://www.wikidata.org/entity/Q33491>	"Haitian Creole"@en
+<http://www.wikidata.org/entity/Q1067878>	"Urdu Wikipedia"@en	"ur"	"urwiki"	<http://www.wikidata.org/entity/Q1617>	"Urdu"@en
+<http://www.wikidata.org/entity/Q1071918>	"Asturian Wikipedia"@en	"ast"	"astwiki"	<http://www.wikidata.org/entity/Q29507>	"Asturian"@en
+<http://www.wikidata.org/entity/Q1110233>	"Wu Chinese Wikipedia"@en	"wuu"	"wuuwiki"	<http://www.wikidata.org/entity/Q34290>	"Wu Chinese"@en
+<http://www.wikidata.org/entity/Q1147071>	"Aragonese Wikipedia"@en	"an"	"anwiki"	<http://www.wikidata.org/entity/Q8765>	"Aragonese"@en
+<http://www.wikidata.org/entity/Q1148240>	"Yoruba Wikipedia"@en	"yo"	"yowiki"	<http://www.wikidata.org/entity/Q34311>	"Yoruba"@en
+<http://www.wikidata.org/entity/Q1154766>	"Ido Wikipedia"@en	"io"	"iowiki"	<http://www.wikidata.org/entity/Q35224>	"Ido"@en
+<http://www.wikidata.org/entity/Q1178461>	"Moksha Wikipedia"@en	"mdf"	"mdfwiki"	<http://www.wikidata.org/entity/Q13343>	"Moksha"@en
+<http://www.wikidata.org/entity/Q1190962>	"Cantonese Wikipedia"@en	"zh-yue"	"zh_yuewiki"	<http://www.wikidata.org/entity/Q9186>	"Cantonese"@en
+<http://www.wikidata.org/entity/Q1211233>	"Alemannic Wikipedia"@en	"als"	"alswiki"	<http://www.wikidata.org/entity/Q131339>	"Alemannic"@en
+<http://www.wikidata.org/entity/Q1249553>	"Karachay-Balkar Wikipedia"@en	"krc"	"krcwiki"	<http://www.wikidata.org/entity/Q33714>	"Karachay-Balkar"@en
+<http://www.wikidata.org/entity/Q1287192>	"Bishnupriya Manipuri Wikipedia"@en	"bpy"	"bpywiki"	<http://www.wikidata.org/entity/Q37059>	"Bishnupriya Manipuri"@en
+<http://www.wikidata.org/entity/Q1291627>	"Nepal Bhasa Wikipedia"@en	"new"	"newwiki"	<http://www.wikidata.org/entity/Q33979>	"Newar"@en
+<http://www.wikidata.org/entity/Q1377618>	"Quechua Wikipedia"@en	"qu"	"quwiki"	<http://www.wikidata.org/entity/Q36806>	"Southern Quechua"@en
+<http://www.wikidata.org/entity/Q1378484>	"Literary Chinese Wikipedia"@en	"zh-classical"	"zh_classicalwiki"	<http://www.wikidata.org/entity/Q37041>	"Classical Chinese"@en
+<http://www.wikidata.org/entity/Q1444686>	"Scots Wikipedia"@en	"sco"	"scowiki"	<http://www.wikidata.org/entity/Q14549>	"Scots"@en
+<http://www.wikidata.org/entity/Q1551807>	"Polish Wikipedia"@en	"pl"	"plwiki"	<http://www.wikidata.org/entity/Q809>	"Polish"@en
+<http://www.wikidata.org/entity/Q1574617>	"Dutch Low Saxon Wikipedia"@en	"nds-nl"	"nds_nlwiki"	<http://www.wikidata.org/entity/Q516137>	"Dutch Low Saxon"@en
+<http://www.wikidata.org/entity/Q1585232>	"Võro Wikipedia"@en	"fiu-vro"	"fiu_vrowiki"	<http://www.wikidata.org/entity/Q32762>	"Võro"@en
+<http://www.wikidata.org/entity/Q1648786>	"Waray Wikipedia"@en	"war"	"warwiki"	<http://www.wikidata.org/entity/Q34279>	"Waray"@en
+<http://www.wikidata.org/entity/Q1754193>	"Punjabi Gurmukhi Wikipedia"@en	"pa"	"pawiki"	<http://www.wikidata.org/entity/Q58635>	"Punjabi"@en
+<http://www.wikidata.org/entity/Q1961887>	"Bavarian Wikipedia"@en	"bar"	"barwiki"	<http://www.wikidata.org/entity/Q29540>	"Bavarian"@en
+<http://www.wikidata.org/entity/Q1968379>	"Yiddish Wikipedia"@en	"yi"	"yiwiki"	<http://www.wikidata.org/entity/Q8641>	"Yiddish"@en
+<http://www.wikidata.org/entity/Q1975217>	"Armenian Wikipedia"@en	"hy"	"hywiki"	<http://www.wikidata.org/entity/Q181059>	"Eastern Armenian"@en
+<http://www.wikidata.org/entity/Q2029239>	"Mingrelian Wikipedia"@en	"xmf"	"xmfwiki"	<http://www.wikidata.org/entity/Q13359>	"Mingrelian"@en
+<http://www.wikidata.org/entity/Q2073394>	"Aromanian Wikipedia"@en	"roa-rup"	"roa_rupwiki"	<http://www.wikidata.org/entity/Q29316>	"Aromanian"@en
+<http://www.wikidata.org/entity/Q2081526>	"Uzbek Wikipedia"@en	"uz"	"uzwiki"	<http://www.wikidata.org/entity/Q9264>	"Uzbek"@en
+<http://www.wikidata.org/entity/Q2091593>	"Tibetan Wikipedia"@en	"bo"	"bowiki"	<http://www.wikidata.org/entity/Q34271>	"Tibetan"@en
+<http://www.wikidata.org/entity/Q2111591>	"Zeelandic Wikipedia"@en	"zea"	"zeawiki"	<http://www.wikidata.org/entity/Q237409>	"Zeelandic"@en
+<http://www.wikidata.org/entity/Q2328409>	"Limburgish Wikipedia"@en	"li"	"liwiki"	<http://www.wikidata.org/entity/Q102172>	"Limburgish"@en
+<http://www.wikidata.org/entity/Q2349453>	"Norwegian (Nynorsk) Wikipedia"@en	"nn"	"nnwiki"	<http://www.wikidata.org/entity/Q25164>	"Nynorsk"@en
+<http://www.wikidata.org/entity/Q2349453>	"Norwegian (Nynorsk) Wikipedia"@en	"nn"	"nnwiki"	<http://www.wikidata.org/entity/Q1420587>	"Høgnorsk"@en
+<http://www.wikidata.org/entity/Q2374285>	"Egyptian Arabic Wikipedia"@en	"arz"	"arzwiki"	<http://www.wikidata.org/entity/Q29919>	"Egyptian Arabic"@en
+<http://www.wikidata.org/entity/Q2402143>	"Upper Sorbian Wikipedia"@en	"hsb"	"hsbwiki"	<http://www.wikidata.org/entity/Q13248>	"Upper Sorbian"@en
+<http://www.wikidata.org/entity/Q2587255>	"Sanskrit Wikipedia"@en	"sa"	"sawiki"	<http://www.wikidata.org/entity/Q11059>	"Sanskrit"@en
+<http://www.wikidata.org/entity/Q2602203>	"West Frisian Wikipedia"@en	"fy"	"fywiki"	<http://www.wikidata.org/entity/Q27175>	"West Frisian"@en
+<http://www.wikidata.org/entity/Q2732019>	"Māori Wikipedia"@en	"mi"	"miwiki"	<http://www.wikidata.org/entity/Q36451>	"Māori"@en
+<http://www.wikidata.org/entity/Q2742472>	"Tajik Wikipedia"@en	"tg"	"tgwiki"	<http://www.wikidata.org/entity/Q9260>	"Tajik"@en
+<http://www.wikidata.org/entity/Q2744155>	"Nahuatl Wikipedia"@en	"nah"	"nahwiki"	<http://www.wikidata.org/entity/Q13300>	"Nahuatl"@en
+<http://www.wikidata.org/entity/Q2913253>	"Latgalian Wikipedia"@en	"ltg"	"ltgwiki"	<http://www.wikidata.org/entity/Q36212>	"Latgalian"@en
+<http://www.wikidata.org/entity/Q2983979>	"Banjar Wikipedia"@en	"bjn"	"bjnwiki"	<http://www.wikidata.org/entity/Q33151>	"Banjar"@en
+<http://www.wikidata.org/entity/Q2998037>	"Mongolian Wikipedia"@en	"mn"	"mnwiki"	<http://www.wikidata.org/entity/Q9246>	"Mongolian"@en
+<http://www.wikidata.org/entity/Q3025527>	"Amharic Wikipedia"@en	"am"	"amwiki"	<http://www.wikidata.org/entity/Q28244>	"Amharic"@en
+<http://www.wikidata.org/entity/Q3025736>	"Pennsylvania German Wikipedia"@en	"pdc"	"pdcwiki"	<http://www.wikidata.org/entity/Q22711>	"Pennsylvania German"@en
+<http://www.wikidata.org/entity/Q3026819>	"Romansh Wikipedia"@en	"rm"	"rmwiki"	<http://www.wikidata.org/entity/Q13199>	"Romansh"@en
+<http://www.wikidata.org/entity/Q3046353>	"Piedmontese Wikipedia"@en	"pms"	"pmswiki"	<http://www.wikidata.org/entity/Q15085>	"Piedmontese"@en
+<http://www.wikidata.org/entity/Q3111179>	"Corsican Wikipedia"@en	"co"	"cowiki"	<http://www.wikidata.org/entity/Q33111>	"Corsican"@en
+<http://www.wikidata.org/entity/Q3112631>	"Tongan Wikipedia"@en	"to"	"towiki"	<http://www.wikidata.org/entity/Q34094>	"Tongan"@en
+<http://www.wikidata.org/entity/Q3123304>	"Malagasy Wikipedia"@en	"mg"	"mgwiki"	<http://www.wikidata.org/entity/Q7930>	"Malagasy"@en
+<http://www.wikidata.org/entity/Q3180091>	"Maltese Wikipedia"@en	"mt"	"mtwiki"	<http://www.wikidata.org/entity/Q9166>	"Maltese"@en
+<http://www.wikidata.org/entity/Q3180306>	"Gujarati Wikipedia"@en	"gu"	"guwiki"	<http://www.wikidata.org/entity/Q5137>	"Gujarati"@en
+<http://www.wikidata.org/entity/Q3181422>	"Kannada Wikipedia"@en	"kn"	"knwiki"	<http://www.wikidata.org/entity/Q33673>	"Kannada"@en
+<http://www.wikidata.org/entity/Q3181928>	"Extremaduran Wikipedia"@en	"ext"	"extwiki"	<http://www.wikidata.org/entity/Q30007>	"Extremaduran"@en
+<http://www.wikidata.org/entity/Q3239456>	"Minnan Wikipedia"@en	"zh-min-nan"	"zh_min_nanwiki"	<http://www.wikidata.org/entity/Q36495>	"Southern Min"@en
+<http://www.wikidata.org/entity/Q3311132>	"Zhuang Wikipedia"@en	"za"	"zawiki"	<http://www.wikidata.org/entity/Q13216>	"Zhuang"@en
+<http://www.wikidata.org/entity/Q3432470>	"Swazi Wikipedia"@en	"ss"	"sswiki"	<http://www.wikidata.org/entity/Q34014>	"Swazi"@en
+<http://www.wikidata.org/entity/Q3477935>	"Javanese Wikipedia"@en	"jv"	"jvwiki"	<http://www.wikidata.org/entity/Q33549>	"Javanese"@en
+<http://www.wikidata.org/entity/Q3486726>	"Marathi Wikipedia"@en	"mr"	"mrwiki"	<http://www.wikidata.org/entity/Q1571>	"Marathi"@en
+<http://www.wikidata.org/entity/Q3568035>	"Abkhaz Wikipedia"@en	"ab"	"abwiki"	<http://www.wikidata.org/entity/Q5111>	"Abkhaz"@en
+<http://www.wikidata.org/entity/Q3568038>	"West Flemish Wikipedia"@en	"vls"	"vlswiki"	<http://www.wikidata.org/entity/Q100103>	"West Flemish"@en
+<http://www.wikidata.org/entity/Q3568039>	"Friulian Wikipedia"@en	"fur"	"furwiki"	<http://www.wikidata.org/entity/Q33441>	"Friulian"@en
+<http://www.wikidata.org/entity/Q3568040>	"Saterland Frisian Wikipedia"@en	"stq"	"stqwiki"	<http://www.wikidata.org/entity/Q27154>	"Saterland Frisian"@en
+<http://www.wikidata.org/entity/Q3568041>	"Ripuarian Wikipedia"@en	"ksh"	"kshwiki"	<http://www.wikidata.org/entity/Q32145>	"Ripuarian"@en
+<http://www.wikidata.org/entity/Q3568043>	"Hawaiian Wikipedia"@en	"haw"	"hawwiki"	<http://www.wikidata.org/entity/Q33569>	"Hawaiian"@en
+<http://www.wikidata.org/entity/Q3568044>	"Khmer Wikipedia"@en	"km"	"kmwiki"	<http://www.wikidata.org/entity/Q9205>	"Khmer"@en
+<http://www.wikidata.org/entity/Q3568045>	"Lao Wikipedia"@en	"lo"	"lowiki"	<http://www.wikidata.org/entity/Q9211>	"Lao"@en
+<http://www.wikidata.org/entity/Q3568046>	"Ligurian Wikipedia"@en	"lij"	"lijwiki"	<http://www.wikidata.org/entity/Q36106>	"Ligurian"@en
+<http://www.wikidata.org/entity/Q3568048>	"Mazanderani Wikipedia"@en	"mzn"	"mznwiki"	<http://www.wikidata.org/entity/Q13356>	"Mazanderani"@en
+<http://www.wikidata.org/entity/Q3568051>	"Norman Wikipedia"@en	"nrm"	"nrmwiki"	<http://www.wikidata.org/entity/Q33850>	"Norman"@en
+<http://www.wikidata.org/entity/Q3568053>	"Picard Wikipedia"@en	"pcd"	"pcdwiki"	<http://www.wikidata.org/entity/Q34024>	"Picard"@en
+<http://www.wikidata.org/entity/Q3568054>	"Pashto Wikipedia"@en	"ps"	"pswiki"	<http://www.wikidata.org/entity/Q58680>	"Pashto"@en
+<http://www.wikidata.org/entity/Q3568056>	"Papiamento Wikipedia"@en	"pap"	"papwiki"	<http://www.wikidata.org/entity/Q33856>	"Papiamento"@en
+<http://www.wikidata.org/entity/Q3568059>	"Sardinian Wikipedia"@en	"sc"	"scwiki"	<http://www.wikidata.org/entity/Q33976>	"Sardinian"@en
+<http://www.wikidata.org/entity/Q3568060>	"Sranan Wikipedia"@en	"srn"	"srnwiki"	<http://www.wikidata.org/entity/Q33989>	"Sranan Tongo"@en
+<http://www.wikidata.org/entity/Q3568061>	"Tahitian Wikipedia"@en	"ty"	"tywiki"	<http://www.wikidata.org/entity/Q34128>	"Tahitian"@en
+<http://www.wikidata.org/entity/Q3568062>	"Tarantino Wikipedia"@en	"roa-tara"	"roa_tarawiki"	<http://www.wikidata.org/entity/Q695526>	"Tarantino"@en
+<http://www.wikidata.org/entity/Q3568063>	"Tswana Wikipedia"@en	"tn"	"tnwiki"	<http://www.wikidata.org/entity/Q34137>	"Tswana"@en
+<http://www.wikidata.org/entity/Q3568065>	"Xhosa Wikipedia"@en	"xh"	"xhwiki"	<http://www.wikidata.org/entity/Q13218>	"Xhosa"@en
+<http://www.wikidata.org/entity/Q3568066>	"Emiliano–Romagnolo Wikipedia"@en	"eml"	"emlwiki"	<http://www.wikidata.org/entity/Q242648>	"Emilian–Romagnol"@en
+<http://www.wikidata.org/entity/Q3568069>	"Samogitian Wikipedia"@en	"bat-smg"	"bat_smgwiki"	<http://www.wikidata.org/entity/Q213434>	"Samogitian"@en
+<http://www.wikidata.org/entity/Q3696028>	"Punjabi Shahmukhi Wikipedia"@en	"pnb"	"pnbwiki"	<http://www.wikidata.org/entity/Q58635>	"Punjabi"@en
+<http://www.wikidata.org/entity/Q3756269>	"Kashubian Wikipedia"@en	"csb"	"csbwiki"	<http://www.wikidata.org/entity/Q33690>	"Kashubian"@en
+<http://www.wikidata.org/entity/Q3756562>	"Judaeo-Spanish Wikipedia"@en	"lad"	"ladwiki"	<http://www.wikidata.org/entity/Q36196>	"Judaeo-Spanish"@en
+<http://www.wikidata.org/entity/Q3757068>	"Interlingua Wikipedia"@en	"ia"	"iawiki"	<http://www.wikidata.org/entity/Q35934>	"Interlingua"@en
+<http://www.wikidata.org/entity/Q3807895>	"Guarani Wikipedia"@en	"gn"	"gnwiki"	<http://www.wikidata.org/entity/Q35876>	"Guarani"@en
+<http://www.wikidata.org/entity/Q3826575>	"Aymara Wikipedia"@en	"ay"	"aywiki"	<http://www.wikidata.org/entity/Q4627>	"Aymara"@en
+<http://www.wikidata.org/entity/Q3913095>	"Inuktitut Wikipedia"@en	"iu"	"iuwiki"	<http://www.wikidata.org/entity/Q29921>	"Inuktitut"@en
+<http://www.wikidata.org/entity/Q3913160>	"Lombard Wikipedia"@en	"lmo"	"lmowiki"	<http://www.wikidata.org/entity/Q33754>	"Lombard"@en
+<http://www.wikidata.org/entity/Q3944107>	"Gilaki Wikipedia"@en	"glk"	"glkwiki"	<http://www.wikidata.org/entity/Q33657>	"Gilaki"@en
+<http://www.wikidata.org/entity/Q3957795>	"Acehnese Wikipedia"@en	"ace"	"acewiki"	<http://www.wikidata.org/entity/Q27683>	"Acehnese"@en
+<http://www.wikidata.org/entity/Q4077512>	"Banyumasan Wikipedia"@en	"map-bms"	"map_bmswiki"	<http://www.wikidata.org/entity/Q33219>	"Banyumasan"@en
+<http://www.wikidata.org/entity/Q4097773>	"Buginese Wikipedia"@en	"bug"	"bugwiki"	<http://www.wikidata.org/entity/Q33190>	"Bugis"@en
+<http://www.wikidata.org/entity/Q4107346>	"Veps Wikipedia"@en	"vep"	"vepwiki"	<http://www.wikidata.org/entity/Q32747>	"Veps"@en
+<http://www.wikidata.org/entity/Q4115441>	"Northern Sami Wikipedia"@en	"se"	"sewiki"	<http://www.wikidata.org/entity/Q33947>	"Northern Sami"@en
+<http://www.wikidata.org/entity/Q4115463>	"Sorani Kurdish Wikipedia"@en	"ckb"	"ckbwiki"	<http://www.wikidata.org/entity/Q36811>	"Sorani"@en
+<http://www.wikidata.org/entity/Q4210231>	"Kalmyk Wikipedia"@en	"xal"	"xalwiki"	<http://www.wikidata.org/entity/Q56959>	"Oirat"@en
+<http://www.wikidata.org/entity/Q4296423>	"Minangkabau Wikipedia"@en	"min"	"minwiki"	<http://www.wikidata.org/entity/Q13324>	"Minangkabau"@en
+<http://www.wikidata.org/entity/Q4372058>	"Pontic Greek Wikipedia"@en	"pnt"	"pntwiki"	<http://www.wikidata.org/entity/Q36748>	"Pontic Greek"@en
+<http://www.wikidata.org/entity/Q4614845>	"Burmese Wikipedia"@en	"my"	"mywiki"	<http://www.wikidata.org/entity/Q9228>	"Burmese"@en
+<http://www.wikidata.org/entity/Q4783991>	"Chechen Wikipedia"@en	"ce"	"cewiki"	<http://www.wikidata.org/entity/Q33350>	"Chechen"@en
+<http://www.wikidata.org/entity/Q4925786>	"Low German Wikipedia"@en	"nds"	"ndswiki"	<http://www.wikidata.org/entity/Q168446>	"Low Saxon"@en
+<http://www.wikidata.org/entity/Q5652665>	"Avar Wikipedia"@en	"av"	"avwiki"	<http://www.wikidata.org/entity/Q29561>	"Avar"@en
+<http://www.wikidata.org/entity/Q6112922>	"Hakka Wikipedia"@en	"hak"	"hakwiki"	<http://www.wikidata.org/entity/Q33375>	"Hakka Chinese"@en
+<http://www.wikidata.org/entity/Q6125437>	"Gan Chinese Wikipedia"@en	"gan"	"ganwiki"	<http://www.wikidata.org/entity/Q33475>	"Gan Chinese"@en
+<http://www.wikidata.org/entity/Q104778087>	"Nias Wikipedia"@en	"nia"	"niawiki"	<http://www.wikidata.org/entity/Q2407831>	"Nias"@en
+<http://www.wikidata.org/entity/Q105630329>	"Altai Wikipedia"@en	"alt"	"altwiki"	<http://www.wikidata.org/entity/Q1991779>	"Southern Altai"@en
+<http://www.wikidata.org/entity/Q105631325>	"Meitei Wikipedia"@en	"mni"	"mniwiki"	<http://www.wikidata.org/entity/Q33868>	"Meitei"@en
+<http://www.wikidata.org/entity/Q105723660>	"Atayal Wikipedia"@en	"tay"	"taywiki"	<http://www.wikidata.org/entity/Q715766>	"Atayal"@en
+<http://www.wikidata.org/entity/Q105975521>	"Seediq Wikipedia"@en	"trv"	"trvwiki"	<http://www.wikidata.org/entity/Q716686>	"Seediq"@en
+<http://www.wikidata.org/entity/Q107228569>	"Tachelhit Wikipedia"@en	"shi"	"shiwiki"	<http://www.wikidata.org/entity/Q34152>	"Tashelhit"@en
+<http://www.wikidata.org/entity/Q107379932>	"Dagbanli Wikipedia"@en	"dag"	"dagwiki"	<http://www.wikidata.org/entity/Q32238>	"Dagbanli"@en
+<http://www.wikidata.org/entity/Q109660988>	"Amis Wikipedia"@en	"ami"	"amiwiki"	<http://www.wikidata.org/entity/Q35132>	"Amis"@en
+<http://www.wikidata.org/entity/Q109661042>	"Paiwan Wikipedia"@en	"pwn"	"pwnwiki"	<http://www.wikidata.org/entity/Q715755>	"Paiwan"@en
+<http://www.wikidata.org/entity/Q111343484>	"Gun Wikipedia"@en	"guw"	"guwwiki"	<http://www.wikidata.org/entity/Q3111668>	"Gun"@en
+<http://www.wikidata.org/entity/Q112042422>	"Tyap Wikipedia"@en	"kcg"	"kcgwiki"	<http://www.wikidata.org/entity/Q3912765>	"Tyap"@en
+<http://www.wikidata.org/entity/Q113161446>	"Pa'O Wikipedia"@en	"blk"	"blkwiki"	<http://www.wikidata.org/entity/Q7121294>	"Pa'O"@en
+<http://www.wikidata.org/entity/Q113576853>	"Nigerian Pidgin Wikipedia"@en	"pcm"	"pcmwiki"	<http://www.wikidata.org/entity/Q33655>	"Nigerian Pidgin"@en
+<http://www.wikidata.org/entity/Q116927536>	"Wayuu Wikipedia"@en	"guc"	"gucwiki"	<http://www.wikidata.org/entity/Q891085>	"Wayuu"@en
+<http://www.wikidata.org/entity/Q116927552>	"Farefare Wikipedia"@en	"gur"	"gurwiki"	<http://www.wikidata.org/entity/Q35331>	"Farefare"@en
+<http://www.wikidata.org/entity/Q117306515>	"Angika Wikipedia"@en	"anp"	"anpwiki"	<http://www.wikidata.org/entity/Q28378>	"Angika"@en
+<http://www.wikidata.org/entity/Q117805986>	"Fante Wikipedia"@en	"fat"	"fatwiki"	<http://www.wikidata.org/entity/Q35570>	"Fante"@en
+<http://www.wikidata.org/entity/Q118646488>	"Sylheti Wikipedia"@en	"syl"	"sylwiki"	<http://www.wikidata.org/entity/Q2044560>	"Sylheti"@en
+<http://www.wikidata.org/entity/Q120400616>	"Ghanaian Pidgin Wikipedia"@en	"gpe"	"gpewiki"	<http://www.wikidata.org/entity/Q5555465>	"Ghanaian Pidgin English"@en
+<http://www.wikidata.org/entity/Q122212356>	"Talysh Wikipedia"@en	"tly"	"tlywiki"	<http://www.wikidata.org/entity/Q34318>	"Talysh"@en
+<http://www.wikidata.org/entity/Q122930671>	"Fon Wikipedia"@en	"fon"	"fonwiki"	<http://www.wikidata.org/entity/Q33291>	"Fon"@en
+<http://www.wikidata.org/entity/Q123351766>	"Toba Batak Wikipedia"@en	"bbc"	"bbcwiki"	<http://www.wikidata.org/entity/Q33017>	"Toba Batak"@en
+<http://www.wikidata.org/entity/Q123351833>	"Dagaare Wikipedia"@en	"dga"	"dgawiki"	<http://www.wikidata.org/entity/Q35159>	"Dagaare"@en
+<http://www.wikidata.org/entity/Q123352442>	"Moroccan Amazigh Wikipedia"@en	"zgh"	"zghwiki"	<http://www.wikidata.org/entity/Q7598268>	"Standard Moroccan Tamazight"@en
+<http://www.wikidata.org/entity/Q125573207>	"Igala Wikipedia"@en	"igl"	"iglwiki"	<http://www.wikidata.org/entity/Q35513>	"Igala"@en
+<http://www.wikidata.org/entity/Q125573425>	"Kusaal Wikipedia"@en	"kus"	"kuswiki"	<http://www.wikidata.org/entity/Q35708>	"Kusaal"@en
+<http://www.wikidata.org/entity/Q125573461>	"Betawi Wikipedia"@en	"bew"	"bewwiki"	<http://www.wikidata.org/entity/Q33014>	"Betawi"@en
+<http://www.wikidata.org/entity/Q126177532>	"Dusun Wikipedia"@en	"dtp"	"dtpwiki"	<http://www.wikidata.org/entity/Q5317225>	"Kadazandusun"@en
+<http://www.wikidata.org/entity/Q126787117>	"Mandailing Wikipedia"@en	"btm"	"btmwiki"	<http://www.wikidata.org/entity/Q2891049>	"Mandailing Batak"@en
+<http://www.wikidata.org/entity/Q128694118>	"West Coast Bajaw Wikipedia"@en	"bdr"	"bdrwiki"	<http://www.wikidata.org/entity/Q2880037>	"West Coast Bajau"@en
+<http://www.wikidata.org/entity/Q130389520>	"Komering Wikipedia"@en	"kge"	"kgewiki"	<http://www.wikidata.org/entity/Q49224>	"Komering"@en
+<http://www.wikidata.org/entity/Q130389560>	"Wikipedia Mooré"@en	"mos"	"moswiki"	<http://www.wikidata.org/entity/Q36096>	"Mooré"@en
+<http://www.wikidata.org/entity/Q130444839>	"Iban Wikipedia"@en	"iba"	"ibawiki"	<http://www.wikidata.org/entity/Q33424>	"Iban"@en
+<http://www.wikidata.org/entity/Q130548769>	"Obolo Wikipedia"@en	"ann"	"annwiki"	<http://www.wikidata.org/entity/Q36614>	"Obolo"@en
+<http://www.wikidata.org/entity/Q130548842>	"Pannonian Rusyn Wikipedia"@en	"rsk"	"rskwiki"	<http://www.wikidata.org/entity/Q35660>	"Pannonian Rusyn"@en
+<http://www.wikidata.org/entity/Q130548871>	"Tai Nüa Wikipedia"@en	"tdd"	"tddwiki"	<http://www.wikidata.org/entity/Q36556>	"Tai Nüa"@en
+<http://www.wikidata.org/entity/Q130548922>	"Southern Ndebele Wikipedia"@en	"nr"	"nrwiki"	<http://www.wikidata.org/entity/Q36785>	"Southern Ndebele"@en
+<http://www.wikidata.org/entity/Q131443928>	"Tigre Wikipedia"@en	"tig"	"tigwiki"	<http://www.wikidata.org/entity/Q34129>	"Tigre"@en
+<http://www.wikidata.org/entity/Q132151215>	"Central Kanuri Wikipedia"@en	"knc"	"kncwiki"	<http://www.wikidata.org/entity/Q15637215>	"Central Kanuri"@en
+<http://www.wikidata.org/entity/Q134109374>	"Nupe Wikipedia"@en	"nup"	"nupwiki"	<http://www.wikidata.org/entity/Q36720>	"Nupe"@en
+<http://www.wikidata.org/entity/Q135750447>	"Arakanese Wikipedia"@en	"rki"	"rkiwiki"	<http://www.wikidata.org/entity/Q3450749>	"Arakanese"@en
+<http://www.wikidata.org/entity/Q137040693>	"Toki Pona Wikipedia"@en	"tok"	"tokwiki"	<http://www.wikidata.org/entity/Q36846>	"Toki Pona"@en
+<http://www.wikidata.org/entity/Q137924376>	"Jju Wikipedia"@en	"kaj"	"kajwiki"	<http://www.wikidata.org/entity/Q35401>	"Jju"@en
+<http://www.wikidata.org/entity/Q137928727>	"Nawat Wikipedia"@en	"ppl"	"pplwiki"	<http://www.wikidata.org/entity/Q1186896>	"Nawat"@en
+<http://www.wikidata.org/entity/Q138580622>	"Karai-karai Wikipedia"@en	"kai"	"kaiwiki"	<http://www.wikidata.org/entity/Q3438770>	"Karai-karai"@en
+<http://www.wikidata.org/entity/Q140402376>	"Interslavic Wikipedia"@en	"isv"		<http://www.wikidata.org/entity/Q148971>	"Interslavic"@en
+<http://www.wikidata.org/entity/Q140646279>	"Bole Wikipedia"@en	"bol"	"bolwiki"	<http://www.wikidata.org/entity/Q3436680>	"Bole"@en
+<http://www.wikidata.org/entity/Q140673675>	"Magahi Wikipedia"@en	"mag"	"magwiki"	<http://www.wikidata.org/entity/Q33728>	"Magahi"@en
+<http://www.wikidata.org/entity/Q1116066>	"Komi-Permyak Wikipedia"@en	"koi"	"koiwiki"	<http://www.wikidata.org/entity/Q56318>	"Komi-Permyak"@en
+<http://www.wikidata.org/entity/Q1132977>	"Walloon Wikipedia"@en	"wa"	"wawiki"	<http://www.wikidata.org/entity/Q34219>	"Walloon"@en
+<http://www.wikidata.org/entity/Q6167360>	"Interlingue Wikipedia"@en	"ie"	"iewiki"	<http://www.wikidata.org/entity/Q35850>	"Interlingue"@en
+<http://www.wikidata.org/entity/Q104115350>	"Madurese Wikipedia"@en	"mad"	"madwiki"	<http://www.wikidata.org/entity/Q36213>	"Madurese"@en
+<http://www.wikidata.org/entity/Q104116398>	"Saraiki Wikipedia"@en	"skr"	"skrwiki"	<http://www.wikidata.org/entity/Q33902>	"Saraiki"@en
+<http://www.wikidata.org/entity/Q6587084>	"Lak Wikipedia"@en	"lbe"	"lbewiki"	<http://www.wikidata.org/entity/Q36206>	"Lak"@en
+<http://www.wikidata.org/entity/Q7102897>	"Odia Wikipedia"@en	"or"	"orwiki"	<http://www.wikidata.org/entity/Q33810>	"Odia"@en
+<http://www.wikidata.org/entity/Q8042979>	"Faroese Wikipedia"@en	"fo"	"fowiki"	<http://www.wikidata.org/entity/Q25258>	"Faroese"@en
+<http://www.wikidata.org/entity/Q8075204>	"Zulu Wikipedia"@en	"zu"	"zuwiki"	<http://www.wikidata.org/entity/Q10179>	"Zulu"@en
+<http://www.wikidata.org/entity/Q8558960>	"Old English Wikipedia"@en	"ang"	"angwiki"	<http://www.wikidata.org/entity/Q42365>	"Old English"@en
+<http://www.wikidata.org/entity/Q8559119>	"Assamese Wikipedia"@en	"as"	"aswiki"	<http://www.wikidata.org/entity/Q29401>	"Assamese"@en
+<http://www.wikidata.org/entity/Q8559737>	"Bambara Wikipedia"@en	"bm"	"bmwiki"	<http://www.wikidata.org/entity/Q33243>	"Bambara"@en
+<http://www.wikidata.org/entity/Q8560590>	"Nepali Wikipedia"@en	"ne"	"newiki"	<http://www.wikidata.org/entity/Q33823>	"Nepali"@en
+<http://www.wikidata.org/entity/Q8561147>	"Lower Sorbian Wikipedia"@en	"dsb"	"dsbwiki"	<http://www.wikidata.org/entity/Q13286>	"Lower Sorbian"@en
+<http://www.wikidata.org/entity/Q8561277>	"Bhojpuri Wikipedia"@en	"bh"	"bhwiki"	<http://www.wikidata.org/entity/Q33268>	"Bhojpuri"@en
+<http://www.wikidata.org/entity/Q8561332>	"Bislama Wikipedia"@en	"bi"	"biwiki"	<http://www.wikidata.org/entity/Q35452>	"Bislama"@en
+<http://www.wikidata.org/entity/Q8561415>	"Buryat Wikipedia"@en	"bxr"	"bxrwiki"	<http://www.wikidata.org/entity/Q33120>	"Buryat"@en
+<http://www.wikidata.org/entity/Q8561491>	"Cheyenne Wikipedia"@en	"chy"	"chywiki"	<http://www.wikidata.org/entity/Q33265>	"Cheyenne"@en
+<http://www.wikidata.org/entity/Q8561552>	"Chewa Wikipedia"@en	"ny"	"nywiki"	<http://www.wikidata.org/entity/Q33273>	"Chewa"@en
+<http://www.wikidata.org/entity/Q8561662>	"Dzongkha Wikipedia"@en	"dz"	"dzwiki"	<http://www.wikidata.org/entity/Q33081>	"Dzongkha"@en
+<http://www.wikidata.org/entity/Q8561870>	"Central Bikol Wikipedia"@en	"bcl"	"bclwiki"	<http://www.wikidata.org/entity/Q33284>	"Central Bikol"@en
+<http://www.wikidata.org/entity/Q8562097>	"Ewe Wikipedia"@en	"ee"	"eewiki"	<http://www.wikidata.org/entity/Q30005>	"Ewe"@en
+<http://www.wikidata.org/entity/Q8562272>	"Scottish Gaelic Wikipedia"@en	"gd"	"gdwiki"	<http://www.wikidata.org/entity/Q9314>	"Scottish Gaelic"@en
+<http://www.wikidata.org/entity/Q8562481>	"Fiji Hindi Wikipedia"@en	"hif"	"hifwiki"	<http://www.wikidata.org/entity/Q46728>	"Fiji Hindi"@en
+<http://www.wikidata.org/entity/Q8562502>	"Fijian Wikipedia"@en	"fj"	"fjwiki"	<http://www.wikidata.org/entity/Q33295>	"Fijian"@en
+<http://www.wikidata.org/entity/Q8562529>	"Franco-Provençal Wikipedia"@en	"frp"	"frpwiki"	<http://www.wikidata.org/entity/Q15087>	"Franco-Provençal language"@en
+<http://www.wikidata.org/entity/Q8562927>	"Fula Wikipedia"@en	"ff"	"ffwiki"	<http://www.wikidata.org/entity/Q33454>	"Fula"@en
+<http://www.wikidata.org/entity/Q8563136>	"Gothic Wikipedia"@en	"got"	"gotwiki"	<http://www.wikidata.org/entity/Q35722>	"Gothic"@en
+<http://www.wikidata.org/entity/Q8563393>	"ha.Wikipedia(Hausa Wikipedia)"@en	"ha"	"hawiki"	<http://www.wikidata.org/entity/Q56475>	"Hausa"@en
+<http://www.wikidata.org/entity/Q8563635>	"Igbo Wikipedia"@en	"ig"	"igwiki"	<http://www.wikidata.org/entity/Q33578>	"Igbo"@en
+<http://www.wikidata.org/entity/Q8563685>	"Ilokano Wikipedia"@en	"ilo"	"ilowiki"	<http://www.wikidata.org/entity/Q35936>	"Ilocano"@en
+<http://www.wikidata.org/entity/Q8563863>	"Inupiat Wikipedia"@en	"ik"	"ikwiki"	<http://www.wikidata.org/entity/Q27183>	"Iñupiaq"@en
+<http://www.wikidata.org/entity/Q8564352>	"Kabyle Wikipedia"@en	"kab"	"kabwiki"	<http://www.wikidata.org/entity/Q35853>	"Kabyle"@en
+<http://www.wikidata.org/entity/Q8565447>	"Kashmiri Wikipedia"@en	"ks"	"kswiki"	<http://www.wikidata.org/entity/Q33552>	"Kashmiri"@en
+<http://www.wikidata.org/entity/Q8565463>	"Kongo Wikipedia"@en	"kg"	"kgwiki"	<http://www.wikidata.org/entity/Q33702>	"Kongo"@en
+<http://www.wikidata.org/entity/Q8565476>	"Gikuyu Wikipedia"@en	"ki"	"kiwiki"	<http://www.wikidata.org/entity/Q33587>	"Gikuyu"@en
+<http://www.wikidata.org/entity/Q8565518>	"Kinyarwanda Wikipedia"@en	"rw"	"rwwiki"	<http://www.wikidata.org/entity/Q33573>	"Kinyarwanda"@en
+<http://www.wikidata.org/entity/Q8565742>	"Kirundi Wikipedia"@en	"rn"	"rnwiki"	<http://www.wikidata.org/entity/Q33583>	"Kirundi"@en
+<http://www.wikidata.org/entity/Q8565801>	"Cornish Wikipedia"@en	"kw"	"kwwiki"	<http://www.wikidata.org/entity/Q25289>	"Cornish"@en
+<http://www.wikidata.org/entity/Q8566298>	"Lingala Wikipedia"@en	"ln"	"lnwiki"	<http://www.wikidata.org/entity/Q36217>	"Lingala"@en
+<http://www.wikidata.org/entity/Q8566311>	"Lojban Wikipedia"@en	"jbo"	"jbowiki"	<http://www.wikidata.org/entity/Q36350>	"Lojban"@en
+<http://www.wikidata.org/entity/Q8566347>	"Luganda Wikipedia"@en	"lg"	"lgwiki"	<http://www.wikidata.org/entity/Q33368>	"Luganda"@en
+<http://www.wikidata.org/entity/Q8566503>	"Manx Wikipedia"@en	"gv"	"gvwiki"	<http://www.wikidata.org/entity/Q12175>	"Manx"@en
+<http://www.wikidata.org/entity/Q8568791>	"Mirandese Wikipedia"@en	"mwl"	"mwlwiki"	<http://www.wikidata.org/entity/Q13330>	"Mirandese"@en
+<http://www.wikidata.org/entity/Q8569757>	"Navajo Wikipedia"@en	"nv"	"nvwiki"	<http://www.wikidata.org/entity/Q13310>	"Navajo"@en
+<http://www.wikidata.org/entity/Q8569951>	"Classical Syriac Wikipedia"@en	"arc"	"arcwiki"	<http://www.wikidata.org/entity/Q33538>	"Syriac"@en
+<http://www.wikidata.org/entity/Q8570353>	"Novial Wikipedia"@en	"nov"	"novwiki"	<http://www.wikidata.org/entity/Q36738>	"Novial"@en
+<http://www.wikidata.org/entity/Q8570425>	"Oromo Wikipedia"@en	"om"	"omwiki"	<http://www.wikidata.org/entity/Q33864>	"Oromo"@en
+<http://www.wikidata.org/entity/Q8570791>	"Pali Wikipedia"@en	"pi"	"piwiki"	<http://www.wikidata.org/entity/Q36727>	"Pali"@en
+<http://www.wikidata.org/entity/Q8571143>	"Romani Wikipedia"@en	"rmy"	"rmywiki"	<http://www.wikidata.org/entity/Q13201>	"Romani"@en
+<http://www.wikidata.org/entity/Q8571427>	"Samoan Wikipedia"@en	"sm"	"smwiki"	<http://www.wikidata.org/entity/Q34011>	"Samoan"@en
+<http://www.wikidata.org/entity/Q8571487>	"Sango Wikipedia"@en	"sg"	"sgwiki"	<http://www.wikidata.org/entity/Q33954>	"Sango"@en
+<http://www.wikidata.org/entity/Q8571809>	"Shona Wikipedia"@en	"sn"	"snwiki"	<http://www.wikidata.org/entity/Q34004>	"Shona"@en
+<http://www.wikidata.org/entity/Q8571840>	"Sindhi Wikipedia"@en	"sd"	"sdwiki"	<http://www.wikidata.org/entity/Q33997>	"Sindhi"@en
+<http://www.wikidata.org/entity/Q8571954>	"Sinhala Wikipedia"@en	"si"	"siwiki"	<http://www.wikidata.org/entity/Q13267>	"Sinhala"@en
+<http://www.wikidata.org/entity/Q8572132>	"Somali Wikipedia"@en	"so"	"sowiki"	<http://www.wikidata.org/entity/Q13275>	"Somali"@en
+<http://www.wikidata.org/entity/Q8572199>	"Sotho Wikipedia"@en	"st"	"stwiki"	<http://www.wikidata.org/entity/Q34340>	"Sesotho"@en
+<http://www.wikidata.org/entity/Q8575385>	"Tetum Wikipedia"@en	"tet"	"tetwiki"	<http://www.wikidata.org/entity/Q34125>	"Tetum"@en
+<http://www.wikidata.org/entity/Q8575467>	"Tigrinya Wikipedia"@en	"ti"	"tiwiki"	<http://www.wikidata.org/entity/Q34124>	"Tigrinya"@en
+<http://www.wikidata.org/entity/Q8575674>	"Tsonga Wikipedia"@en	"ts"	"tswiki"	<http://www.wikidata.org/entity/Q34327>	"Tsonga"@en
+<http://www.wikidata.org/entity/Q8575782>	"Tumbuka Wikipedia"@en	"tum"	"tumwiki"	<http://www.wikidata.org/entity/Q34138>	"Tumbuka"@en
+<http://www.wikidata.org/entity/Q8575885>	"Twi Wikipedia"@en	"tw"	"twwiki"	<http://www.wikidata.org/entity/Q36850>	"Twi"@en
+<http://www.wikidata.org/entity/Q8575930>	"Chavacano Wikipedia"@en	"cbk-zam"	"cbk_zamwiki"	<http://www.wikidata.org/entity/Q32174903>	"Zamboanga Chavacano"@en
+<http://www.wikidata.org/entity/Q8576190>	"Chamorro Wikipedia"@en	"ch"	"chwiki"	<http://www.wikidata.org/entity/Q33262>	"Chamorro"@en
+<http://www.wikidata.org/entity/Q8576237>	"Cherokee Wikipedia"@en	"chr"	"chrwiki"	<http://www.wikidata.org/entity/Q33388>	"Cherokee"@en
+<http://www.wikidata.org/entity/Q8577029>	"Venda Wikipedia"@en	"ve"	"vewiki"	<http://www.wikidata.org/entity/Q32704>	"Venda"@en
+<http://www.wikidata.org/entity/Q8582589>	"Wolof Wikipedia"@en	"wo"	"wowiki"	<http://www.wikidata.org/entity/Q34257>	"Wolof"@en
+<http://www.wikidata.org/entity/Q8669146>	"North Frisian Wikipedia"@en	"frr"	"frrwiki"	<http://www.wikidata.org/entity/Q28224>	"North Frisian"@en
+<http://www.wikidata.org/entity/Q8937989>	"Belarusian (Taraškievica) Wikipedia"@en	"be-tarask"	"be_x_oldwiki"	<http://www.wikidata.org/entity/Q9091>	"Belarusian"@en
+<http://www.wikidata.org/entity/Q12265494>	"Pangasinan Wikipedia"@en	"pag"	"pagwiki"	<http://www.wikidata.org/entity/Q33879>	"Pangasinan"@en
+<http://www.wikidata.org/entity/Q13230970>	"Northern Sotho Wikipedia"@en	"nso"	"nsowiki"	<http://www.wikidata.org/entity/Q33890>	"Northern Sotho"@en
+<http://www.wikidata.org/entity/Q13231253>	"Kabardian Wikipedia"@en	"kbd"	"kbdwiki"	<http://www.wikidata.org/entity/Q33522>	"Kabardian"@en
+<http://www.wikidata.org/entity/Q13358221>	"Palatinate German Wikipedia"@en	"pfl"	"pflwiki"	<http://www.wikidata.org/entity/Q23014>	"Palatinate German"@en
+<http://www.wikidata.org/entity/Q14948450>	"Tuvan Wikipedia"@en	"tyv"	"tyvwiki"	<http://www.wikidata.org/entity/Q34119>	"Tuvan"@en
+<http://www.wikidata.org/entity/Q18508969>	"Maithili Wikipedia"@en	"mai"	"maiwiki"	<http://www.wikidata.org/entity/Q36109>	"Maithili"@en
+<http://www.wikidata.org/entity/Q20726662>	"Goan Konkani Wikipedia"@en	"gom"	"gomwiki"	<http://www.wikidata.org/entity/Q5575236>	"Goan Konkani"@en
+<http://www.wikidata.org/entity/Q20789766>	"South Azerbaijani Wikipedia"@en	"azb"	"azbwiki"	<http://www.wikidata.org/entity/Q3449805>	"South Azerbaijani"@en
+<http://www.wikidata.org/entity/Q22676953>	"Adyghe Wikipedia"@en	"ady"	"adywiki"	<http://www.wikidata.org/entity/Q27776>	"Adyghe"@en
+<http://www.wikidata.org/entity/Q22676953>	"Adyghe Wikipedia"@en	"ady"	"adywiki"	<http://www.wikidata.org/entity/Q858543>	"Circassian"@en
+<http://www.wikidata.org/entity/Q23948717>	"Jamaican Wikipedia"@en	"jam"	"jamwiki"	<http://www.wikidata.org/entity/Q35939>	"Jamaican Patois"@en
+<http://www.wikidata.org/entity/Q26235862>	"Tulu Wikipedia"@en	"tcy"	"tcywiki"	<http://www.wikidata.org/entity/Q34251>	"Tulu"@en
+<http://www.wikidata.org/entity/Q27102215>	"Livvi-Karelian Wikipedia"@en	"olo"	"olowiki"	<http://www.wikidata.org/entity/Q36584>	"Livvi-Karelian"@en
+<http://www.wikidata.org/entity/Q28971705>	"Kabiye Wikipedia"@en	"kbp"	"kbpwiki"	<http://www.wikidata.org/entity/Q35475>	"Kabiye"@en
+<http://www.wikidata.org/entity/Q29048035>	"Doteli Wikipedia"@en	"dty"	"dtywiki"	<http://www.wikidata.org/entity/Q18415595>	"Doteli"@en
+<http://www.wikidata.org/entity/Q30286865>	"Atikamekw Wikipedia"@en	"atj"	"atjwiki"	<http://www.wikidata.org/entity/Q56590>	"Atikamekw"@en
+<http://www.wikidata.org/entity/Q32012187>	"Dinka Wikipedia"@en	"din"	"dinwiki"	<http://www.wikidata.org/entity/Q56466>	"Dinka"@en
+<http://www.wikidata.org/entity/Q32176383>	"Norwegian Wikipedia (Bokmål and Riksmål)"@en	"no"	"nowiki"	<http://www.wikidata.org/entity/Q25167>	"Bokmål"@en
+<http://www.wikidata.org/entity/Q32176383>	"Norwegian Wikipedia (Bokmål and Riksmål)"@en	"no"	"nowiki"	<http://www.wikidata.org/entity/Q37015>	"Riksmål"@en
+<http://www.wikidata.org/entity/Q47099246>	"Ingush Wikipedia"@en	"inh"	"inhwiki"	<http://www.wikidata.org/entity/Q33509>	"Ingush"@en
+<http://www.wikidata.org/entity/Q52047822>	"Lingua Franca Nova Wikipedia"@en	"lfn"	"lfnwiki"	<http://www.wikidata.org/entity/Q146803>	"Lingua Franca Nova"@en
+<http://www.wikidata.org/entity/Q52048523>	"Gorontalo Wikipedia"@en	"gor"	"gorwiki"	<http://www.wikidata.org/entity/Q2501174>	"Gorontalo"@en
+<http://www.wikidata.org/entity/Q55950814>	"Santali Wikipedia"@en	"sat"	"satwiki"	<http://www.wikidata.org/entity/Q33965>	"Santali"@en
+<http://www.wikidata.org/entity/Q58832948>	"Shan Wikipedia"@en	"shn"	"shnwiki"	<http://www.wikidata.org/entity/Q56482>	"Shan"@en
+<http://www.wikidata.org/entity/Q60437959>	"Western Armenian Wikipedia"@en	"hyw"	"hywwiki"	<http://www.wikidata.org/entity/Q180945>	"Western Armenian"@en
+<http://www.wikidata.org/entity/Q68669691>	"N'Ko Wikipedia"@en	"nqo"	"nqowiki"	<http://www.wikidata.org/entity/Q18546266>	"N’Ko"@en
+<http://www.wikidata.org/entity/Q70885480>	"Balinese Wikipedia"@en	"ban"	"banwiki"	<http://www.wikidata.org/entity/Q33070>	"Balinese"@en
+<http://www.wikidata.org/entity/Q72145810>	"Mon Wikipedia"@en	"mnw"	"mnwwiki"	<http://www.wikidata.org/entity/Q13349>	"Mon"@en
+<http://www.wikidata.org/entity/Q74731437>	"Guianan Creole Wikipedia"@en	"gcr"	"gcrwiki"	<http://www.wikidata.org/entity/Q1363072>	"Guianan Creole"@en
+<http://www.wikidata.org/entity/Q74732560>	"Sakizaya Wikipedia"@en	"szy"	"szywiki"	<http://www.wikidata.org/entity/Q718269>	"Sakizaya"@en
+<http://www.wikidata.org/entity/Q92600463>	"Kurmanji Kurdish Wikipedia"@en	"ku"	"kuwiki"	<http://www.wikidata.org/entity/Q36163>	"Kurmanji"@en
+<http://www.wikidata.org/entity/Q94694371>	"Awadhi Wikipedia"@en	"awa"	"awawiki"	<http://www.wikidata.org/entity/Q29579>	"Awadhi"@en
+<http://www.wikidata.org/entity/Q97393723>	"Kotava Wikipedia"@en	"avk"	"avkwiki"	<http://www.wikidata.org/entity/Q1377116>	"Kotava"@en
+<http://www.wikidata.org/entity/Q97393767>	"Moroccan Arabic Wikipedia"@en	"ary"	"arywiki"	<http://www.wikidata.org/entity/Q56426>	"Moroccan Arabic"@en
+<http://www.wikidata.org/entity/Q98442371>	"Ladin Wikipedia"@en	"lld"	"lldwiki"	<http://www.wikidata.org/entity/Q36202>	"Ladin"@en
+<http://www.wikidata.org/entity/Q100154036>	"Inari Sami Wikipedia"@en	"smn"	"smnwiki"	<http://www.wikidata.org/entity/Q33462>	"Inari Sami"@en

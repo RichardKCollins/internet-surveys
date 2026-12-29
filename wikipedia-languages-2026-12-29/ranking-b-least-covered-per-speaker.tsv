@@ -1,0 +1,68 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Ranking (b): 30 editions with at least 1 million speakers and the fewest articles per million speakers
+# license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); underlying Wikipedia statistics CC BY-SA 4.0, Wikidata CC0, World Bank CC BY 4.0
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot
+# created: 2026-12-29 13:27 CT (America/Chicago, UTC-6)
+# source: Wikipedia list: https://meta.wikimedia.org/w/api.php?action=sitematrix&format=json&smtype=language (retrieved 2026-12-29)
+# source: Live statistics: https://<code>.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json (retrieved 2026-12-29)
+# source: Dump sizes: HTTP HEAD https://dumps.wikimedia.org/<dbname>/latest/<dbname>-latest-pages-articles.xml.bz2 and -latest-all-titles-in-ns0.gz (retrieved 2026-12-29)
+# source: Edition language: Wikidata SPARQL, Wikipedia language editions (instance of Q10876391) with language of work P407 (retrieved 2026-12-29)
+# source: Speakers: Wikidata P1098 number of speakers with P518 and P585 qualifiers, rank, and references (retrieved 2026-12-29)
+# source: Countries: Wikidata UN members (P463 Q1065), sovereign states (Q3624078), countries (Q6256), official language P37 with P518, population P1082 (retrieved 2026-12-29)
+# source: Internet use: World Bank indicator IT.NET.USER.ZS, https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000 (retrieved 2026-12-29; database last updated 2026-12-16)
+# encoding: UTF-8
+# delimiter: tab
+# missing_value: NA means not available, not measured, or not applicable
+# note: Languages with several editions (for example Belarusian) are counted per edition.
+# columns: rank, code, language, articles, speakers, speakers_basis, speakers_year, articles_per_million_speakers, activeusers, active_users_per_million_speakers, articles_dump_mb, official_countries_national, official_country_names, sole_official_country_names, official_countries_population, official_countries_internet_users_proxy, articles_per_active_user, bot_heavy_flag
+#   rank = position in this list
+#   code = Wikipedia code
+#   language = language name in English
+#   articles = articles
+#   speakers = headline speakers
+#   speakers_basis = total or L1
+#   speakers_year = year of speaker count
+#   articles_per_million_speakers = articles per million headline speakers
+#   activeusers = active users
+#   active_users_per_million_speakers = active users per million speakers
+#   articles_dump_mb = compressed articles dump size in MB
+#   official_countries_national = countries where official at national level
+#   official_country_names = their names
+#   sole_official_country_names = countries where it is the sole national official language
+#   official_countries_population = population of those countries
+#   official_countries_internet_users_proxy = Internet-user upper-bound proxy
+#   articles_per_active_user = articles per active user
+#   bot_heavy_flag = bot-heavy flag
+# rows: 30
+rank	code	language	articles	speakers	speakers_basis	speakers_year	articles_per_million_speakers	activeusers	active_users_per_million_speakers	articles_dump_mb	official_countries_national	official_country_names	sole_official_country_names	official_countries_population	official_countries_internet_users_proxy	articles_per_active_user	bot_heavy_flag
+1	pcm	Nigerian Pidgin	1756	47500000	unqualified count (treated as total); larger of L1 and unqualified counts	NA	36.97	32	0.67	2.43	0	none	none	NA	NA	54.88	no
+2	ti	Tigrinya	380	7659780	estimated total = L1 + L2 of the same year	2019	49.61	23	3.00	1.33	1	Eritrea	none	3497000	501798	16.52	no
+3	om	Oromo	1974	36000000	unqualified count (treated as total); larger of L1 and unqualified counts	NA	54.83	21	0.58	2.84	0	none	none	NA	NA	94.00	no
+4	nqo	N’Ko	1628	27000000	unqualified count (treated as total)	NA	60.30	13	0.48	2.11	0	none	none	NA	NA	125.23	no
+5	rn	Rundi	737	10800000	L1 (first language); larger of L1 and unqualified counts	2019	68.24	13	1.20	1.19	1	Burundi	none	13689450	1176745	56.69	no
+6	sg	Sango	377	5199000	estimated total = L1 + L2 of the same year	2017	72.51	11	2.12	0.57	1	Central African Republic	none	5152421	710132	34.27	no
+7	syl	Sylheti	1266	13980000	total (qualified whole, worldwide, or sum)	2023	90.56	18	1.29	2.14	0	none	none	NA	NA	70.33	no
+8	ny	Nyanja	1169	12000000	L1 (first language)	2007	97.42	17	1.42	3.21	2	Malawi; Zimbabwe	none	32742728	9651319	68.76	no
+9	ts	Tsonga	1328	13000000	L1 (first language); larger of L1 and unqualified counts	2011	102.15	20	1.54	2.72	2	South Africa; Zimbabwe	none	77206482	54924212	66.40	no
+10	awa	Awadhi	3406	22000000	L1 (first language)	2007	154.82	42	1.91	5.98	0	none	none	NA	NA	81.10	no
+11	rmy	Vlax Romani	775	4600000	unqualified count (treated as total)	NA	168.48	23	5.00	0.72	1	Sweden	none	10609460	10160287	33.70	no
+12	mos	Mossi	1329	7600000	L1 (first language)	2007	174.87	11	1.45	2.88	1	Burkina Faso	none	23025776	6505403	120.82	no
+13	bh	Bhojpuri	9471	52200000	L1 (first language)	2019	181.44	41	0.79	20.01	0	none	none	NA	NA	231.00	no
+14	mag	Magahi	3827	20700000	L1 (first language)	2019	184.88	17	0.82	6.84	0	none	none	NA	NA	225.12	no
+15	za	Zhuang	3029	16000000	L1 (first language)	2007	189.31	24	1.50	1.49	0	none	none	NA	NA	126.21	no
+16	hak	Hakka Chinese	10567	48200000	L1 (first language)	2019	219.23	51	1.06	4.76	0	none	none	NA	NA	207.20	no
+17	bm	Bambara	932	4200000	L1 (first language)	2012	221.90	8	1.90	0.86	1	Mali	none	22395489	8241875	116.50	no
+18	knc	Central Kanuri	2186	9270000	unqualified count (treated as total)	2024	235.81	18	1.94	1.95	0	none	none	NA	NA	121.44	no
+19	din	Dinka	340	1365900	unqualified count (treated as total)	NA	248.92	10	7.32	0.60	0	none	none	NA	NA	34.00	no
+20	ln	Lingala	5347	20000000	unqualified count (treated as total)	2020	267.35	22	1.10	4.15	0	none	none	NA	NA	243.05	no
+21	gan	Gan	6822	22100000	L1 (first language)	2019	308.69	46	2.08	4.95	0	none	none	NA	NA	148.30	no
+22	xh	Xhosa	2602	8177300	L1 (first language)	2011	318.20	18	2.20	4.14	2	South Africa; Zimbabwe	none	77206482	54924212	144.56	no
+23	mad	Madurese	5852	15000000	L1 (first language)	2007	390.13	91	6.07	13.84	0	none	none	NA	NA	64.31	no
+24	st	Southern Sotho	2341	6000000	unqualified count (treated as total)	NA	390.17	26	4.33	4.04	3	Lesotho; South Africa; Zimbabwe	none	79439821	56081006	90.04	no
+25	mai	Maithili	14408	33900000	L1 (first language)	2019	425.01	51	1.50	14.99	0	none	none	NA	NA	282.51	no
+26	ps	Pashto	21527	50000000	unqualified count (treated as total); larger of L1 and unqualified counts	2009	430.54	85	1.70	52.33	1	Afghanistan	none	41454761	6672143	253.26	no
+27	kg	Kongo	2215	5016500	unqualified count (treated as total)	NA	441.54	19	3.79	1.74	0	none	none	NA	NA	116.58	no
+28	tk	Turkmen	7373	16000000	L1 (first language); larger of L1 and unqualified counts	2007	460.81	60	3.75	8.35	2	Afghanistan; Turkmenistan	Turkmenistan	47572694	7772777	122.88	no
+29	wo	Wolof	1768	3700000	unqualified count (treated as total)	NA	477.84	23	6.22	2.34	1	Senegal	none	18100000	11268518	76.87	no
+30	ki	Kikuyu	3168	6623000	unqualified count (treated as total)	NA	478.33	17	2.57	1.79	0	none	none	NA	NA	186.35	no

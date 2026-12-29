@@ -1,0 +1,10 @@
+SELECT ?lang ?st ?speakers ?time ?part ?partLabel ?rank ?det WHERE {
+  ?lang p:P1098 ?st .
+  ?st psv:P1098 ?vn .
+  ?vn wikibase:quantityAmount ?speakers .
+  OPTIONAL { ?st pq:P585 ?time }
+  OPTIONAL { ?st pq:P518 ?part }
+  OPTIONAL { ?st wikibase:rank ?rank }
+  OPTIONAL { ?st pq:P459 ?det }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

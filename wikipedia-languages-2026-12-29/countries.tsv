@@ -1,0 +1,231 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Countries and states with official languages, population, and Internet-use share
+# license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); underlying Wikipedia statistics CC BY-SA 4.0, Wikidata CC0, World Bank CC BY 4.0
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot
+# created: 2026-12-29 13:27 CT (America/Chicago, UTC-6)
+# source: Speakers: Wikidata P1098 number of speakers with P518 and P585 qualifiers, rank, and references (retrieved 2026-12-29)
+# source: Countries: Wikidata UN members (P463 Q1065), sovereign states (Q3624078), countries (Q6256), official language P37 with P518, population P1082 (retrieved 2026-12-29)
+# source: Internet use: World Bank indicator IT.NET.USER.ZS, https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000 (retrieved 2026-12-29; database last updated 2026-12-16)
+# encoding: UTF-8
+# delimiter: tab
+# missing_value: NA means not available, not measured, or not applicable
+# note: Excluded as duplicates or historical: Kingdom of Denmark (Q756617), Third Hellenic Republic (Q17765809), Netherlands (Q55; the Kingdom of the Netherlands Q29999 carries ISO code NLD).
+# columns: country_qid, country, iso3, un_member, population, population_date, internet_use_pct, internet_use_year, internet_users_est, national_official_languages, national_official_language_qids, regional_official_languages
+#   country_qid = Wikidata item
+#   country = English label
+#   iso3 = ISO 3166-1 alpha-3
+#   un_member = member of the United Nations
+#   population = latest Wikidata population (P1082)
+#   population_date = date of that population
+#   internet_use_pct = World Bank IT.NET.USER.ZS, latest non-empty year
+#   internet_use_year = year of that share
+#   internet_users_est = population times Internet-use share, estimate
+#   national_official_languages = official languages with no applies-to-part qualifier
+#   national_official_language_qids = their Wikidata items
+#   regional_official_languages = official languages limited to a region or part
+# rows: 203
+country_qid	country	iso3	un_member	population	population_date	internet_use_pct	internet_use_year	internet_users_est	national_official_languages	national_official_language_qids	regional_official_languages
+Q889	Afghanistan	AFG	yes	41454761	2023-01-01	16.09	2024	6672143	Dari; Pashto; Turkmen	Q178440; Q58680; Q9267	Arabic (regional language); Balochi (regional language); Nuristani (regional language); Pamir (regional language); Pashayi (regional language); Uzbek (regional language)
+Q222	Albania	ALB	yes	2811655	2023-01-01	85.86	2024	2414196	Albanian	Q8748	none
+Q262	Algeria	DZA	yes	45600000	2026-01-01	77.42	2024	35302517	Arabic; Standard Algerian Berber	Q13955; Q61053330	none
+Q228	Andorra	AND	yes	89752	2026-06-30	94.40	2024	84723	Catalan	Q7026	none
+Q916	Angola	AGO	yes	36749906	2023-01-01	40.70	2024	14958975	Portuguese	Q5146	none
+Q781	Antigua and Barbuda	ATG	yes	101489	2023-01-01	72.73	2024	73813	English; Spanish	Q1321; Q1860	none
+Q414	Argentina	ARG	yes	47327407	2022-01-01	89.67	2024	42437138	Spanish	Q1321	none
+Q399	Armenia	ARM	yes	2930450	2017-01-01	83.43	2024	2444763	Armenian	Q8785	none
+Q21203	Aruba	ABW	no	106739	2022-01-01	97.17	2017	103718	Dutch; Papiamento	Q33856; Q7411	none
+Q408	Australia	AUS	yes	27614411	2025-06-30	96.13	2024	26546120	Auslan; Australian English; English	Q1860; Q29525; Q44679	none
+Q40	Austria	AUT	yes	8979894	2022-01-01	91.93	2025	8254833	Austrian Sign Language; German	Q188; Q36668	none
+Q227	Azerbaijan	AZE	yes	10180770	2023-01-01	90.80	2025	9244139	Azerbaijani Sign Language	Q55698568	Azerbaijani (Standard Azerbaijani)
+Q398	Bahrain	BHR	yes	2700000	2026-01-01	100	2024	2700000	Arabic	Q13955	none
+Q902	Bangladesh	BGD	yes	175686899	2025-01-01	53.42	2024	93854951	Bangla	Q9610	none
+Q244	Barbados	BRB	yes	303431	2023-01-01	70.36	2024	213508	Bajan Creole; English	Q1860; Q2524014	none
+Q184	Belarus	BLR	yes	9056080	2026-01-01	95.53	2025	8651231	Belarusian; Russian	Q7737; Q9091	none
+Q31	Belgium	BEL	yes	11825551	2025-01-01	96.46	2025	11407018	none	none	Dutch (Baelen, Brussels-Capital Region, Comines-Warneton, Enghien, Flanders, Mouscron, Plombières, Welkenraedt); French (Bever, Brussels-Capital Region, Drogenbos, Herstappe, Linkebeek, Mesen, Ronse, Sint-Genesius-Rode, Spiere-Helkijn, Voeren, Wallonia); German (Baelen, German-speaking Community, Plombières, Q159838, Waimes, Welkenraedt)
+Q242	Belize	BLZ	yes	411106	2023-01-01	80.01	2024	328908	English	Q1860	none
+Q962	Benin	BEN	yes	14111034	2023-01-01	33.98	2024	4795465	French	Q150	none
+Q917	Bhutan	BTN	yes	796682	2025-01-01	91.28	2024	727190	Dzongkha	Q33081	none
+Q750	Bolivia	BOL	yes	12244159	2023-01-01	79.70	2024	9759169	Aymara; Guarani; Quechua; Spanish	Q1321; Q35876; Q4627; Q5218	none
+Q225	Bosnia and Herzegovina	BIH	yes	3816459	2022-01-01	90.11	2025	3438951	Bosnian; Croatian; Serbian	Q6654; Q9299; Q9303	none
+Q963	Botswana	BWA	yes	2480244	2023-01-01	57.46	2024	1425135	English	Q1860	none
+Q155	Brazil	BRA	yes	214211951	2026-07-01	84.92	2025	181915537	Brazilian Sign Language; Portuguese	Q3436689; Q5146	none
+Q921	Brunei	BRN	yes	458949	2023-01-01	96.30	2024	441960	British English; Malay	Q7979; Q9237	none
+Q219	Bulgaria	BGR	yes	6423207	2025-12-31	79.68	2025	5118237	Bulgarian	Q7918	none
+Q965	Burkina Faso	BFA	yes	23025776	2023-01-01	28.25	2024	6505403	Bissa; Dioula; Mooré	Q32706; Q32934; Q36096	none
+Q967	Burundi	BDI	yes	13689450	2023-01-01	8.60	2024	1176745	English; French; Kirundi	Q150; Q1860; Q33583	none
+Q424	Cambodia	KHM	yes	17423880	2023-01-01	68.48	2024	11931054	Khmer	Q9205	none
+Q1009	Cameroon	CMR	yes	28372687	2023-01-01	46.26	2024	13124864	English; French	Q150; Q1860	none
+Q16	Canada	CAN	yes	41798407	2026-07-01	94.35	2024	39438177	English; French	Q150; Q1860	none
+Q1011	Cape Verde	CPV	yes	555988	2020-01-01	74.74	2024	415518	Cape Verdean Creole; Portuguese	Q35963; Q5146	none
+Q929	Central African Republic	CAF	yes	5152421	2023-01-01	13.78	2024	710132	French; Sango	Q150; Q33954	none
+Q657	Chad	TCD	yes	19319064	2023-01-01	12.63	2024	2439398	Arabic; French	Q13955; Q150	none
+Q298	Chile	CHL	yes	19458000	2021-01-01	95.59	2024	18599949	Spanish	Q1321	none
+Q739	Colombia	COL	yes	52321152	2023-01-01	79.35	2024	41514444	Spanish	Q1321	none
+Q970	Comoros	COM	yes	900000	2026-01-01	32.52	2024	292657	Arabic; Comorian; French	Q13955; Q150; Q33077	none
+Q26988	Cook Islands	COK	no	14222	2023-01-01	NA	NA	NA	Cook Islands Maori; English	Q1860; Q36745	none
+Q800	Costa Rica	CRI	yes	5265575	2024-01-01	89.95	2025	4736532	Spanish	Q1321	none
+Q224	Croatia	HRV	yes	3871833	2021-01-01	85.90	2025	3325932	Croatian	Q6654	none
+Q241	Cuba	CUB	yes	10985974	2023-01-01	70.48	2024	7742584	Spanish	Q1321	none
+Q25279	Curaçao	CUW	no	152849	2023-01-01	68.13	2017	104131	Dutch; English; Papiamento	Q1860; Q33856; Q7411	none
+Q229	Cyprus	CYP	yes	1344976	2023-01-01	89.60	2024	1205111	Modern Greek; Turkish	Q256; Q36510	none
+Q213	Czech Republic	CZE	yes	10909500	2025-01-01	88.47	2025	9651203	Czech	Q9056	none
+Q974	Democratic Republic of the Congo	COD	yes	105789731	2023-01-01	19.67	2024	20812542	French	Q150	none
+Q35	Denmark	DNK	no	5822863	2020-01-01	99.77	2024	5809421	Danish	Q9035	none
+Q977	Djibouti	DJI	yes	1000000	2026-01-01	65.30	2024	652988	Arabic; French	Q13955; Q150	none
+Q784	Dominica	DMA	yes	74656	2023-01-01	82.05	2024	61252	English	Q1860	none
+Q786	Dominican Republic	DOM	yes	10760028	2022-01-01	91.00	2024	9791866	Spanish	Q1321	none
+Q736	Ecuador	ECU	yes	16938986	2022-01-01	80.07	2025	13563172	Northern Quichua; Shuar; Spanish	Q1321; Q1740805; Q617291	none
+Q79	Egypt	EGY	yes	114500000	2026-01-01	74.65	2024	85472417	Arabic	Q13955	none
+Q792	El Salvador	SLV	yes	6029976	2024-01-01	82.24	2025	4959285	Spanish	Q1321	none
+Q983	Equatorial Guinea	GNQ	yes	1847549	2023-01-01	63.30	2024	1169485	French; Portuguese; Spanish	Q1321; Q150; Q5146	none
+Q986	Eritrea	ERI	yes	3497000	2019-01-01	14.35	2020	501798	Arabic; English; Tigrinya	Q13955; Q1860; Q34124	none
+Q191	Estonia	EST	yes	1369995	2025-01-01	92.24	2024	1263655	Estonian	Q9072	none
+Q1050	Eswatini	SWZ	yes	1230506	2023-01-01	63.40	2024	780178	English; Swazi	Q1860; Q34014	none
+Q115	Ethiopia	ETH	yes	128691692	2023-01-01	21.94	2024	28236629	Amharic	Q28244	none
+Q702	Federated States of Micronesia	FSM	yes	75817	2023-01-01	39.52	2024	29965	English	Q1860	none
+Q712	Fiji	FJI	yes	926276	2018-01-01	74.71	2024	691976	English; Fiji Hindi; Fijian	Q1860; Q33295; Q46728	none
+Q33	Finland	FIN	yes	5652881	2025-12-31	94.13	2025	5320939	Finnish; Swedish	Q1412; Q9027	none
+Q142	France	FRA	yes	68605616	2025-01-01	89.59	2025	61461128	French	Q150	none
+Q1000	Gabon	GAB	yes	2300000	2023-01-01	68.72	2024	1580580	French	Q150	none
+Q230	Georgia	GEO	yes	3929581	2024-11-14	83.80	2024	3292932	Abkhaz; Georgian	Q5111; Q8108	none
+Q183	Germany	DEU	yes	83467117	2025-12-31	94.58	2025	78944307	German	Q188	none
+Q117	Ghana	GHA	yes	32833031	2021-01-01	72.18	2024	23697469	English	Q1860	none
+Q41	Greece	GRC	yes	10566531	2022-01-01	89.15	2025	9420396	Demotic Greek; Greek; Modern Greek	Q35392; Q36510; Q9129	none
+Q769	Grenada	GRD	yes	114299	2023-01-01	70.16	2024	80194	English; Grenadian Creole English	Q1860; Q4252500	none
+Q774	Guatemala	GTM	yes	17263239	2018-01-01	60.22	2024	10396164	Spanish	Q1321	none
+Q1006	Guinea	GIN	yes	17521167	2025-01-01	33.30	2024	5835371	French; languages of Guinea	Q1339026; Q150	none
+Q1007	Guinea-Bissau	GNB	yes	1861283	2017-01-01	29.78	2024	554241	Portuguese	Q5146	none
+Q734	Guyana	GUY	yes	878674	2022-01-01	83.00	2024	729306	English	Q1860	none
+Q790	Haiti	HTI	yes	10981229	2017-01-01	47.86	2024	5255770	French; Haitian Creole	Q150; Q33491	none
+Q783	Honduras	HND	yes	11002356	2025-01-01	58.62	2024	6449878	Spanish	Q1321	none
+Q28	Hungary	HUN	yes	9489000	2025-01-01	92.80	2025	8806230	Hungarian	Q9067	none
+Q189	Iceland	ISL	yes	376248	2022-01-01	98.21	2024	369510	Icelandic	Q294	none
+Q668	India	IND	yes	1326093247	2020-07-01	70	2025	928265272	English; Hindi	Q1568; Q1860	none
+Q252	Indonesia	IDN	yes	275439000	2021-01-01	77.63	2025	213829802	Indonesian	Q9240	none
+Q794	Iran	IRN	yes	92417700	2025-01-01	85.34	2024	78869635	Persian	Q9168	none
+Q796	Iraq	IRQ	yes	43500000	2026-01-01	81.47	2024	35441408	Arabic; Kurdish	Q13955; Q36368	none
+Q801	Israel	ISR	yes	9840000	2023-01-01	88.18	2024	8677150	Arabic; Hebrew	Q13955; Q9288	none
+Q38	Italy	ITA	yes	58850717	2023-01-01	90.32	2025	53151677	Italian	Q652	none
+Q1008	Ivory Coast	CIV	yes	31165654	2023-01-01	41.43	2024	12912615	French	Q150	none
+Q766	Jamaica	JAM	yes	2734093	2019-01-01	90.11	2024	2463655	English; Jamaican Patois	Q1860; Q35939	none
+Q17	Japan	JPN	yes	123802000	2024-10-01	85.54	2024	105902125	Japanese	Q5287	none
+Q810	Jordan	JOR	yes	11300000	2026-01-01	95.62	2024	10805336	Arabic	Q13955	none
+Q232	Kazakhstan	KAZ	yes	20139914	2024-06-01	93.39	2024	18809002	Kazakh; Russian	Q7737; Q9252	none
+Q114	Kenya	KEN	yes	47564296	2019-01-01	34.98	2024	16636195	English; Swahili	Q1860; Q7838	none
+Q29999	Kingdom of the Netherlands	NLD	yes	17100715	2013-01-01	97.01	2024	16588856	Dutch	Q7411	none
+Q710	Kiribati	KIR	yes	134518	2024-01-01	89.44	2024	120313	English; Gilbertese	Q1860; Q30898	none
+Q1246	Kosovo	XKS	no	1586659	2024-01-01	NA	NA	NA	Albanian; Serbian	Q8748; Q9299	none
+Q817	Kuwait	KWT	yes	4300000	2026-01-01	100	2025	4300000	Arabic	Q13955	none
+Q813	Kyrgyzstan	KGZ	yes	7281800	2025-01-01	92.03	2024	6701338	Kyrgyz; Russian	Q7737; Q9255	none
+Q819	Laos	LAO	yes	6858160	2017-01-01	65.59	2024	4498452	Lao	Q9211	none
+Q211	Latvia	LVA	yes	1845096	2026-01-01	94.43	2025	1742282	Latvian	Q9078	none
+Q822	Lebanon	LBN	yes	5300000	2026-01-01	80.63	2024	4273602	Arabic; French	Q13955; Q150	none
+Q1013	Lesotho	LSO	yes	2233339	2017-01-01	51.80	2024	1156793	English; Sesotho	Q1860; Q34340	none
+Q1014	Liberia	LBR	yes	5214030	2021-01-01	32.23	2024	1680669	English	Q1860	none
+Q1016	Libya	LBY	yes	9328631	2026-01-01	81.95	2024	7645232	Arabic; Modern Standard Arabic	Q13955; Q56467	none
+Q347	Liechtenstein	LIE	yes	38020	2019-01-01	98.26	2024	37360	German	Q188	none
+Q37	Lithuania	LTU	yes	2860002	2023-01-01	89.16	2024	2550011	Lithuanian	Q9083	none
+Q32	Luxembourg	LUX	yes	690959	2026-01-01	99.13	2025	684940	French; German; Luxembourgish	Q150; Q188; Q9051	none
+Q1019	Madagascar	MDG	yes	31964956	2024-01-01	18.68	2024	5970382	French; Malagasy	Q150; Q7930	none
+Q1020	Malawi	MWI	yes	17563749	2018-01-01	18.96	2024	3330367	Chewa; English; Tumbuka	Q1860; Q33273; Q34138	none
+Q833	Malaysia	MYS	yes	34231700	2025-01-01	98.28	2025	33642935	Malay	Q9237	none
+Q826	Maldives	MDV	yes	436330	2017-01-01	85.24	2024	371927	Maldivian	Q32656	none
+Q912	Mali	MLI	yes	22395489	2022-01-01	36.80	2024	8241875	Bambara; Bobo; Bozo; Dogon; Fula; Hassaniya Arabic; Kassonke; Maninka; Minyanka; Senufo; Songhay; Soninke; Tamasheq	Q1234776; Q12628055; Q33243; Q33454; Q33795; Q35021; Q36186; Q36187; Q36660; Q36905; Q4670066; Q505198; Q56231	none
+Q233	Malta	MLT	yes	553214	2023-01-01	93.86	2024	519248	English; Maltese	Q1860; Q9166	none
+Q709	Marshall Islands	MHL	yes	54366	2023-01-01	65.92	2024	35835	English; Marshallese	Q1860; Q36280	none
+Q1025	Mauritania	MRT	yes	4900000	2026-01-01	45.78	2024	2243190	Arabic; French	Q13955; Q150	none
+Q1027	Mauritius	MUS	yes	1264613	2017-01-01	73.31	2024	927061	English; French	Q150; Q1860	none
+Q96	Mexico	MEX	yes	132274416	2024-01-01	83.12	2024	109949587	Nahuatl; Spanish; Yucatec Maya	Q1321; Q13300; Q13354	none
+Q217	Moldova	MDA	yes	3599528	2024-01-01	77.37	2024	2784911	Moldovan; Romanian	Q36392; Q7913	none
+Q235	Monaco	MCO	yes	38857	2025-01-01	99.04	2024	38485	French	Q150	none
+Q711	Mongolia	MNG	yes	3409939	2021-01-01	85.12	2024	2902659	Mongolian	Q9246	none
+Q236	Montenegro	MNE	yes	617213	2022-01-01	94.11	2025	580846	Albanian; Bosnian; Croatian; Montenegrin; Serbian	Q6654; Q8748; Q8821; Q9299; Q9303	none
+Q1028	Morocco	MAR	yes	38300000	2026-01-01	91.18	2024	34922441	Arabic; Standard Moroccan Tamazight	Q13955; Q7598268	none
+Q1029	Mozambique	MOZ	yes	29668834	2017-01-01	20.53	2024	6090210	Portuguese	Q5146	none
+Q836	Myanmar	MMR	yes	53370609	2017-01-01	45.45	2020	24255714	Burmese	Q9228	none
+Q1030	Namibia	NAM	yes	2533794	2017-01-01	64.87	2024	1643788	English	Q1860	none
+Q697	Nauru	NRU	yes	13650	2017-01-01	83.01	2024	11331	English; Nauruan	Q13307; Q1860	none
+Q837	Nepal	NPL	yes	29164578	2021-01-01	46.32	2024	13509586	Nepali	Q33823	none
+Q664	New Zealand	NZL	yes	5307800	2024-12-31	93.52	2024	4963817	English; Māori; New Zealand Sign Language	Q1860; Q36239; Q36451	none
+Q811	Nicaragua	NIC	yes	7005764	2025-01-01	61.40	2024	4301223	Spanish	Q1321	none
+Q1032	Niger	NER	yes	21477348	2017-01-01	39.47	2025	8476914	Hausa	Q56475	none
+Q1033	Nigeria	NGA	yes	211400708	2021-06-01	41.21	2024	87121189	English	Q1860	none
+Q34020	Niue	NIU	no	1821	2025-01-01	NA	NA	NA	English; Niuean	Q1860; Q33790	none
+Q423	North Korea	PRK	yes	26418204	2023-01-01	0	2004	NA	Korean; North Korean standard language	Q18784; Q9176	none
+Q221	North Macedonia	MKD	yes	1836713	2021-01-01	93.10	2025	1709979	Albanian; Macedonian	Q8748; Q9296	none
+Q23681	Northern Cyprus	NA	no	489308	2024-01-01	NA	NA	NA	Turkish	Q256	none
+Q20	Norway	NOR	yes	5627400	2026-01-01	99	2024	5571126	Bokmål; Norwegian; Nynorsk; Sámi	Q25164; Q25167; Q56463; Q9043	none
+Q842	Oman	OMN	yes	5100000	2026-01-01	95.25	2024	4857839	Arabic	Q13955	none
+Q843	Pakistan	PAK	yes	255219554	2025-01-01	57.25	2024	146120214	English; Urdu	Q1617; Q1860	none
+Q695	Palau	PLW	yes	21729	2017-01-01	83.93	2024	18236	English; Palauan	Q1860; Q33776	Japanese (Angaur)
+Q219060	Palestine	PSE	no	5400000	2026-01-01	86.64	2023	4678433	Arabic	Q13955	none
+Q804	Panama	PAN	yes	4570133	2025-01-01	72.77	2024	3325754	Spanish	Q1321	none
+Q691	Papua New Guinea	PNG	yes	8935000	2020-01-01	18.81	2024	1680816	English; Hiri Motu; Papua New Guinean Sign Language; Tok Pisin	Q1860; Q25044405; Q33617; Q34159	none
+Q733	Paraguay	PRY	yes	6811297	2017-01-01	85.36	2025	5813807	Guarani; Spanish	Q1321; Q35876	none
+Q148	People's Republic of China	CHN	yes	1404890000	2025-01-01	91.80	2025	1289689020	Chinese; Putonghua; Standard Chinese; languages of China	Q24841726; Q727694; Q7850; Q835866	none
+Q419	Peru	PER	yes	34157732	2025-01-01	81.96	2024	27994672	Aymara; Quechua; Spanish	Q1321; Q4627; Q5218	none
+Q928	Philippines	PHL	yes	112729484	2024-07-01	67.26	2024	75825243	English; Filipino; Taglish	Q1860; Q2530387; Q33298	none
+Q36	Poland	POL	yes	37563071	2024-06-30	89.65	2025	33676454	Belarusian; Kashubian; Polish; Silesian	Q30319; Q33690; Q809; Q9091	none
+Q45	Portugal	PRT	yes	10347892	2021-01-01	89.45	2025	9256357	Mirandese; Portuguese	Q13330; Q5146	none
+Q846	Qatar	QAT	yes	2639211	2017-01-01	98.09	2024	2588680	Arabic	Q13955	none
+Q27	Republic of Ireland	IRL	yes	5149139	2022-04-01	97.19	2024	5004329	English; Irish	Q1860; Q9142	none
+Q971	Republic of the Congo	COG	yes	6278845	2024-01-01	47.25	2024	2966854	French	Q150	none
+Q218	Romania	ROU	yes	19053815	2022-01-01	93.15	2025	17748731	Romanian	Q7913	none
+Q159	Russia	RUS	yes	146119928	2025-01-01	95.57	2025	139641045	Russian	Q7737	Abaza (Karachay-Cherkessia); Adyghe (Adygea); Aghul (Dagestan); Avar (Dagestan); Azerbaijani (Dagestan); Bashkir (Bashkortostan); Buryat (Buryatia); Chechen (Chechnya, Dagestan); Chuvash (Chuvashia); Crimean Tatar (Republic of Crimea); Dargwa (Dagestan); Erzya (Mordovia); Ingush (Ingushetia); Kabardian (Kabardino-Balkaria, Karachay-Cherkessia); Kalmyk (Kalmykia); Karachay-Balkar (Kabardino-Balkaria, Karachay-Cherkessia); Khakas (Khakassia); Komi (Komi Republic); Kumyk (Dagestan); Lak (Dagestan); Lezgian (Dagestan); Mari (Mari El); Moksha (Mordovia); Nogai (Dagestan, Karachay-Cherkessia); Ossetian (North Ossetia–Alania); Rutulian (Dagestan); Southern Altai (Altai Republic); Tabasaran (Dagestan); Tat (Dagestan); Tatar (Tatarstan); Tsakhur (Dagestan); Tuvan (Tuva); Udmurt (Udmurtia); Ukrainian (Republic of Crimea); Yakut (Sakha Republic)
+Q1037	Rwanda	RWA	yes	14569341	2025-01-01	31.70	2024	4618961	English; French; Kinyarwanda; Swahili	Q150; Q1860; Q33573; Q7838	none
+Q763	Saint Kitts and Nevis	KNA	yes	46922	2025-01-01	76.88	2024	36075	English	Q1860	none
+Q760	Saint Lucia	LCA	yes	167591	2023-01-01	68.21	2024	114305	English	Q1860	none
+Q757	Saint Vincent and the Grenadines	VCT	yes	109296	2023-01-01	76.19	2024	83272	English	Q1860	none
+Q683	Samoa	WSM	yes	200010	2021-01-01	21.20	2014	42402	English; Samoan	Q1860; Q34011	none
+Q238	San Marino	SMR	yes	34167	2026-07-01	97.35	2024	33262	Italian	Q652	none
+Q851	Saudi Arabia	SAU	yes	33000000	2018-01-01	100	2024	33000000	Arabic	Q13955	none
+Q1041	Senegal	SEN	yes	18100000	2026-01-01	62.26	2024	11268518	Badyara; Balanta; French; Wolof	Q150; Q34257; Q35006; Q35095	none
+Q403	Serbia	SRB	yes	6605168	2024-01-01	90.04	2025	5947552	Serbian	Q9299	none
+Q1042	Seychelles	SYC	yes	119773	2023-01-01	87.82	2024	105182	English; French; Seychellois Creole	Q150; Q1860; Q34015	none
+Q1044	Sierra Leone	SLE	yes	7557212	2017-01-01	25.10	2024	1897238	English; Krio	Q1860; Q35744	none
+Q334	Singapore	SGP	yes	5866139	2021-07-01	97.37	2025	5711728	English; Malay; Standard Chinese; Tamil	Q1860; Q5885; Q727694; Q9237	none
+Q26273	Sint Maarten	SXM	no	43847	2020-01-01	NA	NA	NA	Dutch; English	Q1860; Q7411	none
+Q214	Slovakia	SVK	yes	5409407	2025-12-31	89.83	2024	4859003	Slovak	Q9058	none
+Q215	Slovenia	SVN	yes	2116972	2022-01-01	91.57	2025	1938449	Slovene	Q9063	Hungarian (Q126208659); Italian (Italians in Slovenia)
+Q685	Solomon Islands	SLB	yes	611343	2017-01-01	29.04	2024	177538	English	Q1860	none
+Q1045	Somalia	SOM	yes	18100000	2026-01-01	27.94	2024	5057176	Arabic; Maay-Maay language; Somali	Q13275; Q13955; Q36221	none
+Q34754	Somaliland	NA	no	6500000	2024-01-01	NA	NA	NA	Arabic; English; Somali	Q13275; Q13955; Q1860	none
+Q258	South Africa	ZAF	yes	62027503	2022-02-02	78.36	2024	48603261	Afrikaans; English; Northern Sotho; Sesotho; South African Sign Language; Southern Ndebele; Swazi; Tsonga; Tswana; Venda; Xhosa; Zulu	Q10179; Q13218; Q14196; Q1860; Q32704; Q3322093; Q33890; Q34014; Q34137; Q34327; Q34340; Q36785	none
+Q884	South Korea	KOR	yes	51628117	2022-01-01	96.09	2025	49610398	Korean; Korean Sign Language	Q3073428; Q9176	none
+Q958	South Sudan	SSD	yes	12575714	2017-01-01	6.67	2019	838925	English	Q1860	none
+Q29	Spain	ESP	yes	48592909	2024-01-01	96.31	2025	46797977	Spanish	Q1321	Basque (Basque Country, Basque-speaking zone of Navarre); Catalan (Balearic Islands, Catalonia, Valencian Community); Galician (Galicia); Occitan (Catalonia)
+Q854	Sri Lanka	LKA	yes	22037000	2023-01-01	49.90	2024	10996463	Sinhala; Tamil	Q13267; Q5885	none
+Q1049	Sudan	SDN	yes	48945000	2025-01-01	18.60	2017	9103770	Arabic; English	Q13955; Q1860	none
+Q730	Suriname	SUR	yes	563402	2017-01-01	87.40	2023	492413	Dutch	Q7411	none
+Q34	Sweden	SWE	yes	10609460	2025-09-01	95.77	2025	10160287	Finnish; Meänkieli; Romani; Swedish; Sámi; Yiddish	Q13201; Q13357; Q1412; Q56463; Q8641; Q9027	none
+Q39	Switzerland	CHE	yes	9104063	2025-09-30	97.32	2025	8860168	French; German; Italian; Romansh	Q13199; Q150; Q188; Q652	none
+Q858	Syria	SYR	yes	23000000	2026-01-01	33.77	2018	7767100	Arabic	Q13955	none
+Q1039	São Tomé and Príncipe	STP	yes	204327	2017-01-01	59.12	2024	120793	Portuguese	Q5146	none
+Q865	Taiwan	TWN	yes	23262544	2026-04-01	NA	NA	NA	Amis; Atayal; Bunun; Kanakanavu; Kavalan; Kinmen dialect; Matsu dialect; Paiwan; Puyuma; Rukai; Saaroa; Saisiyat; Sakizaya; Seediq; Standard Taiwanese Mandarin; Taiwanese Hakka; Taiwanese Hokkien; Taiwanese Sign Language; Truku; Tsou; Wuqiu dialect; Yami	Q11071864; Q172244; Q19599280; Q2391532; Q262828; Q34019; Q35132; Q36778; Q49232; Q56278342; Q56505; Q61055662; Q715755; Q715760; Q715766; Q716599; Q716627; Q716681; Q716686; Q716690; Q716695; Q718269	none
+Q863	Tajikistan	TJK	yes	9504000	2021-01-01	55.79	2024	5302604	Russian; Tajik	Q7737; Q9260	none
+Q924	Tanzania	TZA	yes	61741120	2022-08-03	31.16	2024	19239829	English; Swahili	Q1860; Q7838	none
+Q869	Thailand	THA	yes	66188503	2017-12-31	92.26	2025	61064810	Thai	Q9217	none
+Q778	The Bahamas	BHS	yes	399440	2023-01-01	92.47	2024	369372	English	Q1860	none
+Q1005	The Gambia	GMB	yes	2639916	2021-01-01	57.10	2024	1507402	English	Q1860	none
+Q574	Timor-Leste	TLS	yes	1400638	2024-01-01	35.04	2021	490811	Portuguese; Tetum	Q34125; Q5146	none
+Q945	Togo	TGO	yes	12400000	2026-01-01	39.48	2024	4895916	French	Q150	none
+Q678	Tonga	TON	yes	105697	2020-01-01	67.44	2024	71283	English; Tongan	Q1860; Q34094	none
+Q754	Trinidad and Tobago	TTO	yes	1369125	2017-01-01	82.16	2024	1124871	English	Q1860	none
+Q948	Tunisia	TUN	yes	37100000	2026-01-01	77.70	2025	28826700	Arabic	Q13955	none
+Q43	Turkey	TUR	yes	85372377	2023-12-31	89.77	2025	76638987	Turkish	Q256	none
+Q874	Turkmenistan	TKM	yes	6117933	2021-01-01	17.99	2016	1100634	Turkmen	Q9267	none
+Q672	Tuvalu	TUV	yes	10643	2022-12-12	35.20	2017	3746	English; Tuvaluan	Q1860; Q34055	none
+Q1036	Uganda	UGA	yes	47123531	2021-01-01	8.95	2024	4217476	English; Swahili	Q1860; Q7838	none
+Q212	Ukraine	UKR	yes	41167335	2022-01-01	82.47	2024	33952718	Ukrainian	Q8798	none
+Q878	United Arab Emirates	ARE	yes	10100000	2026-01-01	100	2025	10100000	Arabic	Q13955	none
+Q145	United Kingdom	GBR	yes	67326569	2021-01-01	95.47	2024	64278088	British Sign Language; Cornish; English; Irish; Scots; Scottish Gaelic; Ulster Scots	Q14549; Q1860; Q201966; Q25289; Q33000; Q9142; Q9314	Welsh (Wales)
+Q30	United States	USA	yes	340110988	2024-07-01	94.69	2024	322064025	English	Q1860	Carolinian (Northern Mariana Islands); Chamorro (Northern Mariana Islands); Hawaiian (Hawaii); Samoan (American Samoa); Spanish (Puerto Rico)
+Q265	Uzbekistan	UZB	yes	34915100	2021-01-01	89.51	2024	31250935	Uzbek	Q9264	Karakalpak (Karakalpakstan)
+Q686	Vanuatu	VUT	yes	300019	2020-01-01	22.35	2015	67058	Bislama; English; French	Q150; Q1860; Q35452	none
+Q237	Vatican City	VAT	no	949	2024-12-31	NA	NA	NA	French; Italian; Latin	Q150; Q397; Q652	none
+Q717	Venezuela	VEN	yes	31250306	2024-01-01	76.68	2024	23962391	Spanish; Venezuelan Sign Language	Q1321; Q3322064	none
+Q881	Vietnam	VNM	yes	96208984	2019-04-01	87.12	2025	83817266	Vietnamese	Q9199	none
+Q805	Yemen	YEM	yes	34400000	2026-01-01	17.49	2019	6016903	Arabic	Q13955	none
+Q953	Zambia	ZMB	yes	19610769	2022-01-01	29.70	2025	5824398	English	Q1860	none
+Q954	Zimbabwe	ZWE	yes	15178979	2022-01-01	41.64	2024	6320951	Barwe; Chewa; English; Kalanga; Khoisan; Nambya; Ndau; Northern Ndebele; Sesotho; Shona; Tonga; Tsonga; Tswana; Venda; Xhosa; Zimbabwe Sign Language	Q13218; Q13311; Q1860; Q32704; Q33273; Q33614; Q33672; Q34004; Q34101; Q34137; Q34327; Q34340; Q3553981; Q35613; Q8072097; Q8826802	none
