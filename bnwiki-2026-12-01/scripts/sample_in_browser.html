@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Deterministic random sample of wiki articles (browser)</title>
+</head>
+<body>
+<h1>Deterministic random sample of wiki articles</h1>
+<p>Choose the ns0 pages TSV (for example bnwiki_ns0_pages.tsv), set the seed and sample size, then press Draw sample.
+The result is identical to seeded_sample.py and sample_articles.js with the same file, seed and size.
+Population: rows with is_redirect = 0, sorted by page_id. PRNG: mulberry32. Sampling: partial Fisher-Yates.</p>
+<p><input type="file" id="file"> Seed: <input type="number" id="seed" value="20261229"> Size: <input type="number" id="size" value="100">
+<button type="button" id="draw">Draw sample</button></p>
+<p id="status"></p>
+<textarea id="out" rows="20" cols="120" readonly></textarea>
+<p><a id="dl" download="sample.tsv">Download sample TSV</a></p>
+<script src="sample_articles.js"></script>
+<script>
+document.getElementById('draw').addEventListener('click', function () {
+  var f = document.getElementById('file').files[0];
+  if (!f) { document.getElementById('status').textContent = 'Choose a TSV file first.'; return; }
+  var reader = new FileReader();
+  reader.onload = function () {
+    var seed = Number(document.getElementById('seed').value);
+    var size = Number(document.getElementById('size').value);
+    var res = sampleTSV(String(reader.result), seed, size);
+    document.getElementById('out').value = res.tsv;
+    document.getElementById('status').textContent = 'Population ' + res.population + ' articles; seed ' + seed + '; sample size ' + size + '.';
+    document.getElementById('dl').href = URL.createObjectURL(new Blob([res.tsv], { type: 'text/tab-separated-values' }));
+    document.getElementById('dl').download = 'sample_' + size + '_seed' + seed + '.tsv';
+  };
+  reader.readAsText(f, 'utf-8');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Need-area shares: seeded sample (supply) vs top pageviews (demand)
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, about 2:50 PM CT (America/Chicago, UTC-6)
+# source: sample1000_needs.tsv and pageviews_top300_needs.tsv
+# dump: Bangla Wikipedia dump 20261201, https://dumps.wikimedia.org/bnwiki/20261201/ (latest on December 29, 2026)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read with split on tab or csv quoting=QUOTE_NONE, not the default csv reader
+# columns: need_area, supply_sample1000_count, supply_sample1000_pct, supply_sample100_count, demand_top300_count, demand_top300_pct, demand_top300_views, demand_top300_views_pct, demand_minus_supply_pct_points
+# rows: 26
+need_area	supply_sample1000_count	supply_sample1000_pct	supply_sample100_count	demand_top300_count	demand_top300_pct	demand_top300_views	demand_top300_views_pct	demand_minus_supply_pct_points
+biography (people)	342	34.2	33	130	43.3	1550100	44.2	+9.1
+culture/arts/film/music/entertainment	97	9.7	8	21	7.0	265633	7.6	-2.7
+other/unclear	82	8.2	5	10	3.3	87367	2.5	-4.9
+other countries/world geography	79	7.9	4	13	4.3	97559	2.8	-3.6
+local geography/places/admin units	66	6.6	7	7	2.3	108394	3.1	-4.3
+science	56	5.6	8	5	1.7	118995	3.4	-3.9
+events and time periods (no need keyword)	41	4.1	9	6	2.0	65317	1.9	-2.1
+sports	38	3.8	4	3	1.0	35717	1.0	-2.8
+religion	34	3.4	6	9	3.0	96626	2.8	-0.4
+Wikimedia internal (disambiguation and list pages)	32	3.2	4	16	5.3	133207	3.8	+2.1
+government/public services	29	2.9	1	16	5.3	126889	3.6	+2.4
+organizations (no need keyword)	22	2.2	5	13	4.3	95768	2.7	+2.1
+education	17	1.7	2	4	1.3	32181	0.9	-0.4
+food/nutrition	13	1.3	0	0	0.0	0	0.0	-1.3
+technology	11	1.1	0	1	0.3	7664	0.2	-0.8
+health/medicine	10	1.0	1	1	0.3	11109	0.3	-0.7
+economy/work/business	7	0.7	1	1	0.3	5746	0.2	-0.4
+history	6	0.6	0	6	2.0	153366	4.4	+1.4
+sexuality and sexual health	3	0.3	0	29	9.7	430628	12.3	+9.4
+agriculture/fisheries	3	0.3	0	1	0.3	15366	0.4	+0.0
+global change (climate, migration, economy, AI/digital, health threats)	3	0.3	0	1	0.3	5284	0.2	+0.0
+mathematics	2	0.2	0	0	0.0	0	0.0	-0.2
+environment/weather/disasters	2	0.2	0	0	0.0	0	0.0	-0.2
+law/rights	2	0.2	1	6	2.0	48637	1.4	+1.8
+occupations/skills/work	2	0.2	0	1	0.3	12279	0.4	+0.1
+space/astronomy	1	0.1	1	0	0.0	0	0.0	-0.1

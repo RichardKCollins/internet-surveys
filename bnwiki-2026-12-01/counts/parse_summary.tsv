@@ -1,0 +1,82 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Bangla Wikipedia namespace 0 page counts from the December 1, 2026 dump
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, about 2:50 PM CT (America/Chicago, UTC-6)
+# source: page.sql.gz, page_props.sql.gz, all-titles-in-ns0.gz
+# dump: Bangla Wikipedia dump 20261201, https://dumps.wikimedia.org/bnwiki/20261201/ (latest on December 29, 2026)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read with split on tab or csv quoting=QUOTE_NONE, not the default csv reader
+# columns: metric, value (metric names are described by their names; nonredirect = article pages that are not redirects)
+# rows: 68
+nonredirect	193398
+nonredirect_disambiguation	2592
+nonredirect_with_qid	190832
+nonredirect_without_qid	2566
+ns0_pages_in_page_table	447554
+page_table_ns0_not_in_titles_file	0
+redirect	254156
+redirect_disambiguation	1
+redirect_with_qid	369
+redirect_without_qid	253787
+titles_file_not_in_page_table	7
+titles_file_rows	447561
+namespace_0_pages	447554
+namespace_1_pages	190795
+namespace_2_pages	21883
+namespace_3_pages	347460
+namespace_4_pages	12409
+namespace_5_pages	1329
+namespace_6_pages	22881
+namespace_7_pages	2704
+namespace_8_pages	799
+namespace_9_pages	458
+namespace_10_pages	171868
+namespace_11_pages	12073
+namespace_12_pages	310
+namespace_13_pages	82
+namespace_14_pages	178851
+namespace_15_pages	14594
+namespace_100_pages	3979
+namespace_101_pages	830
+namespace_118_pages	568
+namespace_119_pages	97
+namespace_126_pages	34
+namespace_710_pages	1
+namespace_828_pages	2994
+namespace_829_pages	137
+namespace_1728_pages	11
+namespace_1729_pages	4
+ns0_page_prop_defaultsort	53420
+ns0_page_prop_disambiguation	2593
+ns0_page_prop_displaytitle	12458
+ns0_page_prop_expectunusedcategory	7
+ns0_page_prop_forcetoc	19
+ns0_page_prop_graph-data-sources	42
+ns0_page_prop_index	20
+ns0_page_prop_kartographer_frames	6757
+ns0_page_prop_kartographer_links	167
+ns0_page_prop_newsectionlink	12
+ns0_page_prop_noeditsection	9
+ns0_page_prop_noindex	6
+ns0_page_prop_nonewsectionlink	5
+ns0_page_prop_notitleconvert	1
+ns0_page_prop_notoc	109
+ns0_page_prop_page_image	19475
+ns0_page_prop_page_image_free	100129
+ns0_page_prop_staticredirect	29
+ns0_page_prop_templatedata	39
+ns0_page_prop_toc	702
+ns0_page_prop_unexpectedUnconnectedPage	2566
+ns0_page_prop_wikibase-badge-Q17437796	11
+ns0_page_prop_wikibase-badge-Q17437798	247
+ns0_page_prop_wikibase-badge-Q17506997	5
+ns0_page_prop_wikibase-badge-Q17559452	49
+ns0_page_prop_wikibase-badge-Q20748091	1
+ns0_page_prop_wikibase-badge-Q20748092	1
+ns0_page_prop_wikibase-badge-Q51759403	5
+ns0_page_prop_wikibase-badge-Q70893996	335
+ns0_page_prop_wikibase-badge-Q70894304	17
+ns0_page_prop_wikibase_item	191201

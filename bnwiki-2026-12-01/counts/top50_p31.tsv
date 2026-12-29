@@ -1,0 +1,64 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Top 50 Wikidata P31 instance-of values among Bangla Wikipedia articles
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, about 2:50 PM CT (America/Chicago, UTC-6)
+# source: Wikidata claims for bnwiki dump items
+# dump: Bangla Wikipedia dump 20261201, https://dumps.wikimedia.org/bnwiki/20261201/ (latest on December 29, 2026)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read with split on tab or csv quoting=QUOTE_NONE, not the default csv reader
+# columns: rank, p31_qid, label_en, label_bn, articles, broad_class_of_this_p31_alone
+# rows: 50
+rank	p31_qid	label_en	label_bn	articles	broad_class_of_this_p31_alone
+1	Q5	human	মানুষ	65330	people (human)
+2	Q11424	film	চলচ্চিত্র	5952	works (films, books, music, TV, art)
+3	Q3812392	union council of Bangladesh	বাংলাদেশের ইউনিয়ন	4663	places and geography
+4	Q16521	taxon	ট্যাক্সন	3575	animals and other organisms (taxa)
+5	Q486972	human settlement	মানব বসতি	2913	places and geography
+6	Q13406463	Wikimedia list article	উইকিমিডিয়ার তালিকা নিবন্ধ	2762	Wikimedia internal (disambiguation, list)
+7	Q4167410	Wikimedia disambiguation page	উইকিমিডিয়ার দ্ব্যর্থতা নিরসন পাতা	2342	Wikimedia internal (disambiguation, list)
+8	Q7725634	literary work	সাহিত্য কর্ম	2096	works (films, books, music, TV, art)
+9	Q32815	mosque	মসজিদ	2054	places and geography
+10	Q55488	railway station	রেলওয়ে স্টেশন	1636	places and geography
+11	Q577	year	বছর	1584	events and time periods
+12	Q43229	organization	সংগঠন	1426	organizations
+13	Q27020041	sports season	ক্রীড়ার মৌসুম	1226	sports
+14	Q7278	political party	রাজনৈতিক দল	1124	organizations
+15	Q14795564	point in time with respect to recurrent timeframe		1093	events and time periods
+16	Q515	city	নগর	1016	places and geography
+17	Q4830453	business	ব্যবসা	991	organizations
+18	Q4022	river	নদী	979	places and geography
+19	Q189004	college	মহাবিদ্যালয়	962	organizations
+20	Q1549591	big city	বড় শহর	920	places and geography
+21	Q11032	newspaper	সংবাদপত্র	910	works (films, books, music, TV, art)
+22	Q476028	association football club	ফুটবল ক্লাব	814	sports
+23	Q1149652	district of India	ভারতের জেলা	629	places and geography
+24	Q5398426	television series	টেলিভিশন ধারাবাহিক	617	works (films, books, music, TV, art)
+25	Q113145171	type of chemical entity	রাসায়নিক সত্তা শ্রেণী	603	materials, chemicals, substances
+26	Q50846468	sports tour	ক্রীড়া সফর	564	sports
+27	Q56436498	village in India	ভারতের গ্রাম	548	places and geography
+28	Q163740	nonprofit organization	অলাভজনক সংগঠন	547	organizations
+29	Q47481352	Lok Sabha constituency	লোকসভা কেন্দ্র	535	places and geography
+30	Q112193867	type of disease	রোগের শ্রেণি	528	health, medicine, anatomy, biology
+31	Q74817647	aspect in a geographic region		527	science, disciplines, concepts
+32	Q41710	ethnic group	নৃগোষ্ঠী	505	organizations
+33	Q620471	upazila of Bangladesh	বাংলাদেশের উপজেলা	505	places and geography
+34	Q11862829	academic discipline	উচ্চশিক্ষায়তনিক পাঠ্য বিষয়	502	science, disciplines, concepts
+35	Q3024240	historical country	সাবেক রাষ্ট্র	495	places and geography
+36	Q19832617	thana of Bangladesh	বাংলাদেশের থানা	492	places and geography
+37	Q47461344	written work	লিখিত কর্ম	492	works (films, books, music, TV, art)
+38	Q47468610	constituency of the Jatiya Sangsad	জাতীয় সংসদের আসন	489	places and geography
+39	Q34442	road	সড়ক	478	places and geography
+40	Q22808404	station located on surface	ভূমিতে অবস্থিত স্টেশন	474	places and geography
+41	Q17524420	aspect of history	ইতিহাসের বিভিন্ন দিক	472	science, disciplines, concepts
+42	Q112826905	class of anatomical entity		471	health, medicine, anatomy, biology
+43	Q105543609	musical work/composition	সুরারোপ/সুর সৃষ্টি	469	works (films, books, music, TV, art)
+44	Q3918	university	বিশ্ববিদ্যালয়	454	organizations
+45	Q3186692	calendar year	পঞ্জিকা বছর	447	events and time periods
+46	Q842402	Hindu temple	হিন্দু মন্দির	437	places and geography
+47	Q3914	school	বিদ্যালয়	423	organizations
+48	Q483110	stadium	স্টেডিয়াম	397	sports
+49	Q1195098	ward	ওয়ার্ড	397	places and geography
+50	Q496825	district of Afghanistan	আফগানিস্তানের জেলা	393	places and geography

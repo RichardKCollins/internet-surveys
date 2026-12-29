@@ -1,0 +1,49 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Rule-based need-area classification rules
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, about 2:50 PM CT (America/Chicago, UTC-6)
+# source: Grok Bot rules, December 29, 2026
+# dump: Bangla Wikipedia dump 20261201, https://dumps.wikimedia.org/bnwiki/20261201/ (latest on December 29, 2026)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read with split on tab or csv quoting=QUOTE_NONE, not the default csv reader
+# columns: rule_order, need_area, match_field, match_type, pattern, note
+# rows: 35
+rule_order	need_area	match_field	match_type	pattern	note
+1	Wikimedia internal (disambiguation and list pages)	broad_class	equals	Wikimedia internal (disambiguation, list)	not a content need; kept separate
+2	biography (people)	broad_class_or_P31	equals	people (human) / Q5	all biographies grouped; living/dead, origin and role recorded separately
+3	sports	broad_class	equals	sports	
+4	sexuality and sexual health	title	contains_any	যৌন;মৈথুন;পর্নোগ্রাফ;শিশ্ন;যোনি;ভগাঙ্কুর;কামিতা;sex position;sexual;sex;pornograph;masturbat;penis;vagina;clitoris;fellatio;cunnilingus;intercourse	added after reviewing pageviews top 300, where many high-demand pages are sexuality topics; biographies are decided before this rule
+5	space/astronomy	title	contains_any	জ্যোতির্বিজ্ঞান;জ্যোতির্বিদ্যা;সৌরজগৎ;ছায়াপথ;ধূমকেতু;গ্রহাণু;astronomy;astronomical;solar system;galaxy	title = Bangla title + English sitelink title; categories not used
+6	mathematics	title	contains_any	গণিত;গাণিতিক;উপপাদ্য;জ্যামিতি;বীজগণিত;mathematics;mathematical;theorem;geometry;algebra	
+7	health/medicine	title	contains_any	রোগ;চিকিৎসা;স্বাস্থ্য;ঔষধ;ওষুধ;শল্যচিকিৎসা;টিকা;রোগী;disease;medicine;medical;health;surgery;vaccine	
+8	agriculture/fisheries	title	contains_any	কৃষি;কৃষক;চাষ;ফসল;মৎস্য;সেচ;agriculture;agricultural;farming;farmer;fisheries;irrigation;crop	
+9	food/nutrition	title	contains_any	খাদ্য;খাবার;রান্না;মিষ্টান্ন;পুষ্টি;food;dish;cuisine;nutrition	
+10	global change (climate, migration, economy, AI/digital, health threats)	title	contains_any	বৈশ্বিক উষ্ণায়ন;জলবায়ু পরিবর্তন;বিশ্বায়ন;অভিবাসন;কৃত্রিম বুদ্ধিমত্তা;মহামারি;কোভিড;global warming;climate change;globalization;migration;artificial intelligence;pandemic;covid	
+11	environment/weather/disasters	title	contains_any	পরিবেশ;জলবায়ু;আবহাওয়া;দুর্যোগ;বন্যা;ঘূর্ণিঝড়;ভূমিকম্প;দূষণ;environment;climate;weather;disaster;flood;cyclone;earthquake;pollution	
+12	technology	title	contains_any	প্রযুক্তি;কম্পিউটার;সফটওয়্যার;ইন্টারনেট;প্রকৌশল;technology;computer;software;internet;engineering	
+13	tools/how-to	title	contains_any	নির্দেশিকা;কীভাবে;how to;how-to;tutorial	
+14	law/rights	title	contains_any	আইন;অধিকার;সংবিধান;আদালত;law of;legal;rights;constitution	
+16	government/public services	title	contains_any	সরকার;সরকারি;মন্ত্রণালয়;নির্বাচন;প্রশাসন;সংসদ;রাজনীতি;government;ministry;election;administration;parliament;politics;political	
+15	education	title	contains_any	শিক্ষা;বিদ্যালয়;বিশ্ববিদ্যালয়;মহাবিদ্যালয়;education;school;university;college	
+17	science	title	contains_any	বিজ্ঞান;পদার্থবিজ্ঞান;রসায়ন;জীববিজ্ঞান;জীববিদ্যা;science;physics;chemistry;biology	
+18	history	title	contains_any	ইতিহাস;যুদ্ধ;সাম্রাজ্য;বিপ্লব;history;revolution;war	
+19	religion	title	contains_any	ধর্ম;ইসলাম;হিন্দু;বৌদ্ধ;খ্রিস্ট;মসজিদ;মন্দির;religion;islam;hindu;buddhis;christian;mosque;temple	
+20	economy/work/business	title	contains_any	অর্থনীতি;ব্যবসা;বাণিজ্য;কোম্পানি;ব্যাংক;economy;economic;business;trade;company;bank	
+21	occupations/skills/work	title	contains_any	পেশা;জীবিকা;কর্মসংস্থান;occupation;profession;employment	
+22	culture/arts/film/music/entertainment	title	contains_any	চলচ্চিত্র;সংগীত;সঙ্গীত;সাহিত্য;শিল্পকলা;নৃত্য;উৎসব;উপন্যাস;নাটক;film;music;literature;dance;festival;novel	
+40	local geography/places/admin units	broad_class	equals	places and geography	split: Bangladesh, or India with Bengal-region hint = local; other Indian states and other countries = other countries/world geography
+41	culture/arts/film/music/entertainment	broad_class	equals	works (films, books, music, TV, art)	fallback
+41	science	broad_class	equals	animals and other organisms (taxa)	fallback
+41	science	broad_class	equals	materials, chemicals, substances	fallback
+41	health/medicine	broad_class	equals	health, medicine, anatomy, biology	fallback
+41	space/astronomy	broad_class	equals	astronomical objects	fallback
+41	food/nutrition	broad_class	equals	food and drink	fallback
+41	religion	broad_class	equals	religion, mythology, fictional characters	fallback
+41	culture/arts/film/music/entertainment	broad_class	equals	languages	fallback
+41	science	broad_class	equals	science, disciplines, concepts	fallback
+42	organizations (no need keyword)	broad_class	equals	organizations	kept separate
+42	events and time periods (no need keyword)	broad_class	equals	events and time periods	kept separate; includes year articles
+99	other/unclear	none	none		no rule matched

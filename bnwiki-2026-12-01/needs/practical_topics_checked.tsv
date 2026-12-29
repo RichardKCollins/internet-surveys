@@ -1,0 +1,154 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Short documented list of practical topics checked for Bangla Wikipedia presence and length
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, about 2:50 PM CT (America/Chicago, UTC-6)
+# source: Wikidata sitelinks and bn/en Wikipedia API page info, December 29, 2026
+# dump: Bangla Wikipedia dump 20261201, https://dumps.wikimedia.org/bnwiki/20261201/ (latest on December 29, 2026)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read with split on tab or csv quoting=QUOTE_NONE, not the default csv reader
+# columns: need_area, requested_topic, qid, bnwiki_title, bn_exists, bn_length_bytes, enwiki_title, en_length_bytes, bn_to_en_length_ratio
+# the topic list was chosen by Grok Bot and is one biased lens, not a standard of what everyone should have
+# rows: 139
+need_area	requested_topic	qid	bnwiki_title	bn_exists	bn_length_bytes	enwiki_title	en_length_bytes	bn_to_en_length_ratio
+health/medicine	Diarrhea	Q40878	উদরাময়	1	25639	Diarrhea	91924	0.28
+health/medicine	Oral rehydration therapy	Q1381652	মৌখিক_পুনরুদন_থেরাপি	1	81079	Oral_rehydration_therapy	48056	1.69
+health/medicine	Dengue fever	Q30953	ডেঙ্গু_জ্বর	1	116112	Dengue_fever	78619	1.48
+health/medicine	Tuberculosis	Q12204	যক্ষ্মা	1	328831	Tuberculosis	186866	1.76
+health/medicine	Diabetes	Q12206	বহুমূত্ররোগ	1	293118	Diabetes	148623	1.97
+health/medicine	Hypertension	Q41861	উচ্চ_রক্তচাপ	1	18611	Hypertension	139161	0.13
+health/medicine	Vaccination	Q192995	টিকাদান	1	30617	Vaccination	100335	0.31
+health/medicine	Pregnancy	Q11995	গর্ভধারণ	1	278003	Pregnancy	153793	1.81
+health/medicine	Malnutrition	Q12167	অপুষ্টি	1	26204	Malnutrition	187411	0.14
+health/medicine	First aid	Q133981	প্রাথমিক_চিকিৎসা	1	12031	First_aid	48578	0.25
+health/medicine	Anemia	Q5445	রক্তশূন্যতা	1	147176	Anemia	91329	1.61
+health/medicine	Cholera	Q12090	কলেরা	1	11038	Cholera	135388	0.08
+health/medicine	Snakebite	Q68854	সর্পদংশন	1	15473	Snakebite	96581	0.16
+health/medicine	Mental health	Q317309	মানসিক_স্বাস্থ্য	1	14527	Mental_health	148378	0.10
+health/medicine	Breast cancer	Q128581	স্তন_ক্যান্সার	1	14780	Breast_cancer	149235	0.10
+health/medicine	Maternal health	Q6786626	মাতৃস্বাস্থ্য	1	48621	Maternal_health	122769	0.40
+health/medicine	Antibiotic	Q12187	অ্যান্টিবায়োটিক	1	46104	Antibiotic	154575	0.30
+health/medicine	Arsenic poisoning	Q730249	আর্সেনিক_বিষক্রিয়া	1	9007	Arsenic_poisoning	78900	0.11
+agriculture/fisheries	Hilsa	Q1709642	ইলিশ	1	36091	Ilish	32910	1.10
+agriculture/fisheries	Agriculture in Bangladesh	Q4694016	বাংলাদেশে_কৃষি	1	13534	Agriculture_in_Bangladesh	24586	0.55
+agriculture/fisheries	Rice	Q5090	চাল	1	6992	Rice	100394	0.07
+agriculture/fisheries	Jute	Q107211	পাট	1	25361	Jute	28979	0.88
+agriculture/fisheries	Fish farming	Q209894	মৎস্য_চাষ	1	11272	Fish_farming	88040	0.13
+agriculture/fisheries	Irrigation	Q11453	সেচ	1	3430	Irrigation	85719	0.04
+agriculture/fisheries	Fertilizer	Q83323	সার	1	91307	Fertilizer	175622	0.52
+agriculture/fisheries	Soil	Q36133	মাটি	1	56936	Soil	231306	0.25
+agriculture/fisheries	Pesticide	Q131656	বালাইনাশক	1	5291	Pesticide	101218	0.05
+agriculture/fisheries	Poultry farming	Q861182		0		Poultry_farming	86952	
+agriculture/fisheries	Crop rotation	Q191258		0		Crop_rotation	44461	
+agriculture/fisheries	Compost	Q212254	কম্পোস্ট	1	13222	Compost	74937	0.18
+agriculture/fisheries	Agricultural extension	Q4693964	কৃষি_সম্প্রসারণ	1	13614	Agricultural_extension	20824	0.65
+agriculture/fisheries	Livestock	Q103459	প্রাণিসম্পদ	1	37346	Livestock	51926	0.72
+agriculture/fisheries	Seed	Q40763	বীজ	1	89769	Seed	83737	1.07
+food/nutrition	Balanced diet	Q5906358	সুষম_খাদ্য	1	15280	Healthy_diet	72499	0.21
+food/nutrition	Nutrition	Q2138622	পুষ্টি	1	49606	Nutrition	38139	1.30
+food/nutrition	Food safety	Q909821	নিরাপদ_খাদ্য	1	8871	Food_safety	84711	0.10
+food/nutrition	Drinking water	Q7892	পানীয়_জল	1	27147	Drinking_water	73647	0.37
+food/nutrition	Vitamin	Q34956	ভিটামিন	1	30184	Vitamin	75678	0.40
+food/nutrition	Breastfeeding	Q174876	স্তন্যদান	1	34908	Breastfeeding	260906	0.13
+food/nutrition	Food preservation	Q173514	খাদ্য_সংরক্ষণ	1	28695	Food_preservation	44609	0.64
+law/rights	Right to Information Act	Q2725604	তথ্য_অধিকার_আইন,_২০০৫_(ভারত)	1	36605	Right_to_Information_Act,_2005	39392	0.93
+law/rights	Human rights	Q8458	মানবাধিকার	1	24650	Human_rights	120861	0.20
+law/rights	Constitution of Bangladesh	Q2995170	বাংলাদেশের_সংবিধান	1	87966	Constitution_of_Bangladesh	102234	0.86
+law/rights	Legal aid	Q707748	আইনি_সহায়তা	1	23890	Legal_aid	63989	0.37
+law/rights	Domestic violence	Q156537	পারিবারিক_সহিংসতা	1	437085	Domestic_violence	351588	1.24
+law/rights	Child marriage	Q1546421	বাল্যবিবাহ	1	87920	Child_marriage	248214	0.35
+law/rights	Labour law	Q628967		0		Labour_law	99009	
+law/rights	Consumer protection	Q664183		0		Consumer_protection	28719	
+law/rights	Women's rights	Q223569	নারী_অধিকার	1	5634	Women's_rights	197376	0.03
+government/public services	Government of Bangladesh	Q16056319	বাংলাদেশ_সরকার	1	19482	Government_of_Bangladesh	37998	0.51
+government/public services	Passport	Q43812	পাসপোর্ট	1	5467	Passport	106883	0.05
+government/public services	Birth certificate	Q83900	জন্ম_নিবন্ধন	1	9064	Birth_certificate	110831	0.08
+government/public services	National identity card	Q106485119		0		National_identity_card	136811	
+government/public services	Public health	Q189603	জনস্বাস্থ্য	1	15799	Public_health	138870	0.11
+government/public services	Social security	Q2483208		0		Social_security	104259	
+government/public services	Local government	Q6501447	স্থানীয়_সরকার	1	5360	Local_government	124756	0.04
+government/public services	Election Commission	Q105771448		0		Election_Commission	2194	
+government/public services	Tax	Q8161	কর	1	4075	Tax	81525	0.05
+government/public services	Voter registration	Q1980404	ভোটার_নিবন্ধন	1	5629	Voter_registration	44273	0.13
+education	Education in Bangladesh	Q5340976	বাংলাদেশের_শিক্ষাব্যবস্থা	1	45288	Education_in_Bangladesh	81838	0.55
+education	Literacy	Q8236	সাক্ষরতা	1	6429	Literacy	192694	0.03
+education	Scholarship	Q188823	শিক্ষাবৃত্তি	1	7436	Scholarship	27945	0.27
+education	Primary education	Q975085	প্রাথমিক_শিক্ষা	1	37086	Primary_education	30775	1.21
+education	Vocational education	Q6869278	বৃত্তিমূলক_শিক্ষা	1	5420	Vocational_education	124662	0.04
+occupations/skills/work	Resume			0				
+occupations/skills/work	Employment	Q656365	কর্মসংস্থান	1	88287	Employment	63020	1.40
+occupations/skills/work	Vocational education	Q6869278	বৃত্তিমূলক_শিক্ষা	1	5420	Vocational_education	124662	0.04
+occupations/skills/work	Sewing	Q652122	সেলাই	1	3962	Sewing	31649	0.13
+occupations/skills/work	Accounting	Q4116214	হিসাববিজ্ঞান	1	21100	Accounting	52637	0.40
+occupations/skills/work	Nursing	Q121176	নার্সিং	1	15795	Nursing	69687	0.23
+occupations/skills/work	Electrician	Q165029	ইলেকট্রিশিয়ান	1	6344	Electrician	29379	0.22
+occupations/skills/work	Plumber	Q252924	প্লাম্বার	1	5825	Plumber	11857	0.49
+occupations/skills/work	Carpentry	Q203605		0		Carpentry	31290	
+occupations/skills/work	Interview	Q178651		0		Interview	12905	
+science	Science	Q336	বিজ্ঞান	1	191293	Science	171834	1.11
+science	Physics	Q413	পদার্থবিজ্ঞান	1	60749	Physics	90440	0.67
+science	Chemistry	Q2329	রসায়ন	1	39245	Chemistry	89694	0.44
+science	Biology	Q420	জীববিজ্ঞান	1	52834	Biology	49639	1.06
+science	Scientific method	Q46857	বৈজ্ঞানিক_পদ্ধতি	1	117781	Scientific_method	206467	0.57
+mathematics	Mathematics	Q395	গণিত	1	57904	Mathematics	173105	0.33
+mathematics	Arithmetic	Q11205	পাটিগণিত	1	112854	Arithmetic	171291	0.66
+mathematics	Algebra	Q3968	বীজগণিত	1	88917	Algebra	142254	0.63
+mathematics	Geometry	Q8087	জ্যামিতি	1	88754	Geometry	110678	0.80
+mathematics	Percentage	Q11229	শতকরা_হার	1	1511	Percentage	22173	0.07
+mathematics	Statistics	Q12483	পরিসংখ্যান	1	14414	Statistics	84016	0.17
+mathematics	Fraction	Q66055	ভগ্নাংশ	1	4906	Fraction	71213	0.07
+technology	Online scam			0				
+technology	Technology	Q11016	প্রযুক্তি	1	138032	Technology	107827	1.28
+technology	Computer	Q68	কম্পিউটার	1	49145	Computer	141177	0.35
+technology	Internet	Q75	ইন্টারনেট	1	22901	Internet	144781	0.16
+technology	Smartphone	Q22645	স্মার্টফোন	1	30708	Smartphone	122661	0.25
+technology	Computer security	Q3510521	কম্পিউটার_নিরাপত্তা	1	408530	Computer_security	232017	1.76
+technology	Mobile banking	Q1941439	মোবাইল_ব্যাংকিং	1	86195	Mobile_banking	32831	2.63
+technology	Artificial intelligence	Q11660	কৃত্রিম_বুদ্ধিমত্তা	1	181864	Artificial_intelligence	289537	0.63
+technology	Programming language	Q9143	প্রোগ্রামিং_ভাষা	1	60649	Programming_language	66909	0.91
+tools/how-to	How-to			0				
+tools/how-to	Instruction manual			0				
+tools/how-to	Do it yourself	Q26384		0		Do_it_yourself	32224	
+tools/how-to	Tutorial	Q535741		0		Tutorial	7469	
+space/astronomy	Astronomy	Q333	জ্যোতির্বিজ্ঞান	1	149907	Astronomy	86190	1.74
+space/astronomy	Solar System	Q544	সৌরজগৎ	1	214154	Solar_System	239549	0.89
+space/astronomy	Moon	Q405	চাঁদ	1	130088	Moon	248047	0.52
+space/astronomy	Sun	Q525	সূর্য	1	301652	Sun	178970	1.69
+space/astronomy	Planet	Q634	গ্রহ	1	25106	Planet	197389	0.13
+space/astronomy	Space exploration	Q180046	মহাকাশ_অনুসন্ধান	1	127478	Space_exploration	88836	1.43
+space/astronomy	Satellite	Q26540	কৃত্রিম_উপগ্রহ	1	140565	Satellite	71691	1.96
+environment/weather/disasters	Disaster preparedness			0				
+environment/weather/disasters	River bank erosion			0				
+environment/weather/disasters	Climate change	Q125928	জলবায়ু_পরিবর্তন	1	315873	Climate_change	332639	0.95
+environment/weather/disasters	Flood	Q8068	বন্যা	1	38053	Flood	68763	0.55
+environment/weather/disasters	Cyclone	Q79602	ঘূর্ণিঝড়	1	53859	Cyclone	54507	0.99
+environment/weather/disasters	Earthquake	Q7944	ভূমিকম্প	1	52114	Earthquake	85066	0.61
+environment/weather/disasters	Air pollution	Q131123	বায়ুদূষণ	1	242781	Air_pollution	159857	1.52
+environment/weather/disasters	Arsenic contamination of groundwater	Q4796457		0		Arsenic_contamination_of_groundwater	42648	
+environment/weather/disasters	Weather forecasting	Q182868	আবহাওয়ার_পূর্বাভাস	1	12036	Weather_forecasting	79041	0.15
+global change	Global warming	Q7942	ভূমণ্ডলীয়_উষ্ণতা_বৃদ্ধি	1	315873	Global_warming	332639	0.95
+global change	Globalization	Q7181	বিশ্বায়ন	1	17974	Globalization	188510	0.10
+global change	Human migration	Q177626	মানব_অভিপ্রয়াণ	1	11235	Human_migration	79283	0.14
+global change	Pandemic	Q12184	বৈশ্বিক_মহামারি	1	169647	Pandemic	114253	1.48
+global change	COVID-19	Q84263196	কোভিড-১৯	1	83777	COVID-19	210916	0.40
+global change	Artificial intelligence	Q11660	কৃত্রিম_বুদ্ধিমত্তা	1	181864	Artificial_intelligence	289537	0.63
+global change	World economy	Q473750	বিশ্ব_অর্থনীতি	1	48814	World_economy	99908	0.49
+global change	Inflation	Q35865	মুদ্রাস্ফীতি	1	31384	Inflation	138538	0.23
+history	History of Bangladesh	Q839809	বাংলাদেশের_ইতিহাস	1	275934	History_of_Bangladesh	193828	1.42
+history	Bangladesh Liberation War	Q371394	বাংলাদেশের_স্বাধীনতা_যুদ্ধ	1	384201	Bangladesh_Liberation_War	127341	3.02
+history	History of Bengal	Q2638978	বাংলার_ইতিহাস	1	70749	History_of_Bengal	97404	0.73
+history	World War II	Q362	দ্বিতীয়_বিশ্বযুদ্ধ	1	60791	World_War_II	246601	0.25
+history	History	Q309	ইতিহাস	1	44921	History	166624	0.27
+economy/work/business	Economy of Bangladesh	Q2088369	বাংলাদেশের_অর্থনীতি	1	127380	Economy_of_Bangladesh	158479	0.80
+economy/work/business	Microcredit	Q653953	ক্ষুদ্রঋণ	1	24876	Microcredit	50577	0.49
+economy/work/business	Grameen Bank	Q188567	গ্রামীণ_ব্যাংক	1	18961	Grameen_Bank	52277	0.36
+economy/work/business	Remittance	Q1351807	প্রবাসী-প্রেরিত_অর্থ	1	7549	Remittance	60094	0.13
+economy/work/business	Bank	Q22687	ব্যাংক	1	46027	Bank	74305	0.62
+economy/work/business	Inflation	Q35865	মুদ্রাস্ফীতি	1	31384	Inflation	138538	0.23
+other countries/world affairs	SAARC	Q145700	দক্ষিণ_এশীয়_আঞ্চলিক_সহযোগিতা_সংস্থা	1	35032	South_Asian_Association_for_Regional_Cooperation	83480	0.42
+other countries/world affairs	United Nations	Q1065	জাতিসংঘ	1	267828	United_Nations	174684	1.53
+other countries/world affairs	World	Q16502	বিশ্ব	1	40704	World	61225	0.66
+other countries/world affairs	India	Q668	ভারত	1	256105	India	397823	0.64
+other countries/world affairs	International relations	Q166542	আন্তর্জাতিক_সম্পর্ক	1	36245	International_relations	80791	0.45

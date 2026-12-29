@@ -1,0 +1,102 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Broad class mapping: Wikidata root classes and priorities
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, about 2:50 PM CT (America/Chicago, UTC-6)
+# source: Grok Bot mapping of Wikidata classes, December 29, 2026
+# dump: Bangla Wikipedia dump 20261201, https://dumps.wikimedia.org/bnwiki/20261201/ (latest on December 29, 2026)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read with split on tab or csv quoting=QUOTE_NONE, not the default csv reader
+# columns: broad_class, root_qid, root_label, priority (lowest priority number wins when an item matches several roots)
+# rows: 88
+broad_class	root_qid	root_label	priority
+Wikimedia internal (disambiguation, list)	Q4167410	Wikimedia disambiguation page	10
+Wikimedia internal (disambiguation, list)	Q13406463	Wikimedia list article	10
+Wikimedia internal (disambiguation, list)	Q4167836	Wikimedia category	10
+Wikimedia internal (disambiguation, list)	Q11266439	Wikimedia template	10
+people (human)	Q5	human	20
+sports	Q349	sport	30
+sports	Q31629	type of sport	30
+sports	Q12973014	sports team	30
+sports	Q4438121	sports organization	30
+sports	Q16510064	sporting event	30
+sports	Q27020041	sports season	30
+sports	Q13406554	sports competition	30
+sports	Q18608583	recurring sporting event	30
+sports	Q1076486	sports venue	30
+sports	Q847017	sports club	30
+sports	Q15991290	sports league	30
+animals and other organisms (taxa)	Q16521	taxon	40
+animals and other organisms (taxa)	Q7239	organism	40
+animals and other organisms (taxa)	Q55983715	organisms known by a particular common name	40
+places and geography	Q618123	geographical object	50
+places and geography	Q2221906	geographic location	50
+places and geography	Q27096213	geographic entity	50
+places and geography	Q17334923	location	50
+places and geography	Q486972	human settlement	50
+places and geography	Q56061	administrative territorial entity	50
+places and geography	Q811979	architectural structure	50
+places and geography	Q41176	building	50
+places and geography	Q83620	thoroughfare	50
+places and geography	Q192611	electoral district	50
+materials, chemicals, substances	Q79529	chemical substance	60
+materials, chemicals, substances	Q11173	chemical compound	60
+materials, chemicals, substances	Q11344	chemical element	60
+materials, chemicals, substances	Q214609	material	60
+materials, chemicals, substances	Q2393187	molecular entity	60
+materials, chemicals, substances	Q43460564	chemical entity	60
+materials, chemicals, substances	Q113145171	type of chemical entity	60
+materials, chemicals, substances	Q12140	medication	60
+materials, chemicals, substances	Q28885102	pharmaceutical product	60
+astronomical objects	Q6999	astronomical object	65
+events and time periods	Q1656682	event	70
+events and time periods	Q186408	point in time	70
+events and time periods	Q577	year	70
+events and time periods	Q18340514	events in a specific year or time period	70
+organizations	Q43229	organization	80
+organizations	Q16334295	group of humans	80
+works (films, books, music, TV, art)	Q17537576	creative work	90
+works (films, books, music, TV, art)	Q386724	work	90
+works (films, books, music, TV, art)	Q838948	work of art	90
+works (films, books, music, TV, art)	Q15621286	intellectual work	90
+works (films, books, music, TV, art)	Q732577	publication	90
+health, medicine, anatomy, biology	Q12136	disease	100
+health, medicine, anatomy, biology	Q112193867	type of disease	100
+health, medicine, anatomy, biology	Q4936952	anatomical structure	100
+health, medicine, anatomy, biology	Q112826905	class of anatomical entity	100
+science, disciplines, concepts	Q11862829	academic discipline	110
+science, disciplines, concepts	Q2465832	branch of science	110
+science, disciplines, concepts	Q151885	concept	110
+science, disciplines, concepts	Q16889133	class	110
+events and time periods	Q3186692	calendar year	70
+events and time periods	Q39911	decade	70
+events and time periods	Q47018901	calendar month	70
+events and time periods	Q578	century	70
+food and drink	Q2095	food	55
+food and drink	Q746549	dish	55
+food and drink	Q40050	drink	55
+food and drink	Q25403900	food ingredient	55
+languages	Q34770	language	105
+religion, mythology, fictional characters	Q178885	deity	106
+religion, mythology, fictional characters	Q95074	fictional character	106
+religion, mythology, fictional characters	Q4271324	mythical character	106
+religion, mythology, fictional characters	Q2239243	mythical creature	106
+religion, mythology, fictional characters	Q15632617	fictional human	106
+religion, mythology, fictional characters	Q21070568	human who may be fictional	106
+products, brands, awards, names, positions	Q2424752	product	120
+products, brands, awards, names, positions	Q431289	brand	120
+products, brands, awards, names, positions	Q618779	award	120
+products, brands, awards, names, positions	Q4164871	position	120
+products, brands, awards, names, positions	Q28640	profession	120
+products, brands, awards, names, positions	Q12737077	occupation	120
+products, brands, awards, names, positions	Q82799	name	120
+events and time periods	Q1190554	occurrence (only if no earlier class matched)	95
+events and time periods	Q11514315	historical period	70
+materials, chemicals, substances	Q47154513	structural class of chemical entities	60
+materials, chemicals, substances	Q59199015	group of stereoisomers	60
+science, disciplines, concepts	Q483394	genre	110
+science, disciplines, concepts	Q1047113	field of study	110
+languages	Q25295	language family	105
+works (films, books, music, TV, art)	Q23691	national anthem	75

@@ -1,0 +1,114 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Hand check by Grok Bot of need areas for sample ranks 1 to 100
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, about 2:50 PM CT (America/Chicago, UTC-6)
+# source: manual reading of titles, English sitelinks, and page categories by Grok Bot
+# dump: Bangla Wikipedia dump 20261201, https://dumps.wikimedia.org/bnwiki/20261201/ (latest on December 29, 2026)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read with split on tab or csv quoting=QUOTE_NONE, not the default csv reader
+# columns: sample_rank, page_id, title, enwiki_title, rule_need_area, rule, hand_need_area, agree, note
+# rows: 100
+sample_rank	page_id	title	enwiki_title	rule_need_area	rule	hand_need_area	agree	note
+1	1099382	সুজান_তামিম	Suzanne Tamim	biography (people)	2	biography (people)	1	
+2	1558780	মাত্রাকা	Matraka	biography (people)	2	biography (people)	1	
+3	1112525	মকবুল_হোসেন_(সিলেটের_রাজনীতিবিদ)	Mokbul Hossain (Sylhet politician)	biography (people)	2	biography (people)	1	
+4	354024	ঝাং-স্তোন-র্গ্যা-বো-ব্সোদ-নাম্স-গ্রাগ্স-পা		biography (people)	2	biography (people)	1	
+5	1573322	সারকারিনা_প্রেক্ষাগৃহ		other countries/world geography	fallback:places and geography	culture/arts/film/music/entertainment	0	Kolkata theatre/cinema venue; rule put it in geography
+6	937941	ফুলবাড়ী_ইউনিয়ন,_গোবিন্দগঞ্জ		local geography/places/admin units	fallback:places and geography	local geography/places/admin units	1	
+7	612771	হারং_হুরং	Harong Hurong	local geography/places/admin units	fallback:places and geography	local geography/places/admin units	1	cave in Sylhet
+8	790121	বীর_উত্তম_শহীদ_সামাদ_স্কুল_এন্ড_কলেজ		education	label-15	education	1	
+9	405179	২৯_কার্তিক		events and time periods (no need keyword)	fallback:events and time periods	events and time periods (no need keyword)	1	Bengali calendar day
+10	1143268	যমারি	Yamari	religion	fallback:religion, mythology, fictional characters	religion	1	
+11	1335805	আর্যভট্ট_(দ্ব্যর্থতা_নিরসন)	Aryabhata (disambiguation)	Wikimedia internal (disambiguation and list pages)	1	Wikimedia internal (disambiguation and list pages)	1	
+12	1425527	রেলওয়ে_স্পোর্টস_প্রমোশন_বোর্ড	Railways Sports Promotion Board	sports	3	sports	1	
+13	1480387	নিকারী_গোষ্ঠী	Nekari	organizations (no need keyword)	fallback:organizations	culture/arts/film/music/entertainment	0	ethnic/community group; broad class said organizations
+14	854063	নাটুদহ_ইউনিয়ন	Natudah Union	local geography/places/admin units	fallback:places and geography	local geography/places/admin units	1	
+15	640015	আনন্দলোক	Anandalok	culture/arts/film/music/entertainment	fallback:works (films, books, music, TV, art)	culture/arts/film/music/entertainment	1	
+16	1387667	মঞ্জু_বসু	Manju Basu	biography (people)	2	biography (people)	1	
+17	416131	এমিলি_অসমেন্ট	Emily Osment	biography (people)	2	biography (people)	1	
+18	1085642	এলিজাবেথ_স্মার্টের_অপহরণ	Kidnapping of Elizabeth Smart	culture/arts/film/music/entertainment	fallback:works (films, books, music, TV, art)	events and time periods (no need keyword)	0	kidnapping event; broad class said works
+19	1627867	মাদানি_মসজিদ,_ইসলামাবাদ	Madni Masjid, Islamabad	religion	19	religion	1	
+20	521020	বব_ম্যাসি	Bob Massie	biography (people)	2	biography (people)	1	
+21	1127564	আলেপ্পো_অবরোধ_(১২৬০)	Siege of Aleppo (1260)	events and time periods (no need keyword)	fallback:events and time periods	history	0	siege; rule left it as events
+22	1526637	নাওয়াল_আল-হাওসাওয়ি	Nawal al-Hawsawi	biography (people)	2	biography (people)	1	
+23	1331663	আলি_লুতফি	Ali Lotfi (footballer)	biography (people)	2	biography (people)	1	
+24	37077	পাভারাত্তি	Pavaratty	other countries/world geography	fallback:places and geography	other countries/world geography	1	
+25	1548547	ভারত_কলা_ভবন	Bharat Kala Bhavan	other countries/world geography	fallback:places and geography	culture/arts/film/music/entertainment	0	museum; broad class said places
+26	1520924	বীণা_শেঠ_লস্করি	Bina Sheth Lashkari	biography (people)	2	biography (people)	1	
+27	572947	পরানীতিশাস্ত্র	Metaethics	science	fallback:science, disciplines, concepts	science	1	philosophy; science/disciplines bucket
+28	951039	ত্রিপুরা_উপজাতি_অঞ্চল_স্বায়ত্তশাসিত_জেলা_পরিষদ	Tripura Tribal Areas Autonomous District Council	law/rights	label-14	government/public services	0	autonomous district council; label rule said law
+29	528392	ফাতিহ_(টিভি_ধারাবাহিক)	Fatih (TV series)	culture/arts/film/music/entertainment	fallback:works (films, books, music, TV, art)	culture/arts/film/music/entertainment	1	
+30	1562188	রিপাবলিকান_ইউনিটি_কোয়ালিশন	Republican Unity Coalition	organizations (no need keyword)	fallback:organizations	government/public services	0	political coalition
+31	1178416	জীবাশ্ম_বংশাণুবিজ্ঞান	Paleogenetics	science	17	science	1	
+32	1664879	নো_মোর_সাইলেন্স		other/unclear	none	law/rights	0	online campaign against harassment of women
+33	1420057	নবীন_সাইনি	Naveen Saini	biography (people)	2	biography (people)	1	
+34	1044134	শাম্মাইয়া_মাদ্রাসা	Shamma'iya Madrasa	other countries/world geography	fallback:places and geography	religion	0	madrasa; broad class said places
+35	26302	গোয়াসাফাত	Goasafat	local geography/places/admin units	fallback:places and geography	local geography/places/admin units	1	
+36	980958	বাংলা_কিচ্ছা	Bengali Kissa	science	fallback:science, disciplines, concepts	culture/arts/film/music/entertainment	0	Bengali folk tale genre; broad class said science
+37	738496	মৌমিতা_তাশরিন_নদী		biography (people)	2	biography (people)	1	
+38	1099601	অগ্নীশ্বর	Agnishwar	culture/arts/film/music/entertainment	label-22	culture/arts/film/music/entertainment	1	
+39	983626	টিকাদান	Vaccination	health/medicine	7	health/medicine	1	
+40	971963	পীড়ন–বিকৃতি_বক্ররেখা	Stress–strain curve	other/unclear	none	science	0	engineering curve
+41	845774	জনি_জনি_ইয়েস_পাপা	Johnny Johnny Yes Papa	events and time periods (no need keyword)	fallback:events and time periods	culture/arts/film/music/entertainment	0	nursery rhyme; broad class said events
+42	1496910	ভেঙ্কি_আটলুরি	Venky Atluri	biography (people)	2	biography (people)	1	
+43	1592610	হান্টার_চার্চ		biography (people)	2	biography (people)	1	
+44	1478544	এসপি_ফ্যালকনস	SP Falcons	sports	3	sports	1	
+45	998248	আর_এন_সিং	R. N. Singh	biography (people)	2	biography (people)	1	
+46	920660	ডগলাস_হন্ডো	Douglas Hondo	biography (people)	2	biography (people)	1	
+47	914242	২০১৯_কুল্লু_বাস_দূর্ঘটনা		events and time periods (no need keyword)	fallback:events and time periods	environment/weather/disasters	0	bus accident; rule left it as events
+48	17022	বাংলাদেশ_ইসলামী_ছাত্রশিবির	Bangladesh Islami Chhatra Shibir	religion	19	government/public services	0	student political organization; title keyword said religion
+49	577936	২০১৭_ফিফা_কনফেডারেশন্স_কাপ_গ্রুপ_এ	2017 FIFA Confederations Cup Group A	sports	3	sports	1	
+50	1354161	আয়োডিন_মনোব্রোমাইড	Iodine monobromide	science	fallback:materials, chemicals, substances	science	1	
+51	1483348	গ্রেট_ব্রিটেনের_সাধারণ_নির্বাচন,_১৭৬৮	1768 British general election	government/public services	16	government/public services	1	
+52	1617968	ডায়ানা_আইটবারগার	Dajana Eitberger	biography (people)	2	biography (people)	1	
+53	748301	কাশীনগর_রেলওয়ে_স্টেশন	Kashinagar railway station	local geography/places/admin units	fallback:places and geography	local geography/places/admin units	1	
+54	883889	মাদার_বখশ	Madar Bux	biography (people)	2	biography (people)	1	
+55	1519877	সীমা_দ্বিবেদী	Seema Dwivedi	biography (people)	2	biography (people)	1	
+56	1599823	এলিজাবেথ_ডাববার্ন	Elizabeth Dawbarn	biography (people)	2	biography (people)	1	
+57	404604	৫_বৈশাখ		events and time periods (no need keyword)	fallback:events and time periods	events and time periods (no need keyword)	1	Bengali calendar day
+58	1153273	উর্বশী_(দ্ব্যর্থতা_নিরসন)	Urvashi (disambiguation)	Wikimedia internal (disambiguation and list pages)	1	Wikimedia internal (disambiguation and list pages)	1	
+59	1495946	জান্দারলি_খলিল_পাশা	Çandarlı Halil Pasha the Younger	biography (people)	2	biography (people)	1	
+60	400121	মাখনা	Euryale ferox	science	fallback:animals and other organisms (taxa)	food/nutrition	0	makhana, edible seed; taxon fallback said science
+61	70998	এম্পায়ার_(সাময়িকী)	Empire (magazine)	culture/arts/film/music/entertainment	fallback:works (films, books, music, TV, art)	culture/arts/film/music/entertainment	1	
+62	692106	ফুলতলা_ইউনিয়ন		Wikimedia internal (disambiguation and list pages)	1	Wikimedia internal (disambiguation and list pages)	1	
+63	1474633	রবিউল_আলম_রবি		biography (people)	2	biography (people)	1	
+64	989419	রোজে	Rosé (singer)	biography (people)	2	biography (people)	1	
+65	91581	বকখালি	Bakkhali	local geography/places/admin units	fallback:places and geography	local geography/places/admin units	1	
+66	1558152	আন্দ্রেয়াস_শেলদেরুপ	Andreas Schjelderup	biography (people)	2	biography (people)	1	
+67	1327547	লিথুয়ানীয়_নারী_ইউনিয়ন	Lithuanian Women's Union	organizations (no need keyword)	fallback:organizations	law/rights	0	women's union
+68	977364	সায়েন্সওপেন	ScienceOpen	science	label-17	technology	0	academic publishing platform; broad class said taxon
+69	1403386	রেদোয়ান_বাহিনী	Radwan Force	organizations (no need keyword)	fallback:organizations	government/public services	0	military force
+70	1151389	ফাস্ট_এক্স	Fast X	culture/arts/film/music/entertainment	label-22	culture/arts/film/music/entertainment	1	
+71	1106201	জাফর_মুহাম্মদ_খান	Zafar Muhammad Khan	biography (people)	2	biography (people)	1	
+72	425234	সাফওয়ান_ইবনে_উমাইয়া	Safwan ibn Umayya	biography (people)	2	biography (people)	1	
+73	1324989	ইন্‌ছন_নারী_শিল্পীদের_দ্বিবার্ষিকী	Incheon Women Artists' Biennale	events and time periods (no need keyword)	fallback:events and time periods	culture/arts/film/music/entertainment	0	art biennale
+74	968920	বীরকেদার_ইউনিয়ন		local geography/places/admin units	fallback:places and geography	local geography/places/admin units	1	
+75	1435813	সোফাই_স্টেডিয়াম	SoFi Stadium	sports	3	sports	1	
+76	910724	হর্নসি_কলেজ_অব_আর্ট	Hornsey College of Art	education	15	education	1	
+77	280420	মান্দারিন_হাঁস	Mandarin duck	science	fallback:animals and other organisms (taxa)	science	1	
+78	974975	বায়ুগতিবিজ্ঞান	Aerodynamics	science	17	science	1	
+79	1539550	ডিন_জ্যাগার	Dean Jagger	biography (people)	2	biography (people)	1	
+80	1183678	বৃহদীশ্বর_মন্দির,_তাঞ্জাবুর	Brihadisvara Temple	religion	19	religion	1	
+81	1429772	মানব_ডেকা	Manab Deka	biography (people)	2	biography (people)	1	
+82	1630453	২৩_জমাদিউল_আউয়াল		events and time periods (no need keyword)	fallback:events and time periods	events and time periods (no need keyword)	1	Islamic calendar day
+83	1013294	সাম্য_ধ্রুবক	Equilibrium constant	religion	label-19	science	0	chemistry; class label said religion
+84	1017176	রামরাও_নারায়ণরাও_যাদব	Ramrao Narayanrao Yadav	biography (people)	2	biography (people)	1	
+85	1413102	বিশ্ব_একাদশ_(ক্রিকেট)	World XI (cricket)	Wikimedia internal (disambiguation and list pages)	1	Wikimedia internal (disambiguation and list pages)	1	
+86	979711	আলাদীন'স_পার্ক		other/unclear	none	local geography/places/admin units	0	park in Mymensingh
+87	1475048	হুগো_জিন_নামকরণ_কমিটি	HUGO Gene Nomenclature Committee	organizations (no need keyword)	fallback:organizations	science	0	gene nomenclature committee
+88	1170852	হুইস্পার_অব_দ্য_হার্ট	Whisper of the Heart	culture/arts/film/music/entertainment	label-22	culture/arts/film/music/entertainment	1	
+89	1625374	জিনা_কোলাটা	Gina Kolata	biography (people)	2	biography (people)	1	
+90	922949	ক্যুরি_তাপমাত্রা	Curie temperature	other/unclear	none	science	0	
+91	597434	খান_জাহান_আলী_বিমানবন্দর	Khan Jahan Ali Airport	events and time periods (no need keyword)	fallback:events and time periods	local geography/places/admin units	0	airport; broad class said events
+92	1478148	আবদুল্লাহ_বিন_জায়েদ_আল_নাহিয়ান	Abdullah bin Zayed Al Nahyan	biography (people)	2	biography (people)	1	
+93	784376	দিনা_জামান	Dina Zaman	biography (people)	2	biography (people)	1	
+94	1124252	আমেরিকান_মার্কেট	American Market	events and time periods (no need keyword)	fallback:events and time periods	economy/work/business	0	market; broad class said events
+95	4467	পিটি-৬	Nanchang CJ-6	culture/arts/film/music/entertainment	fallback:works (films, books, music, TV, art)	technology	0	aircraft; broad class said works
+96	1517628	সুসান_এন_হারম্যান	Susan N. Herman	biography (people)	2	biography (people)	1	
+97	1105463	স্যাটার্নেলিয়া	Saturnalia	religion	label-19	religion	1	
+98	10185	প্রদর্শন_যন্ত্র	Display device	other/unclear	none	technology	0	
+99	287180	শিলাময়_গ্রহ	Terrestrial planet	space/astronomy	label-5	space/astronomy	1	
+100	1055257	রাফায়েল_অ্যাডভান্সড_ডিফেন্স_সিস্টেমস	Rafael Advanced Defense Systems	economy/work/business	label-20	technology	0	defense manufacturer; label said business

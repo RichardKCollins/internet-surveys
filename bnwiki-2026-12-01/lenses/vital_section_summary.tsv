@@ -1,0 +1,40 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Meta vital articles (1000) and expanded vital articles (10000): Bangla coverage and depth by list section
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, about 2:50 PM CT (America/Chicago, UTC-6)
+# source: https://meta.wikimedia.org/wiki/Wikipedia:Vital_articles and Level 4 expanded lists; Wikidata sitelinks; bn and en API page info
+# dump: Bangla Wikipedia dump 20261201, https://dumps.wikimedia.org/bnwiki/20261201/ (latest on December 29, 2026)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read with split on tab or csv quoting=QUOTE_NONE, not the default csv reader
+# columns: list, section, items, bn_present, bn_missing, bn_median_bytes, en_median_bytes, median_bn_en_ratio, bn_under_2000B, bn_under_10000B, peer_sitelinks, missing_examples
+# the vital lists are one lens made mostly by English Wikipedia editors; coverage against them is not a score of worth
+# rows: 25
+list	section	items	bn_present	bn_missing	bn_median_bytes	en_median_bytes	median_bn_en_ratio	bn_under_2000B	bn_under_10000B	peer_sitelinks	missing_examples
+vital1000	Biography	204	204	0	22991.0	118767.5	0.221	0	46	hi=183 id=204 ur=203 pa=201 mr=193 te=155 ta=204	
+vital1000	Philosophy	13	13	0	13857	169309	0.105	0	3	hi=12 id=13 ur=13 pa=13 mr=9 te=9 ta=13	
+vital1000	Religion	22	22	0	64806.0	181553.5	0.3	0	4	hi=22 id=21 ur=22 pa=20 mr=19 te=18 ta=22	
+vital1000	Social sciences	77	77	0	20586	128548	0.15	0	15	hi=76 id=77 ur=77 pa=76 mr=67 te=63 ta=77	
+vital1000	Language and literature	46	46	0	24682.5	108796.0	0.25	0	10	hi=44 id=45 ur=46 pa=46 mr=37 te=41 ta=45	
+vital1000	Measurements	12	12	0	10594.5	42348.5	0.168	0	5	hi=12 id=12 ur=12 pa=12 mr=10 te=12 ta=12	
+vital1000	Science	258	258	0	21227.0	105971.5	0.261	1	58	hi=255 id=256 ur=254 pa=255 mr=210 te=228 ta=257	
+vital1000	Food and agriculture	34	34	0	13875.0	87962.5	0.173	0	12	hi=33 id=34 ur=33 pa=31 mr=27 te=32 ta=34	
+vital1000	Technology	67	67	0	19537	86682	0.257	0	15	hi=67 id=67 ur=67 pa=67 mr=60 te=58 ta=67	
+vital1000	Arts and recreation	75	75	0	16975	98283	0.206	0	25	hi=70 id=75 ur=74 pa=74 mr=53 te=68 ta=75	
+vital1000	History	46	46	0	25280.0	166560.5	0.155	0	9	hi=46 id=46 ur=46 pa=45 mr=38 te=36 ta=46	
+vital1000	Geography	146	146	0	46880.5	210780.0	0.232	0	10	hi=145 id=146 ur=146 pa=146 mr=145 te=138 ta=146	
+vital1000	ALL	1000	1000	0	24723.0	118981.5	0.22	1	212	hi=965 id=996 ur=993 pa=986 mr=868 te=858 ta=998	
+expanded10000	Anthropology, psychology and everyday life	138	100	38	12454.0	81654.0	0.152	1	40	hi=123 id=133 ur=103 pa=87 mr=43 te=46 ta=113	linguistic anthropology; people; ethnology; Bantu people; Basques; Germanic people; Cherokee; Inuit; Maasai; Slavs; Austronesian peoples; Creole; Proto-Indo-Europeans; personality psychology; psychotherapy
+expanded10000	Arts	974	601	373	12895	82502	0.186	7	229	hi=631 id=880 ur=565 pa=490 mr=370 te=729 ta=612	Byzantine art; Carolingian Renaissance; Celtic art; Etruscan art; Miniature (illuminated manuscript); Ottonian art; Stained glass; Classicism; Düsseldorf school of painting; Dutch Golden Age painting; Empire style; Mannerism; Romanesque art; Rococo; Art Nouveau
+expanded10000	Biology and health sciences	1092	716	376	14716.5	66159.0	0.252	6	252	hi=808 id=1054 ur=601 pa=435 mr=400 te=519 ta=844	Apatosaurus; Brachiosaurus; Triceratops; Velociraptor; Systematics; Symbiosis; Competition (biology); Predation; Habitat; Invasive species; Ecological niche; Extremophile; Trophic level; Tropical forest; Phylogenetics
+expanded10000	Geography	1000	875	125	18654	116602	0.204	10	217	hi=922 id=965 ur=879 pa=759 mr=776 te=529 ta=910	Globe; Reference ellipsoid; Cardinal direction; Celebes Sea; Flores Sea; Molucca Sea; Sulu Sea; Amundsen Sea; Great Australian Bight; Strait of Otranto; Skagerrak; Tsugaru Strait; Øresund; Kasai River; Benue River
+expanded10000	History	802	506	296	20699.0	123601.0	0.196	2	126	hi=655 id=755 ur=509 pa=271 mr=220 te=165 ta=486	Estates of the realm; Nobility; Graf; Tithe; Archaeogenetics; Diplomatics; Coat of arms; Numismatics; Palaeography; Philately; History of economic thought; History of psychology; History of architecture; Legal history; Jewish history
+expanded10000	Mathematics	300	197	103	9715	50403	0.201	7	103	hi=233 id=268 ur=157 pa=108 mr=79 te=56 ta=188	Hilbert's problems; Associative property; Distributive property; Axiom of choice; Cantor's theorem; Empty set; Naive set theory; Russell's paradox; Gödel's incompleteness theorems; Propositional calculus; Theory of computation; Algebraic number field; Class field theory; Positional notation; Multiplication table
+expanded10000	People	1943	1306	637	18216.0	93641.5	0.21	3	301	hi=1056 id=1807 ur=1369 pa=1202 mr=948 te=691 ta=1200	Jean-Paul Belmondo; Alain Delon; Fernandel; Louis de Funès; Gérard Philipe; Edmund Kean; Adriano Celentano; Marx Brothers; Armen Dzhigarkhanyan; Yevgeny Leonov; Innokenty Smoktunovsky; Mikhail Ulyanov; Asta Nielsen; Alvin Ailey; Frederick Ashton
+expanded10000	Philosophy and religion	393	318	75	19568.0	88963.5	0.277	4	110	hi=322 id=382 ur=292 pa=231 mr=150 te=124 ta=295	contemporary philosophy; German philosophy; American philosophy; nothing; determinism; occultism; continental philosophy; positivism; structuralism; Thomism; relativism; dualism; inference; philosophical logic; experience
+expanded10000	Physical sciences	1298	1018	280	12489.5	48137.0	0.261	29	429	hi=1186 id=1247 ur=849 pa=622 mr=591 te=594 ta=1027	Laboratory equipment; Observation; Baud; Extinction (astronomy); Magnitude (astronomy); Precession; Absolute magnitude; Photometry (astronomy); Great Observatories program; Herschel Space Observatory; Spitzer Space Telescope; Very Large Telescope; Cerro Tololo Inter-American Observatory; Mauna Kea Observatories; Mount Wilson Observatory
+expanded10000	Society and social sciences	1005	701	304	15257	76462	0.185	5	243	hi=774 id=956 ur=669 pa=549 mr=395 te=321 ta=629	Virtual community; Information science; Professional society; Library science; School library; Library of Ashurbanipal; New York Public Library; National Library of China; National Diet Library; German National Library; Russian State Library; Bibliotheca Alexandrina; National Library of Australia; European Atomic Energy Community; AIESEC
+expanded10000	Technology	1055	706	349	11329.0	60340.5	0.209	8	318	hi=830 id=992 ur=602 pa=492 mr=384 te=452 ta=796	Expert system; Internationalization and localization; Error detection and correction; Search engine (computing); Structured programming; Booting; Dynamic random-access memory; Peripheral; Data storage; Videotape; Data warehouse; Mac OS; OpenVMS; Science studies; Engineering ethics
+expanded10000	ALL	10000	7044	2956	15418.0	77149.0	0.213	82	2368	hi=7540 id=9439 ur=6595 pa=5246 mr=4356 te=4226 ta=7100	linguistic anthropology; people; ethnology; Bantu people; Basques; Germanic people; Cherokee; Inuit; Maasai; Slavs; Austronesian peoples; Creole; Proto-Indo-Europeans; personality psychology; psychotherapy

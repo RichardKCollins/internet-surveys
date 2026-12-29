@@ -1,0 +1,45 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Bangladesh NCTB secondary and higher-secondary subject names checked on Bangla Wikipedia
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, about 2:50 PM CT (America/Chicago, UTC-6)
+# source: subject names from public NCTB textbook lists as summarized at https://syntiqco.com/syllabus and https://educationbd.org/nctb-book-download/ (secondary sources; official NCTB pages list textbooks by year); bn and en API
+# dump: Bangla Wikipedia dump 20261201, https://dumps.wikimedia.org/bnwiki/20261201/ (latest on December 29, 2026)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read with split on tab or csv quoting=QUOTE_NONE, not the default csv reader
+# columns: subject_en, bn_title_checked, need_area, bn_status, bn_page_title, bn_length_bytes, wikibase_item, enwiki_title, en_length_bytes, bn_en_length_ratio
+# subject-level only; chapter topics were not checked
+# rows: 30
+subject_en	bn_title_checked	need_area	bn_status	bn_page_title	bn_length_bytes	wikibase_item	enwiki_title	en_length_bytes	bn_en_length_ratio
+Bangla literature	বাংলা সাহিত্য	culture/arts/film/music/entertainment	present	বাংলা_সাহিত্য	130838	Q1144248	Bengali_literature	27605	4.74
+Bangla grammar	বাংলা ব্যাকরণ	education	present	বাংলা_ব্যাকরণ	105627	Q1092284	Bengali_grammar	81553	1.30
+English language	ইংরেজি ভাষা	education	present	ইংরেজি_ভাষা	20638	Q1860	English_language	212436	0.10
+Mathematics	গণিত	mathematics	present	গণিত	57904	Q395	Mathematics	173105	0.33
+Higher mathematics	উচ্চতর গণিত	mathematics	present	উচ্চতর_গণিত	3929	Q4464	Further_Mathematics	10852	0.36
+Information and communication technology	তথ্য ও যোগাযোগ প্রযুক্তি	technology	present	তথ্য_ও_যোগাযোগ_প্রযুক্তি	11819	Q5268834	Information_and_communications_technology	62186	0.19
+Science	বিজ্ঞান	science	present	বিজ্ঞান	191293	Q336	Science	171834	1.11
+Physics	পদার্থবিজ্ঞান	science	present	পদার্থবিজ্ঞান	60749	Q413	Physics	90440	0.67
+Chemistry	রসায়ন	science	present	রসায়ন	39245	Q2329	Chemistry	89694	0.44
+Biology	জীববিজ্ঞান	science	present	জীববিজ্ঞান	52834	Q420	Biology	49639	1.06
+Geography and environment	ভূগোল	environment/weather/disasters	present	ভূগোল	88647	Q1071	Geography	87363	1.01
+Agriculture studies	কৃষি	agriculture/fisheries	redirect	কৃষিকাজ	258961	Q11451	Agriculture	207943	1.25
+Bangladesh and global studies	বাংলাদেশ ও বিশ্বপরিচয়	other countries/world affairs	missing	বাংলাদেশ_ও_বিশ্বপরিচয়					
+Civics and citizenship	পৌরনীতি	government/public services	present	পৌরনীতি	3278	Q837313	Civics	35947	0.09
+Economics	অর্থনীতি	economy/work/business	present	অর্থনীতি	56702	Q159810	Economy	35841	1.58
+Accounting	হিসাববিজ্ঞান	economy/work/business	present	হিসাববিজ্ঞান	21100	Q4116214	Accounting	52637	0.40
+Business entrepreneurship	ব্যবসায় উদ্যোগ	economy/work/business	present	ব্যবসায়_উদ্যোগ	15390	Q3908516	Entrepreneurship	133234	0.12
+Finance and banking	ব্যাংকিং	economy/work/business	redirect	ব্যাংক	46027	Q22687	Bank	74305	0.62
+History of Bangladesh and world civilization	বাংলাদেশের ইতিহাস	history	present	বাংলাদেশের_ইতিহাস	275934	Q839809	History_of_Bangladesh	193828	1.42
+Home science	গার্হস্থ্য বিজ্ঞান	occupations/skills/work	redirect	গার্হস্থ্য_অর্থনীতি	8815	Q425694	Home_economics	57178	0.15
+Logic	যুক্তিবিদ্যা	science	redirect	যুক্তিবিজ্ঞান	11646	Q8078	Logic	149409	0.08
+Islamic history and culture	ইসলামের ইতিহাস	religion	present	ইসলামের_ইতিহাস	442540	Q642379	History_of_Islam	287627	1.54
+Islam and moral education	ইসলাম	religion	present	ইসলাম	912783	Q432	Islam	285458	3.20
+Hindu religion	হিন্দুধর্ম	religion	present	হিন্দুধর্ম	258165	Q9089	Hinduism	319862	0.81
+Buddhist religion	বৌদ্ধধর্ম	religion	present	বৌদ্ধধর্ম	58946	Q748	Buddhism	303171	0.19
+Christian religion	খ্রিস্টধর্ম	religion	present	খ্রিস্টধর্ম	66694	Q5043	Christianity	337588	0.20
+Statistics	পরিসংখ্যান	mathematics	present	পরিসংখ্যান	14414	Q12483	Statistics	84016	0.17
+Psychology	মনোবিজ্ঞান	science	present	মনোবিজ্ঞান	19887	Q9418	Psychology	261500	0.08
+Sociology	সমাজবিজ্ঞান	science	present	সমাজবিজ্ঞান	17989	Q21201	Sociology	168301	0.11
+Social work	সমাজকর্ম	occupations/skills/work	present	সমাজকর্ম	16065	Q205398	Social_work	122643	0.13

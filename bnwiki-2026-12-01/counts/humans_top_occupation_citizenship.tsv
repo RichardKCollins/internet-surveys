@@ -1,0 +1,53 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Top 20 occupations (P106) and citizenships (P27) of Bangla Wikipedia articles about humans
+# license: CC BY 4.0 (compiled by Grok Bot); Wikidata data CC0
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot
+# created: Tuesday, December 29, 2026, CT
+# source: Wikidata claims for items linked from non-redirect bnwiki articles, dump 20261201
+# encoding: UTF-8
+# delimiter: tab
+# columns: kind, rank, qid, label_en, articles
+# note: humans = 65330 articles whose item has P31 human; 5293 have no occupation; 9446 have no citizenship; a person can have several values
+# rows: 40
+kind	rank	qid	label_en	articles
+occupation	1	Q82955	politician	14771
+occupation	2	Q33999	actor	7252
+occupation	3	Q36180	writer	6590
+occupation	4	Q12299841	cricketer	5929
+occupation	5	Q937857	association football player	4963
+occupation	6	Q10800557	film actor	3277
+occupation	7	Q10798782	television actor	2848
+occupation	8	Q1622272	university teacher	2540
+occupation	9	Q49757	poet	2258
+occupation	10	Q177220	singer	2236
+occupation	11	Q4610556	model	1982
+occupation	12	Q2526255	film director	1963
+occupation	13	Q1930187	journalist	1783
+occupation	14	Q28389	screenwriter	1589
+occupation	15	Q3282637	film producer	1273
+occupation	16	Q2259451	stage actor	1050
+occupation	17	Q40348	lawyer	1021
+occupation	18	Q43845	businessperson	967
+occupation	19	Q169470	physicist	948
+occupation	20	Q4964182	philosopher	929
+citizenship	1	Q668	India	14628
+citizenship	2	Q902	Bangladesh	7260
+citizenship	3	Q30	United States	5901
+citizenship	4	Q129286	British Raj	5418
+citizenship	5	Q145	United Kingdom	4075
+citizenship	6	Q843	Pakistan	3288
+citizenship	7	Q1775277	Dominion of India	2931
+citizenship	8	Q174193	United Kingdom of Great Britain and Ireland	2073
+citizenship	9	Q408	Australia	1578
+citizenship	10	Q142	France	1080
+citizenship	11	Q183	Germany	754
+citizenship	12	Q17	Japan	727
+citizenship	13	Q29	Spain	648
+citizenship	14	Q258	South Africa	642
+citizenship	15	Q16	Canada	630
+citizenship	16	Q664	New Zealand	591
+citizenship	17	Q161885	Kingdom of Great Britain	542
+citizenship	18	Q155	Brazil	514
+citizenship	19	Q38	Italy	481
+citizenship	20	Q15180	Soviet Union	425
