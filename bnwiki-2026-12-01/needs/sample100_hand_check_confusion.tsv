@@ -1,0 +1,38 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Disagreements between rule-based need area and Grok Bot hand check, sample ranks 1 to 100
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, CT (America/Chicago, UTC-6)
+# source: needs/sample100_hand_check.tsv
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs or with csv quoting=QUOTE_NONE
+# 28 disagreements in 24 rule/hand pairs; 72 of 100 agreed. Hand labels are Grok Bot readings, not an independent human audit.
+# columns: rule_need_area, hand_need_area, count, sample_ranks, example_titles, notes
+# rows: 24
+rule_need_area	hand_need_area	count	sample_ranks	example_titles	notes
+events and time periods (no need keyword)	culture/arts/film/music/entertainment	2	41; 73	জনি জনি ইয়েস পাপা (Johnny Johnny Yes Papa) ; ইন্‌ছন নারী শিল্পীদের দ্বিবার্ষিকী (Incheon Women Artists' Biennale)	nursery rhyme; broad class said events | art biennale
+organizations (no need keyword)	government/public services	2	30; 69	রিপাবলিকান ইউনিটি কোয়ালিশন (Republican Unity Coalition) ; রেদোয়ান বাহিনী (Radwan Force)	political coalition | military force
+other countries/world geography	culture/arts/film/music/entertainment	2	5; 25	সারকারিনা প্রেক্ষাগৃহ ; ভারত কলা ভবন (Bharat Kala Bhavan)	Kolkata theatre/cinema venue; rule put it in geography | museum; broad class said places
+other/unclear	science	2	40; 90	পীড়ন–বিকৃতি বক্ররেখা (Stress–strain curve) ; ক্যুরি তাপমাত্রা (Curie temperature)	engineering curve
+culture/arts/film/music/entertainment	events and time periods (no need keyword)	1	18	এলিজাবেথ স্মার্টের অপহরণ (Kidnapping of Elizabeth Smart)	kidnapping event; broad class said works
+culture/arts/film/music/entertainment	technology	1	95	পিটি-৬ (Nanchang CJ-6)	aircraft; broad class said works
+economy/work/business	technology	1	100	রাফায়েল অ্যাডভান্সড ডিফেন্স সিস্টেমস (Rafael Advanced Defense Systems)	defense manufacturer; label said business
+events and time periods (no need keyword)	economy/work/business	1	94	আমেরিকান মার্কেট (American Market)	market; broad class said events
+events and time periods (no need keyword)	environment/weather/disasters	1	47	২০১৯ কুল্লু বাস দূর্ঘটনা	bus accident; rule left it as events
+events and time periods (no need keyword)	history	1	21	আলেপ্পো অবরোধ (১২৬০) (Siege of Aleppo (1260))	siege; rule left it as events
+events and time periods (no need keyword)	local geography/places/admin units	1	91	খান জাহান আলী বিমানবন্দর (Khan Jahan Ali Airport)	airport; broad class said events
+law/rights	government/public services	1	28	ত্রিপুরা উপজাতি অঞ্চল স্বায়ত্তশাসিত জেলা পরিষদ (Tripura Tribal Areas Autonomous District Council)	autonomous district council; label rule said law
+organizations (no need keyword)	culture/arts/film/music/entertainment	1	13	নিকারী গোষ্ঠী (Nekari)	ethnic/community group; broad class said organizations
+organizations (no need keyword)	law/rights	1	67	লিথুয়ানীয় নারী ইউনিয়ন (Lithuanian Women's Union)	women's union
+organizations (no need keyword)	science	1	87	হুগো জিন নামকরণ কমিটি (HUGO Gene Nomenclature Committee)	gene nomenclature committee
+other countries/world geography	religion	1	34	শাম্মাইয়া মাদ্রাসা (Shamma'iya Madrasa)	madrasa; broad class said places
+other/unclear	law/rights	1	32	নো মোর সাইলেন্স	online campaign against harassment of women
+other/unclear	local geography/places/admin units	1	86	আলাদীন'স পার্ক	park in Mymensingh
+other/unclear	technology	1	98	প্রদর্শন যন্ত্র (Display device)	
+religion	government/public services	1	48	বাংলাদেশ ইসলামী ছাত্রশিবির (Bangladesh Islami Chhatra Shibir)	student political organization; title keyword said religion
+religion	science	1	83	সাম্য ধ্রুবক (Equilibrium constant)	chemistry; class label said religion
+science	culture/arts/film/music/entertainment	1	36	বাংলা কিচ্ছা (Bengali Kissa)	Bengali folk tale genre; broad class said science
+science	food/nutrition	1	60	মাখনা (Euryale ferox)	makhana, edible seed; taxon fallback said science
+science	technology	1	68	সায়েন্সওপেন (ScienceOpen)	academic publishing platform; broad class said taxon

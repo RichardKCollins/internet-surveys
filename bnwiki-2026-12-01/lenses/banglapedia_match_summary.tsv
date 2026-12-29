@@ -1,0 +1,29 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Banglapedia match floors, original and normalized
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, CT (America/Chicago, UTC-6)
+# source: lenses/banglapedia_bn_title_match.tsv and lenses/banglapedia_bn_title_match_normalized.tsv
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs or with csv quoting=QUOTE_NONE
+# all counts are lower bounds on how many Banglapedia entries have a Bangla Wikipedia article
+# columns: pass, measure, count, banglapedia_titles, pct
+# rows: 15
+pass	measure	count	banglapedia_titles	pct
+original	title matches, counting redirect titles and disambiguation pages	4117	6769	60.82
+original	direct article pages, including 55 disambiguation pages	3025	6769	
+original	redirect titles	1092	6769	
+original	direct article pages that are disambiguation pages	55	6769	
+original	redirect titles that lead to an article	1052	6769	
+original	redirect titles that lead to a disambiguation page	40	6769	
+original	article pages or redirects to articles, excluding disambiguation	4022	6769	59.42
+original	no title match	2652	6769	
+normalized	title matches, counting redirect titles and disambiguation pages	4131	6769	61.03
+normalized	direct article pages, excluding disambiguation pages	2978	6769	
+normalized	direct disambiguation pages	55	6769	
+normalized	redirect titles that lead to an article	1058	6769	
+normalized	redirect titles that lead to a disambiguation page	40	6769	
+normalized	article pages or redirects to articles, excluding disambiguation	4036	6769	59.62
+normalized	no title match	2638	6769	

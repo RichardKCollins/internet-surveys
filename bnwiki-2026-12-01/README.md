@@ -61,3 +61,10 @@ Lenses are kept side by side and are not combined into one score. The Meta vital
 3. needs/ — rules, sample classification, hand check, practical topic list.
 4. lenses/ — pageviews top 300, demand vs supply, vital lists, NCTB subjects, Banglapedia title matches.
 5. scripts/ — small scripts, parameterized by host or wiki where they call an API.
+
+## Follow-up, December 29, 2026, about 3:00 PM CT
+
+1. needs/sample100_hand_check_confusion.tsv: the 28 disagreements in the 72/100 hand check, grouped by rule category and hand category, with example titles.
+2. needs/sample100_hand_check_agreement_by_category.tsv: agreement by hand category and by rule category.
+3. lenses/banglapedia_bn_title_match_normalized.tsv: per-title original and normalized Banglapedia matches, with redirects followed.
+4. lenses/banglapedia_match_summary.tsv: match floors. Original floor 4,117 of 6,769 counts redirect titles and disambiguation pages. Excluding disambiguation pages, the original floor is 4,022. The normalized pass finds 4,036 articles or redirects to articles. All of these are lower bounds.

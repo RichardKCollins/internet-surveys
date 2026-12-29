@@ -1,0 +1,50 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Hand-check agreement by need category, sample ranks 1 to 100
+# license: CC BY 4.0 (data compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026, CT (America/Chicago, UTC-6)
+# source: needs/sample100_hand_check.tsv
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs or with csv quoting=QUOTE_NONE
+# basis hand category: rows whose hand label is this category; basis rule category: rows the rules assigned to this category
+# columns: basis, need_area, agreed, rows, agreement_pct
+# rows: 36
+basis	need_area	agreed	rows	agreement_pct
+hand category	biography (people)	33	33	100
+hand category	culture/arts/film/music/entertainment	6	12	50
+hand category	local geography/places/admin units	7	9	78
+hand category	science	5	9	56
+hand category	religion	4	5	80
+hand category	government/public services	1	5	20
+hand category	events and time periods (no need keyword)	3	4	75
+hand category	Wikimedia internal (disambiguation and list pages)	4	4	100
+hand category	sports	4	4	100
+hand category	technology	0	4	0
+hand category	education	2	2	100
+hand category	law/rights	0	2	0
+hand category	history	0	1	0
+hand category	other countries/world geography	1	1	100
+hand category	health/medicine	1	1	100
+hand category	environment/weather/disasters	0	1	0
+hand category	food/nutrition	0	1	0
+hand category	economy/work/business	0	1	0
+hand category	space/astronomy	1	1	100
+rule category	biography (people)	33	33	100
+rule category	events and time periods (no need keyword)	3	9	33
+rule category	culture/arts/film/music/entertainment	6	8	75
+rule category	science	5	8	62
+rule category	local geography/places/admin units	7	7	100
+rule category	religion	4	6	67
+rule category	organizations (no need keyword)	0	5	0
+rule category	other/unclear	0	5	0
+rule category	other countries/world geography	1	4	25
+rule category	Wikimedia internal (disambiguation and list pages)	4	4	100
+rule category	sports	4	4	100
+rule category	education	2	2	100
+rule category	law/rights	0	1	0
+rule category	health/medicine	1	1	100
+rule category	government/public services	1	1	100
+rule category	space/astronomy	1	1	100
+rule category	economy/work/business	0	1	0
