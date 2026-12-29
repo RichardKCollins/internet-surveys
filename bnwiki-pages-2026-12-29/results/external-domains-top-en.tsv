@@ -1,0 +1,75 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Top external link domains (from the first 15 domains recorded per page), en
+# source: joined per-page files in browser/, html/, and diagnostics/ of this folder
+# method: scripts/summarize_pages.py; issue flags are 1/0 per page; shares are pages with the flag divided by pages measured; paired = the 878 Bangla pages that have an English counterpart
+# license: CC BY 4.0 (measurements compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026 (America/Chicago, CT, UTC-6)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs, or with Python csv quoting=csv.QUOTE_NONE
+# external_domain_list keeps only the 15 most frequent domains per page, so counts are slightly low for rare domains
+# columns: domain, links_in_top15_lists, pages_in_top15_lists
+# rows: 60
+domain	links_in_top15_lists	pages_in_top15_lists
+web.archive.org	12095	653
+en.wikipedia.org	363	259
+books.google.com	1433	205
+doi.org	2473	200
+www.wikidata.org	348	199
+search.worldcat.org	932	193
+www.jstor.org	370	145
+archive.org	693	137
+commons.wikimedia.org	161	133
+geohack.toolforge.org	186	114
+www.google.com	409	98
+scholar.google.com	101	93
+api.semanticscholar.org	505	81
+timesofindia.indiatimes.com	199	75
+pubmed.ncbi.nlm.nih.gov	1019	72
+viaf.org	75	66
+www.nytimes.com	287	64
+www.theguardian.com	296	58
+www.ncbi.nlm.nih.gov	888	58
+www.youtube.com	130	57
+scixplorer.org	465	57
+www.bbc.co.uk	348	50
+en.wiktionary.org	147	50
+id.loc.gov	49	47
+www.thedailystar.net	158	42
+www.bbc.com	188	41
+isni.org	41	41
+www.imdb.com	54	40
+d-nb.info	41	40
+www.thehindu.com	73	39
+www.cricinfo.com	339	34
+indianexpress.com	63	34
+news.bbc.co.uk	135	30
+id.oclc.org	29	28
+variety.com	149	26
+www.britannica.com	50	25
+ghostarchive.org	71	24
+www.hindustantimes.com	56	24
+www.espncricinfo.com	90	24
+en.wikisource.org	42	24
+www.indiatoday.in	53	23
+en.banglapedia.org	25	21
+hdl.handle.net	58	21
+www.independent.co.uk	63	20
+id.worldcat.org	20	20
+www.reuters.com	100	20
+www.nli.org.il	20	20
+www.hollywoodreporter.com	112	19
+www.telegraph.co.uk	92	19
+www.dhakatribune.com	31	18
+www.latimes.com	83	17
+cricketarchive.com	102	17
+deadline.com	139	16
+censusindia.gov.in	38	16
+www.parliament.gov.bd	25	16
+www.worldcat.org	39	15
+upload.wikimedia.org	17	15
+www.censusindia.gov.in	31	14
+openlibrary.org	23	14
+catalogue.bnf.fr	16	14

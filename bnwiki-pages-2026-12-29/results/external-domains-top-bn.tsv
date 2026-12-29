@@ -1,0 +1,75 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Top external link domains (from the first 15 domains recorded per page), bn
+# source: joined per-page files in browser/, html/, and diagnostics/ of this folder
+# method: scripts/summarize_pages.py; issue flags are 1/0 per page; shares are pages with the flag divided by pages measured; paired = the 878 Bangla pages that have an English counterpart
+# license: CC BY 4.0 (measurements compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026 (America/Chicago, CT, UTC-6)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs, or with Python csv quoting=csv.QUOTE_NONE
+# external_domain_list keeps only the 15 most frequent domains per page, so counts are slightly low for rare domains
+# columns: domain, links_in_top15_lists, pages_in_top15_lists
+# rows: 60
+domain	links_in_top15_lists	pages_in_top15_lists
+web.archive.org	2919	653
+bn.wikipedia.org	1008	426
+www.wikidata.org	462	193
+commons.wikimedia.org	141	132
+archive.org	447	116
+books.google.com	438	115
+geohack.toolforge.org	135	115
+search.worldcat.org	205	81
+doi.org	298	70
+www.imdb.com	69	62
+www.worldcat.org	73	59
+timesofindia.indiatimes.com	91	51
+viaf.org	54	50
+www.jstor.org	72	48
+www.espncricinfo.com	176	40
+www.prothomalo.com	65	36
+isni.org	35	35
+www.google.com	59	33
+archive.today	35	32
+www.youtube.com	49	30
+www.bbc.co.uk	49	29
+www.nytimes.com	47	29
+id.loc.gov	29	29
+pubmed.ncbi.nlm.nih.gov	137	29
+www.thedailystar.net	57	29
+scholar.google.com	28	28
+www.bbc.com	55	28
+www.thehindu.com	45	28
+bn.banglapedia.org	28	27
+news.bbc.co.uk	44	25
+bbs.gov.bd	25	25
+www.google.com.bd	50	25
+cricketarchive.com	29	24
+indianexpress.com	31	24
+d-nb.info	22	21
+www.theguardian.com	44	21
+www.worldfootball.net	28	19
+catalogue.bnf.fr	21	19
+www.transfermarkt.com	33	18
+api.semanticscholar.org	58	18
+int.soccerway.com	26	17
+variety.com	38	17
+data.bnf.fr	19	17
+www.ncbi.nlm.nih.gov	92	16
+www.banglatribune.com	18	14
+www.national-football-teams.com	20	14
+www.britannica.com	19	14
+www.webcitation.org	17	13
+twitter.com	15	13
+www.indiatoday.in	15	13
+www.banglanews24.com	15	13
+www.parliament.gov.bd	25	13
+uli.nli.org.il	13	13
+bn.wiktionary.org	19	13
+www.kalerkantho.com	12	12
+www.soccerbase.com	22	12
+www.jugantor.com	14	12
+www.telegraph.co.uk	21	12
+www.anandabazar.com	14	11
+www.olympedia.org	17	11

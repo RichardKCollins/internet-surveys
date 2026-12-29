@@ -1,0 +1,29 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Request hosts, en_desktop_counterparts
+# source: joined per-page files in browser/, html/, and diagnostics/ of this folder
+# method: scripts/summarize_pages.py; issue flags are 1/0 per page; shares are pages with the flag divided by pages measured; paired = the 878 Bangla pages that have an English counterpart
+# license: CC BY 4.0 (measurements compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026 (America/Chicago, CT, UTC-6)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs, or with Python csv quoting=csv.QUOTE_NONE
+# columns: host, requests, pages, encoded_bytes, resource_types
+# rows: 15
+host	requests	pages	encoded_bytes	resource_types
+en.wikipedia.org	29792	878	422369633	Image:17669 Script:7133 Stylesheet:1756 Ping:1466 Other:885 Document:878 XHR:4 Font:1
+thumb.wikimedia.org	3468	784	50199573	Image:3468
+(inline data: or blob:)	2970	878	0	Image:2970
+upload.wikimedia.org	1144	535	6912786	Image:1144
+meta.wikimedia.org	568	568	34963475	Script:568
+maps.wikimedia.org	61	59	1249346	Image:61
+commons.wikimedia.org	4	2	69754	Script:2 Stylesheet:2
+www.mediawiki.org	3	3	12801	Script:3
+measure-drmrs.wikimedia.org	2	1	1707	Fetch:2
+measure-codfw.wikimedia.org	2	1	1705	Fetch:2
+measure-eqiad.wikimedia.org	2	1	1705	Fetch:2
+measure-magru.wikimedia.org	2	1	1705	Fetch:2
+measure-esams.wikimedia.org	2	1	1707	Fetch:2
+measure-eqsin.wikimedia.org	2	1	853	Fetch:2
+measure-ulsfo.wikimedia.org	2	1	1705	Fetch:2

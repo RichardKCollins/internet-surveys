@@ -1,0 +1,20 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Request hosts, bn_desktop_1000
+# source: joined per-page files in browser/, html/, and diagnostics/ of this folder
+# method: scripts/summarize_pages.py; issue flags are 1/0 per page; shares are pages with the flag divided by pages measured; paired = the 878 Bangla pages that have an English counterpart
+# license: CC BY 4.0 (measurements compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026 (America/Chicago, CT, UTC-6)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs, or with Python csv quoting=csv.QUOTE_NONE
+# columns: host, requests, pages, encoded_bytes, resource_types
+# rows: 6
+host	requests	pages	encoded_bytes	resource_types
+bn.wikipedia.org	32429	1000	410503330	Image:20375 Script:7986 Stylesheet:2000 Other:1001 Document:1000 Ping:64 XHR:2 Font:1
+thumb.wikimedia.org	4686	1000	50808958	Image:4686
+(inline data: or blob:)	3360	1000	0	Image:3359 Script:1
+upload.wikimedia.org	598	347	24784478	Image:598
+meta.wikimedia.org	135	135	1664388	Script:135
+maps.wikimedia.org	62	62	1158681	Image:62

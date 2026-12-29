@@ -1,0 +1,27 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Wikipedia Linter error categories, bn
+# source: joined per-page files in browser/, html/, and diagnostics/ of this folder
+# method: scripts/summarize_pages.py; issue flags are 1/0 per page; shares are pages with the flag divided by pages measured; paired = the 878 Bangla pages that have an English counterpart
+# license: CC BY 4.0 (measurements compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026 (America/Chicago, CT, UTC-6)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs, or with Python csv quoting=csv.QUOTE_NONE
+# columns: lint_category, errors, pages, pages_measured
+# rows: 13
+lint_category	errors	pages	pages_measured
+night-mode-unaware-background-color	910	504	1000
+duplicate-ids	166	81	1000
+missing-end-tag	73	37	1000
+stripped-tag	12	11	1000
+bogus-image-options	11	9	1000
+obsolete-tag	17	9	1000
+misc-tidy-replacement-issues	6	6	1000
+misnested-tag	3	3	1000
+html5-misnesting	2	2	1000
+wikilink-in-extlink	2	2	1000
+tidy-whitespace-bug	1	1	1000
+deletable-table-tag	1	1	1000
+ANY	1204	570	1000

@@ -1,0 +1,892 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Per-page issue flags, en_counterparts
+# source: joined per-page files in browser/, html/, and diagnostics/ of this folder
+# method: scripts/summarize_pages.py; issue flags are 1/0 per page; shares are pages with the flag divided by pages measured; paired = the 878 Bangla pages that have an English counterpart
+# license: CC BY 4.0 (measurements compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026 (America/Chicago, CT, UTC-6)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs, or with Python csv quoting=csv.QUOTE_NONE
+# columns: sample_rank, title, url, image_missing_alt, no_content_image, red_links, red_links_10_or_more, red_category_link, no_references, cite_error_visible, cs1_citation_error_visible, cs1_maintenance_visible, dead_external_link_category, permanently_dead_external_link_category, http_external_link, no_external_links, english_external_links_category, web_archive_template_category, unsourced_category, incomplete_or_stub, maintenance_box, empty_section, no_headings, heading_level_skip, table_without_header, link_with_empty_text, deprecated_tags, obsolete_presentational_attrs, duplicate_ids_lint, lint_errors_any, lint_night_mode_background, lint_missing_end_tag, inline_style_attributes, inline_scripts_present, autologin_pixel_in_noscript, replacement_or_mojibake, body_latin_share_over_10pct, english_text_category, no_interlanguage_links, console_warning_deprecated_module, console_error, http_404_response, failed_requests, third_party_host, non_wikimedia_host_incl_mediawiki_org
+# rows: 878
+sample_rank	title	url	image_missing_alt	no_content_image	red_links	red_links_10_or_more	red_category_link	no_references	cite_error_visible	cs1_citation_error_visible	cs1_maintenance_visible	dead_external_link_category	permanently_dead_external_link_category	http_external_link	no_external_links	english_external_links_category	web_archive_template_category	unsourced_category	incomplete_or_stub	maintenance_box	empty_section	no_headings	heading_level_skip	table_without_header	link_with_empty_text	deprecated_tags	obsolete_presentational_attrs	duplicate_ids_lint	lint_errors_any	lint_night_mode_background	lint_missing_end_tag	inline_style_attributes	inline_scripts_present	autologin_pixel_in_noscript	replacement_or_mojibake	body_latin_share_over_10pct	english_text_category	no_interlanguage_links	console_warning_deprecated_module	console_error	http_404_response	failed_requests	third_party_host	non_wikimedia_host_incl_mediawiki_org
+1	Suzanne Tamim	https://en.wikipedia.org/wiki/Suzanne_Tamim	1	0	0	0	0	0	0	0	1	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+2	Matraka	https://en.wikipedia.org/wiki/Matraka	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+3	Mokbul Hossain (Sylhet politician)	https://en.wikipedia.org/wiki/Mokbul_Hossain_(Sylhet_politician)	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+7	Harong Hurong	https://en.wikipedia.org/wiki/Harong_Hurong	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+10	Yamari	https://en.wikipedia.org/wiki/Yamari	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+11	Aryabhata (disambiguation)	https://en.wikipedia.org/wiki/Aryabhata_(disambiguation)	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+12	Railways Sports Promotion Board	https://en.wikipedia.org/wiki/Railways_Sports_Promotion_Board	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+13	Nekari	https://en.wikipedia.org/wiki/Nekari	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+14	Natudah Union	https://en.wikipedia.org/wiki/Natudah_Union	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+15	Anandalok	https://en.wikipedia.org/wiki/Anandalok	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+16	Manju Basu	https://en.wikipedia.org/wiki/Manju_Basu	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+17	Emily Osment	https://en.wikipedia.org/wiki/Emily_Osment	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+18	Kidnapping of Elizabeth Smart	https://en.wikipedia.org/wiki/Kidnapping_of_Elizabeth_Smart	1	0	0	0	0	0	0	0	1	1	1	1	0	0	1	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+19	Madni Masjid, Islamabad	https://en.wikipedia.org/wiki/Madni_Masjid,_Islamabad	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+20	Bob Massie	https://en.wikipedia.org/wiki/Bob_Massie	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+21	Siege of Aleppo (1260)	https://en.wikipedia.org/wiki/Siege_of_Aleppo_(1260)	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	1	1	0	0	0	0	0	0	0	0
+22	Nawal al-Hawsawi	https://en.wikipedia.org/wiki/Nawal_al-Hawsawi	0	1	0	0	0	0	0	0	0	1	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+23	Ali Lotfi (footballer)	https://en.wikipedia.org/wiki/Ali_Lotfi_(footballer)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+24	Pavaratty	https://en.wikipedia.org/wiki/Pavaratty	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+25	Bharat Kala Bhavan	https://en.wikipedia.org/wiki/Bharat_Kala_Bhavan	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+26	Bina Sheth Lashkari	https://en.wikipedia.org/wiki/Bina_Sheth_Lashkari	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+27	Metaethics	https://en.wikipedia.org/wiki/Metaethics	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+28	Tripura Tribal Areas Autonomous District Council	https://en.wikipedia.org/wiki/Tripura_Tribal_Areas_Autonomous_District_Council	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+29	Fatih (TV series)	https://en.wikipedia.org/wiki/Fatih_(TV_series)	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+30	Republican Unity Coalition	https://en.wikipedia.org/wiki/Republican_Unity_Coalition	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+31	Paleogenetics	https://en.wikipedia.org/wiki/Paleogenetics	1	0	0	0	0	0	0	1	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+33	Naveen Saini	https://en.wikipedia.org/wiki/Naveen_Saini	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+34	Shamma'iya Madrasa	https://en.wikipedia.org/wiki/Shamma%27iya_Madrasa	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+35	Goasafat	https://en.wikipedia.org/wiki/Goasafat	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+36	Bengali Kissa	https://en.wikipedia.org/wiki/Bengali_Kissa	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+38	Agnishwar	https://en.wikipedia.org/wiki/Agnishwar	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+39	Vaccination	https://en.wikipedia.org/wiki/Vaccination	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	1	0
+40	Stress–strain curve	https://en.wikipedia.org/wiki/Stress%E2%80%93strain_curve	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+41	Johnny Johnny Yes Papa	https://en.wikipedia.org/wiki/Johnny_Johnny_Yes_Papa	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+42	Venky Atluri	https://en.wikipedia.org/wiki/Venky_Atluri	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+44	SP Falcons	https://en.wikipedia.org/wiki/SP_Falcons	1	0	1	1	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+45	R. N. Singh	https://en.wikipedia.org/wiki/R._N._Singh	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+46	Douglas Hondo	https://en.wikipedia.org/wiki/Douglas_Hondo	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+48	Bangladesh Islami Chhatra Shibir	https://en.wikipedia.org/wiki/Bangladesh_Islami_Chhatra_Shibir	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+49	2017 FIFA Confederations Cup Group A	https://en.wikipedia.org/wiki/2017_FIFA_Confederations_Cup_Group_A	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+50	Iodine monobromide	https://en.wikipedia.org/wiki/Iodine_monobromide	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+51	1768 British general election	https://en.wikipedia.org/wiki/1768_British_general_election	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+52	Dajana Eitberger	https://en.wikipedia.org/wiki/Dajana_Eitberger	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+53	Kashinagar railway station	https://en.wikipedia.org/wiki/Kashinagar_railway_station	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+54	Madar Bux	https://en.wikipedia.org/wiki/Madar_Bux	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+55	Seema Dwivedi	https://en.wikipedia.org/wiki/Seema_Dwivedi	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+56	Elizabeth Dawbarn	https://en.wikipedia.org/wiki/Elizabeth_Dawbarn	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+58	Urvashi (disambiguation)	https://en.wikipedia.org/wiki/Urvashi_(disambiguation)	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+59	Çandarlı Halil Pasha the Younger	https://en.wikipedia.org/wiki/%C3%87andarl%C4%B1_Halil_Pasha_the_Younger	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+60	Euryale ferox	https://en.wikipedia.org/wiki/Euryale_ferox	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+61	Empire (magazine)	https://en.wikipedia.org/wiki/Empire_(magazine)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+64	Rosé (singer)	https://en.wikipedia.org/wiki/Ros%C3%A9_(singer)	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+65	Bakkhali	https://en.wikipedia.org/wiki/Bakkhali	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+66	Andreas Schjelderup	https://en.wikipedia.org/wiki/Andreas_Schjelderup	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+67	Lithuanian Women's Union	https://en.wikipedia.org/wiki/Lithuanian_Women%27s_Union	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+68	ScienceOpen	https://en.wikipedia.org/wiki/ScienceOpen	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+69	Radwan Force	https://en.wikipedia.org/wiki/Radwan_Force	1	0	1	1	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+70	Fast X	https://en.wikipedia.org/wiki/Fast_X	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+71	Zafar Muhammad Khan	https://en.wikipedia.org/wiki/Zafar_Muhammad_Khan	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+72	Safwan ibn Umayya	https://en.wikipedia.org/wiki/Safwan_ibn_Umayya	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+73	Incheon Women Artists' Biennale	https://en.wikipedia.org/wiki/Incheon_Women_Artists%27_Biennale	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+75	SoFi Stadium	https://en.wikipedia.org/wiki/SoFi_Stadium	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+76	Hornsey College of Art	https://en.wikipedia.org/wiki/Hornsey_College_of_Art	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+77	Mandarin duck	https://en.wikipedia.org/wiki/Mandarin_duck	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+78	Aerodynamics	https://en.wikipedia.org/wiki/Aerodynamics	1	0	0	0	0	0	0	0	1	1	1	1	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+79	Dean Jagger	https://en.wikipedia.org/wiki/Dean_Jagger	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+80	Brihadisvara Temple	https://en.wikipedia.org/wiki/Brihadisvara_Temple	1	0	1	0	0	0	0	0	1	1	1	1	0	0	1	0	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+81	Manab Deka	https://en.wikipedia.org/wiki/Manab_Deka	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+83	Equilibrium constant	https://en.wikipedia.org/wiki/Equilibrium_constant	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+84	Ramrao Narayanrao Yadav	https://en.wikipedia.org/wiki/Ramrao_Narayanrao_Yadav	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+85	World XI (cricket)	https://en.wikipedia.org/wiki/World_XI_(cricket)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+87	HUGO Gene Nomenclature Committee	https://en.wikipedia.org/wiki/HUGO_Gene_Nomenclature_Committee	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+88	Whisper of the Heart	https://en.wikipedia.org/wiki/Whisper_of_the_Heart	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+89	Gina Kolata	https://en.wikipedia.org/wiki/Gina_Kolata	0	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+90	Curie temperature	https://en.wikipedia.org/wiki/Curie_temperature	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+91	Khan Jahan Ali Airport	https://en.wikipedia.org/wiki/Khan_Jahan_Ali_Airport	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+92	Abdullah bin Zayed Al Nahyan	https://en.wikipedia.org/wiki/Abdullah_bin_Zayed_Al_Nahyan	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+93	Dina Zaman	https://en.wikipedia.org/wiki/Dina_Zaman	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+94	American Market	https://en.wikipedia.org/wiki/American_Market	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+95	Nanchang CJ-6	https://en.wikipedia.org/wiki/Nanchang_CJ-6	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	0	1	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+96	Susan N. Herman	https://en.wikipedia.org/wiki/Susan_N._Herman	1	0	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+97	Saturnalia	https://en.wikipedia.org/wiki/Saturnalia	1	0	1	0	0	0	1	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+98	Display device	https://en.wikipedia.org/wiki/Display_device	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+99	Terrestrial planet	https://en.wikipedia.org/wiki/Terrestrial_planet	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+100	Rafael Advanced Defense Systems	https://en.wikipedia.org/wiki/Rafael_Advanced_Defense_Systems	1	0	1	0	0	0	0	0	1	1	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+101	Ring Road (Kathmandu)	https://en.wikipedia.org/wiki/Ring_Road_(Kathmandu)	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+102	Hanbali school	https://en.wikipedia.org/wiki/Hanbali_school	1	0	0	0	0	0	0	0	1	0	0	1	0	0	1	1	0	1	0	0	0	1	0	1	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+103	Adam All	https://en.wikipedia.org/wiki/Adam_All	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+104	Oliver Tree	https://en.wikipedia.org/wiki/Oliver_Tree	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+105	Nakhoda Mosque	https://en.wikipedia.org/wiki/Nakhoda_Mosque	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+106	Anna Ottosson	https://en.wikipedia.org/wiki/Anna_Ottosson	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+107	8th Lok Sabha	https://en.wikipedia.org/wiki/8th_Lok_Sabha	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+108	First Constitutional Era	https://en.wikipedia.org/wiki/First_Constitutional_Era	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+109	Vṛścika	https://en.wikipedia.org/wiki/V%E1%B9%9B%C5%9Bcika	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+110	Satyabrat Kalita	https://en.wikipedia.org/wiki/Satyabrat_Kalita	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+111	Android 15	https://en.wikipedia.org/wiki/Android_15	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+114	Why the Whales Came	https://en.wikipedia.org/wiki/Why_the_Whales_Came	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+115	S. Apoorva	https://en.wikipedia.org/wiki/S._Apoorva	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+116	Brazza's martin	https://en.wikipedia.org/wiki/Brazza%27s_martin	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	1	0	1	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+118	Tajon Buchanan	https://en.wikipedia.org/wiki/Tajon_Buchanan	1	0	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+119	Ovaltine	https://en.wikipedia.org/wiki/Ovaltine	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+120	Blnd Hassan	https://en.wikipedia.org/wiki/Blnd_Hassan	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+121	Acraea terpsicore	https://en.wikipedia.org/wiki/Acraea_terpsicore	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+122	Heath Davis	https://en.wikipedia.org/wiki/Heath_Davis	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+123	Banana leaf platter	https://en.wikipedia.org/wiki/Banana_leaf_platter	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+124	Guy Ritchie	https://en.wikipedia.org/wiki/Guy_Ritchie	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+125	Arjun Chakrabarty	https://en.wikipedia.org/wiki/Arjun_Chakrabarty	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+126	Chaudhary Naseer Ahmed Abbas	https://en.wikipedia.org/wiki/Chaudhary_Naseer_Ahmed_Abbas	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+127	Hino Kumazō	https://en.wikipedia.org/wiki/Hino_Kumaz%C5%8D	0	0	0	0	0	1	0	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+128	Balu River	https://en.wikipedia.org/wiki/Balu_River	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+129	Matt Graham (skier)	https://en.wikipedia.org/wiki/Matt_Graham_(skier)	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+130	Adraskan	https://en.wikipedia.org/wiki/Adraskan	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+131	Jyotish Das	https://en.wikipedia.org/wiki/Jyotish_Das	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+132	Barry Richards	https://en.wikipedia.org/wiki/Barry_Richards	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+134	Madhava (Vishnu)	https://en.wikipedia.org/wiki/Madhava_(Vishnu)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+135	Kuwait's Second Constituency	https://en.wikipedia.org/wiki/Kuwait%27s_Second_Constituency	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+136	Ifrane	https://en.wikipedia.org/wiki/Ifrane	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+137	Obituary (band)	https://en.wikipedia.org/wiki/Obituary_(band)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+138	Barometer	https://en.wikipedia.org/wiki/Barometer	1	0	1	0	0	0	0	1	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+139	Ubuntu Edge	https://en.wikipedia.org/wiki/Ubuntu_Edge	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+141	Al-Hadi	https://en.wikipedia.org/wiki/Al-Hadi	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+142	Sperata seenghala	https://en.wikipedia.org/wiki/Sperata_seenghala	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+143	Nitrous oxide	https://en.wikipedia.org/wiki/Nitrous_oxide	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+144	Purnima Hembram	https://en.wikipedia.org/wiki/Purnima_Hembram	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+145	Vasily Dokuchaev	https://en.wikipedia.org/wiki/Vasily_Dokuchaev	1	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+146	Taijitu	https://en.wikipedia.org/wiki/Taijitu	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+147	Dev Mandir	https://en.wikipedia.org/wiki/Dev_Mandir	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+148	Laxminarayan Sharma	https://en.wikipedia.org/wiki/Laxminarayan_Sharma	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+149	Styrax benzoin	https://en.wikipedia.org/wiki/Styrax_benzoin	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+151	Raghukul Tilak	https://en.wikipedia.org/wiki/Raghukul_Tilak	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+152	Luis Romo	https://en.wikipedia.org/wiki/Luis_Romo	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+153	Thomas Marsland	https://en.wikipedia.org/wiki/Thomas_Marsland	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+154	Diplazium esculentum	https://en.wikipedia.org/wiki/Diplazium_esculentum	1	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+156	Informatics	https://en.wikipedia.org/wiki/Informatics	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+157	Shamshera	https://en.wikipedia.org/wiki/Shamshera	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+158	Literary fiction	https://en.wikipedia.org/wiki/Literary_fiction	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+159	2008 in Bangladesh	https://en.wikipedia.org/wiki/2008_in_Bangladesh	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+160	Quantum computing	https://en.wikipedia.org/wiki/Quantum_computing	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+161	Andria Hayday	https://en.wikipedia.org/wiki/Andria_Hayday	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+162	2017 Champions Trophy	https://en.wikipedia.org/wiki/2017_Champions_Trophy	1	0	1	1	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+163	American Revolutionary War	https://en.wikipedia.org/wiki/American_Revolutionary_War	1	0	1	0	0	0	0	0	0	1	0	1	0	0	1	1	0	0	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+164	St. Marys River (Michigan–Ontario)	https://en.wikipedia.org/wiki/St._Marys_River_(Michigan%E2%80%93Ontario)	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+165	Districts of Afghanistan	https://en.wikipedia.org/wiki/Districts_of_Afghanistan	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	1	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+166	Tridax procumbens	https://en.wikipedia.org/wiki/Tridax_procumbens	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+167	Afghan Independence Day	https://en.wikipedia.org/wiki/Afghan_Independence_Day	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+168	House of Holkar	https://en.wikipedia.org/wiki/House_of_Holkar	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+169	Delhi Defenders	https://en.wikipedia.org/wiki/Delhi_Defenders	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+170	Dera Ismail Khan Division	https://en.wikipedia.org/wiki/Dera_Ismail_Khan_Division	1	0	1	0	0	0	0	1	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+172	Olive barb	https://en.wikipedia.org/wiki/Olive_barb	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+173	Islam in Slovenia	https://en.wikipedia.org/wiki/Islam_in_Slovenia	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	1	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+174	E-commerce in Bangladesh	https://en.wikipedia.org/wiki/E-commerce_in_Bangladesh	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+175	Ahom kingdom	https://en.wikipedia.org/wiki/Ahom_kingdom	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+176	Hooghly Mohsin College	https://en.wikipedia.org/wiki/Hooghly_Mohsin_College	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+177	Inji Aflatoun	https://en.wikipedia.org/wiki/Inji_Aflatoun	1	0	0	0	0	0	0	1	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+178	Mount Brewster (Canada)	https://en.wikipedia.org/wiki/Mount_Brewster_(Canada)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+179	Rachel Hammersley	https://en.wikipedia.org/wiki/Rachel_Hammersley	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+181	Shanxiang Mosque	https://en.wikipedia.org/wiki/Shanxiang_Mosque	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+182	Kusgaon Budruk	https://en.wikipedia.org/wiki/Kusgaon_Budruk	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+183	West Bengal Civil Service	https://en.wikipedia.org/wiki/West_Bengal_Civil_Service	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+184	Nadjim Abdou	https://en.wikipedia.org/wiki/Nadjim_Abdou	1	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+185	Tim Maciejewski	https://en.wikipedia.org/wiki/Tim_Maciejewski	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+186	Homeopathy	https://en.wikipedia.org/wiki/Homeopathy	1	0	1	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+187	Trump Death Clock	https://en.wikipedia.org/wiki/Trump_Death_Clock	1	0	1	0	0	0	0	0	0	1	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+189	Valdemar Poulsen	https://en.wikipedia.org/wiki/Valdemar_Poulsen	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+190	S. I. M. Nurunnabi Khan	https://en.wikipedia.org/wiki/S._I._M._Nurunnabi_Khan	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+191	Child survival revolution	https://en.wikipedia.org/wiki/Child_survival_revolution	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+192	Rabbinic Judaism	https://en.wikipedia.org/wiki/Rabbinic_Judaism	1	0	1	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+193	Srikantabati	https://en.wikipedia.org/wiki/Srikantabati	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+194	Stefan Mitrović (footballer, born 2002)	https://en.wikipedia.org/wiki/Stefan_Mitrovi%C4%87_(footballer,_born_2002)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+195	Port Mathurin	https://en.wikipedia.org/wiki/Port_Mathurin	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+196	Screen Award for Best Female Playback	https://en.wikipedia.org/wiki/Screen_Award_for_Best_Female_Playback	1	0	1	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+197	Afsar Ali Ahmed	https://en.wikipedia.org/wiki/Afsar_Ali_Ahmed	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+198	Maithil cuisine	https://en.wikipedia.org/wiki/Maithil_cuisine	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+199	Rajbari-1	https://en.wikipedia.org/wiki/Rajbari-1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+200	A. Q. M. Mahbub	https://en.wikipedia.org/wiki/A._Q._M._Mahbub	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+201	Google SearchWiki	https://en.wikipedia.org/wiki/Google_SearchWiki	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+202	Capital Governorate (Kuwait)	https://en.wikipedia.org/wiki/Capital_Governorate_(Kuwait)	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+203	Lama (genus)	https://en.wikipedia.org/wiki/Lama_(genus)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+204	New Sensations (studio)	https://en.wikipedia.org/wiki/New_Sensations_(studio)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+205	Asia Aquatics	https://en.wikipedia.org/wiki/Asia_Aquatics	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+206	Steven R. McQueen	https://en.wikipedia.org/wiki/Steven_R._McQueen	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+207	Ministry of Foreign Affairs (Bangladesh)	https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Bangladesh)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+208	Arab Ba'ath Movement	https://en.wikipedia.org/wiki/Arab_Ba%27ath_Movement	1	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+209	Ahmedabad Junction railway station	https://en.wikipedia.org/wiki/Ahmedabad_Junction_railway_station	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+210	Jaydev Unadkat	https://en.wikipedia.org/wiki/Jaydev_Unadkat	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+211	Penny Black	https://en.wikipedia.org/wiki/Penny_Black	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+212	Konyak people	https://en.wikipedia.org/wiki/Konyak_people	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+214	Tuman Bay II	https://en.wikipedia.org/wiki/Tuman_Bay_II	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+215	2025 Copa del Rey final	https://en.wikipedia.org/wiki/2025_Copa_del_Rey_final	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+216	Chekawa Yeshe Dorje	https://en.wikipedia.org/wiki/Chekawa_Yeshe_Dorje	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+217	14th century	https://en.wikipedia.org/wiki/14th_century	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+218	Splintercat	https://en.wikipedia.org/wiki/Splintercat	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+219	Beli Ram Das	https://en.wikipedia.org/wiki/Beli_Ram_Das	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+220	Ward No. 134, Kolkata Municipal Corporation	https://en.wikipedia.org/wiki/Ward_No._134,_Kolkata_Municipal_Corporation	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+221	Kamal Kishore Bhagat	https://en.wikipedia.org/wiki/Kamal_Kishore_Bhagat	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+222	Anna Harrison	https://en.wikipedia.org/wiki/Anna_Harrison	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+224	Madhuri Bhattacharya	https://en.wikipedia.org/wiki/Madhuri_Bhattacharya	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+225	Armpit fetishism	https://en.wikipedia.org/wiki/Armpit_fetishism	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+226	Darul Aman Palace	https://en.wikipedia.org/wiki/Darul_Aman_Palace	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+228	Lok Satta Party	https://en.wikipedia.org/wiki/Lok_Satta_Party	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+229	Nalinaksha Sanyal	https://en.wikipedia.org/wiki/Nalinaksha_Sanyal	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+230	Maharashtrawadi Gomantak Party	https://en.wikipedia.org/wiki/Maharashtrawadi_Gomantak_Party	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+231	Moderna COVID-19 vaccine	https://en.wikipedia.org/wiki/Moderna_COVID-19_vaccine	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+232	Love Crimes of Kabul	https://en.wikipedia.org/wiki/Love_Crimes_of_Kabul	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+233	Matsyendranatha	https://en.wikipedia.org/wiki/Matsyendranatha	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+234	Sport in Afghanistan	https://en.wikipedia.org/wiki/Sport_in_Afghanistan	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+235	Sugathadasa Stadium	https://en.wikipedia.org/wiki/Sugathadasa_Stadium	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+237	Zuhayr bin Abi Sulma	https://en.wikipedia.org/wiki/Zuhayr_bin_Abi_Sulma	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+238	Journal of Human Evolution	https://en.wikipedia.org/wiki/Journal_of_Human_Evolution	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+239	Rachel Oniga	https://en.wikipedia.org/wiki/Rachel_Oniga	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+241	Pablo Sarabia	https://en.wikipedia.org/wiki/Pablo_Sarabia	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+242	Treaty of Paris (1259)	https://en.wikipedia.org/wiki/Treaty_of_Paris_(1259)	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+243	Thigh	https://en.wikipedia.org/wiki/Thigh	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+244	Anna Rajam Malhotra	https://en.wikipedia.org/wiki/Anna_Rajam_Malhotra	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+245	Syangja District	https://en.wikipedia.org/wiki/Syangja_District	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+246	Muslim Brotherhood	https://en.wikipedia.org/wiki/Muslim_Brotherhood	1	0	1	0	0	0	1	0	1	1	1	1	0	0	1	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+247	Balaleet	https://en.wikipedia.org/wiki/Balaleet	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+248	Tasnim Mir	https://en.wikipedia.org/wiki/Tasnim_Mir	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+249	MA Mottalib	https://en.wikipedia.org/wiki/MA_Mottalib	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+250	Tamser Ali	https://en.wikipedia.org/wiki/Tamser_Ali	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+251	Omeprazole	https://en.wikipedia.org/wiki/Omeprazole	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+252	Shawkiy Abu Khalil	https://en.wikipedia.org/wiki/Shawkiy_Abu_Khalil	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	1	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+253	Hajji Muhammad (Golden Horde)	https://en.wikipedia.org/wiki/Hajji_Muhammad_(Golden_Horde)	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+254	Achourya	https://en.wikipedia.org/wiki/Achourya	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+255	Battle of Unaizah (1904)	https://en.wikipedia.org/wiki/Battle_of_Unaizah_(1904)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+256	Naveed Nawaz	https://en.wikipedia.org/wiki/Naveed_Nawaz	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+257	The Agatya	https://en.wikipedia.org/wiki/The_Agatya	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+258	Harpoon	https://en.wikipedia.org/wiki/Harpoon	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+259	Javier Gil (footballer)	https://en.wikipedia.org/wiki/Javier_Gil_(footballer)	0	1	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+260	Uttara Bank PLC.	https://en.wikipedia.org/wiki/Uttara_Bank_PLC.	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+261	Soni Razdan	https://en.wikipedia.org/wiki/Soni_Razdan	1	0	0	0	0	0	0	0	1	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+262	Şeyh Süleyman Mosque	https://en.wikipedia.org/wiki/%C5%9Eeyh_S%C3%BCleyman_Mosque	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+264	Donald Henderson	https://en.wikipedia.org/wiki/Donald_Henderson	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+265	Daniels County Courthouse	https://en.wikipedia.org/wiki/Daniels_County_Courthouse	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+266	Islam in Jamaica	https://en.wikipedia.org/wiki/Islam_in_Jamaica	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+268	Pharmaceutics	https://en.wikipedia.org/wiki/Pharmaceutics	0	0	1	0	0	0	0	1	1	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+269	Khulna Development Authority	https://en.wikipedia.org/wiki/Khulna_Development_Authority	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+270	Aisha Sharma	https://en.wikipedia.org/wiki/Aisha_Sharma	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+271	María Fernanda Beigel	https://en.wikipedia.org/wiki/Mar%C3%ADa_Fernanda_Beigel	1	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+272	Opuntia	https://en.wikipedia.org/wiki/Opuntia	1	0	1	0	0	0	0	0	0	1	1	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+273	Lilya Budaghyan	https://en.wikipedia.org/wiki/Lilya_Budaghyan	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+274	Manager (association football)	https://en.wikipedia.org/wiki/Manager_(association_football)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+277	Wazir Ali Khan	https://en.wikipedia.org/wiki/Wazir_Ali_Khan	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+278	Tirupallantu	https://en.wikipedia.org/wiki/Tirupallantu	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+279	Nili District	https://en.wikipedia.org/wiki/Nili_District	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+281	Veena Sahasrabuddhe	https://en.wikipedia.org/wiki/Veena_Sahasrabuddhe	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+282	Kaliachak I	https://en.wikipedia.org/wiki/Kaliachak_I	1	0	1	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+283	Abu Sulaym Faraj al-Khadim al-Turki	https://en.wikipedia.org/wiki/Abu_Sulaym_Faraj_al-Khadim_al-Turki	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+284	Sleep-talking	https://en.wikipedia.org/wiki/Sleep-talking	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+285	Chuck Fleetwood-Smith	https://en.wikipedia.org/wiki/Chuck_Fleetwood-Smith	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+287	Aga Khan Award for Architecture	https://en.wikipedia.org/wiki/Aga_Khan_Award_for_Architecture	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+288	Sayyida al Hurra	https://en.wikipedia.org/wiki/Sayyida_al_Hurra	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+289	Krishak Bandhu Scheme	https://en.wikipedia.org/wiki/Krishak_Bandhu_Scheme	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+290	Sushila Hazarika	https://en.wikipedia.org/wiki/Sushila_Hazarika	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+291	Gulf of Finland	https://en.wikipedia.org/wiki/Gulf_of_Finland	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+292	Masoud Barzani	https://en.wikipedia.org/wiki/Masoud_Barzani	1	0	0	0	0	0	0	0	1	1	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+294	Sioux Falls, South Dakota	https://en.wikipedia.org/wiki/Sioux_Falls,_South_Dakota	1	0	1	1	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+295	346	https://en.wikipedia.org/wiki/346	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+296	Agartala railway station	https://en.wikipedia.org/wiki/Agartala_railway_station	1	0	1	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+297	Ederson (footballer, born 1993)	https://en.wikipedia.org/wiki/Ederson_(footballer,_born_1993)	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+298	Tiler Khaja	https://en.wikipedia.org/wiki/Tiler_Khaja	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+299	Upper Paleolithic	https://en.wikipedia.org/wiki/Upper_Paleolithic	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	1	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+300	List of Bengali-language television channels	https://en.wikipedia.org/wiki/List_of_Bengali-language_television_channels	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+301	V. V. Dakshinamoorthi	https://en.wikipedia.org/wiki/V._V._Dakshinamoorthi	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+302	Bahula	https://en.wikipedia.org/wiki/Bahula	1	0	0	0	0	0	0	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+303	Sonu Walia	https://en.wikipedia.org/wiki/Sonu_Walia	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+304	Madhumati Mitra	https://en.wikipedia.org/wiki/Madhumati_Mitra	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+305	Bambara Wikipedia	https://en.wikipedia.org/wiki/Bambara_Wikipedia	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+306	Md. Abu Talib	https://en.wikipedia.org/wiki/Md._Abu_Talib	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+308	Jana Yuddha	https://en.wikipedia.org/wiki/Jana_Yuddha	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+309	Pramatha Nath Bose	https://en.wikipedia.org/wiki/Pramatha_Nath_Bose	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+310	Kyle Mayers	https://en.wikipedia.org/wiki/Kyle_Mayers	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+311	Rukminisha Vijaya	https://en.wikipedia.org/wiki/Rukminisha_Vijaya	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+312	Namibian cricket team in Zimbabwe in 2022	https://en.wikipedia.org/wiki/Namibian_cricket_team_in_Zimbabwe_in_2022	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+313	Dipika Deka	https://en.wikipedia.org/wiki/Dipika_Deka	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+314	Sherine	https://en.wikipedia.org/wiki/Sherine	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+315	Michio Kaku	https://en.wikipedia.org/wiki/Michio_Kaku	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+316	Mishmi people	https://en.wikipedia.org/wiki/Mishmi_people	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+318	Adventures of Jojo	https://en.wikipedia.org/wiki/Adventures_of_Jojo	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+319	Khuldabad	https://en.wikipedia.org/wiki/Khuldabad	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+320	Five Pillars of Islam	https://en.wikipedia.org/wiki/Five_Pillars_of_Islam	1	0	1	0	0	0	0	0	0	1	0	1	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+321	Hossein Tavakkoli	https://en.wikipedia.org/wiki/Hossein_Tavakkoli	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+322	Alphonse Areola	https://en.wikipedia.org/wiki/Alphonse_Areola	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+323	Kirmira	https://en.wikipedia.org/wiki/Kirmira	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+324	Shwedagon Pagoda	https://en.wikipedia.org/wiki/Shwedagon_Pagoda	1	0	1	1	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+325	Charles Vintcent	https://en.wikipedia.org/wiki/Charles_Vintcent	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+326	Alyssa Thompson	https://en.wikipedia.org/wiki/Alyssa_Thompson	1	0	1	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+327	Polygamy in Turkey	https://en.wikipedia.org/wiki/Polygamy_in_Turkey	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+328	Pabna Stadium	https://en.wikipedia.org/wiki/Pabna_Stadium	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+329	Azerbaijan–Switzerland relations	https://en.wikipedia.org/wiki/Azerbaijan%E2%80%93Switzerland_relations	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+331	Crossword	https://en.wikipedia.org/wiki/Crossword	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+334	Nanasei Iino	https://en.wikipedia.org/wiki/Nanasei_Iino	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+336	Fashion psychology	https://en.wikipedia.org/wiki/Fashion_psychology	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+337	Margaret Thatcher	https://en.wikipedia.org/wiki/Margaret_Thatcher	1	0	1	1	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+338	Thor: The Dark World	https://en.wikipedia.org/wiki/Thor:_The_Dark_World	1	0	0	0	0	0	0	0	1	1	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+339	Jusuf Barčić	https://en.wikipedia.org/wiki/Jusuf_Bar%C4%8Di%C4%87	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+340	Zaqi Ismail	https://en.wikipedia.org/wiki/Zaqi_Ismail	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+341	Mayavaram Saraswathi Ammal	https://en.wikipedia.org/wiki/Mayavaram_Saraswathi_Ammal	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+342	Humaiun Kobir	https://en.wikipedia.org/wiki/Humaiun_Kobir	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+343	Hymen	https://en.wikipedia.org/wiki/Hymen	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+344	Third Zia ministry	https://en.wikipedia.org/wiki/Third_Zia_ministry	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+345	Wicked (Maguire novel)	https://en.wikipedia.org/wiki/Wicked_(Maguire_novel)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+346	Coffin Texts	https://en.wikipedia.org/wiki/Coffin_Texts	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+348	Herd immunity	https://en.wikipedia.org/wiki/Herd_immunity	1	0	0	0	0	0	0	1	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+349	Marriage in Hinduism	https://en.wikipedia.org/wiki/Marriage_in_Hinduism	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+351	Maharaja Manindra Chandra College	https://en.wikipedia.org/wiki/Maharaja_Manindra_Chandra_College	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+352	1923 Indian general election	https://en.wikipedia.org/wiki/1923_Indian_general_election	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+353	History of Laos	https://en.wikipedia.org/wiki/History_of_Laos	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+354	Inter-Services Intelligence	https://en.wikipedia.org/wiki/Inter-Services_Intelligence	1	0	1	1	0	0	0	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	1	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+355	Darjeeling Pulbazar (community development block)	https://en.wikipedia.org/wiki/Darjeeling_Pulbazar_(community_development_block)	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+356	Abidin Mosque	https://en.wikipedia.org/wiki/Abidin_Mosque	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+358	Palace of Charles V	https://en.wikipedia.org/wiki/Palace_of_Charles_V	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+359	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	https://en.wikipedia.org/wiki/Primetime_Emmy_Award_for_Outstanding_Supporting_Actor_in_a_Limited_or_Anthology_Series_or_Movie	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+360	Ontario Highway 51	https://en.wikipedia.org/wiki/Ontario_Highway_51	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+362	Metropolitano Stadium	https://en.wikipedia.org/wiki/Metropolitano_Stadium	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+363	Sanders & Sanders Ltd.	https://en.wikipedia.org/wiki/Sanders_%26_Sanders_Ltd.	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+364	Upatissagāma	https://en.wikipedia.org/wiki/Upatissag%C4%81ma	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+365	Elimination Chamber	https://en.wikipedia.org/wiki/Elimination_Chamber	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+366	Anushka Sen	https://en.wikipedia.org/wiki/Anushka_Sen	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+367	The Falling Man	https://en.wikipedia.org/wiki/The_Falling_Man	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+368	Johann Jakob Reiske	https://en.wikipedia.org/wiki/Johann_Jakob_Reiske	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+369	Nuclear weapons testing	https://en.wikipedia.org/wiki/Nuclear_weapons_testing	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+370	New York State Route 402	https://en.wikipedia.org/wiki/New_York_State_Route_402	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+371	Victoire Léodile Béra	https://en.wikipedia.org/wiki/Victoire_L%C3%A9odile_B%C3%A9ra	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+372	John Collier (athlete)	https://en.wikipedia.org/wiki/John_Collier_(athlete)	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+373	2023 Ashes series	https://en.wikipedia.org/wiki/2023_Ashes_series	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+374	522	https://en.wikipedia.org/wiki/522	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+375	Archaeology of India	https://en.wikipedia.org/wiki/Archaeology_of_India	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+376	Pyramid of Sahure	https://en.wikipedia.org/wiki/Pyramid_of_Sahure	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+377	Crowdin	https://en.wikipedia.org/wiki/Crowdin	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+378	Jack Dunning	https://en.wikipedia.org/wiki/Jack_Dunning	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+379	Characters of Shakespear's Plays	https://en.wikipedia.org/wiki/Characters_of_Shakespear%27s_Plays	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+380	RC Cola	https://en.wikipedia.org/wiki/RC_Cola	1	0	1	0	0	0	0	1	1	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+381	Ram Gopal Yadav	https://en.wikipedia.org/wiki/Ram_Gopal_Yadav	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+382	Anesthetic	https://en.wikipedia.org/wiki/Anesthetic	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+385	Al-Aqsa Mosque	https://en.wikipedia.org/wiki/Al-Aqsa_Mosque	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+386	List of busiest container ports	https://en.wikipedia.org/wiki/List_of_busiest_container_ports	1	0	1	0	0	0	1	0	0	0	0	1	0	0	1	0	0	1	1	0	0	1	0	0	1	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+387	Matapa druna	https://en.wikipedia.org/wiki/Matapa_druna	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+388	Qualcomm Snapdragon	https://en.wikipedia.org/wiki/Qualcomm_Snapdragon	1	0	1	0	0	0	0	0	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+389	Tokyo Metropolitan Government Board of Education	https://en.wikipedia.org/wiki/Tokyo_Metropolitan_Government_Board_of_Education	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+390	T. Thangappan	https://en.wikipedia.org/wiki/T._Thangappan	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+391	Latifur Rahman (businessman)	https://en.wikipedia.org/wiki/Latifur_Rahman_(businessman)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+392	Rasam Pagri	https://en.wikipedia.org/wiki/Rasam_Pagri	1	0	1	0	0	0	0	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+393	Scarlett Bordeaux	https://en.wikipedia.org/wiki/Scarlett_Bordeaux	1	0	1	0	0	0	0	0	0	1	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+394	Science and Technology Fellowship Trust	https://en.wikipedia.org/wiki/Science_and_Technology_Fellowship_Trust	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+395	Northern International Medical College	https://en.wikipedia.org/wiki/Northern_International_Medical_College	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+396	Islam in Singapore	https://en.wikipedia.org/wiki/Islam_in_Singapore	1	0	1	0	0	0	0	0	1	1	1	1	0	0	1	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+397	Caucasus	https://en.wikipedia.org/wiki/Caucasus	1	0	1	0	0	0	0	1	1	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+398	Memari	https://en.wikipedia.org/wiki/Memari	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+399	Showkatur Rahman	https://en.wikipedia.org/wiki/Showkatur_Rahman	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+400	Kudlu	https://en.wikipedia.org/wiki/Kudlu	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+401	Plate (dishware)	https://en.wikipedia.org/wiki/Plate_(dishware)	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+402	Philippe Noiret	https://en.wikipedia.org/wiki/Philippe_Noiret	1	0	1	0	0	0	0	0	0	1	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+403	Apocalypse Now	https://en.wikipedia.org/wiki/Apocalypse_Now	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+404	Roopangarh Fort	https://en.wikipedia.org/wiki/Roopangarh_Fort	1	0	1	0	0	1	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+405	Su Min	https://en.wikipedia.org/wiki/Su_Min	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+406	Cyclone Vayu	https://en.wikipedia.org/wiki/Cyclone_Vayu	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+407	Heaven Lake	https://en.wikipedia.org/wiki/Heaven_Lake	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+408	PhpMyAdmin	https://en.wikipedia.org/wiki/PhpMyAdmin	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+409	Ambasa	https://en.wikipedia.org/wiki/Ambasa	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+410	Mariani Junction railway station	https://en.wikipedia.org/wiki/Mariani_Junction_railway_station	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+411	Delaware Route 1A	https://en.wikipedia.org/wiki/Delaware_Route_1A	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+412	Microcin	https://en.wikipedia.org/wiki/Microcin	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+413	John Heppell	https://en.wikipedia.org/wiki/John_Heppell	0	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+414	Murder of Jo Cox	https://en.wikipedia.org/wiki/Murder_of_Jo_Cox	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+415	Moonbow	https://en.wikipedia.org/wiki/Moonbow	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+416	Rafiqul Alam (cricketer)	https://en.wikipedia.org/wiki/Rafiqul_Alam_(cricketer)	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+417	Tamgha-e-Imtiaz	https://en.wikipedia.org/wiki/Tamgha-e-Imtiaz	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	1	1	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+419	Sulfide	https://en.wikipedia.org/wiki/Sulfide	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+420	Chliaria kina	https://en.wikipedia.org/wiki/Chliaria_kina	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+422	Joan Mitchell	https://en.wikipedia.org/wiki/Joan_Mitchell	0	0	0	0	0	0	0	0	0	1	1	1	0	0	1	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+423	Erwin Neher	https://en.wikipedia.org/wiki/Erwin_Neher	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+424	Jeremiah (disambiguation)	https://en.wikipedia.org/wiki/Jeremiah_(disambiguation)	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+425	Western Sydney Wanderers FC	https://en.wikipedia.org/wiki/Western_Sydney_Wanderers_FC	1	0	1	1	0	0	0	1	1	1	1	1	0	0	1	1	0	0	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+426	Sonpeth	https://en.wikipedia.org/wiki/Sonpeth	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+427	Aircraft spotting	https://en.wikipedia.org/wiki/Aircraft_spotting	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+428	Estelle Desanges	https://en.wikipedia.org/wiki/Estelle_Desanges	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+429	Kyle Coetzer	https://en.wikipedia.org/wiki/Kyle_Coetzer	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+430	Istana Negara, Jalan Tuanku Abdul Halim	https://en.wikipedia.org/wiki/Istana_Negara,_Jalan_Tuanku_Abdul_Halim	1	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+431	Radon	https://en.wikipedia.org/wiki/Radon	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+432	Shailesh Lodha	https://en.wikipedia.org/wiki/Shailesh_Lodha	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+433	Radha Bahin Bhatt	https://en.wikipedia.org/wiki/Radha_Bahin_Bhatt	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+435	Asian Amateur Boxing Championships	https://en.wikipedia.org/wiki/Asian_Amateur_Boxing_Championships	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+436	James Atkinson (Persian scholar)	https://en.wikipedia.org/wiki/James_Atkinson_(Persian_scholar)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+438	Communist Marxist Party	https://en.wikipedia.org/wiki/Communist_Marxist_Party	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+439	Debabrata Paul	https://en.wikipedia.org/wiki/Debabrata_Paul	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+440	Zirconium(IV) hydroxide	https://en.wikipedia.org/wiki/Zirconium(IV)_hydroxide	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+441	Salt	https://en.wikipedia.org/wiki/Salt	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	1	0
+442	2026 Kolkata Durga Puja crowd crush	https://en.wikipedia.org/wiki/2026_Kolkata_Durga_Puja_crowd_crush	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+443	Mac (computer)	https://en.wikipedia.org/wiki/Mac_(computer)	1	0	0	0	0	0	0	1	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+444	Developmental impact of child neglect in early childhood	https://en.wikipedia.org/wiki/Developmental_impact_of_child_neglect_in_early_childhood	0	1	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+445	Vada, Palghar	https://en.wikipedia.org/wiki/Vada,_Palghar	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+446	Mohammad Hussain (cricketer)	https://en.wikipedia.org/wiki/Mohammad_Hussain_(cricketer)	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+447	Cupcake	https://en.wikipedia.org/wiki/Cupcake	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+449	Playhouse Disney	https://en.wikipedia.org/wiki/Playhouse_Disney	1	0	1	0	0	0	0	0	1	1	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+451	Hartmut Strampe	https://en.wikipedia.org/wiki/Hartmut_Strampe	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+452	Shraddha Jadhav	https://en.wikipedia.org/wiki/Shraddha_Jadhav	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+453	Bagh, Dhar	https://en.wikipedia.org/wiki/Bagh,_Dhar	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+455	Gin'nnah Muhammad	https://en.wikipedia.org/wiki/Gin%27nnah_Muhammad	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+456	Wajid Ali Khan Panni	https://en.wikipedia.org/wiki/Wajid_Ali_Khan_Panni	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+457	Kurt Vonnegut	https://en.wikipedia.org/wiki/Kurt_Vonnegut	1	0	1	1	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+458	Bunium bulbocastanum	https://en.wikipedia.org/wiki/Bunium_bulbocastanum	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+459	Muhteşem Yüzyıl: Kösem	https://en.wikipedia.org/wiki/Muhte%C5%9Fem_Y%C3%BCzy%C4%B1l:_K%C3%B6sem	1	0	1	0	0	0	0	0	0	1	0	1	0	0	0	0	0	1	0	0	0	1	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+461	Éver Banega	https://en.wikipedia.org/wiki/%C3%89ver_Banega	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+462	Fakhrul Azam	https://en.wikipedia.org/wiki/Fakhrul_Azam	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+463	Elimination Chamber (2017)	https://en.wikipedia.org/wiki/Elimination_Chamber_(2017)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+464	Indira Nath	https://en.wikipedia.org/wiki/Indira_Nath	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+467	Turon (food)	https://en.wikipedia.org/wiki/Turon_(food)	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+468	Shahbaz Ahmed (cricketer)	https://en.wikipedia.org/wiki/Shahbaz_Ahmed_(cricketer)	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+469	Padmeswar Deley	https://en.wikipedia.org/wiki/Padmeswar_Deley	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+470	Montpellier HSC	https://en.wikipedia.org/wiki/Montpellier_HSC	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+471	Papyrus	https://en.wikipedia.org/wiki/Papyrus	1	0	0	0	0	0	0	0	1	0	0	1	0	0	1	1	0	0	0	0	0	0	1	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+472	Masjid Al-Ansar Islamic Community Center	https://en.wikipedia.org/wiki/Masjid_Al-Ansar_Islamic_Community_Center	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+473	Teliamura Assembly constituency	https://en.wikipedia.org/wiki/Teliamura_Assembly_constituency	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+474	Tower Records (record label)	https://en.wikipedia.org/wiki/Tower_Records_(record_label)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+476	Casati Stampa murders	https://en.wikipedia.org/wiki/Casati_Stampa_murders	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+477	Union Council of Ministers	https://en.wikipedia.org/wiki/Union_Council_of_Ministers	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+478	The Boat Race	https://en.wikipedia.org/wiki/The_Boat_Race	1	0	0	0	0	0	0	0	1	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+479	Dhaka Cantonment	https://en.wikipedia.org/wiki/Dhaka_Cantonment	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+480	David Hughes (Lancashire cricketer)	https://en.wikipedia.org/wiki/David_Hughes_(Lancashire_cricketer)	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+481	Peeya Rai Chowdhary	https://en.wikipedia.org/wiki/Peeya_Rai_Chowdhary	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+482	Military College Jhelum	https://en.wikipedia.org/wiki/Military_College_Jhelum	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+483	Abdul Ali Mustaghni	https://en.wikipedia.org/wiki/Abdul_Ali_Mustaghni	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+485	Diplomatic mission	https://en.wikipedia.org/wiki/Diplomatic_mission	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+486	Rampur State	https://en.wikipedia.org/wiki/Rampur_State	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+487	123Movies	https://en.wikipedia.org/wiki/123Movies	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+488	LGBTQ (term)	https://en.wikipedia.org/wiki/LGBTQ_(term)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+489	List of Rohingya people	https://en.wikipedia.org/wiki/List_of_Rohingya_people	1	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+490	Pal family	https://en.wikipedia.org/wiki/Pal_family	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+491	Denah Weinberg	https://en.wikipedia.org/wiki/Denah_Weinberg	0	1	1	0	0	0	0	0	0	1	1	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+492	Benny Sela	https://en.wikipedia.org/wiki/Benny_Sela	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+493	Zulfiker Mahmud Mintu	https://en.wikipedia.org/wiki/Zulfiker_Mahmud_Mintu	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+494	Veena Malik	https://en.wikipedia.org/wiki/Veena_Malik	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+495	Cardiac surgery	https://en.wikipedia.org/wiki/Cardiac_surgery	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+496	Lion Cubs	https://en.wikipedia.org/wiki/Lion_Cubs	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+497	Dear Straight People	https://en.wikipedia.org/wiki/Dear_Straight_People	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+498	Iran national under-23 football team	https://en.wikipedia.org/wiki/Iran_national_under-23_football_team	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+499	Biofuel in Sweden	https://en.wikipedia.org/wiki/Biofuel_in_Sweden	1	0	1	0	0	0	0	0	1	1	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+500	Frances Allen	https://en.wikipedia.org/wiki/Frances_Allen	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+501	List of Bangladeshi submissions for the Academy Award for Best International Feature Film	https://en.wikipedia.org/wiki/List_of_Bangladeshi_submissions_for_the_Academy_Award_for_Best_International_Feature_Film	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+502	Cardiovascular disease	https://en.wikipedia.org/wiki/Cardiovascular_disease	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	1	0
+504	Ei Ghor Ei Songsar	https://en.wikipedia.org/wiki/Ei_Ghor_Ei_Songsar	1	0	1	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+505	Edith Cavell	https://en.wikipedia.org/wiki/Edith_Cavell	1	0	1	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+506	Gautam Das	https://en.wikipedia.org/wiki/Gautam_Das	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+507	Computer graphics (computer science)	https://en.wikipedia.org/wiki/Computer_graphics_(computer_science)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+508	Cape Borda Lighthouse	https://en.wikipedia.org/wiki/Cape_Borda_Lighthouse	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+509	Speed of light	https://en.wikipedia.org/wiki/Speed_of_light	1	0	1	1	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+510	Al-Haqqa	https://en.wikipedia.org/wiki/Al-Haqqa	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+511	2G	https://en.wikipedia.org/wiki/2G	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+512	Chandranath Chatterjee	https://en.wikipedia.org/wiki/Chandranath_Chatterjee	0	1	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+513	Armenia Time	https://en.wikipedia.org/wiki/Armenia_Time	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+514	Bae Suzy	https://en.wikipedia.org/wiki/Bae_Suzy	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+515	Taxon	https://en.wikipedia.org/wiki/Taxon	1	0	0	0	0	0	0	0	1	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+516	Arvind Kamble	https://en.wikipedia.org/wiki/Arvind_Kamble	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+517	Kumar Suraj	https://en.wikipedia.org/wiki/Kumar_Suraj	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+518	Raf al-Yadayn	https://en.wikipedia.org/wiki/Raf_al-Yadayn	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+519	Mitzvah	https://en.wikipedia.org/wiki/Mitzvah	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+520	Raghu Raj Onta	https://en.wikipedia.org/wiki/Raghu_Raj_Onta	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+521	Patella	https://en.wikipedia.org/wiki/Patella	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+522	Jordana Brewster	https://en.wikipedia.org/wiki/Jordana_Brewster	1	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+523	Islam in Oceania	https://en.wikipedia.org/wiki/Islam_in_Oceania	1	0	1	0	0	0	0	0	0	1	0	1	0	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+524	KE	https://en.wikipedia.org/wiki/KE	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+525	Kamran Shazad	https://en.wikipedia.org/wiki/Kamran_Shazad	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+527	List of Bengali Muslim surnames	https://en.wikipedia.org/wiki/List_of_Bengali_Muslim_surnames	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+528	Surendra Reddy	https://en.wikipedia.org/wiki/Surendra_Reddy	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+529	Mike Selvey	https://en.wikipedia.org/wiki/Mike_Selvey	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+530	Pabna-1	https://en.wikipedia.org/wiki/Pabna-1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+531	1716	https://en.wikipedia.org/wiki/1716	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+533	Mycalesis perseus	https://en.wikipedia.org/wiki/Mycalesis_perseus	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+534	Chandraghona	https://en.wikipedia.org/wiki/Chandraghona	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+535	Paul Detienne	https://en.wikipedia.org/wiki/Paul_Detienne	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+536	Vennela Kishore	https://en.wikipedia.org/wiki/Vennela_Kishore	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+537	Abdul Gafur Baloch	https://en.wikipedia.org/wiki/Abdul_Gafur_Baloch	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+538	Charles De Ketelaere	https://en.wikipedia.org/wiki/Charles_De_Ketelaere	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+539	Shafiqul Ghani Swapan	https://en.wikipedia.org/wiki/Shafiqul_Ghani_Swapan	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+540	Aluminum can	https://en.wikipedia.org/wiki/Aluminum_can	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+541	Chengdu Airlines	https://en.wikipedia.org/wiki/Chengdu_Airlines	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+542	Mahendragarh district	https://en.wikipedia.org/wiki/Mahendragarh_district	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+543	1895	https://en.wikipedia.org/wiki/1895	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+544	Curie	https://en.wikipedia.org/wiki/Curie	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+545	Channarayapatna	https://en.wikipedia.org/wiki/Channarayapatna	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+546	Sulochana Brahaspati	https://en.wikipedia.org/wiki/Sulochana_Brahaspati	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+547	Soltan (newspaper)	https://en.wikipedia.org/wiki/Soltan_(newspaper)	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+549	Swing (Java)	https://en.wikipedia.org/wiki/Swing_(Java)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+550	Anna Wikland	https://en.wikipedia.org/wiki/Anna_Wikland	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+551	Jamal Khashoggi	https://en.wikipedia.org/wiki/Jamal_Khashoggi	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+552	William Crawford (trade unionist)	https://en.wikipedia.org/wiki/William_Crawford_(trade_unionist)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+553	Post-traumatic stress disorder in children and adolescents	https://en.wikipedia.org/wiki/Post-traumatic_stress_disorder_in_children_and_adolescents	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+554	Qatayef	https://en.wikipedia.org/wiki/Qatayef	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+555	Hubert Ashton	https://en.wikipedia.org/wiki/Hubert_Ashton	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+557	World	https://en.wikipedia.org/wiki/World	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+558	Arvid Carlsson	https://en.wikipedia.org/wiki/Arvid_Carlsson	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+559	Platinum (color)	https://en.wikipedia.org/wiki/Platinum_(color)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+560	India Government Mint, Kolkata	https://en.wikipedia.org/wiki/India_Government_Mint,_Kolkata	1	0	0	0	0	0	0	1	1	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+561	Merseburg	https://en.wikipedia.org/wiki/Merseburg	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+562	Malay Wikipedia	https://en.wikipedia.org/wiki/Malay_Wikipedia	1	0	1	0	0	0	0	0	1	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+563	February 31	https://en.wikipedia.org/wiki/February_31	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+564	Kevin De Bruyne	https://en.wikipedia.org/wiki/Kevin_De_Bruyne	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+565	Vedavathi River	https://en.wikipedia.org/wiki/Vedavathi_River	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+566	Junonia iphita	https://en.wikipedia.org/wiki/Junonia_iphita	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+567	UTC+11:00	https://en.wikipedia.org/wiki/UTC%2B11:00	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+568	Bhaskar Sharma	https://en.wikipedia.org/wiki/Bhaskar_Sharma	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+569	Rashed Khan	https://en.wikipedia.org/wiki/Rashed_Khan	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+570	Chirkunda	https://en.wikipedia.org/wiki/Chirkunda	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+573	Pragjyotisha kingdom	https://en.wikipedia.org/wiki/Pragjyotisha_kingdom	1	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+574	Terminator: Dark Fate	https://en.wikipedia.org/wiki/Terminator:_Dark_Fate	1	0	1	0	0	0	0	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+575	Félix Guattari	https://en.wikipedia.org/wiki/F%C3%A9lix_Guattari	1	0	1	1	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+577	Karkarduma metro station	https://en.wikipedia.org/wiki/Karkarduma_metro_station	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+578	2021 Israel–Palestine crisis	https://en.wikipedia.org/wiki/2021_Israel%E2%80%93Palestine_crisis	1	0	0	0	0	0	0	0	1	1	1	1	0	0	1	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+579	B-Boy Blues	https://en.wikipedia.org/wiki/B-Boy_Blues	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+580	Henry Manaton	https://en.wikipedia.org/wiki/Henry_Manaton	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+581	Om Parkash Yadav	https://en.wikipedia.org/wiki/Om_Parkash_Yadav	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+582	Nick Powell	https://en.wikipedia.org/wiki/Nick_Powell	1	0	0	0	0	0	0	0	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+583	All Elite Wrestling	https://en.wikipedia.org/wiki/All_Elite_Wrestling	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+584	Sanskar Radio	https://en.wikipedia.org/wiki/Sanskar_Radio	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+585	Meghalaya Cricket Association	https://en.wikipedia.org/wiki/Meghalaya_Cricket_Association	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+586	Edvard Munch	https://en.wikipedia.org/wiki/Edvard_Munch	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+587	Agnes of Courtenay	https://en.wikipedia.org/wiki/Agnes_of_Courtenay	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+588	List of legendary creatures in Hindu mythology	https://en.wikipedia.org/wiki/List_of_legendary_creatures_in_Hindu_mythology	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+589	Farakka Long March	https://en.wikipedia.org/wiki/Farakka_Long_March	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+590	Jackson State University	https://en.wikipedia.org/wiki/Jackson_State_University	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+591	Deuli, India	https://en.wikipedia.org/wiki/Deuli,_India	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+592	Clifford Roach	https://en.wikipedia.org/wiki/Clifford_Roach	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+593	2012 (disambiguation)	https://en.wikipedia.org/wiki/2012_(disambiguation)	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+594	Catholic Worker	https://en.wikipedia.org/wiki/Catholic_Worker	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+595	Fjordenes Tidende	https://en.wikipedia.org/wiki/Fjordenes_Tidende	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+596	Kalaikunda	https://en.wikipedia.org/wiki/Kalaikunda	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+597	Dura Ram	https://en.wikipedia.org/wiki/Dura_Ram	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+598	Bangladesh NGOs Network for Radio and Communication	https://en.wikipedia.org/wiki/Bangladesh_NGOs_Network_for_Radio_and_Communication	0	0	0	0	0	0	0	0	0	1	1	1	0	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+599	Shrinathji	https://en.wikipedia.org/wiki/Shrinathji	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+600	John, King of England	https://en.wikipedia.org/wiki/John,_King_of_England	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+601	IVX-411	https://en.wikipedia.org/wiki/IVX-411	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+602	Robert Woodrow Wilson	https://en.wikipedia.org/wiki/Robert_Woodrow_Wilson	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+603	Jessia Islam	https://en.wikipedia.org/wiki/Jessia_Islam	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+604	Salua	https://en.wikipedia.org/wiki/Salua	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+605	Abdul Kuddas Makhan	https://en.wikipedia.org/wiki/Abdul_Kuddas_Makhan	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+606	Dharani	https://en.wikipedia.org/wiki/Dharani	1	0	1	0	0	0	0	1	1	1	1	1	0	0	1	0	0	0	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+607	Ghulam Nabi Ratanpuri	https://en.wikipedia.org/wiki/Ghulam_Nabi_Ratanpuri	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+608	Subject (grammar)	https://en.wikipedia.org/wiki/Subject_(grammar)	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	1	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+609	Beverly Hills Post	https://en.wikipedia.org/wiki/Beverly_Hills_Post	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+610	Line segment	https://en.wikipedia.org/wiki/Line_segment	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+611	Dorothy Kinney Chambers	https://en.wikipedia.org/wiki/Dorothy_Kinney_Chambers	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+613	Al-Basha Mosque	https://en.wikipedia.org/wiki/Al-Basha_Mosque	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+614	Electric power quality	https://en.wikipedia.org/wiki/Electric_power_quality	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+615	Jimmy Page	https://en.wikipedia.org/wiki/Jimmy_Page	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+616	Charles Tucker (politician)	https://en.wikipedia.org/wiki/Charles_Tucker_(politician)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+617	Naogaon	https://en.wikipedia.org/wiki/Naogaon	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+618	List of Miss Universe titleholders	https://en.wikipedia.org/wiki/List_of_Miss_Universe_titleholders	0	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+620	Fussballdaten.de	https://en.wikipedia.org/wiki/Fussballdaten.de	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+621	2019 SAFF Women's Championship	https://en.wikipedia.org/wiki/2019_SAFF_Women%27s_Championship	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+622	Mohan Jain	https://en.wikipedia.org/wiki/Mohan_Jain	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+623	Parbatya Chattagram Jana Samhati Samiti (MN Larma)	https://en.wikipedia.org/wiki/Parbatya_Chattagram_Jana_Samhati_Samiti_(MN_Larma)	1	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+624	Meerut Metro	https://en.wikipedia.org/wiki/Meerut_Metro	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+625	Ibn Battal	https://en.wikipedia.org/wiki/Ibn_Battal	0	0	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+626	Astrid Stampe Feddersen	https://en.wikipedia.org/wiki/Astrid_Stampe_Feddersen	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+627	Ahmad Shah I	https://en.wikipedia.org/wiki/Ahmad_Shah_I	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+628	Lava (color)	https://en.wikipedia.org/wiki/Lava_(color)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+629	History of software	https://en.wikipedia.org/wiki/History_of_software	1	0	1	0	0	0	0	0	1	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+630	Mert Günok	https://en.wikipedia.org/wiki/Mert_G%C3%BCnok	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+631	Ruth Donnelly (chess player)	https://en.wikipedia.org/wiki/Ruth_Donnelly_(chess_player)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+632	Badr al-Din al-Ayni	https://en.wikipedia.org/wiki/Badr_al-Din_al-Ayni	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+634	Mansarovar Park metro station	https://en.wikipedia.org/wiki/Mansarovar_Park_metro_station	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+635	Curculigo latifolia	https://en.wikipedia.org/wiki/Curculigo_latifolia	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+637	Alfred Noble Prize	https://en.wikipedia.org/wiki/Alfred_Noble_Prize	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+638	Bengali cinema	https://en.wikipedia.org/wiki/Bengali_cinema	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+639	Arcadia Education Centre	https://en.wikipedia.org/wiki/Arcadia_Education_Centre	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+640	Florida State University	https://en.wikipedia.org/wiki/Florida_State_University	1	0	0	0	0	0	0	0	0	1	0	1	0	0	1	0	0	0	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+641	The River (1951 film)	https://en.wikipedia.org/wiki/The_River_(1951_film)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+642	Tropic of Cancer (novel)	https://en.wikipedia.org/wiki/Tropic_of_Cancer_(novel)	1	0	1	0	0	0	0	0	1	1	1	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+643	Loveria	https://en.wikipedia.org/wiki/Loveria	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+644	1531	https://en.wikipedia.org/wiki/1531	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+645	Abar Proloy	https://en.wikipedia.org/wiki/Abar_Proloy	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+646	Rangbaz (2017 film)	https://en.wikipedia.org/wiki/Rangbaz_(2017_film)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+648	Old City (Baku)	https://en.wikipedia.org/wiki/Old_City_(Baku)	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+650	Bangladesh Climate Change Resilience Fund	https://en.wikipedia.org/wiki/Bangladesh_Climate_Change_Resilience_Fund	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+651	Nepal at the 2016 South Asian Games	https://en.wikipedia.org/wiki/Nepal_at_the_2016_South_Asian_Games	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+652	Paikpara railway station	https://en.wikipedia.org/wiki/Paikpara_railway_station	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+653	Binod Bihari Mahato	https://en.wikipedia.org/wiki/Binod_Bihari_Mahato	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+654	Halloween (disambiguation)	https://en.wikipedia.org/wiki/Halloween_(disambiguation)	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+655	Digital object identifier	https://en.wikipedia.org/wiki/Digital_object_identifier	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+656	Malay Roy Choudhury	https://en.wikipedia.org/wiki/Malay_Roy_Choudhury	1	0	1	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+658	Outline of Christianity	https://en.wikipedia.org/wiki/Outline_of_Christianity	1	0	1	1	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+659	Damodarpur Union, Badarganj	https://en.wikipedia.org/wiki/Damodarpur_Union,_Badarganj	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+660	The Taj Story	https://en.wikipedia.org/wiki/The_Taj_Story	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+661	Chhena gaja	https://en.wikipedia.org/wiki/Chhena_gaja	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+662	Ronald Colman	https://en.wikipedia.org/wiki/Ronald_Colman	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+663	Batiaghata Upazila	https://en.wikipedia.org/wiki/Batiaghata_Upazila	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+664	Kangilu	https://en.wikipedia.org/wiki/Kangilu	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+666	Manasa, vacha, karmana	https://en.wikipedia.org/wiki/Manasa,_vacha,_karmana	1	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+667	Babuyan Claro Volcano	https://en.wikipedia.org/wiki/Babuyan_Claro_Volcano	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+668	Tahani Alqahtani	https://en.wikipedia.org/wiki/Tahani_Alqahtani	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+669	Shahriar Alam	https://en.wikipedia.org/wiki/Shahriar_Alam	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+670	Arthur Henderson	https://en.wikipedia.org/wiki/Arthur_Henderson	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+671	Starrcade (2018)	https://en.wikipedia.org/wiki/Starrcade_(2018)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+672	ALGOL	https://en.wikipedia.org/wiki/ALGOL	1	0	1	1	0	0	0	0	1	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+673	Junction station	https://en.wikipedia.org/wiki/Junction_station	1	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+674	Rani Karnavati	https://en.wikipedia.org/wiki/Rani_Karnavati	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+675	Gazi Mazharul Anwar	https://en.wikipedia.org/wiki/Gazi_Mazharul_Anwar	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+676	Money in the Bank (2023)	https://en.wikipedia.org/wiki/Money_in_the_Bank_(2023)	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+677	Laos–Myanmar relations	https://en.wikipedia.org/wiki/Laos%E2%80%93Myanmar_relations	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+678	Al-Mustadrak ala al-Sahihayn	https://en.wikipedia.org/wiki/Al-Mustadrak_ala_al-Sahihayn	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+679	Avadanasataka	https://en.wikipedia.org/wiki/Avadanasataka	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+680	Maria Elena Berini	https://en.wikipedia.org/wiki/Maria_Elena_Berini	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+681	Iran Kish Air Show	https://en.wikipedia.org/wiki/Iran_Kish_Air_Show	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+682	Frenkie de Jong	https://en.wikipedia.org/wiki/Frenkie_de_Jong	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+683	Claud Alexander Barron	https://en.wikipedia.org/wiki/Claud_Alexander_Barron	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+684	Mahek Bukhari	https://en.wikipedia.org/wiki/Mahek_Bukhari	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+685	Angelababy	https://en.wikipedia.org/wiki/Angelababy	1	0	1	1	0	0	0	0	0	1	1	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+686	Grihapravesha	https://en.wikipedia.org/wiki/Grihapravesha	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+687	Mandriva Linux	https://en.wikipedia.org/wiki/Mandriva_Linux	1	0	1	1	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+688	Champaran meat	https://en.wikipedia.org/wiki/Champaran_meat	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+689	Becca Dudley	https://en.wikipedia.org/wiki/Becca_Dudley	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+690	No-confidence motion against Imran Khan	https://en.wikipedia.org/wiki/No-confidence_motion_against_Imran_Khan	1	0	1	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+691	Western esotericism	https://en.wikipedia.org/wiki/Western_esotericism	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+692	List of ports and harbours of the Indian Ocean	https://en.wikipedia.org/wiki/List_of_ports_and_harbours_of_the_Indian_Ocean	1	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+693	Ash-Shu'ara	https://en.wikipedia.org/wiki/Ash-Shu%27ara	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+694	Operation Barga	https://en.wikipedia.org/wiki/Operation_Barga	0	1	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+695	Mehmet Tahsini	https://en.wikipedia.org/wiki/Mehmet_Tahsini	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+696	Dropa stones	https://en.wikipedia.org/wiki/Dropa_stones	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+697	Taganrog	https://en.wikipedia.org/wiki/Taganrog	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+698	International Mobile Satellite Organization	https://en.wikipedia.org/wiki/International_Mobile_Satellite_Organization	0	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+699	New Zealand cricket team in Bangladesh in 2013–14	https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Bangladesh_in_2013%E2%80%9314	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+700	Ketaki Dutta	https://en.wikipedia.org/wiki/Ketaki_Dutta	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+701	Shakiragha Mausoleum	https://en.wikipedia.org/wiki/Shakiragha_Mausoleum	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+702	Computer engineering	https://en.wikipedia.org/wiki/Computer_engineering	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+703	Al-Darimi	https://en.wikipedia.org/wiki/Al-Darimi	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+704	Kuch Kuch Locha Hai	https://en.wikipedia.org/wiki/Kuch_Kuch_Locha_Hai	1	0	1	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+706	Muhammad Shaharyar Khan Mahar	https://en.wikipedia.org/wiki/Muhammad_Shaharyar_Khan_Mahar	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+707	Pearle Maaney	https://en.wikipedia.org/wiki/Pearle_Maaney	1	0	0	0	0	0	0	0	0	1	1	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+710	Port Miami Tunnel	https://en.wikipedia.org/wiki/Port_Miami_Tunnel	1	0	1	1	0	0	0	0	0	1	1	1	0	0	0	1	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+711	Saalumarada Thimmakka	https://en.wikipedia.org/wiki/Saalumarada_Thimmakka	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+712	Long Long Man	https://en.wikipedia.org/wiki/Long_Long_Man	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+713	Clay tablet	https://en.wikipedia.org/wiki/Clay_tablet	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+714	Grand Theft Auto V	https://en.wikipedia.org/wiki/Grand_Theft_Auto_V	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+715	Death of Jeong-In	https://en.wikipedia.org/wiki/Death_of_Jeong-In	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+716	Subhash Bhowmick	https://en.wikipedia.org/wiki/Subhash_Bhowmick	0	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+717	Goh Chok Tong	https://en.wikipedia.org/wiki/Goh_Chok_Tong	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+718	Bill Clinton	https://en.wikipedia.org/wiki/Bill_Clinton	1	0	1	0	0	0	0	0	0	1	0	1	0	0	1	0	0	0	1	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+719	Afterglow	https://en.wikipedia.org/wiki/Afterglow	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+720	Choguel Kokalla Maïga	https://en.wikipedia.org/wiki/Choguel_Kokalla_Ma%C3%AFga	1	0	1	0	0	0	0	0	0	1	1	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+721	Kamila Valieva	https://en.wikipedia.org/wiki/Kamila_Valieva	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+722	One Battle After Another	https://en.wikipedia.org/wiki/One_Battle_After_Another	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+723	Zygosity	https://en.wikipedia.org/wiki/Zygosity	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+724	Dyenna Union	https://en.wikipedia.org/wiki/Dyenna_Union	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+725	Billy J. Clark	https://en.wikipedia.org/wiki/Billy_J._Clark	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+726	.gd	https://en.wikipedia.org/wiki/.gd	0	0	1	1	0	0	0	0	1	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+727	Afghanistan women's national football team	https://en.wikipedia.org/wiki/Afghanistan_women%27s_national_football_team	0	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+728	William Watts (East India Company official)	https://en.wikipedia.org/wiki/William_Watts_(East_India_Company_official)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+730	Jack Bond (cricketer)	https://en.wikipedia.org/wiki/Jack_Bond_(cricketer)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+731	List of newspapers in Palestine	https://en.wikipedia.org/wiki/List_of_newspapers_in_Palestine	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+733	Aligarh Institute Gazette	https://en.wikipedia.org/wiki/Aligarh_Institute_Gazette	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+734	Ace of Space 1	https://en.wikipedia.org/wiki/Ace_of_Space_1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+735	Budge Budge Assembly constituency	https://en.wikipedia.org/wiki/Budge_Budge_Assembly_constituency	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+736	Disney XD	https://en.wikipedia.org/wiki/Disney_XD	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+737	John Swynnerton (MP for Staffordshire)	https://en.wikipedia.org/wiki/John_Swynnerton_(MP_for_Staffordshire)	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+738	Muhammad Jamiruddin Sircar	https://en.wikipedia.org/wiki/Muhammad_Jamiruddin_Sircar	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+739	Selznick International Pictures	https://en.wikipedia.org/wiki/Selznick_International_Pictures	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+740	The Importance of Being Earnest	https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest	0	0	1	0	0	0	0	0	0	1	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+741	Agneepath (2012 film)	https://en.wikipedia.org/wiki/Agneepath_(2012_film)	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+742	Gagandeep Kang	https://en.wikipedia.org/wiki/Gagandeep_Kang	0	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+743	Monash University	https://en.wikipedia.org/wiki/Monash_University	1	0	1	0	0	0	0	0	1	1	1	1	0	0	1	1	0	1	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+745	Sir Marcus Worsley, 5th Baronet	https://en.wikipedia.org/wiki/Sir_Marcus_Worsley,_5th_Baronet	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+746	Charbatia	https://en.wikipedia.org/wiki/Charbatia	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+747	Eduard Buchner	https://en.wikipedia.org/wiki/Eduard_Buchner	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+748	Ghiyasuddin Jalal Shah	https://en.wikipedia.org/wiki/Ghiyasuddin_Jalal_Shah	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+750	New Zealand cricket team in England in 2021	https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_2021	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+751	Amnesty International	https://en.wikipedia.org/wiki/Amnesty_International	1	0	1	1	0	0	0	0	1	1	0	1	0	0	1	1	0	0	0	0	0	0	1	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+752	Run Rabbit Run (film)	https://en.wikipedia.org/wiki/Run_Rabbit_Run_(film)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+755	Dhanana	https://en.wikipedia.org/wiki/Dhanana	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+756	JPEG	https://en.wikipedia.org/wiki/JPEG	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+757	Faisal bin Turki Al Busaidi	https://en.wikipedia.org/wiki/Faisal_bin_Turki_Al_Busaidi	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+758	Vikings season 3	https://en.wikipedia.org/wiki/Vikings_season_3	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+759	Mohammad Mujibur Rahman	https://en.wikipedia.org/wiki/Mohammad_Mujibur_Rahman	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+760	American English	https://en.wikipedia.org/wiki/American_English	1	0	0	0	0	0	0	0	0	1	0	1	0	0	1	1	0	0	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+761	Sprachbund	https://en.wikipedia.org/wiki/Sprachbund	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+762	Mahendra Museum	https://en.wikipedia.org/wiki/Mahendra_Museum	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+763	Picos de Europa	https://en.wikipedia.org/wiki/Picos_de_Europa	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+765	Catherine O'Hara	https://en.wikipedia.org/wiki/Catherine_O%27Hara	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+766	Ora 7 Jon	https://en.wikipedia.org/wiki/Ora_7_Jon	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+767	Complex number	https://en.wikipedia.org/wiki/Complex_number	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+768	Abacha (food)	https://en.wikipedia.org/wiki/Abacha_(food)	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+770	Hunter (Bangladeshi beer)	https://en.wikipedia.org/wiki/Hunter_(Bangladeshi_beer)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+771	List of members of the 6th Jatiya Sangsad	https://en.wikipedia.org/wiki/List_of_members_of_the_6th_Jatiya_Sangsad	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+774	Turgut Reis Mosque (Balchik)	https://en.wikipedia.org/wiki/Turgut_Reis_Mosque_(Balchik)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+775	Tom Andrews (sprinter)	https://en.wikipedia.org/wiki/Tom_Andrews_(sprinter)	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+776	Greenland crisis	https://en.wikipedia.org/wiki/Greenland_crisis	1	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+778	Darul Uloom Banskandi	https://en.wikipedia.org/wiki/Darul_Uloom_Banskandi	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+779	Arunima Sinha	https://en.wikipedia.org/wiki/Arunima_Sinha	1	0	1	0	0	0	0	0	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+780	Carbonyl group	https://en.wikipedia.org/wiki/Carbonyl_group	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	1	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+781	Mangaldai Assembly constituency	https://en.wikipedia.org/wiki/Mangaldai_Assembly_constituency	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+782	Early Assamese	https://en.wikipedia.org/wiki/Early_Assamese	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+783	Praveena	https://en.wikipedia.org/wiki/Praveena	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+784	Mathematical notation	https://en.wikipedia.org/wiki/Mathematical_notation	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+785	Grahame Thomas	https://en.wikipedia.org/wiki/Grahame_Thomas	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+787	Time in Cyprus	https://en.wikipedia.org/wiki/Time_in_Cyprus	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+788	Nílton de Sordi	https://en.wikipedia.org/wiki/N%C3%ADlton_de_Sordi	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+789	Krypton	https://en.wikipedia.org/wiki/Krypton	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+790	Kauravi dialect	https://en.wikipedia.org/wiki/Kauravi_dialect	0	1	1	0	0	0	0	0	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+791	2006 Emirati parliamentary election	https://en.wikipedia.org/wiki/2006_Emirati_parliamentary_election	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+792	World Tsunami Awareness Day	https://en.wikipedia.org/wiki/World_Tsunami_Awareness_Day	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+794	Singhasan Battisi	https://en.wikipedia.org/wiki/Singhasan_Battisi	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+795	Duff Cooper	https://en.wikipedia.org/wiki/Duff_Cooper	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+796	Kondumal	https://en.wikipedia.org/wiki/Kondumal	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+797	Jagdal Union, Derai	https://en.wikipedia.org/wiki/Jagdal_Union,_Derai	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+798	Nepalese cuisine	https://en.wikipedia.org/wiki/Nepalese_cuisine	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+799	Devolution	https://en.wikipedia.org/wiki/Devolution	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+800	Over-the-top media service	https://en.wikipedia.org/wiki/Over-the-top_media_service	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+802	Potential energy	https://en.wikipedia.org/wiki/Potential_energy	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+803	Geography of Wyoming	https://en.wikipedia.org/wiki/Geography_of_Wyoming	1	0	0	0	0	0	0	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+804	Cyanosis	https://en.wikipedia.org/wiki/Cyanosis	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+805	Bongal	https://en.wikipedia.org/wiki/Bongal	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+806	Eleanor Roosevelt	https://en.wikipedia.org/wiki/Eleanor_Roosevelt	1	0	1	1	0	0	0	0	0	1	1	1	0	0	1	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+807	Abdulmohsen Alnemr	https://en.wikipedia.org/wiki/Abdulmohsen_Alnemr	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+808	Phil Foden	https://en.wikipedia.org/wiki/Phil_Foden	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+809	Sex dice	https://en.wikipedia.org/wiki/Sex_dice	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+811	1947 Kamoke train massacre	https://en.wikipedia.org/wiki/1947_Kamoke_train_massacre	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+812	Snehansu Kanta Acharya	https://en.wikipedia.org/wiki/Snehansu_Kanta_Acharya	0	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+813	Swamimalai Bronze Icons	https://en.wikipedia.org/wiki/Swamimalai_Bronze_Icons	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+814	Quincy Promes	https://en.wikipedia.org/wiki/Quincy_Promes	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+815	Selimiye Mosque, Konya	https://en.wikipedia.org/wiki/Selimiye_Mosque,_Konya	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+816	Vin Diesel	https://en.wikipedia.org/wiki/Vin_Diesel	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+817	Samaspur Bird Sanctuary	https://en.wikipedia.org/wiki/Samaspur_Bird_Sanctuary	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+819	Maksym Nikitin	https://en.wikipedia.org/wiki/Maksym_Nikitin	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+821	Charlie Lock	https://en.wikipedia.org/wiki/Charlie_Lock	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+822	Sejjil	https://en.wikipedia.org/wiki/Sejjil	1	0	1	1	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+823	Burger King	https://en.wikipedia.org/wiki/Burger_King	1	0	1	0	0	0	0	0	1	1	1	1	0	0	1	0	0	0	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+824	Gigabyte	https://en.wikipedia.org/wiki/Gigabyte	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+825	Sepi Shyne	https://en.wikipedia.org/wiki/Sepi_Shyne	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+826	Bready Cricket Club	https://en.wikipedia.org/wiki/Bready_Cricket_Club	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+827	Lianne Dalziel	https://en.wikipedia.org/wiki/Lianne_Dalziel	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+828	Govardhan (artist)	https://en.wikipedia.org/wiki/Govardhan_(artist)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+829	Kittur Chennamma	https://en.wikipedia.org/wiki/Kittur_Chennamma	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+830	Electrochemistry	https://en.wikipedia.org/wiki/Electrochemistry	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+831	Surendranath Kar	https://en.wikipedia.org/wiki/Surendranath_Kar	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+833	Ghana COVID-19 Private Sector Fund	https://en.wikipedia.org/wiki/Ghana_COVID-19_Private_Sector_Fund	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+835	Football Association of the Czech Republic	https://en.wikipedia.org/wiki/Football_Association_of_the_Czech_Republic	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+837	BNS Bijoy	https://en.wikipedia.org/wiki/BNS_Bijoy	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+838	Osman Nuri Pasha	https://en.wikipedia.org/wiki/Osman_Nuri_Pasha	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+839	Malina Weissman	https://en.wikipedia.org/wiki/Malina_Weissman	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+840	Abu Ali Chaghani	https://en.wikipedia.org/wiki/Abu_Ali_Chaghani	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+842	Pradhan Mantri Fasal Bima Yojana	https://en.wikipedia.org/wiki/Pradhan_Mantri_Fasal_Bima_Yojana	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+843	History of agriculture in the United States	https://en.wikipedia.org/wiki/History_of_agriculture_in_the_United_States	1	0	1	0	0	0	0	1	1	1	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+844	Nazrul Islam (Sherpur politician)	https://en.wikipedia.org/wiki/Nazrul_Islam_(Sherpur_politician)	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+845	Kazipur Upazila	https://en.wikipedia.org/wiki/Kazipur_Upazila	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+846	Great Smoky Mountains	https://en.wikipedia.org/wiki/Great_Smoky_Mountains	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+848	Śūnyatā	https://en.wikipedia.org/wiki/%C5%9A%C5%ABnyat%C4%81	1	0	1	1	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+849	Muhammad ibn Ibrahim al-Mus'abi	https://en.wikipedia.org/wiki/Muhammad_ibn_Ibrahim_al-Mus%27abi	1	0	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+850	Bangle	https://en.wikipedia.org/wiki/Bangle	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+851	Abc conjecture	https://en.wikipedia.org/wiki/Abc_conjecture	1	0	1	0	0	0	0	1	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+852	Fali Homi Major	https://en.wikipedia.org/wiki/Fali_Homi_Major	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+853	Murder of Imette St. Guillen	https://en.wikipedia.org/wiki/Murder_of_Imette_St._Guillen	1	0	1	0	0	0	0	0	0	1	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+856	Marital rape	https://en.wikipedia.org/wiki/Marital_rape	1	0	1	0	0	0	0	0	1	1	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+858	Ali Sarwar Khan	https://en.wikipedia.org/wiki/Ali_Sarwar_Khan	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+859	1992 United Kingdom general election	https://en.wikipedia.org/wiki/1992_United_Kingdom_general_election	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+860	Suzanne Karpelès	https://en.wikipedia.org/wiki/Suzanne_Karpel%C3%A8s	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+861	Kalighat metro station	https://en.wikipedia.org/wiki/Kalighat_metro_station	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+862	Pink Line (Jaipur Metro)	https://en.wikipedia.org/wiki/Pink_Line_(Jaipur_Metro)	1	0	1	0	0	0	0	1	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+863	African feminism	https://en.wikipedia.org/wiki/African_feminism	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+864	Aritz Elustondo	https://en.wikipedia.org/wiki/Aritz_Elustondo	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+865	Bandra Kurla Complex Ground	https://en.wikipedia.org/wiki/Bandra_Kurla_Complex_Ground	0	0	1	0	0	0	0	0	0	1	1	1	0	0	0	1	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+866	PechaKucha	https://en.wikipedia.org/wiki/PechaKucha	1	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+867	1036	https://en.wikipedia.org/wiki/1036	1	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+868	The Madras Standard	https://en.wikipedia.org/wiki/The_Madras_Standard	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+869	Panskura Paschim Assembly constituency	https://en.wikipedia.org/wiki/Panskura_Paschim_Assembly_constituency	1	0	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+871	Newton's cannonball	https://en.wikipedia.org/wiki/Newton%27s_cannonball	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+873	Nickel silver	https://en.wikipedia.org/wiki/Nickel_silver	1	0	1	0	0	0	0	0	0	1	0	1	0	0	1	1	0	1	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+874	Kevin O'Brien (cricketer)	https://en.wikipedia.org/wiki/Kevin_O%27Brien_(cricketer)	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+876	Ivan Panin	https://en.wikipedia.org/wiki/Ivan_Panin	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+877	MV Nasrin-1	https://en.wikipedia.org/wiki/MV_Nasrin-1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+878	The War Cry	https://en.wikipedia.org/wiki/The_War_Cry	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+879	Medieval technology	https://en.wikipedia.org/wiki/Medieval_technology	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+880	Wil van Gogh	https://en.wikipedia.org/wiki/Wil_van_Gogh	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+881	MetroLink (Dublin)	https://en.wikipedia.org/wiki/MetroLink_(Dublin)	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	0	0	1	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+882	Wes Hall	https://en.wikipedia.org/wiki/Wes_Hall	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+884	Aideu	https://en.wikipedia.org/wiki/Aideu	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+886	Switchgear	https://en.wikipedia.org/wiki/Switchgear	1	0	0	0	0	0	0	0	0	1	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+887	Vladimir Vernadsky	https://en.wikipedia.org/wiki/Vladimir_Vernadsky	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+888	Denim (drag queen)	https://en.wikipedia.org/wiki/Denim_(drag_queen)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+889	Controlled-access highway	https://en.wikipedia.org/wiki/Controlled-access_highway	1	0	1	1	0	0	0	0	1	1	0	1	0	0	1	1	0	1	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+890	Jasurbek Jaloliddinov	https://en.wikipedia.org/wiki/Jasurbek_Jaloliddinov	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+891	Xiangyang	https://en.wikipedia.org/wiki/Xiangyang	1	0	1	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+892	Denisovan	https://en.wikipedia.org/wiki/Denisovan	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+893	Aziziye Mosque, Konya	https://en.wikipedia.org/wiki/Aziziye_Mosque,_Konya	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+894	Deonandan Prasad Yadava	https://en.wikipedia.org/wiki/Deonandan_Prasad_Yadava	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+895	Samuel P. Huntington	https://en.wikipedia.org/wiki/Samuel_P._Huntington	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+896	Brenda Navarrete	https://en.wikipedia.org/wiki/Brenda_Navarrete	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+897	Correspondence between Barack Obama and Ali Khamenei	https://en.wikipedia.org/wiki/Correspondence_between_Barack_Obama_and_Ali_Khamenei	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+898	London Otters Rowing Club	https://en.wikipedia.org/wiki/London_Otters_Rowing_Club	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+899	Geochemistry	https://en.wikipedia.org/wiki/Geochemistry	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+900	Ryunosuke Sagara	https://en.wikipedia.org/wiki/Ryunosuke_Sagara	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+901	Tax Justice Network	https://en.wikipedia.org/wiki/Tax_Justice_Network	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+902	Goniana	https://en.wikipedia.org/wiki/Goniana	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+903	Parallel computing	https://en.wikipedia.org/wiki/Parallel_computing	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+904	Maya (religion)	https://en.wikipedia.org/wiki/Maya_(religion)	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+905	Bakht Khan	https://en.wikipedia.org/wiki/Bakht_Khan	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+906	2026–27 AFC Challenge League	https://en.wikipedia.org/wiki/2026%E2%80%9327_AFC_Challenge_League	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+907	F3 (film)	https://en.wikipedia.org/wiki/F3_(film)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+908	Faith in Hinduism	https://en.wikipedia.org/wiki/Faith_in_Hinduism	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+910	Kanchanpur Union	https://en.wikipedia.org/wiki/Kanchanpur_Union	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+911	Dennis Hopper	https://en.wikipedia.org/wiki/Dennis_Hopper	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+912	Chim chum	https://en.wikipedia.org/wiki/Chim_chum	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+913	ATI Technologies	https://en.wikipedia.org/wiki/ATI_Technologies	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+914	Battagram Valley	https://en.wikipedia.org/wiki/Battagram_Valley	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+915	Bapi Halder	https://en.wikipedia.org/wiki/Bapi_Halder	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+916	R. Gandhi	https://en.wikipedia.org/wiki/R._Gandhi	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+917	Benzoguanamine	https://en.wikipedia.org/wiki/Benzoguanamine	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+918	In the Belly of the Bloodhound	https://en.wikipedia.org/wiki/In_the_Belly_of_the_Bloodhound	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+919	Bade Nagajyothi	https://en.wikipedia.org/wiki/Bade_Nagajyothi	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+920	New Party (UK)	https://en.wikipedia.org/wiki/New_Party_(UK)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+921	Farrukh Ahmad	https://en.wikipedia.org/wiki/Farrukh_Ahmad	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+922	Sawing-off of Manhattan Island	https://en.wikipedia.org/wiki/Sawing-off_of_Manhattan_Island	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+923	Abdul Monem Khan	https://en.wikipedia.org/wiki/Abdul_Monem_Khan	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+924	Catania Metro	https://en.wikipedia.org/wiki/Catania_Metro	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+925	Bangli Regency	https://en.wikipedia.org/wiki/Bangli_Regency	1	0	1	1	0	0	1	0	0	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+926	Aga Syed Mohsin Al Mosvi	https://en.wikipedia.org/wiki/Aga_Syed_Mohsin_Al_Mosvi	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+927	Syeda Asifa Ashrafi Papia	https://en.wikipedia.org/wiki/Syeda_Asifa_Ashrafi_Papia	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+928	Serial killer	https://en.wikipedia.org/wiki/Serial_killer	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+929	Gulf of Thailand	https://en.wikipedia.org/wiki/Gulf_of_Thailand	1	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+930	Planck relation	https://en.wikipedia.org/wiki/Planck_relation	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+931	Cumilla City Corporation	https://en.wikipedia.org/wiki/Cumilla_City_Corporation	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+932	Mueang	https://en.wikipedia.org/wiki/Mueang	1	0	1	1	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+933	Black Taj Mahal	https://en.wikipedia.org/wiki/Black_Taj_Mahal	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+934	Chandpur-1	https://en.wikipedia.org/wiki/Chandpur-1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+935	Royal Rumble (2004)	https://en.wikipedia.org/wiki/Royal_Rumble_(2004)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+937	Kushtia Central Cemetery	https://en.wikipedia.org/wiki/Kushtia_Central_Cemetery	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+938	Peace News	https://en.wikipedia.org/wiki/Peace_News	1	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+939	1974–75 Bundesliga	https://en.wikipedia.org/wiki/1974%E2%80%9375_Bundesliga	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+941	Patrick McLoughlin	https://en.wikipedia.org/wiki/Patrick_McLoughlin	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+942	Romance (1999 film)	https://en.wikipedia.org/wiki/Romance_(1999_film)	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+943	Jorge Campos	https://en.wikipedia.org/wiki/Jorge_Campos	1	0	1	0	0	0	0	0	1	1	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+944	Ishkashimi language	https://en.wikipedia.org/wiki/Ishkashimi_language	1	0	1	0	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+945	Adolphe Sax	https://en.wikipedia.org/wiki/Adolphe_Sax	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+946	1171	https://en.wikipedia.org/wiki/1171	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+947	Nobatia	https://en.wikipedia.org/wiki/Nobatia	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+948	Ramadan in the United States	https://en.wikipedia.org/wiki/Ramadan_in_the_United_States	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+949	Mohammad Faisal Biplob	https://en.wikipedia.org/wiki/Mohammad_Faisal_Biplob	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+950	Shehan Madushanka	https://en.wikipedia.org/wiki/Shehan_Madushanka	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+951	Udanta Singh Kumam	https://en.wikipedia.org/wiki/Udanta_Singh_Kumam	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+952	Stress (linguistics)	https://en.wikipedia.org/wiki/Stress_(linguistics)	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+953	Vidyut Gore	https://en.wikipedia.org/wiki/Vidyut_Gore	1	0	0	0	0	0	0	1	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+954	Karthika Muralidharan	https://en.wikipedia.org/wiki/Karthika_Muralidharan	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+956	Usta art	https://en.wikipedia.org/wiki/Usta_art	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	1	1	0	0	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+957	To Catch a Dollar	https://en.wikipedia.org/wiki/To_Catch_a_Dollar	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+958	Robert W. Calvert	https://en.wikipedia.org/wiki/Robert_W._Calvert	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+959	Dan Kaufman	https://en.wikipedia.org/wiki/Dan_Kaufman	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+960	Haider al-Abadi	https://en.wikipedia.org/wiki/Haider_al-Abadi	1	0	1	0	0	0	0	1	1	0	0	1	0	0	1	1	0	0	0	0	0	1	1	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+962	Ishaara (1943 film)	https://en.wikipedia.org/wiki/Ishaara_(1943_film)	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+963	Gulshan Hossain	https://en.wikipedia.org/wiki/Gulshan_Hossain	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+965	List of newspapers in Greenland	https://en.wikipedia.org/wiki/List_of_newspapers_in_Greenland	0	1	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+968	2023 Cricket World Cup knockout stage	https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_knockout_stage	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+969	Alipur Sign Language	https://en.wikipedia.org/wiki/Alipur_Sign_Language	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+970	Neelam Saxena Chandra	https://en.wikipedia.org/wiki/Neelam_Saxena_Chandra	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+971	Maqbool Bhatt	https://en.wikipedia.org/wiki/Maqbool_Bhatt	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+972	Dharmavaram silk sari	https://en.wikipedia.org/wiki/Dharmavaram_silk_sari	1	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+974	Mahmudul Hasan (Dhaka politician)	https://en.wikipedia.org/wiki/Mahmudul_Hasan_(Dhaka_politician)	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+975	Cryosurgery	https://en.wikipedia.org/wiki/Cryosurgery	1	0	0	0	0	0	0	0	1	0	0	1	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+976	List of India cricketers who have taken five-wicket hauls on Test debut	https://en.wikipedia.org/wiki/List_of_India_cricketers_who_have_taken_five-wicket_hauls_on_Test_debut	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+977	Cole McDonald (skier)	https://en.wikipedia.org/wiki/Cole_McDonald_(skier)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+978	National Highway 16 (India)	https://en.wikipedia.org/wiki/National_Highway_16_(India)	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+979	Beyblade (manga)	https://en.wikipedia.org/wiki/Beyblade_(manga)	1	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+980	Fourth-wave feminism in Spain	https://en.wikipedia.org/wiki/Fourth-wave_feminism_in_Spain	1	0	1	1	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+981	Gokyo Lakes	https://en.wikipedia.org/wiki/Gokyo_Lakes	1	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+982	Banarhat railway station	https://en.wikipedia.org/wiki/Banarhat_railway_station	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+983	At-Tin	https://en.wikipedia.org/wiki/At-Tin	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+984	Stu Gillespie	https://en.wikipedia.org/wiki/Stu_Gillespie	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+985	2009 Indian general election	https://en.wikipedia.org/wiki/2009_Indian_general_election	1	0	1	0	0	0	0	0	1	0	0	1	0	0	1	1	0	1	1	0	0	1	0	0	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+986	Arunachalam Muruganantham	https://en.wikipedia.org/wiki/Arunachalam_Muruganantham	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+987	Shabla Lighthouse	https://en.wikipedia.org/wiki/Shabla_Lighthouse	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+988	Mahmoud Khalil al-Qari	https://en.wikipedia.org/wiki/Mahmoud_Khalil_al-Qari	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+989	Inde Navarrette	https://en.wikipedia.org/wiki/Inde_Navarrette	1	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+991	Naturalism (philosophy)	https://en.wikipedia.org/wiki/Naturalism_(philosophy)	1	0	1	0	0	0	0	1	1	0	0	1	0	0	1	1	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+993	Ijazah	https://en.wikipedia.org/wiki/Ijazah	1	0	1	1	0	0	0	0	1	1	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+994	Ehsan Hoque	https://en.wikipedia.org/wiki/Ehsan_Hoque	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+995	Text-to-video model	https://en.wikipedia.org/wiki/Text-to-video_model	0	0	1	0	0	0	0	0	0	1	0	0	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+996	Latex fixation test	https://en.wikipedia.org/wiki/Latex_fixation_test	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+998	Sir Christopher Hawkins, 1st Baronet	https://en.wikipedia.org/wiki/Sir_Christopher_Hawkins,_1st_Baronet	1	0	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+999	Syed Mehmood Shah	https://en.wikipedia.org/wiki/Syed_Mehmood_Shah	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0
+1000	Mastiii	https://en.wikipedia.org/wiki/Mastiii	1	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	0	0	0	0	0	0	0	0

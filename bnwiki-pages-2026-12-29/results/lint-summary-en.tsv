@@ -1,0 +1,17 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Wikipedia Linter error categories, en
+# source: joined per-page files in browser/, html/, and diagnostics/ of this folder
+# method: scripts/summarize_pages.py; issue flags are 1/0 per page; shares are pages with the flag divided by pages measured; paired = the 878 Bangla pages that have an English counterpart
+# license: CC BY 4.0 (measurements compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026 (America/Chicago, CT, UTC-6)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs, or with Python csv quoting=csv.QUOTE_NONE
+# columns: lint_category, errors, pages, pages_measured
+# rows: 3
+lint_category	errors	pages	pages_measured
+night-mode-unaware-background-color	643	226	878
+duplicate-ids	866	193	878
+ANY	1509	359	878

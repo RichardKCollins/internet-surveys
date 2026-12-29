@@ -1,0 +1,114 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Manifest of delivered mobile HTML files, Bangla first 100
+# source: saved delivered HTML files in the working folder /workspace/bnwiki-pages/raw/html (not published; Wikipedia text is CC BY-SA 4.0)
+# method: html_file is the path of the gzip file that scripts/analyze_html.js read, relative to /workspace/bnwiki-pages
+# license: CC BY 4.0 (measurements compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026 (America/Chicago, CT, UTC-6)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs, or with Python csv quoting=csv.QUOTE_NONE
+# columns: sample_rank, page_id, title, mode, html_file
+# rows: 100
+sample_rank	page_id	title	mode	html_file
+1	1099382	সুজান_তামিম	mobile	raw/html/mobile_0001.delivered.html.gz
+2	1558780	মাত্রাকা	mobile	raw/html/mobile_0002.delivered.html.gz
+3	1112525	মকবুল_হোসেন_(সিলেটের_রাজনীতিবিদ)	mobile	raw/html/mobile_0003.delivered.html.gz
+4	354024	ঝাং-স্তোন-র্গ্যা-বো-ব্সোদ-নাম্স-গ্রাগ্স-পা	mobile	raw/html/mobile_0004.delivered.html.gz
+5	1573322	সারকারিনা_প্রেক্ষাগৃহ	mobile	raw/html/mobile_0005.delivered.html.gz
+6	937941	ফুলবাড়ী_ইউনিয়ন,_গোবিন্দগঞ্জ	mobile	raw/html/mobile_0006.delivered.html.gz
+7	612771	হারং_হুরং	mobile	raw/html/mobile_0007.delivered.html.gz
+8	790121	বীর_উত্তম_শহীদ_সামাদ_স্কুল_এন্ড_কলেজ	mobile	raw/html/mobile_0008.delivered.html.gz
+9	405179	২৯_কার্তিক	mobile	raw/html/mobile_0009.delivered.html.gz
+10	1143268	যমারি	mobile	raw/html/mobile_0010.delivered.html.gz
+11	1335805	আর্যভট্ট_(দ্ব্যর্থতা_নিরসন)	mobile	raw/html/mobile_0011.delivered.html.gz
+12	1425527	রেলওয়ে_স্পোর্টস_প্রমোশন_বোর্ড	mobile	raw/html/mobile_0012.delivered.html.gz
+13	1480387	নিকারী_গোষ্ঠী	mobile	raw/html/mobile_0013.delivered.html.gz
+14	854063	নাটুদহ_ইউনিয়ন	mobile	raw/html/mobile_0014.delivered.html.gz
+15	640015	আনন্দলোক	mobile	raw/html/mobile_0015.delivered.html.gz
+16	1387667	মঞ্জু_বসু	mobile	raw/html/mobile_0016.delivered.html.gz
+17	416131	এমিলি_অসমেন্ট	mobile	raw/html/mobile_0017.delivered.html.gz
+18	1085642	এলিজাবেথ_স্মার্টের_অপহরণ	mobile	raw/html/mobile_0018.delivered.html.gz
+19	1627867	মাদানি_মসজিদ,_ইসলামাবাদ	mobile	raw/html/mobile_0019.delivered.html.gz
+20	521020	বব_ম্যাসি	mobile	raw/html/mobile_0020.delivered.html.gz
+21	1127564	আলেপ্পো_অবরোধ_(১২৬০)	mobile	raw/html/mobile_0021.delivered.html.gz
+22	1526637	নাওয়াল_আল-হাওসাওয়ি	mobile	raw/html/mobile_0022.delivered.html.gz
+23	1331663	আলি_লুতফি	mobile	raw/html/mobile_0023.delivered.html.gz
+24	37077	পাভারাত্তি	mobile	raw/html/mobile_0024.delivered.html.gz
+25	1548547	ভারত_কলা_ভবন	mobile	raw/html/mobile_0025.delivered.html.gz
+26	1520924	বীণা_শেঠ_লস্করি	mobile	raw/html/mobile_0026.delivered.html.gz
+27	572947	পরানীতিশাস্ত্র	mobile	raw/html/mobile_0027.delivered.html.gz
+28	951039	ত্রিপুরা_উপজাতি_অঞ্চল_স্বায়ত্তশাসিত_জেলা_পরিষদ	mobile	raw/html/mobile_0028.delivered.html.gz
+29	528392	ফাতিহ_(টিভি_ধারাবাহিক)	mobile	raw/html/mobile_0029.delivered.html.gz
+30	1562188	রিপাবলিকান_ইউনিটি_কোয়ালিশন	mobile	raw/html/mobile_0030.delivered.html.gz
+31	1178416	জীবাশ্ম_বংশাণুবিজ্ঞান	mobile	raw/html/mobile_0031.delivered.html.gz
+32	1664879	নো_মোর_সাইলেন্স	mobile	raw/html/mobile_0032.delivered.html.gz
+33	1420057	নবীন_সাইনি	mobile	raw/html/mobile_0033.delivered.html.gz
+34	1044134	শাম্মাইয়া_মাদ্রাসা	mobile	raw/html/mobile_0034.delivered.html.gz
+35	26302	গোয়াসাফাত	mobile	raw/html/mobile_0035.delivered.html.gz
+36	980958	বাংলা_কিচ্ছা	mobile	raw/html/mobile_0036.delivered.html.gz
+37	738496	মৌমিতা_তাশরিন_নদী	mobile	raw/html/mobile_0037.delivered.html.gz
+38	1099601	অগ্নীশ্বর	mobile	raw/html/mobile_0038.delivered.html.gz
+39	983626	টিকাদান	mobile	raw/html/mobile_0039.delivered.html.gz
+40	971963	পীড়ন–বিকৃতি_বক্ররেখা	mobile	raw/html/mobile_0040.delivered.html.gz
+41	845774	জনি_জনি_ইয়েস_পাপা	mobile	raw/html/mobile_0041.delivered.html.gz
+42	1496910	ভেঙ্কি_আটলুরি	mobile	raw/html/mobile_0042.delivered.html.gz
+43	1592610	হান্টার_চার্চ	mobile	raw/html/mobile_0043.delivered.html.gz
+44	1478544	এসপি_ফ্যালকনস	mobile	raw/html/mobile_0044.delivered.html.gz
+45	998248	আর_এন_সিং	mobile	raw/html/mobile_0045.delivered.html.gz
+46	920660	ডগলাস_হন্ডো	mobile	raw/html/mobile_0046.delivered.html.gz
+47	914242	২০১৯_কুল্লু_বাস_দূর্ঘটনা	mobile	raw/html/mobile_0047.delivered.html.gz
+48	17022	বাংলাদেশ_ইসলামী_ছাত্রশিবির	mobile	raw/html/mobile_0048.delivered.html.gz
+49	577936	২০১৭_ফিফা_কনফেডারেশন্স_কাপ_গ্রুপ_এ	mobile	raw/html/mobile_0049.delivered.html.gz
+50	1354161	আয়োডিন_মনোব্রোমাইড	mobile	raw/html/mobile_0050.delivered.html.gz
+51	1483348	গ্রেট_ব্রিটেনের_সাধারণ_নির্বাচন,_১৭৬৮	mobile	raw/html/mobile_0051.delivered.html.gz
+52	1617968	ডায়ানা_আইটবারগার	mobile	raw/html/mobile_0052.delivered.html.gz
+53	748301	কাশীনগর_রেলওয়ে_স্টেশন	mobile	raw/html/mobile_0053.delivered.html.gz
+54	883889	মাদার_বখশ	mobile	raw/html/mobile_0054.delivered.html.gz
+55	1519877	সীমা_দ্বিবেদী	mobile	raw/html/mobile_0055.delivered.html.gz
+56	1599823	এলিজাবেথ_ডাববার্ন	mobile	raw/html/mobile_0056.delivered.html.gz
+57	404604	৫_বৈশাখ	mobile	raw/html/mobile_0057.delivered.html.gz
+58	1153273	উর্বশী_(দ্ব্যর্থতা_নিরসন)	mobile	raw/html/mobile_0058.delivered.html.gz
+59	1495946	জান্দারলি_খলিল_পাশা	mobile	raw/html/mobile_0059.delivered.html.gz
+60	400121	মাখনা	mobile	raw/html/mobile_0060.delivered.html.gz
+61	70998	এম্পায়ার_(সাময়িকী)	mobile	raw/html/mobile_0061.delivered.html.gz
+62	692106	ফুলতলা_ইউনিয়ন	mobile	raw/html/mobile_0062.delivered.html.gz
+63	1474633	রবিউল_আলম_রবি	mobile	raw/html/mobile_0063.delivered.html.gz
+64	989419	রোজে	mobile	raw/html/mobile_0064.delivered.html.gz
+65	91581	বকখালি	mobile	raw/html/mobile_0065.delivered.html.gz
+66	1558152	আন্দ্রেয়াস_শেলদেরুপ	mobile	raw/html/mobile_0066.delivered.html.gz
+67	1327547	লিথুয়ানীয়_নারী_ইউনিয়ন	mobile	raw/html/mobile_0067.delivered.html.gz
+68	977364	সায়েন্সওপেন	mobile	raw/html/mobile_0068.delivered.html.gz
+69	1403386	রেদোয়ান_বাহিনী	mobile	raw/html/mobile_0069.delivered.html.gz
+70	1151389	ফাস্ট_এক্স	mobile	raw/html/mobile_0070.delivered.html.gz
+71	1106201	জাফর_মুহাম্মদ_খান	mobile	raw/html/mobile_0071.delivered.html.gz
+72	425234	সাফওয়ান_ইবনে_উমাইয়া	mobile	raw/html/mobile_0072.delivered.html.gz
+73	1324989	ইন্‌ছন_নারী_শিল্পীদের_দ্বিবার্ষিকী	mobile	raw/html/mobile_0073.delivered.html.gz
+74	968920	বীরকেদার_ইউনিয়ন	mobile	raw/html/mobile_0074.delivered.html.gz
+75	1435813	সোফাই_স্টেডিয়াম	mobile	raw/html/mobile_0075.delivered.html.gz
+76	910724	হর্নসি_কলেজ_অব_আর্ট	mobile	raw/html/mobile_0076.delivered.html.gz
+77	280420	মান্দারিন_হাঁস	mobile	raw/html/mobile_0077.delivered.html.gz
+78	974975	বায়ুগতিবিজ্ঞান	mobile	raw/html/mobile_0078.delivered.html.gz
+79	1539550	ডিন_জ্যাগার	mobile	raw/html/mobile_0079.delivered.html.gz
+80	1183678	বৃহদীশ্বর_মন্দির,_তাঞ্জাবুর	mobile	raw/html/mobile_0080.delivered.html.gz
+81	1429772	মানব_ডেকা	mobile	raw/html/mobile_0081.delivered.html.gz
+82	1630453	২৩_জমাদিউল_আউয়াল	mobile	raw/html/mobile_0082.delivered.html.gz
+83	1013294	সাম্য_ধ্রুবক	mobile	raw/html/mobile_0083.delivered.html.gz
+84	1017176	রামরাও_নারায়ণরাও_যাদব	mobile	raw/html/mobile_0084.delivered.html.gz
+85	1413102	বিশ্ব_একাদশ_(ক্রিকেট)	mobile	raw/html/mobile_0085.delivered.html.gz
+86	979711	আলাদীন'স_পার্ক	mobile	raw/html/mobile_0086.delivered.html.gz
+87	1475048	হুগো_জিন_নামকরণ_কমিটি	mobile	raw/html/mobile_0087.delivered.html.gz
+88	1170852	হুইস্পার_অব_দ্য_হার্ট	mobile	raw/html/mobile_0088.delivered.html.gz
+89	1625374	জিনা_কোলাটা	mobile	raw/html/mobile_0089.delivered.html.gz
+90	922949	ক্যুরি_তাপমাত্রা	mobile	raw/html/mobile_0090.delivered.html.gz
+91	597434	খান_জাহান_আলী_বিমানবন্দর	mobile	raw/html/mobile_0091.delivered.html.gz
+92	1478148	আবদুল্লাহ_বিন_জায়েদ_আল_নাহিয়ান	mobile	raw/html/mobile_0092.delivered.html.gz
+93	784376	দিনা_জামান	mobile	raw/html/mobile_0093.delivered.html.gz
+94	1124252	আমেরিকান_মার্কেট	mobile	raw/html/mobile_0094.delivered.html.gz
+95	4467	পিটি-৬	mobile	raw/html/mobile_0095.delivered.html.gz
+96	1517628	সুসান_এন_হারম্যান	mobile	raw/html/mobile_0096.delivered.html.gz
+97	1105463	স্যাটার্নেলিয়া	mobile	raw/html/mobile_0097.delivered.html.gz
+98	10185	প্রদর্শন_যন্ত্র	mobile	raw/html/mobile_0098.delivered.html.gz
+99	287180	শিলাময়_গ্রহ	mobile	raw/html/mobile_0099.delivered.html.gz
+100	1055257	রাফায়েল_অ্যাডভান্সড_ডিফেন্স_সিস্টেমস	mobile	raw/html/mobile_0100.delivered.html.gz

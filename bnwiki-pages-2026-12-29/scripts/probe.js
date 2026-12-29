@@ -1,0 +1,21 @@
+const { chromium } = require('playwright-core');
+(async () => {
+  const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', headless: true });
+  const ctx = await b.newContext({ userAgent: 'TheInternetFoundation-Research/1.0 (Grok Bot for Richard Collins; https://richardcollins.org/)', viewport: { width: 1366, height: 900 } });
+  const p = await ctx.newPage();
+  const reqs = [];
+  p.on('response', async (res) => { const q = res.request(); let sz = {}; try { sz = await q.sizes(); } catch (e) {} reqs.push({ url: q.url(), type: q.resourceType(), status: res.status(), ct: res.headers()['content-type'], ...sz }); });
+  const cons = [];
+  p.on('console', m => cons.push(m.type() + ': ' + m.text().slice(0, 200)));
+  const t0 = Date.now();
+  const resp = await p.goto('https://bn.wikipedia.org/wiki/' + encodeURIComponent('সুজান_তামিম'), { waitUntil: 'load', timeout: 60000 });
+  await p.waitForTimeout(2000);
+  const perf = await p.evaluate(() => { const n = performance.getEntriesByType('navigation')[0]; return { dcl: n.domContentLoadedEventEnd, load: n.loadEventEnd, transfer: n.transferSize, decoded: n.decodedBodySize }; });
+  console.log('status', resp.status(), 'ms', Date.now() - t0, JSON.stringify(perf));
+  console.log('requests', reqs.length);
+  for (const q of reqs) console.log(q.status, q.type, q.responseBodySize, q.transferSize, (q.ct||'').split(';')[0], q.url.slice(0, 140));
+  console.log(cons.join('\n'));
+  const html = await p.content();
+  console.log('dom html bytes', Buffer.byteLength(html));
+  await b.close();
+})();

@@ -1,0 +1,1523 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Wikipedia Linter errors on the English counterparts, one row per error
+# source: MediaWiki API of bn.wikipedia.org or en.wikipedia.org (action=query page info, categories, langlinks; Linter errors; pageviews REST API), retrieved December 29, 2026
+# method: scripts/fetch_diagnostics.js, polite (identifying User-Agent, at least 1 s between requests, maxlag=5); missing Bangla page info was refetched by scripts/repair_diagnostics_info.js
+# license: CC BY 4.0 (measurements compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026 (America/Chicago, CT, UTC-6)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs, or with Python csv quoting=csv.QUOTE_NONE
+# columns: sample_rank, page_id, title, lint_category, location, params, template_info
+# rows: 1509
+sample_rank	page_id	title	lint_category	location	params	template_info
+2	73877712	Matraka	duplicate-ids	3168-3579	{"id":"CITEREFRuiz2023"}	{"name":"Template:Cite_web"}
+2	73877712	Matraka	duplicate-ids	3705-4302	{"id":"CITEREFRuiz2023"}	{"name":"Template:Cite_web"}
+14	69819813	Natudah Union	night-mode-unaware-background-color	0-2778	{}	{"name":"Template:Infobox_settlement"}
+17	1873388	Emily Osment	night-mode-unaware-background-color	43463-43590	{}	{}
+18	82980	Kidnapping of Elizabeth Smart	duplicate-ids	22923-23493	{"id":"CITEREFReavy,_Pat2010"}	{"name":"Template:Cite_web"}
+18	82980	Kidnapping of Elizabeth Smart	duplicate-ids	32721-33003	{"id":"CITEREFMurphy2003"}	{"name":"Template:Cite_web"}
+18	82980	Kidnapping of Elizabeth Smart	duplicate-ids	38388-38653	{"id":"CITEREFAdams2017"}	{"name":"Template:Cite_web"}
+19	80877257	Madni Masjid, Islamabad	duplicate-ids	6735-6941	{"id":"CITEREFAli2025"}	{"name":"Template:Cite_web"}
+19	80877257	Madni Masjid, Islamabad	night-mode-unaware-background-color	81-1246	{}	{"name":"Template:Infobox_religious_building"}
+21	31641517	Siege of Aleppo (1260)	night-mode-unaware-background-color	1348-1380	{}	{"name":"Template:Campaignbox_Mongol_invasions"}
+24	4048041	Pavaratty	night-mode-unaware-background-color	187-2019	{}	{"name":"Template:Infobox_settlement"}
+25	46969761	Bharat Kala Bhavan	night-mode-unaware-background-color	192-1504	{}	{"name":"Template:Infobox_museum"}
+27	18917	Metaethics	duplicate-ids	9752-9884	{"id":"CITEREFParfit2017"}	{"name":"Template:Cite_book"}
+28	2526551	Tripura Tribal Areas Autonomous District Council	night-mode-unaware-background-color	15732-15794	{}	{}
+35	5793728	Goasafat	night-mode-unaware-background-color	112-2235	{}	{"name":"Template:Infobox_settlement"}
+39	32473	Vaccination	duplicate-ids	64261-64466	{"id":"CITEREFBrunton2008"}	{"name":"Template:Cite_book"}
+39	32473	Vaccination	night-mode-unaware-background-color	100025-100037	{}	{"name":"Template:Vaccines"}
+41	58371296	Johnny Johnny Yes Papa	duplicate-ids	8526-8951	{"id":"CITEREFSung2018"}	{"name":"Template:Cite_news"}
+42	64005577	Venky Atluri	night-mode-unaware-background-color	14051-14094	{}	{"name":"Template:National_Film_Award_for_Best_Screenplay"}
+44	35071352	SP Falcons	night-mode-unaware-background-color	5060-5219	{}	{}
+44	35071352	SP Falcons	night-mode-unaware-background-color	5370-5424	{}	{}
+44	35071352	SP Falcons	night-mode-unaware-background-color	5542-5596	{}	{}
+44	35071352	SP Falcons	night-mode-unaware-background-color	5738-5792	{}	{}
+44	35071352	SP Falcons	night-mode-unaware-background-color	5910-5964	{}	{}
+44	35071352	SP Falcons	night-mode-unaware-background-color	7167-7221	{}	{}
+44	35071352	SP Falcons	night-mode-unaware-background-color	7306-7361	{}	{}
+44	35071352	SP Falcons	night-mode-unaware-background-color	7584-7639	{}	{}
+44	35071352	SP Falcons	night-mode-unaware-background-color	7797-7852	{}	{}
+44	35071352	SP Falcons	night-mode-unaware-background-color	7911-7966	{}	{}
+44	35071352	SP Falcons	night-mode-unaware-background-color	8007-8062	{}	{}
+48	4939024	Bangladesh Islami Chhatra Shibir	duplicate-ids	35568-35604	{"id":"CITEREFAdhikary2013"}	{"name":"Template:Excerpt"}
+48	4939024	Bangladesh Islami Chhatra Shibir	duplicate-ids	79588-80006	{"id":"CITEREFChowdhury2025"}	{"name":"Template:Cite_news"}
+51	7893112	1768 British general election	duplicate-ids	30073-30260	{"id":"CITEREFNamierBrooke1964"}	{"name":"Template:Citation"}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	9038-12432	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	10095-10194	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	10723-10822	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	11105-11203	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	11203-11302	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	11464-11562	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	11562-11656	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	11964-12053	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	12166-12266	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	12333-12429	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	12450-36911	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	16936-17078	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	18104-18236	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	18483-18629	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	18630-18772	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	18773-18920	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	18921-19066	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	19067-19212	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	19213-19326	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	19560-19706	{}	{}
+52	49173786	Dajana Eitberger	night-mode-unaware-background-color	20193-20336	{}	{}
+64	58509537	Rosé (singer)	duplicate-ids	28591-29008	{"id":"CITEREFLee2021"}	{"name":"Template:Cite_web"}
+64	58509537	Rosé (singer)	duplicate-ids	29944-30447	{"id":"CITEREFTrust2021"}	{"name":"Template:Cite_magazine"}
+64	58509537	Rosé (singer)	duplicate-ids	44015-44463	{"id":"CITEREFTrust2024"}	{"name":"Template:Cite_magazine"}
+64	58509537	Rosé (singer)	duplicate-ids	45141-45642	{"id":"CITEREFLee2024"}	{"name":"Template:Cite_web"}
+64	58509537	Rosé (singer)	duplicate-ids	48861-49409	{"id":"CITEREFTrust2024"}	{"name":"Template:Cite_magazine"}
+64	58509537	Rosé (singer)	duplicate-ids	56599-57002	{"id":"CITEREFKim2024"}	{"name":"Template:Cite_web"}
+64	58509537	Rosé (singer)	duplicate-ids	70749-71147	{"id":"CITEREFLee2021"}	{"name":"Template:Cite_news"}
+64	58509537	Rosé (singer)	duplicate-ids	88846-89250	{"id":"CITEREFKim2018"}	{"name":"Template:Cite_news"}
+64	58509537	Rosé (singer)	duplicate-ids	89983-90474	{"id":"CITEREFKim2021"}	{"name":"Template:Cite_web"}
+64	58509537	Rosé (singer)	duplicate-ids	122085-122588	{"id":"CITEREFGrein2026"}	{"name":"Template:Cite_magazine"}
+64	58509537	Rosé (singer)	duplicate-ids	123136-123539	{"id":"CITEREFLee2021"}	{"name":"Template:Cite_news"}
+64	58509537	Rosé (singer)	duplicate-ids	125793-126199	{"id":"CITEREFJeong2021"}	{"name":"Template:Cite_news"}
+64	58509537	Rosé (singer)	duplicate-ids	126261-126658	{"id":"CITEREFJeong2021"}	{"name":"Template:Cite_news"}
+64	58509537	Rosé (singer)	duplicate-ids	127528-128014	{"id":"CITEREFHwang2024"}	{"name":"Template:Cite_web"}
+64	58509537	Rosé (singer)	duplicate-ids	130832-131407	{"id":"CITEREFDailey2025"}	{"name":"Template:Cite_magazine"}
+64	58509537	Rosé (singer)	duplicate-ids	132646-133154	{"id":"CITEREFLee2025"}	{"name":"Template:Cite_news"}
+64	58509537	Rosé (singer)	duplicate-ids	135567-136041	{"id":"CITEREFKim2026"}	{"name":"Template:Cite_news"}
+64	58509537	Rosé (singer)	night-mode-unaware-background-color	136743-137587	{}	{"name":"Template:Navboxes"}
+65	5572787	Bakkhali	night-mode-unaware-background-color	173-4047	{}	{"name":"Template:Infobox_settlement"}
+69	69191358	Radwan Force	night-mode-unaware-background-color	4396-4409	{}	{"name":"Template:Hezbollah"}
+70	61493667	Fast X	duplicate-ids	17500-17938	{"id":"CITEREFKurp2023"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	23769-24235	{"id":"CITEREFChitwood2022"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	24472-24967	{"id":"CITEREFBucksbaum2023"}	{"name":"Template:Cite_magazine"}
+70	61493667	Fast X	duplicate-ids	33095-33635	{"id":"CITEREFGrobar2022"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	35379-35800	{"id":"CITEREFLeite2022"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	40037-40594	{"id":"CITEREFTravis2023"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	42186-42770	{"id":"CITEREFSharf2023"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	43876-44316	{"id":"CITEREFBucksbaum2023"}	{"name":"Template:Cite_magazine"}
+70	61493667	Fast X	duplicate-ids	49185-49673	{"id":"CITEREFBucksbaum2023"}	{"name":"Template:Cite_magazine"}
+70	61493667	Fast X	duplicate-ids	50240-50678	{"id":"CITEREFKurp2023"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	53342-53815	{"id":"CITEREFNemiroff2023"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	60845-61295	{"id":"CITEREFSarkisian2023"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	65222-65714	{"id":"CITEREFKit2022"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	68308-68729	{"id":"CITEREFKroll2022"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	72514-72883	{"id":"CITEREFKit2022"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	77183-77701	{"id":"CITEREFKroll2022"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	77712-78235	{"id":"CITEREFKit2022"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	79603-80105	{"id":"CITEREFTravis2023"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	88645-89123	{"id":"CITEREFSarrubba2022"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	94817-95292	{"id":"CITEREFFarley2023"}	{"name":"Template:Cite_web"}
+70	61493667	Fast X	duplicate-ids	96122-96580	{"id":"CITEREFSmail2023"}	{"name":"Template:Cite_web"}
+71	29418644	Zafar Muhammad Khan	night-mode-unaware-background-color	9271-9295	{}	{"name":"Template:Military_of_Pakistan"}
+75	45525802	SoFi Stadium	night-mode-unaware-background-color	150-5588	{}	{"name":"Template:Infobox_venue"}
+75	45525802	SoFi Stadium	duplicate-ids	150-5588	{"id":"CITEREFMuret2016"}	{"name":"Template:Infobox_venue"}
+75	45525802	SoFi Stadium	duplicate-ids	10089-10394	{"id":"CITEREFJackson"}	{"name":"Template:Cite_web"}
+75	45525802	SoFi Stadium	duplicate-ids	32217-32532	{"id":"CITEREFFennoFarmer2016"}	{"name":"Template:Cite_news"}
+75	45525802	SoFi Stadium	duplicate-ids	32946-33212	{"id":"CITEREFFenno2016"}	{"name":"Template:Cite_news"}
+75	45525802	SoFi Stadium	duplicate-ids	55388-55633	{"id":"CITEREFMarkazi2019"}	{"name":"Template:Cite_news"}
+75	45525802	SoFi Stadium	duplicate-ids	65989-66383	{"id":"CITEREFFattal2024"}	{"name":"Template:Cite_web"}
+75	45525802	SoFi Stadium	duplicate-ids	70829-71115	{"id":"CITEREFBaxter2022"}	{"name":"Template:Cite_news"}
+75	45525802	SoFi Stadium	duplicate-ids	76425-76746	{"id":"CITEREFBaxter2022"}	{"name":"Template:Cite_news"}
+75	45525802	SoFi Stadium	night-mode-unaware-background-color	125944-126497	{}	{"name":"Template:Navboxes"}
+77	253185	Mandarin duck	duplicate-ids	18035-18405	{"id":"CITEREFAndersson2001"}	{"name":"Template:Cite_journal"}
+79	779306	Dean Jagger	night-mode-unaware-background-color	32950-32995	{}	{"name":"Template:AcademyAwardBestSupportingActor_1941–1960"}
+80	18013634	Brihadisvara Temple	night-mode-unaware-background-color	386-1811	{}	{"name":"Template:Infobox_religious_building"}
+80	18013634	Brihadisvara Temple	night-mode-unaware-background-color	27282-27821	{}	{}
+80	18013634	Brihadisvara Temple	night-mode-unaware-background-color	27486-27544	{}	{}
+80	18013634	Brihadisvara Temple	night-mode-unaware-background-color	27544-27599	{}	{}
+80	18013634	Brihadisvara Temple	night-mode-unaware-background-color	70110-70122	{}	{"name":"Template:Shaivism"}
+80	18013634	Brihadisvara Temple	night-mode-unaware-background-color	70123-70138	{}	{"name":"Template:Hindudharma"}
+92	4057209	Abdullah bin Zayed Al Nahyan	night-mode-unaware-background-color	13694-14256	{}	{"name":"Template:Ahnentafel"}
+95	4034337	Nanchang CJ-6	duplicate-ids	5679-5924	{"id":"CITEREFalert52019"}	{"name":"Template:Cite_web"}
+102	219232	Hanbali school	duplicate-ids	8890-9134	{"id":"CITEREFB._Hallaq2005"}	{"name":"Template:Cite_book"}
+102	219232	Hanbali school	duplicate-ids	20484-20745	{"id":"CITEREFHoro1989"}	{"name":"Template:Cite_book"}
+102	219232	Hanbali school	night-mode-unaware-background-color	21492-21502	{}	{"name":"Template:Aqidah"}
+102	219232	Hanbali school	duplicate-ids	37392-37656	{"id":"CITEREFHoro1989"}	{"name":"Template:Cite_book"}
+102	219232	Hanbali school	night-mode-unaware-background-color	52349-52386	{}	{"name":"Template:Islamic_theology"}
+104	58040727	Oliver Tree	duplicate-ids	18040-18358	{"id":"CITEREFTree2018"}	{"name":"Template:Cite_web"}
+104	58040727	Oliver Tree	duplicate-ids	30918-31442	{"id":"CITEREFDunn2026"}	{"name":"Template:Cite_web"}
+105	24870376	Nakhoda Mosque	night-mode-unaware-background-color	277-3533	{}	{"name":"Template:Infobox_religious_building"}
+107	7631783	8th Lok Sabha	night-mode-unaware-background-color	3058-3071	{}	{"name":"Template:Lok_Sabha"}
+108	4520496	First Constitutional Era	night-mode-unaware-background-color	203-253	{}	{"name":"Template:History_of_the_Ottoman_Empire"}
+109	3306422	Vṛścika	duplicate-ids	2765-3047	{"id":"CITEREFRobert_SewellŚaṅkara_Bālakr̥shṇa_Dīkshita1896"}	{"name":"Template:Cite_book"}
+109	3306422	Vṛścika	night-mode-unaware-background-color	4106-4124	{}	{"name":"Template:Hindu_calendar"}
+111	5408994	Android 15	duplicate-ids	5010-5486	{"id":"CITEREFBurke2024"}	{"name":"Template:Cite_web"}
+111	5408994	Android 15	duplicate-ids	5651-6089	{"id":"CITEREFBurke2024"}	{"name":"Template:Cite_web"}
+111	5408994	Android 15	duplicate-ids	6262-6694	{"id":"CITEREFBurke2024"}	{"name":"Template:Cite_web"}
+111	5408994	Android 15	duplicate-ids	7660-8101	{"id":"CITEREFMcCullough2024"}	{"name":"Template:Cite_web"}
+111	5408994	Android 15	duplicate-ids	11359-11808	{"id":"CITEREFLi2024"}	{"name":"Template:Cite_web"}
+111	5408994	Android 15	duplicate-ids	14176-14633	{"id":"CITEREFRahman2024"}	{"name":"Template:Cite_web"}
+116	12471589	Brazza's martin	duplicate-ids	18514-18530	{"id":"Species41"}	{"name":"Template:Hirundinidae"}
+118	60185297	Tajon Buchanan	duplicate-ids	15992-16348	{"id":"CITEREFStaff2026"}	{"name":"Template:Cite_web"}
+118	60185297	Tajon Buchanan	night-mode-unaware-background-color	31728-31983	{}	{"name":"Template:Navboxes"}
+120	76174651	Blnd Hassan	duplicate-ids	3238-3530	{"id":"CITEREFWillemsen2023"}	{"name":"Template:Cite_news"}
+120	76174651	Blnd Hassan	duplicate-ids	4404-4692	{"id":"CITEREFWillemsen2023"}	{"name":"Template:Cite_news"}
+124	91084	Guy Ritchie	duplicate-ids	49677-50006	{"id":"CITEREFGrobar2023"}	{"name":"Template:Cite_web"}
+124	91084	Guy Ritchie	duplicate-ids	50735-51063	{"id":"CITEREFKroll2021"}	{"name":"Template:Cite_web"}
+124	91084	Guy Ritchie	duplicate-ids	51194-51653	{"id":"CITEREFWiseman2022"}	{"name":"Template:Cite_web"}
+124	91084	Guy Ritchie	duplicate-ids	53040-53423	{"id":"CITEREFWiseman2023"}	{"name":"Template:Cite_web"}
+124	91084	Guy Ritchie	duplicate-ids	54199-54458	{"id":"CITEREFD'Alessandro2024"}	{"name":"Template:Cite_web"}
+124	91084	Guy Ritchie	duplicate-ids	56830-57122	{"id":"CITEREFKroll2024"}	{"name":"Template:Cite_web"}
+124	91084	Guy Ritchie	duplicate-ids	86402-86693	{"id":"CITEREFLopez2023"}	{"name":"Template:Cite_web"}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	9944-11139	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	17658-17716	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	17717-17775	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	17776-17848	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	17849-17921	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	17922-17986	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	17987-18051	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	18052-18126	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	18127-18194	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	18195-18262	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	18263-18341	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	18795-18859	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	18860-18924	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	18925-18994	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	18995-19069	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	19070-19142	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	19143-19207	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	19208-19276	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	19277-19344	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	19345-19414	{}	{}
+129	41919446	Matt Graham (skier)	night-mode-unaware-background-color	19415-19488	{}	{}
+130	9441012	Adraskan	night-mode-unaware-background-color	78-4713	{}	{"name":"Template:Infobox_settlement"}
+134	2792660	Madhava (Vishnu)	night-mode-unaware-background-color	2499-2514	{}	{"name":"Template:Hindudharma"}
+137	22276	Obituary (band)	duplicate-ids	4778-4965	{"id":"CITEREFBirchmeier"}	{"name":"Template:Cite_web"}
+137	22276	Obituary (band)	duplicate-ids	27352-27617	{"id":"CITEREFRivadavia2018"}	{"name":"Template:Cite_web"}
+138	47488	Barometer	duplicate-ids	6123-6328	{"id":"CITEREFMiddleton1964"}	{"name":"Template:Cite_book"}
+138	47488	Barometer	duplicate-ids	27507-27799	{"id":"CITEREFKnowles_Middleton1944"}	{"name":"Template:Cite_journal"}
+141	438125	Al-Hadi	duplicate-ids	26033-26374	{"id":"CITEREFal-Tabari1989"}	{"name":"Template:Cite_book"}
+143	37441	Nitrous oxide	duplicate-ids	91384-91702	{"id":"CITEREFMundschenk2022"}	{"name":"Template:Cite_web"}
+144	50982796	Purnima Hembram	duplicate-ids	4554-4715	{"id":"CITEREFPani"}	{"name":"Template:Cite_web"}
+152	58328835	Luis Romo	night-mode-unaware-background-color	24617-24644	{}	{"name":"Template:2020–21_Liga_MX_Best_XI"}
+156	23997153	Informatics	duplicate-ids	32493-34677	{"id":"CITEREFInformatics_Europe2018"}	{"multiPartTemplateBlock":true}
+157	58617213	Shamshera	duplicate-ids	18605-19438	{"id":"track1"}	{"name":"Template:Track_listing"}
+157	58617213	Shamshera	duplicate-ids	19440-20387	{"id":"track1"}	{"name":"Template:Track_listing"}
+159	15768196	2008 in Bangladesh	night-mode-unaware-background-color	3310-3370	{}	{}
+159	15768196	2008 in Bangladesh	night-mode-unaware-background-color	3374-3408	{}	{}
+159	15768196	2008 in Bangladesh	night-mode-unaware-background-color	3408-3454	{}	{}
+159	15768196	2008 in Bangladesh	night-mode-unaware-background-color	3454-3499	{}	{}
+159	15768196	2008 in Bangladesh	night-mode-unaware-background-color	3499-3540	{}	{}
+159	15768196	2008 in Bangladesh	night-mode-unaware-background-color	4361-4424	{}	{}
+159	15768196	2008 in Bangladesh	night-mode-unaware-background-color	4428-4462	{}	{}
+159	15768196	2008 in Bangladesh	night-mode-unaware-background-color	4462-4508	{}	{}
+159	15768196	2008 in Bangladesh	night-mode-unaware-background-color	4508-4553	{}	{}
+159	15768196	2008 in Bangladesh	night-mode-unaware-background-color	4553-4594	{}	{}
+159	15768196	2008 in Bangladesh	duplicate-ids	11447-11720	{"id":"CITEREFAzadHasan2008"}	{"name":"Template:Cite_news"}
+159	15768196	2008 in Bangladesh	duplicate-ids	12131-12306	{"id":"CITEREFDummett2008"}	{"name":"Template:Cite_news"}
+160	25220	Quantum computing	duplicate-ids	67565-67733	{"id":"CITEREFGrover1996"}	{"name":"Template:Cite_arXiv"}
+160	25220	Quantum computing	duplicate-ids	98443-98991	{"id":"CITEREFGiles2019"}	{"name":"Template:Cite_web"}
+160	25220	Quantum computing	duplicate-ids	114579-114968	{"id":"CITEREFDyakonov2018"}	{"name":"Template:Cite_web"}
+160	25220	Quantum computing	duplicate-ids	132910-141273	{"id":"CITEREFKurgalinBorzunov2021"}	{"multiPartTemplateBlock":true}
+162	47997770	2017 Champions Trophy	night-mode-unaware-background-color	51238-51403	{}	{}
+162	47997770	2017 Champions Trophy	night-mode-unaware-background-color	52739-52919	{}	{}
+162	47997770	2017 Champions Trophy	night-mode-unaware-background-color	56938-56969	{}	{"name":"Template:2017_English_cricket_season"}
+163	771	American Revolutionary War	night-mode-unaware-background-color	407-20504	{}	{"name":"Template:Infobox_military_conflict"}
+163	771	American Revolutionary War	duplicate-ids	183854-268372	{"id":"rankin"}	{"multiPartTemplateBlock":true}
+165	2806499	Districts of Afghanistan	duplicate-ids	17055-17546	{"id":"CITEREFUNHCR_Sub-Office_Mazar-i-Sharif2002"}	{"name":"Template:Cite_web"}
+165	2806499	Districts of Afghanistan	duplicate-ids	17997-18464	{"id":"CITEREFUNHCR_Sub-Office_Mazar-i-Sharif2002"}	{"name":"Template:Cite_web"}
+165	2806499	Districts of Afghanistan	duplicate-ids	18993-19465	{"id":"CITEREFUNHCR_Sub-Office_Mazar-i-Sharif2002"}	{"name":"Template:Cite_web"}
+165	2806499	Districts of Afghanistan	duplicate-ids	19942-20438	{"id":"CITEREFUNHCR_Sub-Office_Mazar-i-Sharif2002"}	{"name":"Template:Cite_web"}
+165	2806499	Districts of Afghanistan	duplicate-ids	20788-21310	{"id":"CITEREFUNHCR_Sub-Office_Mazar-i-Sharif2002"}	{"name":"Template:Cite_web"}
+165	2806499	Districts of Afghanistan	duplicate-ids	21460-21996	{"id":"CITEREFUNHCR_Sub-Office_Mazar-i-Sharif2002"}	{"name":"Template:Cite_web"}
+168	992781	House of Holkar	night-mode-unaware-background-color	11424-15457	{}	{"multiPartTemplateBlock":true}
+173	7242181	Islam in Slovenia	duplicate-ids	3683-4199	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	4230-4751	{"id":"CITEREFGoleč2010"}	{"name":"Template:Cite_book"}
+173	7242181	Islam in Slovenia	duplicate-ids	5025-5527	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	5929-6445	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	6823-7325	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	7356-7877	{"id":"CITEREFGoleč2010"}	{"name":"Template:Cite_book"}
+173	7242181	Islam in Slovenia	duplicate-ids	8128-8630	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	9709-10216	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	10465-10991	{"id":"CITEREFGoleč2010"}	{"name":"Template:Cite_book"}
+173	7242181	Islam in Slovenia	duplicate-ids	11181-11683	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	12243-12517	{"id":"CITEREFTeply1973"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	13239-13747	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	13965-14467	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	14874-15376	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	15531-15806	{"id":"CITEREFTeply1973"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	15955-16457	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	16593-17095	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	17531-18038	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	18069-18590	{"id":"CITEREFGoleč2010"}	{"name":"Template:Cite_book"}
+173	7242181	Islam in Slovenia	duplicate-ids	18723-19134	{"id":"CITEREFFriedrich2012"}	{"name":"Template:Cite_journal"}
+173	7242181	Islam in Slovenia	duplicate-ids	19330-19832	{"id":"CITEREFGolec2020"}	{"name":"Template:Cite_journal"}
+175	5260104	Ahom kingdom	night-mode-unaware-background-color	4810-4827	{}	{"name":"Template:Assam_History"}
+175	5260104	Ahom kingdom	night-mode-unaware-background-color	4828-4844	{}	{"name":"Template:Ahom_dynasty"}
+175	5260104	Ahom kingdom	duplicate-ids	52408-52528	{"id":"CITEREFBarpujari"}	{"name":"Template:Cite_book"}
+175	5260104	Ahom kingdom	duplicate-ids	81875-82131	{"id":"CITEREFAssam_State_Museum1985"}	{"name":"Template:Citation"}
+175	5260104	Ahom kingdom	duplicate-ids	82463-90144	{"id":"CITEREFGait1906"}	{"multiPartTemplateBlock":true}
+175	5260104	Ahom kingdom	night-mode-unaware-background-color	90146-90155	{}	{"name":"Template:Assam"}
+176	28754722	Hooghly Mohsin College	night-mode-unaware-background-color	66-2731	{}	{"name":"Template:Infobox_university"}
+176	28754722	Hooghly Mohsin College	duplicate-ids	7568-7778	{"id":"CITEREFZachariah1936"}	{"name":"Template:Cite_book"}
+176	28754722	Hooghly Mohsin College	duplicate-ids	7875-8084	{"id":"CITEREFZachariah1936"}	{"name":"Template:Cite_book"}
+176	28754722	Hooghly Mohsin College	night-mode-unaware-background-color	9963-9988	{}	{"name":"Template:University_of_Burdwan"}
+177	25012705	Inji Aflatoun	duplicate-ids	5328-5594	{"id":"CITEREFLaDuke1992"}	{"name":"Template:Cite_journal"}
+177	25012705	Inji Aflatoun	duplicate-ids	7595-7858	{"id":"CITEREFLenssen2016"}	{"name":"Template:Cite_journal"}
+177	25012705	Inji Aflatoun	duplicate-ids	10866-11364	{"id":"CITEREFTaha2023"}	{"name":"Template:Citation"}
+177	25012705	Inji Aflatoun	duplicate-ids	11496-11990	{"id":"CITEREFTaha2023"}	{"name":"Template:Citation"}
+177	25012705	Inji Aflatoun	duplicate-ids	12182-12453	{"id":"CITEREFKane2022"}	{"name":"Template:Cite_journal"}
+177	25012705	Inji Aflatoun	duplicate-ids	14981-15479	{"id":"CITEREFTaha2023"}	{"name":"Template:Citation"}
+177	25012705	Inji Aflatoun	duplicate-ids	15662-16150	{"id":"CITEREFTaha2023"}	{"name":"Template:Citation"}
+177	25012705	Inji Aflatoun	duplicate-ids	16759-16979	{"id":"CITEREFBardaouil2017"}	{"name":"Template:Cite_book"}
+177	25012705	Inji Aflatoun	duplicate-ids	17131-17479	{"id":"CITEREFWilson-Goldie2019"}	{"name":"Template:Cite_journal"}
+177	25012705	Inji Aflatoun	duplicate-ids	17728-17996	{"id":"CITEREFLaDuke1992"}	{"name":"Template:Cite_journal"}
+177	25012705	Inji Aflatoun	duplicate-ids	18067-18411	{"id":"CITEREFWilson-Goldie2019"}	{"name":"Template:Cite_journal"}
+177	25012705	Inji Aflatoun	duplicate-ids	20251-20522	{"id":"CITEREFLaDuke1992"}	{"name":"Template:Cite_journal"}
+177	25012705	Inji Aflatoun	duplicate-ids	20726-20994	{"id":"CITEREFLaDuke1992"}	{"name":"Template:Cite_journal"}
+177	25012705	Inji Aflatoun	duplicate-ids	22013-22405	{"id":"CITEREFʻĀshūrGhazoulReda-Mekdashi2008"}	{"name":"Template:Cite_book"}
+177	25012705	Inji Aflatoun	duplicate-ids	22635-22903	{"id":"CITEREFLaDuke1992"}	{"name":"Template:Cite_journal"}
+177	25012705	Inji Aflatoun	duplicate-ids	23772-24043	{"id":"CITEREFLenssenRogersShabout2018"}	{"name":"Template:Cite_book"}
+177	25012705	Inji Aflatoun	duplicate-ids	24940-25160	{"id":"CITEREFBardaouil2017"}	{"name":"Template:Cite_book"}
+177	25012705	Inji Aflatoun	duplicate-ids	26366-26710	{"id":"CITEREFWilson-Goldie2019"}	{"name":"Template:Cite_journal"}
+178	21658714	Mount Brewster (Canada)	night-mode-unaware-background-color	57-1236	{}	{"name":"Template:Infobox_mountain"}
+181	45195448	Shanxiang Mosque	night-mode-unaware-background-color	3735-3753	{}	{"name":"Template:Jiangsu_topics"}
+181	45195448	Shanxiang Mosque	night-mode-unaware-background-color	4112-4135	{}	{"name":"Template:PRChina-mosque-stub"}
+181	45195448	Shanxiang Mosque	night-mode-unaware-background-color	94-2644	{}	{"name":"Template:Infobox_religious_building"}
+182	5799174	Kusgaon Budruk	night-mode-unaware-background-color	77-1858	{}	{"name":"Template:Infobox_settlement"}
+183	7563392	West Bengal Civil Service	duplicate-ids	7351-7368	{"id":"ref_a"}	{"name":"Template:Ref_label"}
+183	7563392	West Bengal Civil Service	duplicate-ids	7579-7597	{"id":"endnote_a"}	{"name":"Template:Note_label"}
+186	14229	Homeopathy	night-mode-unaware-background-color	263-952	{}	{"name":"Template:Infobox_alternative_medicine"}
+186	14229	Homeopathy	duplicate-ids	42168-42502	{"id":"CITEREFFidalgo2019"}	{"name":"Template:Cite_web"}
+186	14229	Homeopathy	duplicate-ids	52178-52427	{"id":"CITEREFLeeThompson2007"}	{"name":"Template:Cite_journal"}
+186	14229	Homeopathy	duplicate-ids	55745-56000	{"id":"CITEREFKayne_SB2006"}	{"name":"Template:Cite_book"}
+186	14229	Homeopathy	duplicate-ids	60417-60597	{"id":"CITEREFHahnemann_S1921"}	{"name":"Template:Cite_book"}
+186	14229	Homeopathy	duplicate-ids	67027-67278	{"id":"CITEREFKayne_SB2006"}	{"name":"Template:Cite_book"}
+186	14229	Homeopathy	duplicate-ids	72462-73013	{"id":"CITEREFLadyman_J2013"}	{"name":"Template:Cite_book"}
+186	14229	Homeopathy	duplicate-ids	106671-106932	{"id":"CITEREFShaw2010"}	{"name":"Template:Cite_journal"}
+186	14229	Homeopathy	duplicate-ids	153514-153894	{"id":"CITEREFLeesPelligandWhitingChambers2017"}	{"name":"Template:Cite_journal"}
+193	5810154	Srikantabati	night-mode-unaware-background-color	71-2206	{}	{"name":"Template:Infobox_settlement"}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	1606-1661	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	1946-2083	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	2140-2262	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	2319-2445	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	2502-2629	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	2686-2816	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	2873-3002	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	3062-3199	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	3254-3391	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	3446-3572	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	3627-3736	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	3791-3911	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	3966-4093	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	4148-4272	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	4327-4458	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	4513-4631	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	4764-4884	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	5004-5115	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	5239-5376	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	5431-5532	{}	{}
+196	3972102	Screen Award for Best Female Playback	night-mode-unaware-background-color	5648-5761	{}	{}
+199	57637186	Rajbari-1	night-mode-unaware-background-color	1743-1808	{}	{}
+199	57637186	Rajbari-1	night-mode-unaware-background-color	2049-2116	{}	{}
+199	57637186	Rajbari-1	night-mode-unaware-background-color	2216-2283	{}	{}
+199	57637186	Rajbari-1	night-mode-unaware-background-color	2348-2420	{}	{}
+199	57637186	Rajbari-1	night-mode-unaware-background-color	2572-2639	{}	{}
+199	57637186	Rajbari-1	night-mode-unaware-background-color	2729-2801	{}	{}
+199	57637186	Rajbari-1	night-mode-unaware-background-color	2887-2954	{}	{}
+199	57637186	Rajbari-1	night-mode-unaware-background-color	3037-3109	{}	{}
+199	57637186	Rajbari-1	night-mode-unaware-background-color	7290-9483	{}	{"multiPartTemplateBlock":true}
+200	66653640	A. Q. M. Mahbub	duplicate-ids	4770-5054	{"id":"CITEREFSaha2022"}	{"name":"Template:Cite_news"}
+203	758351	Lama (genus)	night-mode-unaware-background-color	6958-9099	{}	{"multiPartTemplateBlock":true}
+204	21896119	New Sensations (studio)	night-mode-unaware-background-color	13223-13261	{}	{"name":"Template:American_pornographic_film_studios"}
+205	13107950	Asia Aquatics	night-mode-unaware-background-color	3476-3504	{}	{"name":"Template:International_water_polo"}
+206	5092174	Steven R. McQueen	duplicate-ids	14142-14608	{"id":"CITEREFLewis2014"}	{"name":"Template:Cite_web"}
+206	5092174	Steven R. McQueen	duplicate-ids	22920-23379	{"id":"CITEREFCorinthios2018"}	{"name":"Template:Cite_web"}
+206	5092174	Steven R. McQueen	duplicate-ids	24921-25097	{"id":"CITEREFMcQueen2021"}	{"name":"Template:Cite_instagram"}
+206	5092174	Steven R. McQueen	duplicate-ids	33296-33746	{"id":"CITEREFSwift2018"}	{"name":"Template:Cite_web"}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	129-2678	{}	{"name":"Template:Infobox_station"}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	7299-8363	{}	{}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	7357-7400	{}	{}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	7401-7444	{}	{}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	7445-7493	{}	{}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	7494-7540	{}	{}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	8400-9584	{}	{}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	8458-8497	{}	{}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	8498-8537	{}	{}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	8538-8582	{}	{}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	8583-8625	{}	{}
+209	5124309	Ahmedabad Junction railway station	night-mode-unaware-background-color	14314-14345	{}	{"name":"Template:Railway_stations_in_Gujarat"}
+210	27149166	Jaydev Unadkat	duplicate-ids	8976-9204	{"id":"CITEREFHarish2020"}	{"name":"Template:Cite_web"}
+215	79413396	2025 Copa del Rey final	night-mode-unaware-background-color	3423-3556	{}	{}
+215	79413396	2025 Copa del Rey final	night-mode-unaware-background-color	3557-3675	{}	{}
+215	79413396	2025 Copa del Rey final	night-mode-unaware-background-color	3627-3657	{}	{}
+215	79413396	2025 Copa del Rey final	night-mode-unaware-background-color	3716-3757	{}	{}
+215	79413396	2025 Copa del Rey final	night-mode-unaware-background-color	4662-4714	{}	{}
+215	79413396	2025 Copa del Rey final	night-mode-unaware-background-color	4803-4858	{}	{}
+215	79413396	2025 Copa del Rey final	night-mode-unaware-background-color	4956-4997	{}	{}
+217	34625	14th century	night-mode-unaware-background-color	23431-23558	{}	{"name":"Template:Navboxes"}
+220	47092256	Ward No. 134, Kolkata Municipal Corporation	night-mode-unaware-background-color	69-4432	{}	{"name":"Template:Infobox_settlement"}
+225	18175103	Armpit fetishism	night-mode-unaware-background-color	6386-6400	{}	{"name":"Template:Sex_fetish"}
+230	1093030	Maharashtrawadi Gomantak Party	night-mode-unaware-background-color	22180-22229	{}	{"name":"Template:National_Democratic_Alliance"}
+230	1093030	Maharashtrawadi Gomantak Party	night-mode-unaware-background-color	22229-22250	{}	{"name":"Template:Hindu_Nationalism"}
+231	63399660	Moderna COVID-19 vaccine	duplicate-ids	70497-71042	{"id":"CITEREFLoftus2021"}	{"name":"Template:Cite_news"}
+231	63399660	Moderna COVID-19 vaccine	duplicate-ids	97885-98392	{"id":"CITEREFLoftus2021"}	{"name":"Template:Cite_news"}
+231	63399660	Moderna COVID-19 vaccine	duplicate-ids	100623-101055	{"id":"CITEREFCohen2020"}	{"name":"Template:Cite_news"}
+231	63399660	Moderna COVID-19 vaccine	duplicate-ids	158402-158725	{"id":"CITEREFWorld_Health_Organization2021"}	{"name":"Template:Cite_journal"}
+231	63399660	Moderna COVID-19 vaccine	duplicate-ids	183746-184171	{"id":"CITEREFWorld_Health_Organization2021"}	{"name":"Template:Cite_report"}
+231	63399660	Moderna COVID-19 vaccine	night-mode-unaware-background-color	184731-184743	{}	{"name":"Template:Vaccines"}
+233	3728845	Matsyendranatha	duplicate-ids	22772-23136	{"id":"CITEREFMahendranath"}	{"name":"Template:Cite_web"}
+233	3728845	Matsyendranatha	night-mode-unaware-background-color	23398-23424	{}	{"name":"Template:Hindu_reform_movements"}
+235	5408791	Sugathadasa Stadium	night-mode-unaware-background-color	66-2097	{}	{"name":"Template:Infobox_venue"}
+241	25691816	Pablo Sarabia	night-mode-unaware-background-color	52737-52780	{}	{"name":"Template:La_Liga_Top_Assist_Provider_of_the_Year"}
+242	955596	Treaty of Paris (1259)	duplicate-ids	5074-5304	{"id":"CITEREFJordan2009"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	22635-23240	{"id":"CITEREFJenkinsFarr2015"}	{"name":"Template:Cite_report"}
+246	20742	Muslim Brotherhood	duplicate-ids	36558-36739	{"id":"CITEREFEl-Awaisi1998"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	36793-36965	{"id":"CITEREFMellor2017"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	37049-37225	{"id":"CITEREFEl-Awaisi1998"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	38728-39055	{"id":"CITEREFNicosia2014"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	39297-39501	{"id":"CITEREFGershoniJankowski2010"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	39580-39789	{"id":"CITEREFGershoniJankowski2010"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	39915-40119	{"id":"CITEREFGershoniJankowski2010"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	40188-40358	{"id":"CITEREFFrampton2018"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	42703-42873	{"id":"CITEREFFrampton2018"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	43077-43255	{"id":"CITEREFEl-Awaisi1998"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	43293-43465	{"id":"CITEREFMellor2017"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	43536-43751	{"id":"CITEREFel_Zalaf2022"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	43873-44088	{"id":"CITEREFel_Zalaf2022"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	44192-44383	{"id":"CITEREFMitchell1993"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	44650-44865	{"id":"CITEREFel_Zalaf2022"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	47558-47741	{"id":"CITEREFEl-Awaisi1998"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	47855-47989	{"id":"CITEREFMotadel2014"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	49230-49401	{"id":"CITEREFFrampton2018"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	49765-49948	{"id":"CITEREFEl-Awaisi1998"}	{"name":"Template:Cite_book"}
+246	20742	Muslim Brotherhood	duplicate-ids	50020-50191	{"id":"CITEREFFrampton2018"}	{"name":"Template:Cite_book"}
+251	486876	Omeprazole	duplicate-ids	40036-40310	{"id":"CITEREFResearch2018"}	{"name":"Template:Cite_journal"}
+255	34248627	Battle of Unaizah (1904)	night-mode-unaware-background-color	0-1055	{}	{"name":"Template:Infobox_military_conflict"}
+258	287101	Harpoon	duplicate-ids	9809-10063	{"id":"CITEREFTønnessen,_Johan_NicolayJohnsen,_Arne_Odd1982"}	{"name":"Template:Cite_book"}
+262	29889197	Şeyh Süleyman Mosque	night-mode-unaware-background-color	49-1626	{}	{"name":"Template:Infobox_religious_building"}
+265	34220967	Daniels County Courthouse	night-mode-unaware-background-color	74-862	{}	{"name":"Template:Infobox_NRHP"}
+278	72900515	Tirupallantu	duplicate-ids	3086-3366	{"id":"CITEREFUniversity2007"}	{"name":"Template:Cite_book"}
+278	72900515	Tirupallantu	night-mode-unaware-background-color	8551-8571	{}	{"name":"Template:Tamil_literature"}
+279	7393250	Nili District	night-mode-unaware-background-color	57-2174	{}	{"name":"Template:Infobox_settlement"}
+284	2100174	Sleep-talking	duplicate-ids	5222-5387	{"id":"CITEREFArkin1981"}	{"name":"Template:Cite_book"}
+284	2100174	Sleep-talking	duplicate-ids	6219-6511	{"id":"CITEREFArkin1981"}	{"name":"Template:Cite_book"}
+288	31187693	Sayyida al Hurra	duplicate-ids	8200-8525	{"id":"CITEREFLebbady2012"}	{"name":"Template:Cite_book"}
+288	31187693	Sayyida al Hurra	duplicate-ids	17541-17739	{"id":"CITEREFGrimau2000"}	{"name":"Template:Cite_book"}
+288	31187693	Sayyida al Hurra	night-mode-unaware-background-color	22337-22357	{}	{"name":"Template:Barbary_Corsairs"}
+291	12098	Gulf of Finland	duplicate-ids	27187-27354	{"id":"CITEREFDarinskii,_A.V.1982"}	{"name":"Template:Cite_book"}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	166-6532	{}	{"name":"Template:Infobox_settlement"}
+294	151051	Sioux Falls, South Dakota	duplicate-ids	17133-17632	{"id":"CITEREFNational_Weather_Service_Weather_Forecast_Office_in_Sioux_Falls,_South_Dakota2019"}	{"name":"Template:Cite_report"}
+294	151051	Sioux Falls, South Dakota	duplicate-ids	17632-18131	{"id":"CITEREFNational_Weather_Service_Weather_Forecast_Office_in_Sioux_Falls,_South_Dakota2019"}	{"name":"Template:Cite_report"}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	31907-31944	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	31961-31997	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32098-32134	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32149-32184	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32293-32328	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32343-32378	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32434-32469	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32484-32519	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32591-32623	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32638-32673	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32714-32747	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32762-32797	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32874-32909	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	32924-32959	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	33042-33078	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	33093-33128	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	33175-33218	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	33249-33292	{}	{}
+294	151051	Sioux Falls, South Dakota	night-mode-unaware-background-color	74134-74162	{}	{"name":"Template:Midwestern_United_States"}
+296	37927667	Agartala railway station	night-mode-unaware-background-color	133-1834	{}	{"name":"Template:Infobox_station"}
+296	37927667	Agartala railway station	night-mode-unaware-background-color	6685-6716	{}	{"name":"Template:Railway_stations_in_Tripura"}
+297	42928625	Ederson (footballer, born 1993)	duplicate-ids	15987-16497	{"id":"CITEREFTaylor2019"}	{"name":"Template:Cite_news"}
+297	42928625	Ederson (footballer, born 1993)	duplicate-ids	43715-44249	{"id":"CITEREFSmith2017"}	{"name":"Template:Cite_web"}
+297	42928625	Ederson (footballer, born 1993)	duplicate-ids	55217-55561	{"id":"CITEREFMcNulty2019"}	{"name":"Template:Cite_news"}
+297	42928625	Ederson (footballer, born 1993)	duplicate-ids	57459-57799	{"id":"CITEREFMcNulty2023"}	{"name":"Template:Cite_news"}
+297	42928625	Ederson (footballer, born 1993)	duplicate-ids	57863-58196	{"id":"CITEREFMcNulty2021"}	{"name":"Template:Cite_news"}
+297	42928625	Ederson (footballer, born 1993)	duplicate-ids	58257-58596	{"id":"CITEREFMcNulty2023"}	{"name":"Template:Cite_news"}
+297	42928625	Ederson (footballer, born 1993)	night-mode-unaware-background-color	66997-67312	{}	{"name":"Template:Navboxes"}
+299	1158651	Upper Paleolithic	night-mode-unaware-background-color	728-760	{}	{"name":"Template:Human_history_and_prehistory"}
+299	1158651	Upper Paleolithic	duplicate-ids	26549-26991	{"id":"CITEREFBowdler"}	{"name":"Template:Cite_web"}
+299	1158651	Upper Paleolithic	duplicate-ids	33552-33696	{"id":"CITEREFBlainey2004"}	{"name":"Template:Cite_book"}
+299	1158651	Upper Paleolithic	night-mode-unaware-background-color	39730-39751	{}	{"name":"Template:Paleolithic"}
+300	13968819	List of Bengali-language television channels	night-mode-unaware-background-color	27-55	{}	{"name":"Template:Indian_television_topics"}
+302	5707463	Bahula	night-mode-unaware-background-color	198-2480	{}	{"name":"Template:Infobox_settlement"}
+303	4934996	Sonu Walia	night-mode-unaware-background-color	6487-6525	{}	{"name":"Template:FilmfareBestSupportingActressAward"}
+304	65943455	Madhumati Mitra	duplicate-ids	3432-3736	{"id":"CITEREFGanz"}	{"name":"Template:Cite_web"}
+311	12083241	Rukminisha Vijaya	night-mode-unaware-background-color	447-464	{}	{"name":"Template:DvaitaInfobox"}
+315	348746	Michio Kaku	duplicate-ids	11171-11507	{"id":"CITEREFKakuKikkawa1974"}	{"name":"Template:Cite_journal"}
+315	348746	Michio Kaku	duplicate-ids	11518-11868	{"id":"CITEREFKakuKikkawa1974"}	{"name":"Template:Cite_journal"}
+319	4518123	Khuldabad	night-mode-unaware-background-color	116-2090	{}	{"name":"Template:Infobox_settlement"}
+320	11059	Five Pillars of Islam	night-mode-unaware-background-color	102-112	{}	{"name":"Template:Aqidah"}
+320	11059	Five Pillars of Islam	night-mode-unaware-background-color	113-133	{}	{"name":"Template:Islam"}
+320	11059	Five Pillars of Islam	night-mode-unaware-background-color	31603-31635	{}	{"name":"Template:Islam_topics"}
+321	2665552	Hossein Tavakkoli	night-mode-unaware-background-color	5702-5756	{}	{"name":"Template:Footer_Olympic_Champions_Weightlifting_Heavyweight"}
+322	38824020	Alphonse Areola	duplicate-ids	14326-14594	{"id":"CITEREFJohnson2015"}	{"name":"Template:Cite_news"}
+322	38824020	Alphonse Areola	night-mode-unaware-background-color	49038-49242	{}	{"name":"Template:Navboxes"}
+324	2203640	Shwedagon Pagoda	night-mode-unaware-background-color	57-2058	{}	{"name":"Template:Infobox_religious_building"}
+324	2203640	Shwedagon Pagoda	night-mode-unaware-background-color	35519-35548	{}	{"name":"Template:Buddhist_sites_in_Myanmar"}
+326	71905455	Alyssa Thompson	duplicate-ids	13620-14172	{"id":"CITEREFBaxter2023"}	{"name":"Template:Cite_web"}
+326	71905455	Alyssa Thompson	duplicate-ids	23738-24365	{"id":"CITEREFNWSL2024"}	{"name":"Template:Cite_web"}
+326	71905455	Alyssa Thompson	duplicate-ids	29999-30376	{"id":"CITEREFSanders2025"}	{"name":"Template:Cite_web"}
+326	71905455	Alyssa Thompson	duplicate-ids	36932-37431	{"id":"CITEREFCalhoun2023"}	{"name":"Template:Cite_news"}
+326	71905455	Alyssa Thompson	duplicate-ids	46799-47339	{"id":"CITEREFBaxter2023"}	{"name":"Template:Cite_news"}
+326	71905455	Alyssa Thompson	duplicate-ids	47527-48087	{"id":"CITEREFSondheimer2022"}	{"name":"Template:Cite_news"}
+326	71905455	Alyssa Thompson	duplicate-ids	56809-57233	{"id":"CITEREFSanders2026"}	{"name":"Template:Cite_web"}
+336	73601823	Fashion psychology	duplicate-ids	27486-27798	{"id":"CITEREFMair2018"}	{"name":"Template:Citation"}
+337	19831	Margaret Thatcher	duplicate-ids	136346-136873	{"id":"CITEREFBowcott2016"}	{"name":"Template:Cite_web"}
+337	19831	Margaret Thatcher	night-mode-unaware-background-color	228605-228749	{}	{}
+337	19831	Margaret Thatcher	night-mode-unaware-background-color	268406-269121	{}	{"name":"Template:Navboxes"}
+343	82518	Hymen	duplicate-ids	11383-12138	{"id":"CITEREFHegerEmans2000"}	{"name":"Template:Cite_book"}
+343	82518	Hymen	duplicate-ids	32055-32326	{"id":"CITEREFBlank2007"}	{"name":"Template:Cite_book"}
+343	82518	Hymen	duplicate-ids	32337-32712	{"id":"CITEREFBlackledge2004"}	{"name":"Template:Cite_book"}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	3672-3745	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	3988-4061	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	4150-4223	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	4464-4537	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	4680-4753	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	4878-4951	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	5102-5175	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	5626-5699	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	5819-5892	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	6040-6111	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	6209-6282	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	6468-6541	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	6675-6748	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	6815-6888	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	7084-7157	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	7338-7411	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	7571-7644	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	7712-7783	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	7951-8024	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	8163-8236	{}	{}
+344	48358550	Third Zia ministry	night-mode-unaware-background-color	8481-8554	{}	{}
+346	1713556	Coffin Texts	night-mode-unaware-background-color	8463-8499	{}	{"name":"Template:Ancient_Egyptian_religion_footer"}
+349	4382733	Marriage in Hinduism	duplicate-ids	4669-4922	{"id":"CITEREFwww.wisdomlib.org2016"}	{"name":"Template:Cite_web"}
+349	4382733	Marriage in Hinduism	duplicate-ids	10514-10781	{"id":"CITEREFwww.wisdomlib.org2021"}	{"name":"Template:Cite_web"}
+349	4382733	Marriage in Hinduism	duplicate-ids	12562-12814	{"id":"CITEREFwww.wisdomlib.org2016"}	{"name":"Template:Cite_web"}
+349	4382733	Marriage in Hinduism	duplicate-ids	13900-14648	{"id":"CITEREFJohann_Jakob_Meyer1971"}	{"name":"Template:Citation"}
+349	4382733	Marriage in Hinduism	duplicate-ids	15236-15518	{"id":"CITEREFwww.wisdomlib.org2016"}	{"name":"Template:Cite_web"}
+349	4382733	Marriage in Hinduism	duplicate-ids	15529-15763	{"id":"CITEREFBanerjee1879"}	{"name":"Template:Cite_book"}
+349	4382733	Marriage in Hinduism	duplicate-ids	16314-16546	{"id":"CITEREFwww.wisdomlib.org2016"}	{"name":"Template:Cite_web"}
+349	4382733	Marriage in Hinduism	duplicate-ids	16557-16794	{"id":"CITEREFBanerjee1879"}	{"name":"Template:Cite_book"}
+349	4382733	Marriage in Hinduism	duplicate-ids	17341-17578	{"id":"CITEREFBanerjee1879"}	{"name":"Template:Cite_book"}
+349	4382733	Marriage in Hinduism	duplicate-ids	18102-18336	{"id":"CITEREFBanerjee1879"}	{"name":"Template:Cite_book"}
+349	4382733	Marriage in Hinduism	duplicate-ids	20439-20710	{"id":"CITEREFwww.wisdomlib.org2016"}	{"name":"Template:Cite_web"}
+349	4382733	Marriage in Hinduism	duplicate-ids	21236-21493	{"id":"CITEREFRao2004"}	{"name":"Template:Cite_book"}
+349	4382733	Marriage in Hinduism	duplicate-ids	22683-22940	{"id":"CITEREFRao2004"}	{"name":"Template:Cite_book"}
+349	4382733	Marriage in Hinduism	duplicate-ids	23068-23302	{"id":"CITEREFBanerjee1879"}	{"name":"Template:Cite_book"}
+349	4382733	Marriage in Hinduism	duplicate-ids	23924-24181	{"id":"CITEREFRao2004"}	{"name":"Template:Cite_book"}
+349	4382733	Marriage in Hinduism	duplicate-ids	24471-24694	{"id":"CITEREFwww.wisdomlib.org2021"}	{"name":"Template:Cite_web"}
+349	4382733	Marriage in Hinduism	duplicate-ids	35718-36211	{"id":"CITEREFBultenKokLynaRupesinghe2018"}	{"name":"Template:Cite_journal"}
+349	4382733	Marriage in Hinduism	night-mode-unaware-background-color	37731-37755	{}	{"name":"Template:Marriage_in_Hinduism"}
+351	34870076	Maharaja Manindra Chandra College	night-mode-unaware-background-color	5885-5911	{}	{"name":"Template:University_of_Calcutta"}
+351	34870076	Maharaja Manindra Chandra College	night-mode-unaware-background-color	122-2822	{}	{"name":"Template:Infobox_university"}
+352	34122445	1923 Indian general election	night-mode-unaware-background-color	2043-2492	{}	{"name":"Template:Election_results"}
+354	2159021	Inter-Services Intelligence	duplicate-ids	14527-14953	{"id":"CITEREFWalsh2011"}	{"name":"Template:Cite_web"}
+354	2159021	Inter-Services Intelligence	night-mode-unaware-background-color	39749-39853	{}	{}
+354	2159021	Inter-Services Intelligence	night-mode-unaware-background-color	39854-39902	{}	{}
+354	2159021	Inter-Services Intelligence	night-mode-unaware-background-color	39903-39944	{}	{}
+354	2159021	Inter-Services Intelligence	duplicate-ids	79173-79484	{"id":"CITEREFRaman"}	{"name":"Template:Cite_web"}
+354	2159021	Inter-Services Intelligence	duplicate-ids	105000-105499	{"id":"CITEREFBurke2011"}	{"name":"Template:Cite_news"}
+354	2159021	Inter-Services Intelligence	duplicate-ids	110849-111028	{"id":"CITEREFHussain2008"}	{"name":"Template:Cite_book"}
+354	2159021	Inter-Services Intelligence	duplicate-ids	116177-116371	{"id":"CITEREFWilson2005"}	{"name":"Template:Cite_book"}
+354	2159021	Inter-Services Intelligence	duplicate-ids	118551-118682	{"id":"CITEREFTomsen2011"}	{"name":"Template:Cite_book"}
+354	2159021	Inter-Services Intelligence	duplicate-ids	132202-132449	{"id":"CITEREFRaza2021"}	{"name":"Template:Cite_web"}
+354	2159021	Inter-Services Intelligence	duplicate-ids	132460-132672	{"id":"CITEREFRaza2021"}	{"name":"Template:Cite_web"}
+354	2159021	Inter-Services Intelligence	duplicate-ids	134441-134757	{"id":"CITEREFColl2004"}	{"name":"Template:Citation"}
+354	2159021	Inter-Services Intelligence	night-mode-unaware-background-color	136873-136899	{}	{"name":"Template:Pakistani_Armed_Forces"}
+355	31212295	Darjeeling Pulbazar (community development block)	night-mode-unaware-background-color	22962-23007	{}	{"name":"Template:Darjeeling_Himalayan_Railway"}
+356	4398049	Abidin Mosque	night-mode-unaware-background-color	151-2581	{}	{"name":"Template:Infobox_religious_building"}
+358	6795416	Palace of Charles V	duplicate-ids	1315-1505	{"id":"CITEREFLópez2011"}	{"name":"Template:Cite_book"}
+358	6795416	Palace of Charles V	duplicate-ids	3654-3844	{"id":"CITEREFLópez2011"}	{"name":"Template:Cite_book"}
+358	6795416	Palace of Charles V	duplicate-ids	4833-5020	{"id":"CITEREFLópez2011"}	{"name":"Template:Cite_book"}
+358	6795416	Palace of Charles V	duplicate-ids	8099-8289	{"id":"CITEREFLópez2011"}	{"name":"Template:Cite_book"}
+358	6795416	Palace of Charles V	duplicate-ids	9958-10145	{"id":"CITEREFLópez2011"}	{"name":"Template:Cite_book"}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	2219-2388	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	2838-3000	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	3314-3449	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	3996-4116	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	4745-4927	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	5680-5819	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	6374-6563	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	7022-7190	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	7754-7946	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	8520-8637	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	9314-9461	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	10090-10250	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	10682-10838	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	11323-11489	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	11942-12090	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	12903-13033	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	13639-13807	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	14326-14491	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	14951-15137	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	15640-15771	{}	{}
+359	4055672	Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie	night-mode-unaware-background-color	16301-16427	{}	{}
+360	15122110	Ontario Highway 51	night-mode-unaware-background-color	5305-6102	{}	{"multiPartTemplateBlock":true}
+360	15122110	Ontario Highway 51	night-mode-unaware-background-color	6172-6199	{}	{"name":"Template:Ontario_King's_Highways"}
+362	20753462	Metropolitano Stadium	night-mode-unaware-background-color	43684-43702	{}	{"name":"Template:La_Liga_venues"}
+365	854981	Elimination Chamber	duplicate-ids	10187-10555	{"id":"CITEREFMartin2009"}	{"name":"Template:Cite_web"}
+365	854981	Elimination Chamber	duplicate-ids	12339-12753	{"id":"CITEREFPowell2002"}	{"name":"Template:Cite_web"}
+365	854981	Elimination Chamber	duplicate-ids	13040-13467	{"id":"CITEREFPowell2002"}	{"name":"Template:Cite_web"}
+365	854981	Elimination Chamber	duplicate-ids	23651-24035	{"id":"CITEREFTello2006"}	{"name":"Template:Cite_web"}
+366	65964609	Anushka Sen	duplicate-ids	12943-13333	{"id":"CITEREFPatowari2021"}	{"name":"Template:Cite_news"}
+369	337775	Nuclear weapons testing	night-mode-unaware-background-color	393-412	{}	{"name":"Template:Nuclear_weapons"}
+369	337775	Nuclear weapons testing	night-mode-unaware-background-color	413-444	{}	{"name":"Template:Weapons_of_mass_destruction"}
+369	337775	Nuclear weapons testing	night-mode-unaware-background-color	16259-16296	{}	{}
+369	337775	Nuclear weapons testing	night-mode-unaware-background-color	16296-16518	{}	{}
+369	337775	Nuclear weapons testing	night-mode-unaware-background-color	16518-16559	{}	{}
+369	337775	Nuclear weapons testing	night-mode-unaware-background-color	16559-16610	{}	{}
+369	337775	Nuclear weapons testing	night-mode-unaware-background-color	16610-16648	{}	{}
+369	337775	Nuclear weapons testing	night-mode-unaware-background-color	66063-66234	{}	{}
+370	16678869	New York State Route 402	night-mode-unaware-background-color	7172-7435	{}	{"multiPartTemplateBlock":true}
+372	7429794	John Collier (athlete)	night-mode-unaware-background-color	1112-1186	{}	{"name":"Template:USA_Indoor_Track_and_Field_Championships_winners_in_men's_60_m_hurdles"}
+373	71809871	2023 Ashes series	duplicate-ids	5549-5839	{"id":"CITEREFMacpherson2023"}	{"name":"Template:Cite_news"}
+373	71809871	2023 Ashes series	night-mode-unaware-background-color	73008-73029	{}	{"name":"Template:Ashes_Test_series"}
+375	55685483	Archaeology of India	duplicate-ids	10335-10377	{"id":"Megalithic"}	{"name":"Template:Anchor"}
+375	55685483	Archaeology of India	duplicate-ids	23025-23234	{"id":"Cha82"}	{"name":"Template:Cite_news"}
+376	12954525	Pyramid of Sahure	night-mode-unaware-background-color	82-1459	{}	{"name":"Template:Infobox_Egyptian_pyramid"}
+376	12954525	Pyramid of Sahure	night-mode-unaware-background-color	84484-84505	{}	{"name":"Template:Egyptian_pyramids"}
+382	659325	Anesthetic	duplicate-ids	8099-8208	{"id":"CITEREFWollweber2000"}	{"name":"Template:Ullmann"}
+385	65759	Al-Aqsa Mosque	night-mode-unaware-background-color	283-1826	{}	{"name":"Template:Infobox_religious_building"}
+386	5919894	List of busiest container ports	duplicate-ids	47866-48130	{"id":"CITEREFKerriou"}	{"name":"Template:Cite_web"}
+386	5919894	List of busiest container ports	duplicate-ids	65388-65723	{"id":"CITEREFTaouil2024"}	{"name":"Template:Cite_web"}
+386	5919894	List of busiest container ports	duplicate-ids	89052-89064	{"id":"World&#039;s_busiest_ports352"}	{"name":"Template:Busyport"}
+386	5919894	List of busiest container ports	duplicate-ids	89065-89086	{"id":"Ports_and_harbors2096"}	{"name":"Template:Ports_and_harbors"}
+388	18181159	Qualcomm Snapdragon	duplicate-ids	6643-7072	{"id":"CITEREFCrothers2009"}	{"name":"Template:Cite_news"}
+388	18181159	Qualcomm Snapdragon	duplicate-ids	8166-8659	{"id":"CITEREFSidener2008"}	{"name":"Template:Cite_news"}
+388	18181159	Qualcomm Snapdragon	duplicate-ids	9823-10312	{"id":"CITEREFMarkoff2008"}	{"name":"Template:Cite_news"}
+388	18181159	Qualcomm Snapdragon	duplicate-ids	15471-15821	{"id":"CITEREFFreeman2010"}	{"name":"Template:Cite_news"}
+388	18181159	Qualcomm Snapdragon	duplicate-ids	22080-22551	{"id":"CITEREFWhitwam2012"}	{"name":"Template:Cite_news"}
+388	18181159	Qualcomm Snapdragon	duplicate-ids	36070-36653	{"id":"CITEREFGartenberg2019"}	{"name":"Template:Cite_web"}
+388	18181159	Qualcomm Snapdragon	duplicate-ids	38738-39171	{"id":"CITEREFWhitwam2011"}	{"name":"Template:Cite_news"}
+392	28396181	Rasam Pagri	night-mode-unaware-background-color	5312-5333	{}	{"name":"Template:Death_in_Hinduism"}
+392	28396181	Rasam Pagri	night-mode-unaware-background-color	5334-5369	{}	{"name":"Template:Hindu_samskaras"}
+392	28396181	Rasam Pagri	night-mode-unaware-background-color	5370-5393	{}	{"name":"Template:Worship_in_Hinduism"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	4875-5148	{"id":"CITEREFSky"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	7688-7932	{"id":"CITEREFZaman"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	8206-8418	{"id":"CITEREFZaman"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	10834-11056	{"id":"CITEREFSky"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	11516-11753	{"id":"CITEREFSky"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	14894-15170	{"id":"CITEREFNamako2013"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	16737-17005	{"id":"CITEREFNamako2013"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	17699-18009	{"id":"CITEREFNamako2013"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	18320-18608	{"id":"CITEREFNamako2013"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	18757-19104	{"id":"CITEREFCarapola2013"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	24949-25156	{"id":"CITEREFJohnson2019"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	38791-39351	{"id":"CITEREFPowell2024"}	{"name":"Template:Cite_web"}
+393	39399707	Scarlett Bordeaux	duplicate-ids	45665-46069	{"id":"CITEREFSatin2019"}	{"name":"Template:Cite_web"}
+396	1277377	Islam in Singapore	duplicate-ids	7009-7294	{"id":"CITEREFJames_L._Peacock1978"}	{"name":"Template:Cite_book"}
+396	1277377	Islam in Singapore	duplicate-ids	14761-14984	{"id":"CITEREFJames_L._Peacock1978"}	{"name":"Template:Cite_book"}
+397	39282	Caucasus	duplicate-ids	28687-28855	{"id":"CITEREFSchmitt"}	{"name":"Template:Cite_encyclopedia"}
+398	5006390	Memari	night-mode-unaware-background-color	360-2674	{}	{"name":"Template:Infobox_settlement"}
+400	5798708	Kudlu	night-mode-unaware-background-color	77-1980	{}	{"name":"Template:Infobox_settlement"}
+402	1511021	Philippe Noiret	night-mode-unaware-background-color	13759-14093	{}	{"name":"Template:Navboxes"}
+403	18951054	Apocalypse Now	duplicate-ids	58982-59343	{"id":"CITEREFDeadBySense2015"}	{"name":"Template:Citation"}
+403	18951054	Apocalypse Now	duplicate-ids	71229-71641	{"id":"CITEREFPollock1979"}	{"name":"Template:Cite_magazine"}
+403	18951054	Apocalypse Now	duplicate-ids	72621-72929	{"id":"CITEREFPollock1979"}	{"name":"Template:Cite_magazine"}
+403	18951054	Apocalypse Now	night-mode-unaware-background-color	146773-146988	{}	{"name":"Template:Navboxes"}
+406	61000334	Cyclone Vayu	duplicate-ids	11315-11684	{"id":"CITEREFGopal2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	12463-12832	{"id":"CITEREFGopal2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	16319-16694	{"id":"CITEREFGopal2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	17865-18234	{"id":"CITEREFGopal2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	19440-19815	{"id":"CITEREFDevi2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	22821-23207	{"id":"CITEREFKumar2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	23450-23819	{"id":"CITEREFKumar2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	24032-24418	{"id":"CITEREFDevi2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	24950-25338	{"id":"CITEREFDevi2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	25552-25947	{"id":"CITEREFPattanaik2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	26703-27088	{"id":"CITEREFKumar2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	27387-27749	{"id":"CITEREFDevi2019"}	{"name":"Template:Cite_web"}
+406	61000334	Cyclone Vayu	duplicate-ids	28085-28449	{"id":"CITEREFPattanaik2019"}	{"name":"Template:Cite_web"}
+407	416597	Heaven Lake	night-mode-unaware-background-color	8751-8767	{}	{"name":"Template:Jilin_topics"}
+410	39932520	Mariani Junction railway station	night-mode-unaware-background-color	120-2053	{}	{"name":"Template:Infobox_station"}
+410	39932520	Mariani Junction railway station	night-mode-unaware-background-color	7074-7103	{}	{"name":"Template:Railway_stations_in_Assam"}
+411	10074409	Delaware Route 1A	night-mode-unaware-background-color	10073-10778	{}	{"multiPartTemplateBlock":true}
+414	50836214	Murder of Jo Cox	duplicate-ids	10595-10666	{"id":"CITEREFGazette61969"}	{"name":"Template:London_Gazette"}
+414	50836214	Murder of Jo Cox	duplicate-ids	17253-17742	{"id":"CITEREFCobain2016"}	{"name":"Template:Cite_news"}
+414	50836214	Murder of Jo Cox	duplicate-ids	47698-48191	{"id":"CITEREFSlawson2016"}	{"name":"Template:Cite_news"}
+417	6482383	Tamgha-e-Imtiaz	night-mode-unaware-background-color	4792-4961	{}	{}
+417	6482383	Tamgha-e-Imtiaz	night-mode-unaware-background-color	36789-36815	{}	{"name":"Template:Pakistani_Armed_Forces"}
+422	4904950	Joan Mitchell	duplicate-ids	39992-40265	{"id":"CITEREFLivingston2002"}	{"name":"Template:Cite_book"}
+422	4904950	Joan Mitchell	duplicate-ids	43004-43393	{"id":"CITEREFNochlin2002"}	{"name":"Template:Cite_book"}
+422	4904950	Joan Mitchell	duplicate-ids	56961-57226	{"id":"CITEREFNoor2021"}	{"name":"Template:Cite_news"}
+425	35317904	Western Sydney Wanderers FC	duplicate-ids	82407-82902	{"id":"CITEREFCockerill,_Michael2012"}	{"name":"Template:Cite_news"}
+425	35317904	Western Sydney Wanderers FC	duplicate-ids	85331-85775	{"id":"CITEREFCockerill,_Michael2012"}	{"name":"Template:Cite_news"}
+425	35317904	Western Sydney Wanderers FC	duplicate-ids	95415-95756	{"id":"CITEREFSmithies2012"}	{"name":"Template:Cite_news"}
+425	35317904	Western Sydney Wanderers FC	duplicate-ids	95933-96363	{"id":"CITEREFCockerill,_Michael2012"}	{"name":"Template:Cite_news"}
+425	35317904	Western Sydney Wanderers FC	night-mode-unaware-background-color	133469-133563	{}	{}
+425	35317904	Western Sydney Wanderers FC	night-mode-unaware-background-color	133830-133897	{}	{}
+425	35317904	Western Sydney Wanderers FC	night-mode-unaware-background-color	135652-135721	{}	{}
+425	35317904	Western Sydney Wanderers FC	night-mode-unaware-background-color	136324-136393	{}	{}
+425	35317904	Western Sydney Wanderers FC	night-mode-unaware-background-color	139194-139431	{}	{"name":"Template:Navboxes"}
+426	5810101	Sonpeth	night-mode-unaware-background-color	73-1491	{}	{"name":"Template:Infobox_settlement"}
+429	7402648	Kyle Coetzer	night-mode-unaware-background-color	15242-15284	{}	{"name":"Template:ICC_Men's_Associate_player_of_the_year"}
+431	25604	Radon	night-mode-unaware-background-color	78394-78454	{}	{}
+431	25604	Radon	night-mode-unaware-background-color	78455-78990	{}	{}
+431	25604	Radon	duplicate-ids	85111-85125	{"id":"CITEREFKondevWangHuangNaimi2021"}	{"name":"Template:NUBASE2020"}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	459-525	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	526-589	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	590-659	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	660-728	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	729-792	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	6799-6865	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	6866-6929	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	6930-6999	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	7000-7068	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	8715-8781	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	8782-8845	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	8846-8915	{}	{}
+435	25694901	Asian Amateur Boxing Championships	night-mode-unaware-background-color	8916-8984	{}	{}
+436	24947907	James Atkinson (Persian scholar)	duplicate-ids	13379-13565	{"id":"CITEREFAtkinson1818"}	{"name":"Template:Cite_book"}
+436	24947907	James Atkinson (Persian scholar)	duplicate-ids	14404-14610	{"id":"CITEREFAtkinson1824"}	{"name":"Template:Cite_book"}
+436	24947907	James Atkinson (Persian scholar)	duplicate-ids	16263-16647	{"id":"CITEREFAtkinson1832"}	{"name":"Template:Cite_book"}
+436	24947907	James Atkinson (Persian scholar)	duplicate-ids	16964-17256	{"id":"CITEREFAtkinson1836"}	{"name":"Template:Cite_book"}
+436	24947907	James Atkinson (Persian scholar)	duplicate-ids	17642-17899	{"id":"CITEREFAtkinson1842"}	{"name":"Template:Cite_book"}
+441	1605200	Salt	duplicate-ids	49171-49877	{"id":"CITEREFCommittee_on_the_Consequences_of_Sodium_Reduction_in_PopulationsFood_NutritionBoard_on_Population_Health_Public_Health_PracticeInstitute_Of2013"}	{"name":"Template:Cite_book"}
+442	84548368	2026 Kolkata Durga Puja crowd crush	duplicate-ids	8186-8564	{"id":"CITEREFThakur2026"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	39272-39629	{"id":"CITEREFChen"}	{"name":"Template:Cite_magazine"}
+443	19006979	Mac (computer)	duplicate-ids	59588-60029	{"id":"CITEREFHuang"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	63567-63993	{"id":"CITEREFKastrenakes2017"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	75918-76298	{"id":"CITEREFPatel2020"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	80769-81266	{"id":"CITEREFCunningham2022"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	89994-90219	{"id":"CITEREFCharlton2026"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	90327-90601	{"id":"CITEREFRossignol2026"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	90612-90866	{"id":"CITEREFCharlton2026"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	95944-96483	{"id":"CITEREFMarinaccio2000"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	97394-97942	{"id":"CITEREFMarinaccio2000"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	97953-98488	{"id":"CITEREFMarinaccio2000"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	126758-127212	{"id":"CITEREFCunningham2022"}	{"name":"Template:Cite_web"}
+443	19006979	Mac (computer)	duplicate-ids	130943-131480	{"id":"CITEREFAxon2021"}	{"name":"Template:Cite_web"}
+444	33398847	Developmental impact of child neglect in early childhood	duplicate-ids	5707-5950	{"id":"CITEREFNutzendagel2011"}	{"name":"Template:Cite_journal"}
+445	9891573	Vada, Palghar	night-mode-unaware-background-color	71-2116	{}	{"name":"Template:Infobox_settlement"}
+449	1856064	Playhouse Disney	duplicate-ids	33791-34086	{"id":"CITEREFBulbeck2011"}	{"name":"Template:Cite_news"}
+449	1856064	Playhouse Disney	duplicate-ids	37980-38206	{"id":"CITEREFWhiteman2005"}	{"name":"Template:Cite_web"}
+453	10158562	Bagh, Dhar	night-mode-unaware-background-color	7985-8010	{}	{"name":"Template:Indian_Buddhist_Caves"}
+453	10158562	Bagh, Dhar	night-mode-unaware-background-color	174-2162	{}	{"name":"Template:Infobox_settlement"}
+457	16861	Kurt Vonnegut	duplicate-ids	70639-70765	{"id":"CITEREFVonnegut2007"}	{"name":"Template:Cite_book"}
+457	16861	Kurt Vonnegut	duplicate-ids	86661-87032	{"id":"CITEREFKlinkowitz2009"}	{"name":"Template:Cite_book"}
+459	48495622	Muhteşem Yüzyıl: Kösem	night-mode-unaware-background-color	13588-13615	{}	{}
+459	48495622	Muhteşem Yüzyıl: Kösem	night-mode-unaware-background-color	13944-13971	{}	{}
+461	10165651	Éver Banega	night-mode-unaware-background-color	48115-48155	{}	{"name":"Template:2007_South_American_Team_of_the_Year"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	8876-9218	{"id":"CITEREFWWE.com_Staff2016"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	16090-16768	{"id":"CITEREFKeller2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	17168-17723	{"id":"CITEREFKeller2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	18871-19593	{"id":"CITEREFKeller2016"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	19852-20569	{"id":"CITEREFKeller2016"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	23930-24589	{"id":"CITEREFParks2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	25114-25950	{"id":"CITEREFMoore2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	27021-27500	{"id":"CITEREFParks2016"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	27609-28042	{"id":"CITEREFWWE.com_Staff2016"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	28503-29129	{"id":"CITEREFParks2016"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	29268-29933	{"id":"CITEREFParks2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	31325-31904	{"id":"CITEREFParks2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	39300-39946	{"id":"CITEREFKeller2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	41013-41678	{"id":"CITEREFKeller2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	41877-42667	{"id":"CITEREFParks2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	43438-44067	{"id":"CITEREFKeller2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	44321-44944	{"id":"CITEREFKeller2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	45973-46466	{"id":"CITEREFKeller2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	46636-47298	{"id":"CITEREFKeller2017"}	{"name":"Template:Cite_web"}
+463	52374486	Elimination Chamber (2017)	duplicate-ids	51726-58342	{"id":"CITEREFPowell2017"}	{"name":"Template:Pro_Wrestling_results_table"}
+467	5565306	Turon (food)	night-mode-unaware-background-color	12605-12615	{}	{"name":"Template:Banana"}
+471	23664	Papyrus	duplicate-ids	24693-25048	{"id":"CITEREFDiringer1982"}	{"name":"Template:Cite_book"}
+472	78269609	Masjid Al-Ansar Islamic Community Center	night-mode-unaware-background-color	115-2723	{}	{"name":"Template:Infobox_religious_building"}
+477	797711	Union Council of Ministers	night-mode-unaware-background-color	9984-22518	{}	{"multiPartTemplateBlock":true}
+477	797711	Union Council of Ministers	duplicate-ids	9984-22518	{"id":"CITEREFThe_Hindu2024"}	{"multiPartTemplateBlock":true}
+478	247877	The Boat Race	duplicate-ids	79911-80443	{"id":"CITEREFWodehouse1918"}	{"name":"Template:Cite_journal"}
+485	8970	Diplomatic mission	night-mode-unaware-background-color	11069-11094	{}	{"name":"Template:Extraterritorialities"}
+487	59714245	123Movies	duplicate-ids	10035-10502	{"id":"CITEREFErnesto2018"}	{"name":"Template:Cite_web"}
+488	66936	LGBTQ (term)	night-mode-unaware-background-color	364-381	{}	{"name":"Template:LGBTQ_sidebar"}
+490	62834962	Pal family	night-mode-unaware-background-color	9311-9331	{}	{"name":"Template:Bengal_Zamindars"}
+492	8209348	Benny Sela	duplicate-ids	8570-8757	{"id":"CITEREFBen-Zur2011"}	{"name":"Template:Cite_news"}
+498	7211755	Iran national under-23 football team	night-mode-unaware-background-color	26389-26542	{}	{}
+498	7211755	Iran national under-23 football team	night-mode-unaware-background-color	26739-26981	{}	{}
+498	7211755	Iran national under-23 football team	night-mode-unaware-background-color	26982-27059	{}	{}
+498	7211755	Iran national under-23 football team	night-mode-unaware-background-color	28758-28834	{}	{}
+498	7211755	Iran national under-23 football team	night-mode-unaware-background-color	30738-30787	{}	{"name":"Template:Asian_Games_football_men's_tournament_winners"}
+499	12196965	Biofuel in Sweden	duplicate-ids	16159-16428	{"id":"CITEREFBAFF"}	{"name":"Template:Cite_web"}
+501	17156199	List of Bangladeshi submissions for the Academy Award for Best International Feature Film	night-mode-unaware-background-color	4262-15198	{}	{}
+501	17156199	List of Bangladeshi submissions for the Academy Award for Best International Feature Film	night-mode-unaware-background-color	15905-15950	{}	{"name":"Template:Bangladeshi_submission_for_Academy_Awards"}
+501	17156199	List of Bangladeshi submissions for the Academy Award for Best International Feature Film	night-mode-unaware-background-color	15951-16002	{}	{"name":"Template:Academy_Award_for_Best_Foreign_Film_submissions"}
+502	512662	Cardiovascular disease	duplicate-ids	7974-8426	{"id":"CITEREFSutcliffeConnockGurungFreeman2013"}	{"name":"Template:Cite_journal"}
+502	512662	Cardiovascular disease	duplicate-ids	32108-32162	{"id":"CITEREFJones2002"}	{"name":"Template:Excerpt"}
+502	512662	Cardiovascular disease	duplicate-ids	77691-78195	{"id":"CITEREFCurryKristOwensBarry2018"}	{"name":"Template:Cite_journal"}
+502	512662	Cardiovascular disease	duplicate-ids	112645-113103	{"id":"CITEREFSacksLichtensteinWuAppel2017"}	{"name":"Template:Cite_journal"}
+505	53514	Edith Cavell	duplicate-ids	6105-6244	{"id":"CITEREFAnonymous1903"}	{"name":"Template:Cite_journal"}
+506	53122068	Gautam Das	night-mode-unaware-background-color	6555-7163	{}	{"name":"Template:Location_map+"}
+509	28736	Speed of light	duplicate-ids	27950-28217	{"id":"CITEREFHartle2003"}	{"name":"Template:Cite_book"}
+509	28736	Speed of light	duplicate-ids	34736-35113	{"id":"CITEREFTaylorWheeler1992"}	{"name":"Template:Cite_book"}
+509	28736	Speed of light	duplicate-ids	43849-44291	{"id":"CITEREFGibbs1997"}	{"name":"Template:Cite_web"}
+509	28736	Speed of light	duplicate-ids	52984-53493	{"id":"CITEREFGibbs1997"}	{"name":"Template:Cite_web"}
+509	28736	Speed of light	duplicate-ids	62172-62429	{"id":"CITEREFMilonni2004"}	{"name":"Template:Cite_book"}
+509	28736	Speed of light	duplicate-ids	109284-109740	{"id":"CITEREFO'ConnorRobertson"}	{"name":"Template:Cite_web"}
+509	28736	Speed of light	duplicate-ids	119892-120206	{"id":"CITEREFFoschiLeone2009"}	{"name":"Template:Citation"}
+509	28736	Speed of light	duplicate-ids	127727-128042	{"id":"CITEREFEllisUzan2005"}	{"name":"Template:Cite_journal"}
+509	28736	Speed of light	duplicate-ids	135704-136047	{"id":"CITEREFTaylorWheeler1992"}	{"name":"Template:Cite_book"}
+509	28736	Speed of light	duplicate-ids	140062-143493	{"id":"CITEREFFizeau1849"}	{"multiPartTemplateBlock":true}
+514	31787888	Bae Suzy	duplicate-ids	12086-12501	{"id":"CITEREFLee2010"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	53781-54345	{"id":"CITEREFHa2025"}	{"name":"Template:Cite_news"}
+514	31787888	Bae Suzy	duplicate-ids	54959-55300	{"id":"CITEREFKim2026"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	56783-57138	{"id":"CITEREFKim2023"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	57247-57653	{"id":"CITEREFOh2022"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	64152-64566	{"id":"CITEREFLee2017"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	64611-65052	{"id":"CITEREFLee2017"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	76273-76696	{"id":"CITEREFPark2024"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	81923-82276	{"id":"CITEREFKim2019"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	82888-83374	{"id":"CITEREFLee2020"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	89050-89494	{"id":"CITEREFKwon2020"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	89621-89998	{"id":"CITEREFLee2022"}	{"name":"Template:Cite_web"}
+514	31787888	Bae Suzy	duplicate-ids	94259-94838	{"id":"CITEREFKim2026"}	{"name":"Template:Cite_news"}
+514	31787888	Bae Suzy	night-mode-unaware-background-color	95319-95364	{}	{"name":"Template:Baeksang_Arts_Award_Best_New_Actress_Film"}
+514	31787888	Bae Suzy	night-mode-unaware-background-color	95365-95413	{}	{"name":"Template:Baeksang_Arts_Award_for_Most_Popular_Actress"}
+514	31787888	Bae Suzy	night-mode-unaware-background-color	95509-95559	{}	{"name":"Template:KBS_Drama_Awards_for_Popularity_Award,_Actress"}
+514	31787888	Bae Suzy	night-mode-unaware-background-color	95628-95694	{}	{"name":"Template:Seoul_International_Drama_Award_for_Outstanding_Korean_Actress"}
+522	983010	Jordana Brewster	duplicate-ids	25093-25443	{"id":"CITEREFWhite2022"}	{"name":"Template:Cite_web"}
+530	56730924	Pabna-1	night-mode-unaware-background-color	1743-1811	{}	{}
+530	56730924	Pabna-1	night-mode-unaware-background-color	1931-2004	{}	{}
+530	56730924	Pabna-1	night-mode-unaware-background-color	2184-2250	{}	{}
+530	56730924	Pabna-1	night-mode-unaware-background-color	2412-2483	{}	{}
+530	56730924	Pabna-1	night-mode-unaware-background-color	2592-2665	{}	{}
+530	56730924	Pabna-1	night-mode-unaware-background-color	2782-2850	{}	{}
+530	56730924	Pabna-1	night-mode-unaware-background-color	2968-3039	{}	{}
+530	56730924	Pabna-1	night-mode-unaware-background-color	3148-3216	{}	{}
+530	56730924	Pabna-1	night-mode-unaware-background-color	3309-3378	{}	{}
+530	56730924	Pabna-1	night-mode-unaware-background-color	3536-4723	{}	{"multiPartTemplateBlock":true}
+531	35059	1716	night-mode-unaware-background-color	392-413	{}	{"name":"Template:C18_year_in_topic"}
+533	6208080	Mycalesis perseus	duplicate-ids	4442-4762	{"id":"CITEREFBingham1905"}	{"name":"Template:Cite_book"}
+537	76336904	Abdul Gafur Baloch	duplicate-ids	22739-22952	{"id":"CITEREFDulal2014"}	{"name":"Template:Cite_book"}
+538	62134703	Charles De Ketelaere	night-mode-unaware-background-color	27334-27490	{}	{"name":"Template:Navboxes"}
+542	2542278	Mahendragarh district	night-mode-unaware-background-color	11989-12013	{}	{"name":"Template:Districts_of_Haryana"}
+545	6666448	Channarayapatna	night-mode-unaware-background-color	71-1784	{}	{"name":"Template:Infobox_settlement"}
+551	5894884	Jamal Khashoggi	duplicate-ids	19872-20396	{"id":"CITEREFKhashoggi2017"}	{"name":"Template:Cite_news"}
+551	5894884	Jamal Khashoggi	duplicate-ids	25078-25745	{"id":"CITEREFKhashoggi2018"}	{"name":"Template:Cite_news"}
+551	5894884	Jamal Khashoggi	duplicate-ids	26732-27385	{"id":"CITEREFKhashoggi2018"}	{"name":"Template:Cite_news"}
+551	5894884	Jamal Khashoggi	duplicate-ids	31674-32308	{"id":"CITEREFKhashoggi2018"}	{"name":"Template:Cite_news"}
+551	5894884	Jamal Khashoggi	duplicate-ids	48426-48923	{"id":"CITEREFWright2006"}	{"name":"Template:Cite_news"}
+551	5894884	Jamal Khashoggi	duplicate-ids	67327-67780	{"id":"CITEREFHubbard2018"}	{"name":"Template:Cite_news"}
+555	4286660	Hubert Ashton	night-mode-unaware-background-color	10004-10021	{}	{"name":"Template:Inglis_family"}
+557	38714	World	duplicate-ids	10807-11110	{"id":"CITEREFZeilikGregory1998"}	{"name":"Template:Cite_book"}
+557	38714	World	duplicate-ids	13649-14062	{"id":"CITEREFMenzel"}	{"name":"Template:Cite_web"}
+557	38714	World	duplicate-ids	24333-24544	{"id":"CITEREFLeftow"}	{"name":"Template:Cite_web"}
+557	38714	World	duplicate-ids	24818-25033	{"id":"CITEREFLeftow"}	{"name":"Template:Cite_web"}
+557	38714	World	duplicate-ids	56705-57170	{"id":"CITEREFBaylisSmithOwens2020"}	{"name":"Template:Cite_book"}
+557	38714	World	duplicate-ids	57542-57918	{"id":"CITEREFBlantonKegley2021"}	{"name":"Template:Cite_book"}
+557	38714	World	duplicate-ids	60182-60491	{"id":"CITEREFCristol2011"}	{"name":"Template:Cite_web"}
+558	845662	Arvid Carlsson	night-mode-unaware-background-color	11298-11324	{}	{"name":"Template:Wolf_Prize_in_Medicine"}
+559	24064627	Platinum (color)	night-mode-unaware-background-color	2804-2827	{}	{"name":"Template:Shades_of_grey"}
+561	21012	Merseburg	night-mode-unaware-background-color	129-1417	{}	{"name":"Template:Infobox_German_place"}
+564	19570009	Kevin De Bruyne	duplicate-ids	42339-42868	{"id":"CITEREFTaylor2015"}	{"name":"Template:Cite_news"}
+564	19570009	Kevin De Bruyne	duplicate-ids	52841-53175	{"id":"CITEREFMcNulty2017"}	{"name":"Template:Cite_news"}
+564	19570009	Kevin De Bruyne	duplicate-ids	124025-124469	{"id":"CITEREFGlendenning2021"}	{"name":"Template:Cite_web"}
+564	19570009	Kevin De Bruyne	duplicate-ids	150151-150581	{"id":"CITEREFWhite2025"}	{"name":"Template:Cite_web"}
+564	19570009	Kevin De Bruyne	duplicate-ids	186156-186500	{"id":"CITEREFMcNulty2019"}	{"name":"Template:Cite_news"}
+564	19570009	Kevin De Bruyne	duplicate-ids	188227-188567	{"id":"CITEREFMcNulty2023"}	{"name":"Template:Cite_news"}
+564	19570009	Kevin De Bruyne	duplicate-ids	189025-189370	{"id":"CITEREFMcNulty2023"}	{"name":"Template:Cite_news"}
+564	19570009	Kevin De Bruyne	duplicate-ids	189931-190255	{"id":"CITEREFMcNulty2018"}	{"name":"Template:Cite_news"}
+564	19570009	Kevin De Bruyne	night-mode-unaware-background-color	223687-224658	{}	{"name":"Template:Navboxes"}
+565	1340416	Vedavathi River	duplicate-ids	3232-3392	{"id":"CITEREFRao1930"}	{"name":"Template:Cite_book"}
+570	5712829	Chirkunda	night-mode-unaware-background-color	113-2019	{}	{"name":"Template:Infobox_settlement"}
+573	5208737	Pragjyotisha kingdom	night-mode-unaware-background-color	811-827	{}	{"name":"Template:Pragjyotisha"}
+573	5208737	Pragjyotisha kingdom	night-mode-unaware-background-color	828-845	{}	{"name":"Template:Assam_History"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	49684-50270	{"id":"CITEREFCouch2019"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	50281-50805	{"id":"CITEREFLawrence2019"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	51241-51746	{"id":"CITEREFLawrence2019"}	{"name":"Template:Cite_magazine"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	55918-56379	{"id":"CITEREFLawrence2019"}	{"name":"Template:Cite_magazine"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	56677-57167	{"id":"CITEREFLussier2019"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	59436-59935	{"id":"CITEREFLussier2019"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	69650-70322	{"id":"CITEREFDonnelly2019"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	74129-74595	{"id":"CITEREFLawrence2019"}	{"name":"Template:Cite_magazine"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	77091-77628	{"id":"CITEREFLawrence2019"}	{"name":"Template:Cite_magazine"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	78845-79341	{"id":"CITEREFDonnelly2019"}	{"name":"Template:Cite_news"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	80538-81085	{"id":"CITEREFMiska2018"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	86655-87168	{"id":"CITEREFPatches2019"}	{"name":"Template:Cite_news"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	87938-88415	{"id":"CITEREFReyes2019"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	91181-91713	{"id":"CITEREFMartínez2018"}	{"name":"Template:Cite_news"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	103182-103715	{"id":"CITEREFLawrence2019"}	{"name":"Template:Cite_magazine"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	108525-109026	{"id":"CITEREFLussier2019"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	110460-110872	{"id":"CITEREFBurwick2018"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	111438-111921	{"id":"CITEREFMiska2018"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	114501-114982	{"id":"CITEREFWeintraub2019"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	117763-118307	{"id":"CITEREFAlexander2019"}	{"name":"Template:Cite_web"}
+574	56733729	Terminator: Dark Fate	duplicate-ids	124004-124526	{"id":"CITEREFD'Alessandro2019"}	{"name":"Template:Cite_web"}
+577	27582139	Karkarduma metro station	night-mode-unaware-background-color	122-2533	{}	{"name":"Template:Infobox_station"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	324-16628	{"id":"CITEREFBoxerman2021"}	{"name":"Template:Infobox_civil_conflict"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	31413-31944	{"id":"CITEREFPietromarchiGadzoRegencia2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	32989-33561	{"id":"CITEREFSokol2021"}	{"name":"Template:Cite_news"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	39212-39759	{"id":"CITEREFKingsley2021"}	{"name":"Template:Cite_news"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	40083-40578	{"id":"CITEREFBoxerman2021"}	{"name":"Template:Cite_news"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	45784-46257	{"id":"CITEREFBoxerman2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	53714-54188	{"id":"CITEREFFrantzman2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	57722-58229	{"id":"CITEREFKingsley2021"}	{"name":"Template:Cite_news"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	66055-66695	{"id":"CITEREFHasson2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	68296-68767	{"id":"CITEREFKrauss2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	71621-72120	{"id":"CITEREFKrauss2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	72849-73346	{"id":"CITEREFBoxerman2021"}	{"name":"Template:Cite_news"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	82929-83384	{"id":"CITEREFKrauss2021"}	{"name":"Template:Cite_news"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	83728-84170	{"id":"CITEREFAlsaafin2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	87941-88476	{"id":"CITEREFBoxerman2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	113724-114204	{"id":"CITEREFBoxerman2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	126919-127456	{"id":"CITEREFSchwartzLieber2021"}	{"name":"Template:Cite_news"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	127566-128134	{"id":"CITEREFAhronheimJoffreZonshine2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	129292-129821	{"id":"CITEREFGross2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	130972-131457	{"id":"CITEREFGross2021"}	{"name":"Template:Cite_web"}
+578	67620503	2021 Israel–Palestine crisis	duplicate-ids	131542-131891	{"id":"CITEREFYnet2021"}	{"name":"Template:Cite_news"}
+582	28370033	Nick Powell	duplicate-ids	10835-11143	{"id":"CITEREFCoppack2012"}	{"name":"Template:Cite_news"}
+582	28370033	Nick Powell	night-mode-unaware-background-color	43156-43203	{}	{"name":"Template:2017–18_EFL_League_One_PFA_Team_of_the_Year"}
+583	59178122	All Elite Wrestling	duplicate-ids	25786-26277	{"id":"CITEREFNason2019"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	26981-27472	{"id":"CITEREFCurrier2019"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	29496-29909	{"id":"CITEREFSatin2019"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	30405-30900	{"id":"CITEREFCurrier2019"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	32059-32486	{"id":"CITEREFMartinez2019"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	33432-33883	{"id":"CITEREFNason2019"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	50617-51101	{"id":"CITEREFCasey2021"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	66452-66944	{"id":"CITEREFNason2023"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	76556-77011	{"id":"CITEREFHeydorn2021"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	78269-78802	{"id":"CITEREFNason2023"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	86775-87311	{"id":"CITEREFCurrier2019"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	96465-97445	{"id":"CITEREFPowell2021"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	98486-99444	{"id":"CITEREFPowell2021"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	duplicate-ids	103595-104093	{"id":"CITEREFNason2021"}	{"name":"Template:Cite_web"}
+583	59178122	All Elite Wrestling	night-mode-unaware-background-color	108254-108326	{}	{}
+583	59178122	All Elite Wrestling	duplicate-ids	109072-109153	{"id":"CITEREFNason2026"}	{"parserFunction":true}
+583	59178122	All Elite Wrestling	night-mode-unaware-background-color	109368-109738	{}	{"name":"Template:Navboxes"}
+586	9779	Edvard Munch	duplicate-ids	66942-67316	{"id":"CITEREFHarvard"}	{"name":"Template:Cite_web"}
+589	39142314	Farakka Long March	duplicate-ids	1859-2134	{"id":"CITEREFHaq"}	{"name":"Template:Cite_web"}
+590	217170	Jackson State University	night-mode-unaware-background-color	44300-44604	{}	{"name":"Template:Navboxes"}
+591	5725625	Deuli, India	night-mode-unaware-background-color	125-1992	{}	{"name":"Template:Infobox_settlement"}
+592	3018733	Clifford Roach	duplicate-ids	24794-24968	{"id":"CITEREFKeating1991"}	{"name":"Template:Cite_news"}
+596	30603692	Kalaikunda	night-mode-unaware-background-color	77-2319	{}	{"name":"Template:Infobox_settlement"}
+599	3056432	Shrinathji	night-mode-unaware-background-color	19755-19785	{}	{"name":"Template:Krishna"}
+599	3056432	Shrinathji	night-mode-unaware-background-color	19817-19828	{}	{"name":"Template:Udaipur"}
+601	68504378	IVX-411	night-mode-unaware-background-color	4051-4063	{}	{"name":"Template:Vaccines"}
+602	318514	Robert Woodrow Wilson	duplicate-ids	2250-2516	{"id":"CITEREFPenziasWilson1965"}	{"name":"Template:Cite_journal"}
+606	2067746	Dharani	duplicate-ids	9090-9391	{"id":"CITEREFErnst_Wolff1978"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	23894-24103	{"id":"CITEREFFrits_Staal1991"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	28551-28799	{"id":"CITEREFPeter_Kornicki2016"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	35194-35364	{"id":"CITEREFShinohara2014"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	36657-36829	{"id":"CITEREFPeter_Skilling1992"}	{"name":"Template:Cite_journal"}
+606	2067746	Dharani	duplicate-ids	37826-38110	{"id":"CITEREFJose_Ignacio_Cabezon2013"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	night-mode-unaware-background-color	38291-40345	{}	{}
+606	2067746	Dharani	duplicate-ids	38633-38914	{"id":"CITEREFF_Max_MullerBunyiu_Nanjio1881"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	40723-40967	{"id":"CITEREFMoriz_Winternitz1996"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	45204-45484	{"id":"CITEREFRyûichi_Abé1999"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	46154-46447	{"id":"CITEREFJanet_Gyatso1992"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	46866-47120	{"id":"CITEREFRyûichi_Abé1999"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	47131-47395	{"id":"CITEREFRobert_N._Linrothe1999"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	49413-49672	{"id":"CITEREFMoriz_Winternitz1996"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	49683-49900	{"id":"CITEREFRichard_D_McBride_II2005"}	{"name":"Template:Cite_journal"}
+606	2067746	Dharani	duplicate-ids	52099-52359	{"id":"CITEREFRobert_E._Buswell_Jr.Donald_S._Lopez_Jr.2013"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	52884-53137	{"id":"CITEREFRyûichi_Abé1999"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	56400-56581	{"id":"CITEREFPeter_Skilling1992"}	{"name":"Template:Cite_journal"}
+606	2067746	Dharani	duplicate-ids	57784-58043	{"id":"CITEREFDonald_K._Swearer2004"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	61426-61857	{"id":"CITEREFKornicki2012"}	{"name":"Template:Refn"}
+606	2067746	Dharani	duplicate-ids	62673-62983	{"id":"CITEREFTsien_Tsuen-Hsuin1985"}	{"name":"Template:Cite_book"}
+606	2067746	Dharani	duplicate-ids	63480-63781	{"id":"CITEREFErnst_Wolff1978"}	{"name":"Template:Cite_book"}
+608	594590	Subject (grammar)	night-mode-unaware-background-color	287-313	{}	{"name":"Template:Grammatical_categories"}
+615	102096	Jimmy Page	duplicate-ids	62592-63176	{"id":"CITEREFSimpson2021"}	{"name":"Template:Cite_news"}
+617	2468667	Naogaon	night-mode-unaware-background-color	140-2613	{}	{"name":"Template:Infobox_settlement"}
+621	58606574	2019 SAFF Women's Championship	night-mode-unaware-background-color	6256-6376	{}	{"name":"Template:Location_map"}
+624	51575818	Meerut Metro	night-mode-unaware-background-color	13484-13546	{}	{}
+624	51575818	Meerut Metro	night-mode-unaware-background-color	16193-16323	{}	{}
+628	14158935	Lava (color)	night-mode-unaware-background-color	44-79	{}	{"name":"Template:Color_swatch"}
+628	14158935	Lava (color)	night-mode-unaware-background-color	1918-1935	{}	{"name":"Template:Shades_of_red"}
+629	40601008	History of software	night-mode-unaware-background-color	181-205	{}	{"name":"Template:History_of_computing"}
+630	20859898	Mert Günok	duplicate-ids	37599-37844	{"id":"CITEREFAslan2019"}	{"name":"Template:Cite_web"}
+632	7140452	Badr al-Din al-Ayni	night-mode-unaware-background-color	8137-8151	{}	{"name":"Template:Maturidism"}
+632	7140452	Badr al-Din al-Ayni	night-mode-unaware-background-color	11111-11123	{}	{"name":"Template:Maturidi"}
+634	27428162	Mansarovar Park metro station	night-mode-unaware-background-color	163-2059	{}	{"name":"Template:Infobox_station"}
+640	239297	Florida State University	duplicate-ids	11369-11699	{"id":"CITEREFPatronis2024"}	{"name":"Template:Cite_web"}
+640	239297	Florida State University	duplicate-ids	16838-17147	{"id":"CITEREFDodd1948"}	{"name":"Template:Cite_journal"}
+640	239297	Florida State University	duplicate-ids	17273-17583	{"id":"CITEREFDodd1948"}	{"name":"Template:Cite_journal"}
+640	239297	Florida State University	duplicate-ids	19947-20281	{"id":"CITEREFBoyd1950"}	{"name":"Template:Cite_journal"}
+640	239297	Florida State University	duplicate-ids	20650-20989	{"id":"CITEREFBoyd1950"}	{"name":"Template:Cite_journal"}
+640	239297	Florida State University	duplicate-ids	22885-23219	{"id":"CITEREFBoyd1950"}	{"name":"Template:Cite_journal"}
+640	239297	Florida State University	duplicate-ids	88498-89035	{"id":"CITEREFPatronis2018"}	{"name":"Template:Cite_web"}
+640	239297	Florida State University	duplicate-ids	91812-92182	{"id":"CITEREFFlorida_State_University_International_Programs"}	{"name":"Template:Cite_web"}
+640	239297	Florida State University	duplicate-ids	128599-128784	{"id":"CITEREFDiDonato"}	{"name":"Template:Cite_web"}
+640	239297	Florida State University	duplicate-ids	128961-129444	{"id":"CITEREFReguera"}	{"name":"Template:Cite_web"}
+640	239297	Florida State University	duplicate-ids	134686-134921	{"id":"CITEREFMedia"}	{"name":"Template:Cite_web"}
+640	239297	Florida State University	duplicate-ids	134932-135191	{"id":"CITEREFMedia"}	{"name":"Template:Cite_web"}
+640	239297	Florida State University	duplicate-ids	144953-145338	{"id":"CITEREFKassim"}	{"name":"Template:Cite_web"}
+640	239297	Florida State University	duplicate-ids	155095-155735	{"id":"CITEREFPatronis2018"}	{"name":"Template:Cite_web"}
+640	239297	Florida State University	duplicate-ids	157750-160223	{"id":"CITEREFBush1889"}	{"multiPartTemplateBlock":true}
+640	239297	Florida State University	night-mode-unaware-background-color	160468-160793	{}	{"name":"Template:Navboxes"}
+648	5839303	Old City (Baku)	night-mode-unaware-background-color	110-1136	{}	{"name":"Template:Infobox_UNESCO_World_Heritage_Site"}
+648	5839303	Old City (Baku)	night-mode-unaware-background-color	18510-18550	{}	{"name":"Template:Castles_and_fortresses_in_Azerbaijan"}
+651	49162433	Nepal at the 2016 South Asian Games	night-mode-unaware-background-color	3722-3755	{}	{"name":"Template:Nepal_in_international_sports"}
+651	49162433	Nepal at the 2016 South Asian Games	night-mode-unaware-background-color	3798-3838	{}	{"name":"Template:Events_at_the_2016_South_Asian_Games"}
+658	23244081	Outline of Christianity	night-mode-unaware-background-color	885-918	{}	{"name":"Template:Christianity"}
+658	23244081	Outline of Christianity	night-mode-unaware-background-color	12327-12734	{}	{"name":"Template:Hidden"}
+658	23244081	Outline of Christianity	night-mode-unaware-background-color	79251-79260	{}	{"name":"Template:Popes"}
+658	23244081	Outline of Christianity	night-mode-unaware-background-color	79261-79293	{}	{"name":"Template:Patriarchs_of_Constantinople"}
+659	73375566	Damodarpur Union, Badarganj	night-mode-unaware-background-color	81-1358	{}	{"name":"Template:Infobox_place"}
+660	81190904	The Taj Story	duplicate-ids	3451-3723	{"id":"CITEREFPuniyani2025"}	{"name":"Template:Cite_web"}
+660	81190904	The Taj Story	duplicate-ids	21178-21589	{"id":"CITEREFHungama2025"}	{"name":"Template:Cite_web"}
+662	142841	Ronald Colman	night-mode-unaware-background-color	55920-56059	{}	{"name":"Template:Navboxes"}
+663	9512996	Batiaghata Upazila	night-mode-unaware-background-color	4306-4339	{}	{}
+663	9512996	Batiaghata Upazila	night-mode-unaware-background-color	4375-4408	{}	{}
+663	9512996	Batiaghata Upazila	night-mode-unaware-background-color	4449-4488	{}	{}
+663	9512996	Batiaghata Upazila	night-mode-unaware-background-color	4518-4551	{}	{}
+663	9512996	Batiaghata Upazila	night-mode-unaware-background-color	4595-4634	{}	{}
+663	9512996	Batiaghata Upazila	night-mode-unaware-background-color	4659-4692	{}	{}
+663	9512996	Batiaghata Upazila	night-mode-unaware-background-color	4729-4762	{}	{}
+667	5679574	Babuyan Claro Volcano	night-mode-unaware-background-color	82-2371	{}	{"name":"Template:Infobox_mountain"}
+671	59082658	Starrcade (2018)	duplicate-ids	8052-8570	{"id":"CITEREFCurrier2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	13435-14078	{"id":"CITEREFKeller2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	14687-15473	{"id":"CITEREFKeller2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	15572-16098	{"id":"CITEREFPowell2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	16569-17296	{"id":"CITEREFKeller2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	17987-18717	{"id":"CITEREFKeller2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	19216-19901	{"id":"CITEREFKeller2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	21288-22036	{"id":"CITEREFKeller2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	22392-23208	{"id":"CITEREFKeller2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	23460-24188	{"id":"CITEREFKeller2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	24371-25091	{"id":"CITEREFKeller2018"}	{"name":"Template:Cite_web"}
+671	59082658	Starrcade (2018)	duplicate-ids	25209-25936	{"id":"CITEREFKeller2018"}	{"name":"Template:Cite_web"}
+672	1453	ALGOL	duplicate-ids	24839-25065	{"id":"CITEREFBaumann1961"}	{"name":"Template:Cite_journal"}
+675	44223780	Gazi Mazharul Anwar	night-mode-unaware-background-color	20693-20743	{}	{"name":"Template:Bangladesh_National_Film_Award_for_Best_Lyrics"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	10149-10635	{"id":"CITEREFDefelice2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	16147-16750	{"id":"CITEREFBarnett2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	16893-17478	{"id":"CITEREFPowell2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	17727-18355	{"id":"CITEREFPowell2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	18798-19386	{"id":"CITEREFPowell2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	20122-20708	{"id":"CITEREFBarnett2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	21862-22850	{"id":"CITEREFPowell2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	22958-23948	{"id":"CITEREFPowell2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	25356-26378	{"id":"CITEREFPowell2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	26441-27326	{"id":"CITEREFBarnett2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	27540-28508	{"id":"CITEREFPowell2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	31237-32231	{"id":"CITEREFBarnett2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	33046-33282	{"id":"CITEREFLambert2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	33541-34564	{"id":"CITEREFPowell2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	34706-35380	{"id":"CITEREFBarnett2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	36057-36651	{"id":"CITEREFBarnett2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	36844-37121	{"id":"CITEREFLambert2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	37721-38692	{"id":"CITEREFPowell2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	39391-39921	{"id":"CITEREFPowell2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	49148-49853	{"id":"CITEREFKeller2023"}	{"name":"Template:Cite_web"}
+676	71259135	Money in the Bank (2023)	duplicate-ids	51099-51605	{"id":"CITEREFLambert2023"}	{"name":"Template:Cite_news"}
+679	4742179	Avadanasataka	duplicate-ids	3356-3626	{"id":"CITEREFGangodawila2015"}	{"name":"Template:Cite_web"}
+680	57021893	Maria Elena Berini	night-mode-unaware-background-color	3811-3852	{}	{"name":"Template:International_Women_of_Courage_Awards"}
+682	47231812	Frenkie de Jong	duplicate-ids	16349-16755	{"id":"CITEREFAdmin2019"}	{"name":"Template:Cite_web"}
+682	47231812	Frenkie de Jong	night-mode-unaware-background-color	63110-63451	{}	{"name":"Template:Navboxes"}
+685	26667064	Angelababy	night-mode-unaware-background-color	62404-62453	{}	{"name":"Template:Hundred_Flowers_Award_Best_Supporting_Actress"}
+687	19368	Mandriva Linux	duplicate-ids	14680-14866	{"id":"CITEREFBalsa2003"}	{"name":"Template:Cite_web"}
+687	19368	Mandriva Linux	duplicate-ids	16639-16779	{"id":"CITEREFsrlinuxx2005"}	{"name":"Template:Cite_web"}
+687	19368	Mandriva Linux	duplicate-ids	16790-16931	{"id":"CITEREFsrlinuxx2005"}	{"name":"Template:Cite_web"}
+687	19368	Mandriva Linux	duplicate-ids	17100-17239	{"id":"CITEREFsrlinuxx2006"}	{"name":"Template:Cite_web"}
+690	70260062	No-confidence motion against Imran Khan	duplicate-ids	3754-4056	{"id":"CITEREFShahzad2022"}	{"name":"Template:Cite_news"}
+690	70260062	No-confidence motion against Imran Khan	duplicate-ids	22307-22511	{"id":"CITEREFTahir2022"}	{"name":"Template:Cite_web"}
+690	70260062	No-confidence motion against Imran Khan	duplicate-ids	25052-25277	{"id":"CITEREFNews_Desk2022"}	{"name":"Template:Cite_news"}
+690	70260062	No-confidence motion against Imran Khan	duplicate-ids	50674-50838	{"id":"CITEREFKhan2022"}	{"name":"Template:Cite_news"}
+690	70260062	No-confidence motion against Imran Khan	duplicate-ids	55082-55373	{"id":"CITEREFBhatti2022"}	{"name":"Template:Cite_news"}
+690	70260062	No-confidence motion against Imran Khan	duplicate-ids	59569-59812	{"id":"CITEREFChaudhry2022"}	{"name":"Template:Cite_web"}
+690	70260062	No-confidence motion against Imran Khan	duplicate-ids	60482-60721	{"id":"CITEREFChaudhry2022"}	{"name":"Template:Cite_web"}
+690	70260062	No-confidence motion against Imran Khan	night-mode-unaware-background-color	62135-62259	{}	{}
+690	70260062	No-confidence motion against Imran Khan	duplicate-ids	77148-77498	{"id":"CITEREFKhan2022"}	{"name":"Template:Cite_web"}
+690	70260062	No-confidence motion against Imran Khan	duplicate-ids	78796-79078	{"id":"CITEREFBukhari2018"}	{"name":"Template:Cite_news"}
+691	495185	Western esotericism	night-mode-unaware-background-color	100378-100395	{}	{"name":"Template:Pagan_studies"}
+697	1288065	Taganrog	night-mode-unaware-background-color	52-4885	{}	{"name":"Template:Infobox_Russian_inhabited_locality"}
+697	1288065	Taganrog	duplicate-ids	5708-5777	{"id":"CITEREFRussian_Federal_State_Statistics_Service2011"}	{"name":"Template:Ru-census"}
+701	56827365	Shakiragha Mausoleum	night-mode-unaware-background-color	186-1643	{}	{"name":"Template:Infobox_building"}
+702	50408	Computer engineering	duplicate-ids	8399-8597	{"id":"CITEREFLojek2007"}	{"name":"Template:Cite_book"}
+710	15240614	Port Miami Tunnel	duplicate-ids	15187-15424	{"id":"CITEREFHank_Tester2010"}	{"name":"Template:Cite_news"}
+710	15240614	Port Miami Tunnel	duplicate-ids	23786-24047	{"id":"CITEREFErik_Maza2010"}	{"name":"Template:Cite_news"}
+710	15240614	Port Miami Tunnel	duplicate-ids	36383-36597	{"id":"CITEREFHank_Tester2010"}	{"name":"Template:Cite_news"}
+710	15240614	Port Miami Tunnel	duplicate-ids	41787-42036	{"id":"CITEREFAlfonso_Chardy2010"}	{"name":"Template:Cite_news"}
+710	15240614	Port Miami Tunnel	duplicate-ids	42290-42552	{"id":"CITEREFZachary_Fagenson2011"}	{"name":"Template:Cite_news"}
+710	15240614	Port Miami Tunnel	duplicate-ids	44409-44718	{"id":"CITEREFAlfonso_Chardy2011"}	{"name":"Template:Cite_news"}
+710	15240614	Port Miami Tunnel	duplicate-ids	45461-45711	{"id":"CITEREFAlfonso_Chardy2011"}	{"name":"Template:Cite_news"}
+710	15240614	Port Miami Tunnel	duplicate-ids	46620-47057	{"id":"CITEREFAlfonso_Chardy2011"}	{"name":"Template:Cite_news"}
+710	15240614	Port Miami Tunnel	duplicate-ids	52286-52527	{"id":"CITEREFMiami_Herald_Editorial2011"}	{"name":"Template:Cite_news"}
+710	15240614	Port Miami Tunnel	duplicate-ids	54500-54717	{"id":"CITEREFJacquelyn_Weiner2011"}	{"name":"Template:Cite_news"}
+710	15240614	Port Miami Tunnel	duplicate-ids	56061-56319	{"id":"CITEREFAlfonso_Chardy2011"}	{"name":"Template:Cite_news"}
+711	11377826	Saalumarada Thimmakka	duplicate-ids	9265-9801	{"id":"CITEREFSudevan2019"}	{"name":"Template:Cite_news"}
+716	3865814	Subhash Bhowmick	duplicate-ids	14826-15354	{"id":"CITEREFSengupta2011"}	{"name":"Template:Cite_web"}
+716	3865814	Subhash Bhowmick	duplicate-ids	28581-29001	{"id":"CITEREFChaudhuri"}	{"name":"Template:Cite_web"}
+717	286844	Goh Chok Tong	duplicate-ids	32939-33513	{"id":"CITEREFLim2020"}	{"name":"Template:Cite_web"}
+718	3356	Bill Clinton	duplicate-ids	16772-17111	{"id":"CITEREFLevin1992"}	{"name":"Template:Cite_book"}
+718	3356	Bill Clinton	duplicate-ids	18516-18688	{"id":"CITEREFMaraniss1996"}	{"name":"Template:Cite_book"}
+718	3356	Bill Clinton	duplicate-ids	20371-20606	{"id":"CITEREFLevin1992"}	{"name":"Template:Cite_book"}
+718	3356	Bill Clinton	duplicate-ids	32942-33348	{"id":"CITEREFGerstein2007"}	{"name":"Template:Cite_news"}
+718	3356	Bill Clinton	duplicate-ids	84381-84770	{"id":"CITEREFClinton1993"}	{"name":"Template:Cite_web"}
+718	3356	Bill Clinton	duplicate-ids	102627-102915	{"id":"CITEREFSocarides2013"}	{"name":"Template:Cite_magazine"}
+718	3356	Bill Clinton	duplicate-ids	117717-118070	{"id":"CITEREFGormley2010"}	{"name":"Template:Cite_book"}
+718	3356	Bill Clinton	duplicate-ids	120098-120487	{"id":"CITEREFMiller,_Lorraine_C.1998"}	{"name":"Template:Cite_web"}
+718	3356	Bill Clinton	duplicate-ids	242387-242665	{"id":"CITEREFZeleny2024"}	{"name":"Template:Cite_news"}
+718	3356	Bill Clinton	duplicate-ids	249054-249317	{"id":"CITEREFBilefsky2007"}	{"name":"Template:Cite_news"}
+718	3356	Bill Clinton	duplicate-ids	259621-268078	{"id":"CITEREFDavis2003"}	{"multiPartTemplateBlock":true}
+718	3356	Bill Clinton	night-mode-unaware-background-color	273152-273737	{}	{"name":"Template:Navboxes"}
+721	61593115	Kamila Valieva	duplicate-ids	59224-59580	{"id":"CITEREFBrennan2022"}	{"name":"Template:Cite_news"}
+721	61593115	Kamila Valieva	duplicate-ids	67974-68301	{"id":"CITEREFRamsayMorse2024"}	{"name":"Template:Cite_web"}
+721	61593115	Kamila Valieva	duplicate-ids	68312-68621	{"id":"CITEREFDunbar2024"}	{"name":"Template:Cite_web"}
+721	61593115	Kamila Valieva	duplicate-ids	78911-79183	{"id":"CITEREFBurke2022"}	{"name":"Template:Cite_news"}
+721	61593115	Kamila Valieva	duplicate-ids	81887-82136	{"id":"CITEREFФигурное_катание2026"}	{"name":"Template:Cite_AV_media"}
+721	61593115	Kamila Valieva	night-mode-unaware-background-color	87387-88132	{}	{"name":"Template:Figure_skating_competitive_highlights"}
+721	61593115	Kamila Valieva	night-mode-unaware-background-color	88133-88686	{}	{"name":"Template:Figure_skating_competitive_highlights"}
+721	61593115	Kamila Valieva	night-mode-unaware-background-color	89015-89129	{}	{}
+721	61593115	Kamila Valieva	night-mode-unaware-background-color	89646-89703	{}	{}
+721	61593115	Kamila Valieva	night-mode-unaware-background-color	89793-89907	{}	{}
+721	61593115	Kamila Valieva	night-mode-unaware-background-color	90114-90185	{}	{}
+721	61593115	Kamila Valieva	night-mode-unaware-background-color	90186-90258	{}	{}
+721	61593115	Kamila Valieva	night-mode-unaware-background-color	90259-90331	{}	{}
+722	73258137	One Battle After Another	duplicate-ids	4466-7536	{"id":"CITEREFDavis2025"}	{"name":"Template:Efn"}
+722	73258137	One Battle After Another	night-mode-unaware-background-color	14722-15707	{}	{"name":"Template:Multiple_image"}
+722	73258137	One Battle After Another	duplicate-ids	29729-32597	{"id":"CITEREFBurns2024"}	{"name":"Template:Efn"}
+722	73258137	One Battle After Another	duplicate-ids	36251-36852	{"id":"CITEREFFord2025"}	{"name":"Template:Cite_magazine"}
+722	73258137	One Battle After Another	duplicate-ids	41650-44626	{"id":"CITEREFRaup2024"}	{"name":"Template:Efn"}
+722	73258137	One Battle After Another	duplicate-ids	51143-51720	{"id":"CITEREFMatassa2026"}	{"name":"Template:Cite_web"}
+722	73258137	One Battle After Another	duplicate-ids	53101-53683	{"id":"CITEREFRaup2025"}	{"name":"Template:Cite_web"}
+722	73258137	One Battle After Another	duplicate-ids	56351-56920	{"id":"CITEREFDesowitz2025"}	{"name":"Template:Cite_magazine"}
+722	73258137	One Battle After Another	duplicate-ids	62724-63318	{"id":"CITEREFRaup2025"}	{"name":"Template:Cite_web"}
+722	73258137	One Battle After Another	duplicate-ids	73020-73527	{"id":"CITEREFRaup2025"}	{"name":"Template:Cite_web"}
+722	73258137	One Battle After Another	duplicate-ids	77314-77575	{"id":"CITEREFonebattleafteranothermovie2025"}	{"name":"Template:Cite_Instagram"}
+722	73258137	One Battle After Another	duplicate-ids	78344-79884	{"id":"CITEREFBilodeau2025"}	{"name":"Template:Efn"}
+722	73258137	One Battle After Another	duplicate-ids	81744-82349	{"id":"CITEREFPearce2025"}	{"name":"Template:Cite_web"}
+722	73258137	One Battle After Another	duplicate-ids	83053-83715	{"id":"CITEREFMcClintock2025"}	{"name":"Template:Cite_magazine"}
+722	73258137	One Battle After Another	duplicate-ids	83943-84156	{"id":"CITEREFonebattleafteranothermovie2025"}	{"name":"Template:Cite_Instagram"}
+722	73258137	One Battle After Another	duplicate-ids	86446-87003	{"id":"CITEREFHar-Even2025"}	{"name":"Template:Cite_magazine"}
+722	73258137	One Battle After Another	duplicate-ids	87615-87937	{"id":"CITEREFHemphill2026"}	{"name":"Template:Cite_web"}
+722	73258137	One Battle After Another	duplicate-ids	98642-99567	{"id":"CITEREFRubin2025"}	{"name":"Template:Cite_magazine"}
+722	73258137	One Battle After Another	duplicate-ids	99762-100418	{"id":"CITEREFRubin2025"}	{"name":"Template:Cite_magazine"}
+722	73258137	One Battle After Another	duplicate-ids	102814-103385	{"id":"CITEREFD'Alessandro2025"}	{"name":"Template:Cite_web"}
+722	73258137	One Battle After Another	night-mode-unaware-background-color	103417-104511	{}	{"name":"Template:Multiple_image"}
+722	73258137	One Battle After Another	duplicate-ids	104606-108961	{"id":"CITEREFSeigh2025"}	{"name":"Template:Efn"}
+722	73258137	One Battle After Another	night-mode-unaware-background-color	185893-187503	{}	{"name":"Template:Navboxes"}
+724	49619390	Dyenna Union	night-mode-unaware-background-color	0-2731	{}	{"name":"Template:Infobox_settlement"}
+726	1007291	.gd	duplicate-ids	2239-2669	{"id":"CITEREFGmbH2013"}	{"name":"Template:Cite_web"}
+727	21537097	Afghanistan women's national football team	night-mode-unaware-background-color	34362-34547	{}	{}
+730	4220518	Jack Bond (cricketer)	night-mode-unaware-background-color	5600-5626	{}	{"name":"Template:PCA_Player_of_the_Year"}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	3525-3553	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	3625-3653	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	3686-3731	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	3752-3780	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	3831-3875	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	3896-3924	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	3955-4000	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	4021-4049	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	4078-4141	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	4162-4190	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	4220-4264	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	4285-4312	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	4406-4434	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	4487-4527	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	4694-4722	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	4757-4807	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	4828-4868	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	5029-5057	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	5114-5152	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	5173-5213	{}	{}
+734	58832744	Ace of Space 1	night-mode-unaware-background-color	5371-5411	{}	{}
+734	58832744	Ace of Space 1	duplicate-ids	12107-12431	{"id":"endnote_1"}	{"name":"Template:Smalldiv"}
+734	58832744	Ace of Space 1	duplicate-ids	23760-25881	{"id":"endnote_1"}	{"name":"Template:Smalldiv"}
+736	48403844	Disney XD	night-mode-unaware-background-color	23392-25944	{}	{}
+736	48403844	Disney XD	night-mode-unaware-background-color	23504-23548	{}	{}
+736	48403844	Disney XD	night-mode-unaware-background-color	23549-23597	{}	{}
+736	48403844	Disney XD	night-mode-unaware-background-color	25328-25387	{}	{}
+739	2662045	Selznick International Pictures	duplicate-ids	23753-24040	{"id":"CITEREFSelznick2000"}	{"name":"Template:Cite_book"}
+740	31067	The Importance of Being Earnest	night-mode-unaware-background-color	100309-100331	{}	{"name":"Template:Special_Tony_Award"}
+741	28958874	Agneepath (2012 film)	duplicate-ids	38726-39240	{"id":"CITEREFJha2011"}	{"name":"Template:Cite_web"}
+741	28958874	Agneepath (2012 film)	duplicate-ids	41036-41571	{"id":"CITEREFJha2011"}	{"name":"Template:Cite_web"}
+741	28958874	Agneepath (2012 film)	duplicate-ids	53613-54100	{"id":"CITEREFIANS2011"}	{"name":"Template:Cite_news"}
+741	28958874	Agneepath (2012 film)	duplicate-ids	56962-57417	{"id":"CITEREFJha2012"}	{"name":"Template:Cite_web"}
+746	5711947	Charbatia	night-mode-unaware-background-color	102-1864	{}	{"name":"Template:Infobox_settlement"}
+751	18947898	Amnesty International	duplicate-ids	45189-45689	{"id":"CITEREFNorfolk"}	{"name":"Template:Cite_news"}
+751	18947898	Amnesty International	duplicate-ids	113451-113987	{"id":"CITEREFMcVeigh2019"}	{"name":"Template:Cite_news"}
+751	18947898	Amnesty International	duplicate-ids	129307-129816	{"id":"CITEREFDaventry2021"}	{"name":"Template:Cite_web"}
+751	18947898	Amnesty International	duplicate-ids	131378-131947	{"id":"CITEREFDeutch2022"}	{"name":"Template:Cite_web"}
+751	18947898	Amnesty International	duplicate-ids	149702-150090	{"id":"CITEREFBright2010"}	{"name":"Template:Cite_web"}
+751	18947898	Amnesty International	duplicate-ids	168764-169194	{"id":"CITEREFMurray2026"}	{"name":"Template:Cite_web"}
+751	18947898	Amnesty International	duplicate-ids	189318-194644	{"id":"CITEREFBuchanan2002"}	{"multiPartTemplateBlock":true}
+755	47314528	Dhanana	night-mode-unaware-background-color	189-2097	{}	{"name":"Template:Infobox_settlement"}
+756	16009	JPEG	duplicate-ids	16185-16601	{"id":"CITEREFISO"}	{"name":"Template:Cite_web"}
+756	16009	JPEG	duplicate-ids	30975-31126	{"id":"CITEREFWorkgroup"}	{"name":"Template:Cite_web"}
+757	1035276	Faisal bin Turki Al Busaidi	night-mode-unaware-background-color	5886-6356	{}	{"name":"Template:Ahnentafel"}
+760	1890	American English	duplicate-ids	53127-59171	{"id":"CITEREFWells1982"}	{"multiPartTemplateBlock":true}
+760	1890	American English	night-mode-unaware-background-color	60903-61108	{}	{"name":"Template:Navboxes"}
+763	394301	Picos de Europa	night-mode-unaware-background-color	163-901	{}	{"name":"Template:Infobox_mountain"}
+765	436753	Catherine O'Hara	night-mode-unaware-background-color	80345-80980	{}	{"name":"Template:Navboxes"}
+766	73204772	Ora 7 Jon	duplicate-ids	4272-4492	{"id":"CITEREFপ্রতিবেদক2023"}	{"name":"Template:Cite_web"}
+767	5826	Complex number	duplicate-ids	38877-39213	{"id":"CITEREFWarren1829"}	{"name":"Template:Citation"}
+767	5826	Complex number	duplicate-ids	49834-50061	{"id":"CITEREFMilne2022"}	{"name":"Template:Citation"}
+767	5826	Complex number	duplicate-ids	52944-53250	{"id":"CITEREFRemmert1991"}	{"name":"Template:Citation"}
+767	5826	Complex number	duplicate-ids	80237-80458	{"id":"CITEREFPenrose2004"}	{"name":"Template:Citation"}
+768	70091145	Abacha (food)	duplicate-ids	2984-3300	{"id":"CITEREFLancasterIngramLimCoursey1982"}	{"name":"Template:Cite_journal"}
+768	70091145	Abacha (food)	duplicate-ids	5156-5424	{"id":"CITEREFEkikor2026"}	{"name":"Template:Cite_web"}
+774	70667183	Turgut Reis Mosque (Balchik)	night-mode-unaware-background-color	50-2888	{}	{"name":"Template:Infobox_religious_building"}
+775	35895119	Tom Andrews (sprinter)	night-mode-unaware-background-color	2143-2192	{}	{"name":"Template:Footer_Universiade_Champions_400m_Hurdles_Men"}
+775	35895119	Tom Andrews (sprinter)	night-mode-unaware-background-color	2193-2237	{}	{"name":"Template:Footer_Universiade_Champions_4x400_m_Men"}
+775	35895119	Tom Andrews (sprinter)	night-mode-unaware-background-color	2238-2271	{}	{"name":"Template:Footer_US_NC_400m_Hurdles_Men"}
+776	82044223	Greenland crisis	duplicate-ids	60670-60945	{"id":"CITEREFCameron2026"}	{"name":"Template:Cite_news"}
+776	82044223	Greenland crisis	duplicate-ids	80985-81449	{"id":"CITEREFBreuninger2026"}	{"name":"Template:Cite_web"}
+776	82044223	Greenland crisis	duplicate-ids	103550-104039	{"id":"CITEREFBrezar2026"}	{"name":"Template:Cite_news"}
+776	82044223	Greenland crisis	duplicate-ids	152633-153094	{"id":"CITEREFNiemannSuperville2026"}	{"name":"Template:Cite_news"}
+776	82044223	Greenland crisis	duplicate-ids	156878-157355	{"id":"CITEREFKopack2026"}	{"name":"Template:Cite_web"}
+776	82044223	Greenland crisis	duplicate-ids	187231-187743	{"id":"CITEREFSchneid2026"}	{"name":"Template:Cite_magazine"}
+776	82044223	Greenland crisis	duplicate-ids	194610-195066	{"id":"CITEREFMeredith2026"}	{"name":"Template:Cite_news"}
+776	82044223	Greenland crisis	duplicate-ids	198761-199236	{"id":"CITEREFMeredith2026"}	{"name":"Template:Cite_web"}
+776	82044223	Greenland crisis	duplicate-ids	200106-200384	{"id":"CITEREFMancini2026"}	{"name":"Template:Cite_web"}
+776	82044223	Greenland crisis	duplicate-ids	204832-205102	{"id":"CITEREFBolton2026"}	{"name":"Template:Cite_news"}
+776	82044223	Greenland crisis	duplicate-ids	209223-209490	{"id":"CITEREFFortinsky2026"}	{"name":"Template:Cite_news"}
+776	82044223	Greenland crisis	duplicate-ids	210286-210549	{"id":"CITEREFBolton2026"}	{"name":"Template:Cite_news"}
+776	82044223	Greenland crisis	duplicate-ids	218434-218658	{"id":"CITEREFKola2026"}	{"name":"Template:Cite_news"}
+776	82044223	Greenland crisis	duplicate-ids	219934-220246	{"id":"CITEREFMeredith2026"}	{"name":"Template:Cite_news"}
+776	82044223	Greenland crisis	duplicate-ids	263958-264240	{"id":"CITEREFEdwards2026"}	{"name":"Template:Cite_news"}
+776	82044223	Greenland crisis	duplicate-ids	264456-264777	{"id":"CITEREFHenley2026"}	{"name":"Template:Cite_web"}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	1240-1310	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	1425-1495	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	1585-1655	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	1710-1767	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	1879-1949	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	2073-2131	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	2218-2288	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	2388-2445	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	2554-2624	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	2728-2792	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	2892-2962	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	3064-3128	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	3241-3311	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	3413-3481	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	3583-3653	{}	{}
+781	49639236	Mangaldai Assembly constituency	night-mode-unaware-background-color	3755-3823	{}	{}
+789	10624594	Krypton	night-mode-unaware-background-color	29626-29647	{}	{"name":"Template:Krypton_compounds"}
+795	342353	Duff Cooper	night-mode-unaware-background-color	34524-35275	{}	{"name":"Template:Ahnentafel"}
+796	5798138	Kondumal	night-mode-unaware-background-color	103-1888	{}	{"name":"Template:Infobox_settlement"}
+797	57550732	Jagdal Union, Derai	night-mode-unaware-background-color	154-3280	{}	{"name":"Template:Infobox_settlement"}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	7984-8023	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8024-8063	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8064-8108	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8109-8154	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8155-8200	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8201-8246	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8247-8292	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8293-8338	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8339-8384	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8385-8430	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8431-8475	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8476-8515	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8516-8573	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8685-8731	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8732-8777	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8778-8823	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8824-8869	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8870-8909	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8910-8954	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	8955-9000	{}	{}
+803	16766119	Geography of Wyoming	night-mode-unaware-background-color	9001-9046	{}	{}
+806	19280644	Eleanor Roosevelt	duplicate-ids	80307-80598	{"id":"CITEREFBeito2023"}	{"name":"Template:Cite_book"}
+806	19280644	Eleanor Roosevelt	duplicate-ids	136688-137007	{"id":"CITEREFRoosevelt1949"}	{"name":"Template:Cite_web"}
+806	19280644	Eleanor Roosevelt	duplicate-ids	173139-173477	{"id":"CITEREFBeauchamp2020"}	{"name":"Template:Cite_journal"}
+808	55662294	Phil Foden	duplicate-ids	15055-15412	{"id":"CITEREFMcNulty2018"}	{"name":"Template:Cite_news"}
+808	55662294	Phil Foden	duplicate-ids	53912-54195	{"id":"CITEREFLee2023"}	{"name":"Template:Cite_web"}
+808	55662294	Phil Foden	duplicate-ids	91515-91850	{"id":"CITEREFMcNulty2019"}	{"name":"Template:Cite_web"}
+808	55662294	Phil Foden	duplicate-ids	92525-92868	{"id":"CITEREFMcNulty2023"}	{"name":"Template:Cite_news"}
+808	55662294	Phil Foden	duplicate-ids	93666-94006	{"id":"CITEREFMcNulty2019"}	{"name":"Template:Cite_web"}
+808	55662294	Phil Foden	duplicate-ids	94425-94773	{"id":"CITEREFMcNulty2021"}	{"name":"Template:Cite_web"}
+808	55662294	Phil Foden	duplicate-ids	95841-96181	{"id":"CITEREFMcNulty2023"}	{"name":"Template:Cite_news"}
+808	55662294	Phil Foden	duplicate-ids	96245-96578	{"id":"CITEREFMcNulty2021"}	{"name":"Template:Cite_news"}
+808	55662294	Phil Foden	duplicate-ids	96639-96984	{"id":"CITEREFMcNulty2023"}	{"name":"Template:Cite_news"}
+808	55662294	Phil Foden	duplicate-ids	98050-98376	{"id":"CITEREFMcNulty2021"}	{"name":"Template:Cite_news"}
+808	55662294	Phil Foden	night-mode-unaware-background-color	105700-106099	{}	{"name":"Template:Navboxes"}
+814	36103645	Quincy Promes	night-mode-unaware-background-color	151150-151301	{}	{"name":"Template:Navboxes"}
+815	38345703	Selimiye Mosque, Konya	night-mode-unaware-background-color	94-1747	{}	{"name":"Template:Infobox_religious_building"}
+816	415175	Vin Diesel	duplicate-ids	28616-28882	{"id":"CITEREFAlexander2015"}	{"name":"Template:Cite_web"}
+816	415175	Vin Diesel	duplicate-ids	29245-29694	{"id":"CITEREFKuchera2015"}	{"name":"Template:Cite_web"}
+817	19603218	Samaspur Bird Sanctuary	night-mode-unaware-background-color	133-1278	{}	{"name":"Template:Infobox_protected_area"}
+817	19603218	Samaspur Bird Sanctuary	night-mode-unaware-background-color	2665-2690	{}	{"name":"Template:Ramsar_sites_in_India"}
+819	34410990	Maksym Nikitin	night-mode-unaware-background-color	20157-20258	{}	{}
+819	34410990	Maksym Nikitin	night-mode-unaware-background-color	23648-23757	{}	{}
+819	34410990	Maksym Nikitin	night-mode-unaware-background-color	25345-25442	{}	{}
+819	34410990	Maksym Nikitin	night-mode-unaware-background-color	25699-25778	{}	{}
+819	34410990	Maksym Nikitin	night-mode-unaware-background-color	38886-38922	{}	{"name":"Template:2018_Ukraine_Winter_Olympic_team"}
+819	34410990	Maksym Nikitin	night-mode-unaware-background-color	38923-38959	{}	{"name":"Template:2022_Ukraine_Winter_Olympic_team"}
+823	165296	Burger King	night-mode-unaware-background-color	4385-4408	{}	{"name":"Template:Burger_King_sidebar"}
+823	165296	Burger King	duplicate-ids	101212-101604	{"id":"CITEREFBennett_Williams2008"}	{"name":"Template:Cite_web"}
+823	165296	Burger King	duplicate-ids	102234-102614	{"id":"CITEREFMartin2007"}	{"name":"Template:Cite_news"}
+823	165296	Burger King	duplicate-ids	112446-112878	{"id":"CITEREFRuggless2019"}	{"name":"Template:Cite_web"}
+823	165296	Burger King	duplicate-ids	139356-139843	{"id":"CITEREFLucas2020"}	{"name":"Template:Cite_news"}
+823	165296	Burger King	duplicate-ids	142114-142641	{"id":"CITEREFLucas2021"}	{"name":"Template:Cite_web"}
+825	73103063	Sepi Shyne	duplicate-ids	9266-9569	{"id":"CITEREFMurillo,_Paulo2024"}	{"name":"Template:Cite_web"}
+827	479464	Lianne Dalziel	duplicate-ids	17160-17423	{"id":"CITEREFCairns2013"}	{"name":"Template:Cite_news"}
+827	479464	Lianne Dalziel	duplicate-ids	18963-19284	{"id":"CITEREFCairns2013"}	{"name":"Template:Cite_news"}
+827	479464	Lianne Dalziel	duplicate-ids	19484-19750	{"id":"CITEREFCairns2013"}	{"name":"Template:Cite_news"}
+827	479464	Lianne Dalziel	duplicate-ids	20568-20818	{"id":"CITEREFCairns2013"}	{"name":"Template:Cite_news"}
+827	479464	Lianne Dalziel	duplicate-ids	21674-21928	{"id":"CITEREFCairns2013"}	{"name":"Template:Cite_news"}
+830	9601	Electrochemistry	duplicate-ids	59658-60121	{"id":"CITEREFBadwalGiddeyMunningsBhatt2014"}	{"name":"Template:Cite_journal"}
+831	46508851	Surendranath Kar	duplicate-ids	7854-8021	{"id":"CITEREFSamit_Das2013"}	{"name":"Template:Cite_book"}
+843	1523590	History of agriculture in the United States	duplicate-ids	84621-84831	{"id":"CITEREFHutchinson1930"}	{"name":"Template:Cite_book"}
+846	637198	Great Smoky Mountains	night-mode-unaware-background-color	71176-71202	{}	{"name":"Template:North_Carolina_highest"}
+848	201419	Śūnyatā	night-mode-unaware-background-color	26299-26319	{}	{"name":"Template:MahayanaBuddhism"}
+848	201419	Śūnyatā	duplicate-ids	49565-49801	{"id":"CITEREFBrian_Edward_Brown1991"}	{"name":"Template:Cite_book"}
+848	201419	Śūnyatā	duplicate-ids	50004-50244	{"id":"CITEREFBrian_Edward_Brown1991"}	{"name":"Template:Cite_book"}
+851	174108	Abc conjecture	duplicate-ids	40329-40620	{"id":"CITEREFMochizuki"}	{"name":"Template:Cite_web"}
+851	174108	Abc conjecture	duplicate-ids	41666-41902	{"id":"CITEREFMochizuki"}	{"name":"Template:Cite_web"}
+851	174108	Abc conjecture	duplicate-ids	42015-52292	{"id":"CITEREFGranvilleTucker2002"}	{"multiPartTemplateBlock":true}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	4013-4222	{"id":"CITEREFBaker2006"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	4859-5154	{"id":"CITEREFBaker2006"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	17014-17438	{"id":"CITEREFMcPhee2007"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	26795-27064	{"id":"CITEREFFahim2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	27398-28044	{"id":"CITEREFShifrelGoldiner2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	28174-28712	{"id":"CITEREFShifrelGoldiner2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	29254-29941	{"id":"CITEREFShifrelGoldiner2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	30233-30880	{"id":"CITEREFShifrelGoldiner2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	31110-31629	{"id":"CITEREFShifrelGoldiner2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	33372-33610	{"id":"CITEREFFahim2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	35561-35811	{"id":"CITEREFFahim2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	35886-36542	{"id":"CITEREFShifrelGoldiner2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	37388-37993	{"id":"CITEREFShifrel2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	38633-39122	{"id":"CITEREFShifrel2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	40738-41382	{"id":"CITEREFShifrelGoldiner2009"}	{"name":"Template:Cite_news"}
+853	4259236	Murder of Imette St. Guillen	duplicate-ids	41886-42488	{"id":"CITEREFShifrel2009"}	{"name":"Template:Cite_news"}
+856	875547	Marital rape	night-mode-unaware-background-color	243-262	{}	{"name":"Template:Sex_and_the_law"}
+856	875547	Marital rape	duplicate-ids	18686-19062	{"id":"CITEREFHasday2000"}	{"name":"Template:Cite_journal"}
+856	875547	Marital rape	duplicate-ids	19241-20337	{"id":"CITEREFHasday2000"}	{"name":"Template:Cite_journal"}
+856	875547	Marital rape	duplicate-ids	20649-21023	{"id":"CITEREFHasday2000"}	{"name":"Template:Cite_journal"}
+856	875547	Marital rape	duplicate-ids	22371-22745	{"id":"CITEREFHasday2000"}	{"name":"Template:Cite_journal"}
+856	875547	Marital rape	duplicate-ids	26169-26545	{"id":"CITEREFHasday2000"}	{"name":"Template:Cite_journal"}
+856	875547	Marital rape	duplicate-ids	62776-62974	{"id":"CITEREFSimon2001"}	{"name":"Template:Cite_book"}
+856	875547	Marital rape	duplicate-ids	159792-160003	{"id":"CITEREFKaro"}	{"name":"Template:Cite_book"}
+856	875547	Marital rape	duplicate-ids	177663-178006	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	179072-179418	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	181481-181825	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	190368-190711	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	195681-196029	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	197043-197386	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	200567-200927	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	241061-241404	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	245636-245982	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	249947-250395	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	250616-250958	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	251889-252343	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	252938-253391	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+856	875547	Marital rape	duplicate-ids	255106-255449	{"id":"CITEREFBureau_of_Democracy,_Human_Rights_and_Labor2017"}	{"name":"Template:Cite_web"}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	21470-21538	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	21620-21683	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	21751-21820	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	21903-21971	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	22060-22129	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	22224-22287	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	22346-22414	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	22491-22526	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	22563-22632	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	23603-23881	{}	{"name":"Template:Columns-list"}
+859	87184	1992 United Kingdom general election	duplicate-ids	40519-40678	{"id":"CITEREFColin_RallingsMicheal_Thrasher2006"}	{"name":"Template:Cite_book"}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	44883-44958	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	45135-45201	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	45744-45816	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	45973-46041	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	47183-47254	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	48242-48316	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	48544-48623	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	49021-49098	{}	{}
+859	87184	1992 United Kingdom general election	night-mode-unaware-background-color	49481-49561	{}	{}
+859	87184	1992 United Kingdom general election	duplicate-ids	56824-57160	{"id":"CITEREFCracknellUberoiBurton2023"}	{"name":"Template:Cite_web"}
+859	87184	1992 United Kingdom general election	duplicate-ids	58045-58302	{"id":"CITEREFWhiteGay"}	{"name":"Template:Cite_web"}
+859	87184	1992 United Kingdom general election	duplicate-ids	58361-58697	{"id":"CITEREFCracknellUberoiBurton2023"}	{"name":"Template:Cite_web"}
+859	87184	1992 United Kingdom general election	duplicate-ids	81170-81314	{"id":"CITEREFHere_Is_The_News2017"}	{"name":"Template:Cite_web"}
+862	32368248	Pink Line (Jaipur Metro)	night-mode-unaware-background-color	4932-5038	{}	{}
+862	32368248	Pink Line (Jaipur Metro)	night-mode-unaware-background-color	6398-6505	{}	{}
+862	32368248	Pink Line (Jaipur Metro)	night-mode-unaware-background-color	9904-9927	{}	{"name":"Template:Jaipur_Metro_navbox"}
+863	13952900	African feminism	duplicate-ids	22003-22263	{"id":"CITEREFNkealah2016"}	{"name":"Template:Cite_journal"}
+863	13952900	African feminism	duplicate-ids	35606-35956	{"id":"CITEREFKolawole2002"}	{"name":"Template:Cite_journal"}
+874	6492652	Kevin O'Brien (cricketer)	duplicate-ids	15551-15864	{"id":"CITEREFESPNcricinfo_staff2010"}	{"name":"Template:Refn"}
+874	6492652	Kevin O'Brien (cricketer)	duplicate-ids	27570-27869	{"id":"CITEREFSiggins2011"}	{"name":"Template:Citation"}
+874	6492652	Kevin O'Brien (cricketer)	night-mode-unaware-background-color	41685-41721	{}	{"name":"Template:ICC_Associate_player_of_the_year"}
+879	1390149	Medieval technology	night-mode-unaware-background-color	323-356	{}	{"name":"Template:History_of_technology_sidebar"}
+879	1390149	Medieval technology	duplicate-ids	5633-5805	{"id":"CITEREFHoyt1967"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	6312-6503	{"id":"CITEREFWigelsworth2006"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	8785-8976	{"id":"CITEREFWigelsworth2006"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	10872-11064	{"id":"CITEREFWigelsworth2006"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	11612-11803	{"id":"CITEREFWigelsworth2006"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	14554-14746	{"id":"CITEREFWigelsworth2006"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	42368-42596	{"id":"CITEREFDeVriesSmith2012"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	43853-44000	{"id":"CITEREFAshdown1967"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	44876-45095	{"id":"CITEREFDeVriesSmith2012"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	45968-46172	{"id":"CITEREFDeVriesSmith2012"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	46260-46402	{"id":"CITEREFAshdown1967"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	46770-46989	{"id":"CITEREFDeVriesSmith2012"}	{"name":"Template:Cite_book"}
+879	1390149	Medieval technology	duplicate-ids	47085-47228	{"id":"CITEREFAshdown1967"}	{"name":"Template:Cite_book"}
+881	4565138	MetroLink (Dublin)	duplicate-ids	26198-26456	{"id":"CITEREFLibreri2026"}	{"name":"Template:Cite_news"}
+882	1956655	Wes Hall	duplicate-ids	43213-43442	{"id":"CITEREFCozier2008"}	{"name":"Template:Cite_news"}
+882	1956655	Wes Hall	duplicate-ids	48412-48476	{"id":"CITEREFGazette60175"}	{"name":"Template:London_Gazette"}
+882	1956655	Wes Hall	duplicate-ids	52012-54449	{"id":"CITEREFCozier2010"}	{"multiPartTemplateBlock":true}
+887	32516	Vladimir Vernadsky	duplicate-ids	8157-8476	{"id":"CITEREFKauffman1996"}	{"name":"Template:Cite_journal"}
+887	32516	Vladimir Vernadsky	duplicate-ids	9262-9581	{"id":"CITEREFKauffman1996"}	{"name":"Template:Cite_journal"}
+887	32516	Vladimir Vernadsky	duplicate-ids	10903-11222	{"id":"CITEREFKauffman1996"}	{"name":"Template:Cite_journal"}
+887	32516	Vladimir Vernadsky	duplicate-ids	12052-12371	{"id":"CITEREFKauffman1996"}	{"name":"Template:Cite_journal"}
+887	32516	Vladimir Vernadsky	duplicate-ids	13701-14259	{"id":"CITEREFKautzlebenMüller2014"}	{"name":"Template:Cite_journal"}
+888	75089764	Denim (drag queen)	duplicate-ids	4166-4712	{"id":"CITEREFWratten2023"}	{"name":"Template:Cite_web"}
+889	2411002	Controlled-access highway	night-mode-unaware-background-color	209664-209706	{}	{"name":"Template:Legend-line"}
+889	2411002	Controlled-access highway	night-mode-unaware-background-color	209706-209778	{}	{"name":"Template:Legend-line"}
+889	2411002	Controlled-access highway	night-mode-unaware-background-color	209778-209822	{}	{"name":"Template:Legend-line"}
+889	2411002	Controlled-access highway	night-mode-unaware-background-color	209822-209896	{}	{"name":"Template:Legend-line"}
+889	2411002	Controlled-access highway	duplicate-ids	231940-232222	{"id":"CITEREFPorterBridle2002"}	{"name":"Template:Cite_book"}
+891	2926292	Xiangyang	night-mode-unaware-background-color	58-6775	{}	{"multiPartTemplateBlock":true}
+891	2926292	Xiangyang	night-mode-unaware-background-color	28908-28924	{}	{"name":"Template:Hubei_topics"}
+892	26685803	Denisovan	night-mode-unaware-background-color	54030-54326	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	54327-54371	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	54372-54891	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	54892-54939	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	54940-54993	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	54994-55029	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	55030-55077	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	55078-55150	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	55151-55181	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	55185-55959	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	55960-56065	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	56066-56105	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	56106-56152	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	56153-56205	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	56206-56586	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	56587-56634	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	56635-56712	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	56713-56743	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	56747-58397	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	58398-58473	{}	{}
+892	26685803	Denisovan	night-mode-unaware-background-color	58474-58510	{}	{}
+892	26685803	Denisovan	duplicate-ids	59703-59995	{"id":"CITEREFWooPeng1959"}	{"name":"Template:Cite_journal"}
+892	26685803	Denisovan	duplicate-ids	94445-94463	{"id":"Caption"}	{"name":"Template:Human_timeline"}
+892	26685803	Denisovan	duplicate-ids	97105-97417	{"id":"CITEREFWarren2018"}	{"name":"Template:Cite_journal"}
+895	105891	Samuel P. Huntington	duplicate-ids	26452-26737	{"id":"CITEREFKoblitz1988"}	{"name":"Template:Cite_journal"}
+899	39562	Geochemistry	night-mode-unaware-background-color	83-102	{}	{"name":"Template:Geology_sidebar"}
+899	39562	Geochemistry	duplicate-ids	56739-58296	{"id":"CITEREFWhite"}	{"multiPartTemplateBlock":true}
+902	5793850	Goniana	night-mode-unaware-background-color	73-1909	{}	{"name":"Template:Infobox_settlement"}
+903	145162	Parallel computing	duplicate-ids	10035-10234	{"id":"CITEREFThomas_RauberGudula_Rünger2013"}	{"name":"Template:Cite_book"}
+903	145162	Parallel computing	duplicate-ids	10761-10960	{"id":"CITEREFThomas_RauberGudula_Rünger2013"}	{"name":"Template:Cite_book"}
+903	145162	Parallel computing	duplicate-ids	24890-25307	{"id":"CITEREFKrauss2018"}	{"name":"Template:Cite_web"}
+903	145162	Parallel computing	duplicate-ids	72140-72409	{"id":"CITEREFMinsky1986"}	{"name":"Template:Cite_book"}
+904	77041	Maya (religion)	duplicate-ids	12598-12777	{"id":"CITEREFLaurie_L._Patton2005"}	{"name":"Template:Cite_book"}
+904	77041	Maya (religion)	duplicate-ids	25175-25449	{"id":"CITEREFGupta2020"}	{"name":"Template:Cite_book"}
+904	77041	Maya (religion)	night-mode-unaware-background-color	62647-62663	{}	{"name":"Template:Sikh_beliefs"}
+904	77041	Maya (religion)	night-mode-unaware-background-color	74687-74702	{}	{"name":"Template:Hindudharma"}
+905	2718199	Bakht Khan	duplicate-ids	6174-6432	{"id":"CITEREFDalrymple2007"}	{"name":"Template:Cite_book"}
+906	81256066	2026–27 AFC Challenge League	duplicate-ids	3592-6781	{"id":"ref_AFC2_1"}	{"multiPartTemplateBlock":true}
+906	81256066	2026–27 AFC Challenge League	duplicate-ids	8989-9007	{"id":"ref_Note_BYE_1"}	{"name":"Template:Cref2"}
+906	81256066	2026–27 AFC Challenge League	duplicate-ids	9278-9296	{"id":"ref_Note_BYE_1"}	{"name":"Template:Cref2"}
+906	81256066	2026–27 AFC Challenge League	night-mode-unaware-background-color	30766-30850	{}	{"name":"Template:2026–27_AFC_Challenge_League_group_tables"}
+906	81256066	2026–27 AFC Challenge League	night-mode-unaware-background-color	30868-30952	{}	{"name":"Template:2026–27_AFC_Challenge_League_group_tables"}
+906	81256066	2026–27 AFC Challenge League	night-mode-unaware-background-color	30970-31054	{}	{"name":"Template:2026–27_AFC_Challenge_League_group_tables"}
+907	66550898	F3 (film)	duplicate-ids	13125-13509	{"id":"CITEREFVyas2021"}	{"name":"Template:Cite_web"}
+907	66550898	F3 (film)	duplicate-ids	37604-38206	{"id":"CITEREFThanjavur2022"}	{"name":"Template:Cite_web"}
+907	66550898	F3 (film)	duplicate-ids	38340-38991	{"id":"CITEREFThanjavur2022"}	{"name":"Template:Cite_web"}
+911	8791	Dennis Hopper	duplicate-ids	18115-18354	{"id":"CITEREFPeter_Biskind2011"}	{"name":"Template:Cite_book"}
+911	8791	Dennis Hopper	night-mode-unaware-background-color	77863-78236	{}	{"name":"Template:Navboxes"}
+916	24912847	R. Gandhi	duplicate-ids	3106-3164	{"id":"CITEREFElection_Commission_of_India"}	{"name":"Template:Trim"}
+923	21838971	Abdul Monem Khan	duplicate-ids	6934-7431	{"id":"CITEREFIslam2012"}	{"name":"Template:Cite_book"}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	20529-20579	{}	{}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	20580-20627	{}	{}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	20628-20674	{}	{}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	20675-20719	{}	{}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	20720-20772	{}	{}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	23983-24041	{}	{"name":"List_of_districts_and_sub-districts_in_Bangli_Regency"}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	28581-28631	{}	{}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	28632-28677	{}	{}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	28678-28724	{}	{}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	28725-28764	{}	{}
+925	7483626	Bangli Regency	night-mode-unaware-background-color	121-6991	{}	{"name":"Template:Infobox_settlement"}
+928	42626	Serial killer	duplicate-ids	8249-8635	{"id":"CITEREFKraemerLordHeilbrun2004"}	{"name":"Template:Cite_journal"}
+928	42626	Serial killer	duplicate-ids	9301-9747	{"id":"CITEREFSanttilaPakkanenZappalàBosco2008"}	{"name":"Template:Cite_journal"}
+928	42626	Serial killer	duplicate-ids	13426-13685	{"id":"CITEREFHart2023"}	{"name":"Template:Cite_book"}
+928	42626	Serial killer	duplicate-ids	13840-14166	{"id":"CITEREFResslerShachtman1993"}	{"name":"Template:Cite_book"}
+928	42626	Serial killer	duplicate-ids	18759-19120	{"id":"CITEREFLachmannLachmann1995"}	{"name":"Template:Cite_journal"}
+928	42626	Serial killer	duplicate-ids	19123-19388	{"id":"CITEREFJenkins1994"}	{"name":"Template:Cite_book"}
+928	42626	Serial killer	duplicate-ids	19391-19758	{"id":"CITEREFDehartMahoney1994"}	{"name":"Template:Cite_journal"}
+928	42626	Serial killer	duplicate-ids	19761-20147	{"id":"CITEREFKraemerLordHeilbrun2004"}	{"name":"Template:Cite_journal"}
+928	42626	Serial killer	duplicate-ids	20558-20879	{"id":"CITEREFSkrapec2001"}	{"name":"Template:Cite_journal"}
+928	42626	Serial killer	duplicate-ids	20890-21272	{"id":"CITEREFAdjorloloChan2014"}	{"name":"Template:Cite_journal"}
+928	42626	Serial killer	duplicate-ids	35183-35999	{"id":"CITEREFSelzer2019"}	{"name":"Template:Citation"}
+928	42626	Serial killer	duplicate-ids	54237-54540	{"id":"CITEREFRamsland"}	{"name":"Template:Cite_web"}
+928	42626	Serial killer	duplicate-ids	94702-95069	{"id":"CITEREFDehartMahoney1994"}	{"name":"Template:Cite_journal"}
+928	42626	Serial killer	duplicate-ids	95185-95541	{"id":"CITEREFBonn2014"}	{"name":"Template:Cite_book"}
+928	42626	Serial killer	duplicate-ids	120614-121031	{"id":"CITEREFRamslandKaren_Pepper"}	{"name":"Template:Cite_web"}
+928	42626	Serial killer	duplicate-ids	148625-158277	{"id":"CITEREFDouglasMark_Olshaker1997"}	{"multiPartTemplateBlock":true}
+931	32371239	Cumilla City Corporation	night-mode-unaware-background-color	10416-10479	{}	{"name":"Template:Trim"}
+931	32371239	Cumilla City Corporation	night-mode-unaware-background-color	10549-10600	{}	{"name":"Template:Trim"}
+932	4470451	Mueang	duplicate-ids	10026-10225	{"id":"CITEREFScottHardiman1900"}	{"name":"Template:Cite_book"}
+932	4470451	Mueang	duplicate-ids	25816-27293	{"id":"CITEREFRaendchen2005"}	{"name":"Template:Cite_conference"}
+933	39649287	Black Taj Mahal	night-mode-unaware-background-color	73-632	{}	{"name":"Template:Infobox_historic_site"}
+933	39649287	Black Taj Mahal	duplicate-ids	5641-5875	{"id":"CITEREFSalim2019"}	{"name":"Template:Cite_web"}
+934	56690318	Chandpur-1	night-mode-unaware-background-color	2006-2071	{}	{}
+934	56690318	Chandpur-1	night-mode-unaware-background-color	2212-2277	{}	{}
+934	56690318	Chandpur-1	night-mode-unaware-background-color	2426-2493	{}	{}
+934	56690318	Chandpur-1	night-mode-unaware-background-color	2580-2652	{}	{}
+934	56690318	Chandpur-1	night-mode-unaware-background-color	2801-2873	{}	{}
+934	56690318	Chandpur-1	night-mode-unaware-background-color	3001-3068	{}	{}
+934	56690318	Chandpur-1	night-mode-unaware-background-color	3165-3232	{}	{}
+934	56690318	Chandpur-1	night-mode-unaware-background-color	3319-3391	{}	{}
+934	56690318	Chandpur-1	night-mode-unaware-background-color	6524-7909	{}	{"multiPartTemplateBlock":true}
+935	443421	Royal Rumble (2004)	duplicate-ids	10421-10670	{"id":"CITEREFTylwalk2004"}	{"name":"Template:Cite_web"}
+935	443421	Royal Rumble (2004)	duplicate-ids	10931-11178	{"id":"CITEREFPlummer2004"}	{"name":"Template:Cite_web"}
+935	443421	Royal Rumble (2004)	duplicate-ids	11512-11758	{"id":"CITEREFTylwalk2004"}	{"name":"Template:Cite_web"}
+935	443421	Royal Rumble (2004)	duplicate-ids	12713-13151	{"id":"CITEREFGiebink2004"}	{"name":"Template:Cite_web"}
+935	443421	Royal Rumble (2004)	duplicate-ids	14342-14593	{"id":"CITEREFPlummer2004"}	{"name":"Template:Cite_web"}
+935	443421	Royal Rumble (2004)	duplicate-ids	20871-21283	{"id":"CITEREFPlummer2003"}	{"name":"Template:Cite_web"}
+935	443421	Royal Rumble (2004)	duplicate-ids	44589-44997	{"id":"CITEREFTylwalk2004"}	{"name":"Template:Cite_web"}
+935	443421	Royal Rumble (2004)	duplicate-ids	45212-45614	{"id":"CITEREFTylwalk2004"}	{"name":"Template:Cite_web"}
+935	443421	Royal Rumble (2004)	duplicate-ids	47487-47899	{"id":"CITEREFGiebink2004"}	{"name":"Template:Cite_web"}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	48387-48429	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	48430-48475	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	48476-48519	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	48520-48571	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	48572-48614	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	48615-48665	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	49437-49562	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	57941-58418	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	58419-58530	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	58531-58654	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	58655-58797	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	58798-58960	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	58961-59078	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	59079-59201	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	59202-59324	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	59325-59451	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	59452-59580	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	59581-59699	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	59700-59818	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	59819-60111	{}	{}
+935	443421	Royal Rumble (2004)	night-mode-unaware-background-color	60112-60241	{}	{}
+937	79996198	Kushtia Central Cemetery	night-mode-unaware-background-color	0-615	{}	{"name":"Template:Infobox_cemetery"}
+939	2442518	1974–75 Bundesliga	night-mode-unaware-background-color	10508-18423	{}	{"parserFunction":true}
+944	5721139	Ishkashimi language	duplicate-ids	2496-2539	{"id":"CITEREFGlottolog"}	{"name":"Template:Glottolog"}
+944	5721139	Ishkashimi language	duplicate-ids	8060-8339	{"id":"CITEREFSteblin-Kamenskij1998"}	{"name":"Template:Cite_book"}
+948	79560460	Ramadan in the United States	night-mode-unaware-background-color	8185-8196	{}	{"name":"Template:Ramadan"}
+951	44311597	Udanta Singh Kumam	duplicate-ids	4771-5248	{"id":"CITEREFShivade2020"}	{"name":"Template:Cite_web"}
+952	171782	Stress (linguistics)	night-mode-unaware-background-color	40912-40931	{}	{"name":"Template:Suprasegmentals"}
+954	55089496	Karthika Muralidharan	night-mode-unaware-background-color	2187-2275	{}	{}
+960	440404	Haider al-Abadi	duplicate-ids	25322-25698	{"id":"CITEREFMadi,_Mohamed2014"}	{"name":"Template:Cite_news"}
+969	37347366	Alipur Sign Language	duplicate-ids	5651-5695	{"id":"ref_note_c"}	{"name":"Template:Sign_language_navigation"}
+979	857516	Beyblade (manga)	night-mode-unaware-background-color	79-5311	{}	{"multiPartTemplateBlock":true}
+979	857516	Beyblade (manga)	duplicate-ids	21295-21890	{"id":"CITEREFRessler2018"}	{"name":"Template:Cite_web"}
+980	60584476	Fourth-wave feminism in Spain	duplicate-ids	12138-12337	{"id":"CITEREFDavies1998"}	{"name":"Template:Cite_book"}
+980	60584476	Fourth-wave feminism in Spain	duplicate-ids	85001-85334	{"id":"CITEREFHidalgo2018"}	{"name":"Template:Cite_web"}
+980	60584476	Fourth-wave feminism in Spain	duplicate-ids	86297-86569	{"id":"CITEREF20Minutos2019"}	{"name":"Template:Cite_web"}
+981	27561246	Gokyo Lakes	night-mode-unaware-background-color	37-1211	{}	{"name":"Template:Infobox_body_of_water"}
+982	68836521	Banarhat railway station	night-mode-unaware-background-color	60-1544	{}	{"name":"Template:Infobox_station"}
+985	9590163	2009 Indian general election	night-mode-unaware-background-color	65315-65342	{}	{}
+985	9590163	2009 Indian general election	night-mode-unaware-background-color	85235-91160	{}	{"name":"Template:Election_results"}
+989	80387746	Inde Navarrette	duplicate-ids	3585-4049	{"id":"CITEREFde_Ory2021"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	35661-36160	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	36272-36536	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	36774-37046	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	38219-38489	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	39526-39820	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	39935-40193	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	41697-41956	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	42141-42425	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	43128-43448	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	45163-45435	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	45568-45836	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	45998-46258	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	46399-46683	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	47416-47696	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	48354-48622	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	48803-49087	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	49259-49549	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	49719-49989	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	50172-50420	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	duplicate-ids	50575-50829	{"id":"CITEREFNeglia2026"}	{"name":"Template:Cite_web"}
+989	80387746	Inde Navarrette	night-mode-unaware-background-color	58821-59056	{}	{"name":"Template:Navboxes"}
+991	42796964	Naturalism (philosophy)	duplicate-ids	25456-26249	{"id":"CITEREFVaccaro"}	{"name":"Template:Cite_web"}
+991	42796964	Naturalism (philosophy)	duplicate-ids	44642-45092	{"id":"CITEREFBeilby2002"}	{"name":"Template:Cite_book"}
+991	42796964	Naturalism (philosophy)	duplicate-ids	51854-52089	{"id":"CITEREFTurbayne1962"}	{"name":"Template:Cite_book"}
+991	42796964	Naturalism (philosophy)	duplicate-ids	52929-53164	{"id":"CITEREFTurbayne1962"}	{"name":"Template:Cite_book"}
+991	42796964	Naturalism (philosophy)	duplicate-ids	54334-60404	{"id":"CITEREFSagan2002"}	{"multiPartTemplateBlock":true}
+993	8214930	Ijazah	night-mode-unaware-background-color	161-177	{}	{"name":"Template:Usul_al-fiqh"}
+993	8214930	Ijazah	duplicate-ids	13775-14032	{"id":"CITEREFMakdisi1989"}	{"name":"Template:Citation"}
+993	8214930	Ijazah	duplicate-ids	16602-16856	{"id":"CITEREFMakdisi1989"}	{"name":"Template:Citation"}
+993	8214930	Ijazah	duplicate-ids	17612-17906	{"id":"CITEREFGeorge_Makdisi1999"}	{"name":"Template:Citation"}
+994	36598306	Ehsan Hoque	duplicate-ids	11971-12388	{"id":"CITEREFHoqueHaistKarmazyn1997"}	{"name":"Template:Cite_journal"}
+995	71986552	Text-to-video model	duplicate-ids	18690-19240	{"id":"CITEREFFink"}	{"name":"Template:Cite_web"}
+995	71986552	Text-to-video model	duplicate-ids	30107-30299	{"id":"CITEREFHuang2024"}	{"name":"Template:Cite_arXiv"}
+995	71986552	Text-to-video model	duplicate-ids	49176-49755	{"id":"CITEREFHa2026"}	{"name":"Template:Cite_web"}

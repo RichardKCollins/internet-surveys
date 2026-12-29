@@ -1,0 +1,1905 @@
+# format: TIF-Internet-Surveys-TSV-v1
+# title: Hidden categories shown on pages, en
+# source: joined per-page files in browser/, html/, and diagnostics/ of this folder
+# method: scripts/summarize_pages.py; issue flags are 1/0 per page; shares are pages with the flag divided by pages measured; paired = the 878 Bangla pages that have an English counterpart
+# license: CC BY 4.0 (measurements compiled by Grok Bot). Underlying Wikipedia text is CC BY-SA 4.0; Wikidata data is CC0.
+# owner: Richard Collins (@RichardKCollin2), The Internet Foundation
+# prepared_by: Grok Bot, working with Richard Collins, The Internet Foundation
+# created: Tuesday, December 29, 2026 (America/Chicago, CT, UTC-6)
+# encoding: UTF-8
+# delimiter: tab
+# note: titles can contain double quote characters; read by splitting on tabs, or with Python csv quoting=csv.QUOTE_NONE
+# columns: hidden_category, pages, pages_measured, share_pct
+# rows: 1891
+hidden_category	pages	pages_measured	share_pct
+Articles with short description	845	878	96.2
+Short description is different from Wikidata	581	878	66.2
+Short description matches Wikidata	282	878	32.1
+All articles with unsourced statements	201	878	22.9
+All stub articles	184	878	21.0
+Webarchive template wayback links	171	878	19.5
+All Wikipedia articles written in Indian English	147	878	16.7
+Pages using gadget WikiMiniAtlas	134	878	15.3
+Articles with hCards	119	878	13.6
+Commons category link from Wikidata	116	878	13.2
+Coordinates on Wikidata	113	878	12.9
+Pages using the Kartographer extension	103	878	11.7
+Commons category link is on Wikidata	102	878	11.6
+All articles needing additional references	98	878	11.2
+All articles with dead external links	96	878	10.9
+CS1: unfit URL	95	878	10.8
+All Wikipedia articles written in British English	81	878	9.2
+CS1 maint: deprecated archival service	69	878	7.9
+All Wikipedia articles written in American English	61	878	6.9
+CS1 Bengali-language sources (bn)	50	878	5.7
+Articles with permanently dead external links	47	878	5.4
+Articles containing Bengali-language text	45	878	5.1
+Articles containing Arabic-language text	43	878	4.9
+CS1 French-language sources (fr)	41	878	4.7
+All articles containing potentially dated statements	39	878	4.4
+CS1 German-language sources (de)	35	878	4.0
+Year of birth missing (living people)	31	878	3.5
+CS1 Spanish-language sources (es)	30	878	3.4
+Official website different in Wikidata and Wikipedia	30	878	3.4
+CS1 uses Bengali-language script (bn)	28	878	3.2
+CS1: long volume value	28	878	3.2
+CS1 maint: multiple names: authors list	26	878	3.0
+CS1 Arabic-language sources (ar)	24	878	2.7
+Good articles	24	878	2.7
+Articles containing Latin-language text	23	878	2.6
+Articles with multiple maintenance issues	23	878	2.6
+CS1 maint: numeric names: authors list	22	878	2.5
+Pages using multiple image with auto scaled images	22	878	2.5
+CS1 errors: ISBN date	22	878	2.5
+Pages with non-numeric formatnum arguments	21	878	2.4
+All articles lacking reliable references	20	878	2.3
+Pages using infobox mapframe without shape links in Wikidata	20	878	2.3
+Articles containing Chinese-language text	20	878	2.3
+Articles containing Japanese-language text	20	878	2.3
+Template film date with 1 release date	19	878	2.2
+CS1 Italian-language sources (it)	19	878	2.2
+Pages using the Phonos extension	19	878	2.2
+Pages where birth or death is being automatically determined	18	878	2.1
+All Wikipedia articles in need of updating	17	878	1.9
+Articles with hAudio microformats	17	878	1.9
+Articles with 'species' microformats	17	878	1.9
+Wikipedia indefinitely semi-protected pages	16	878	1.8
+Soccerway template using new ID	16	878	1.8
+Articles containing German-language text	16	878	1.8
+CS1 Dutch-language sources (nl)	16	878	1.8
+Use dmy dates from April 2022	15	878	1.7
+CS1 Russian-language sources (ru)	15	878	1.7
+Use dmy dates from July 2019	14	878	1.6
+All articles with specifically marked weasel-worded phrases	14	878	1.6
+CS1 Japanese-language sources (ja)	14	878	1.6
+Source attribution	14	878	1.6
+Articles containing French-language text	14	878	1.6
+Wikipedia extended-confirmed-protected pages	13	878	1.5
+All pages needing factual verification	13	878	1.5
+All pages needing cleanup	13	878	1.5
+Use dmy dates from July 2024	13	878	1.5
+CS1 maint: bot: original URL status unknown	12	878	1.4
+All BLP articles lacking sources	12	878	1.4
+Articles using Template:Medal with Runner-up	12	878	1.4
+Articles containing Sanskrit-language text	12	878	1.4
+CS1 maint: location missing publisher	12	878	1.4
+Pages including recorded pronunciations	12	878	1.4
+Pages containing links to subscription-only content	12	878	1.4
+Pages using infobox mapframe with missing coordinates	11	878	1.3
+All articles with incomplete citations	11	878	1.3
+Articles containing potentially dated statements from 2001	11	878	1.3
+Use dmy dates from January 2024	11	878	1.3
+Biography with signature	11	878	1.3
+Deprecated archive template links	11	878	1.3
+CS1 maint: DOI inactive as of December 2026	11	878	1.3
+Commons link from Wikidata	11	878	1.3
+Wikipedia articles incorporating a citation from the 1911 Encyclopaedia Britannica with Wikisource reference	11	878	1.3
+CS1 Polish-language sources (pl)	11	878	1.3
+All articles needing coordinates	10	878	1.1
+All Wikipedia articles written in Australian English	10	878	1.1
+Use dmy dates from August 2019	10	878	1.1
+Wikipedia indefinitely move-protected pages	10	878	1.1
+All articles lacking in-text citations	10	878	1.1
+CS1 Hindi-language sources (hi)	10	878	1.1
+Articles using Template:Medal with Winner	10	878	1.1
+Articles containing Standard Tibetan-language text	10	878	1.1
+Articles with Internet Archive links	10	878	1.1
+CS1 Swedish-language sources (sv)	10	878	1.1
+Articles missing coordinates without coordinates on Wikidata	9	878	1.0
+All article disambiguation pages	9	878	1.0
+All disambiguation pages	9	878	1.0
+Articles with dead external links from August 2025	9	878	1.0
+Articles containing Urdu-language text	9	878	1.0
+Articles containing OSM location maps	9	878	1.0
+CS1 Turkish-language sources (tr)	9	878	1.0
+CS1 Portuguese-language sources (pt)	9	878	1.0
+CS1 maint: archived copy as title	9	878	1.0
+People appearing on C-SPAN	9	878	1.0
+Articles containing Hebrew-language text	9	878	1.0
+Articles containing Turkish-language text	9	878	1.0
+Articles containing Russian-language text	9	878	1.0
+Wikipedia pages semi-protected against vandalism	9	878	1.0
+Use dmy dates from June 2024	9	878	1.0
+Pages using Sister project links with hidden wikidata	9	878	1.0
+All articles to be expanded	9	878	1.0
+All Wikipedia articles written in Pakistani English	8	878	0.9
+All articles with failed verification	8	878	0.9
+Place of birth missing (living people)	8	878	0.9
+Articles with excerpts	8	878	0.9
+Articles containing unverified chemical infoboxes	8	878	0.9
+Year of birth unknown	8	878	0.9
+Featured articles	8	878	0.9
+Use dmy dates from January 2023	8	878	0.9
+Use dmy dates from November 2019	8	878	0.9
+Use dmy dates from February 2025	8	878	0.9
+Soccerway template with new ID not in Wikidata	8	878	0.9
+Articles containing Italian-language text	8	878	0.9
+Articles containing Spanish-language text	8	878	0.9
+Use dmy dates from July 2020	8	878	0.9
+Pages using sidebar with the child parameter	8	878	0.9
+Use dmy dates from September 2024	7	878	0.8
+Year of birth missing	7	878	0.8
+All articles with vague or ambiguous time	7	878	0.8
+Articles with dead external links from November 2026	7	878	0.8
+Use dmy dates from July 2026	7	878	0.8
+Articles containing Korean-language text	7	878	0.8
+Pages containing London Gazette template with parameter supp set to y	7	878	0.8
+CS1 Danish-language sources (da)	7	878	0.8
+CS1 Chinese-language sources (zh)	7	878	0.8
+Articles containing video clips	7	878	0.8
+Articles with unsourced statements from October 2026	7	878	0.8
+CS1 maint: periodical has ISBN	7	878	0.8
+All accuracy disputes	7	878	0.8
+Articles with French-language sources (fr)	7	878	0.8
+Articles using sports links with data from Wikidata	7	878	0.8
+Articles with unsourced statements from July 2026	7	878	0.8
+Use dmy dates from August 2026	7	878	0.8
+Articles with Project Gutenberg links	7	878	0.8
+Use Indian English from July 2018	7	878	0.8
+CS1 errors: generic name	7	878	0.8
+Use dmy dates from July 2018	7	878	0.8
+CS1 uses Russian-language script (ru)	7	878	0.8
+Use dmy dates from April 2017	7	878	0.8
+Short description with empty Wikidata description	7	878	0.8
+Articles containing Armenian-language text	7	878	0.8
+Articles with unsourced statements from October 2022	6	878	0.7
+Album articles lacking alt text for covers	6	878	0.7
+Wikipedia pending changes protected pages	6	878	0.7
+Use dmy dates from May 2025	6	878	0.7
+Articles with German-language sources (de)	6	878	0.7
+CS1 maint: url-status	6	878	0.7
+Use dmy dates from September 2019	6	878	0.7
+CS1 Norwegian-language sources (no)	6	878	0.7
+Template film date with 2 release dates	6	878	0.7
+Articles with unsourced statements from May 2024	6	878	0.7
+Articles with unsourced statements from June 2025	6	878	0.7
+All articles with a promotional tone	6	878	0.7
+Articles containing Ancient Greek (to 1453)-language text	6	878	0.7
+CS1 Hebrew-language sources (he)	6	878	0.7
+Official website not in Wikidata	6	878	0.7
+Articles with unsourced statements from May 2023	6	878	0.7
+CS1 maint: publisher location	6	878	0.7
+Articles containing Thai-language text	6	878	0.7
+Harv and Sfn no-target errors	6	878	0.7
+Pages with French IPA	6	878	0.7
+Use dmy dates from February 2022	6	878	0.7
+Use dmy dates from June 2019	6	878	0.7
+CS1 errors: missing periodical	6	878	0.7
+Use dmy dates from October 2018	6	878	0.7
+Use Indian English from October 2018	6	878	0.7
+Pages displaying short descriptions of redirect targets via Module:Annotated link	6	878	0.7
+CS1 Indonesian-language sources (id)	6	878	0.7
+Nobelprize template using Wikidata property P8024	6	878	0.7
+Use dmy dates from April 2020	6	878	0.7
+Articles with unsourced statements from December 2022	5	878	0.6
+Use dmy dates from June 2022	5	878	0.6
+Use dmy dates from April 2026	5	878	0.6
+Use dmy dates from September 2018	5	878	0.6
+Articles without KEGG source	5	878	0.6
+ECHA InfoCard ID from Wikidata	5	878	0.6
+All articles with style issues	5	878	0.6
+CS1 uses Japanese-language script (ja)	5	878	0.6
+Articles with unsourced statements from April 2023	5	878	0.6
+CS1 Brazilian Portuguese-language sources (pt-br)	5	878	0.6
+CS1 Latin-language sources (la)	5	878	0.6
+Articles containing simplified Chinese-language text	5	878	0.6
+Articles needing additional references from November 2026	5	878	0.6
+All articles covered by WikiProject Wikify	5	878	0.6
+Articles with unsourced statements from January 2025	5	878	0.6
+Articles containing Nepali (macrolanguage)-language text	5	878	0.6
+Use dmy dates from February 2026	5	878	0.6
+All articles with self-published sources	5	878	0.6
+Articles with unsourced statements from February 2026	5	878	0.6
+Articles with unsourced statements from June 2026	5	878	0.6
+Articles with unsourced statements from March 2025	5	878	0.6
+Articles with dead external links from July 2025	5	878	0.6
+Use Indian English from February 2016	5	878	0.6
+Long stubs with short prose	5	878	0.6
+Articles with unsourced statements from January 2024	5	878	0.6
+Articles with Spanish-language sources (es)	5	878	0.6
+Articles with dead external links from December 2026	5	878	0.6
+Spoken articles	5	878	0.6
+Articles containing Pashto-language text	5	878	0.6
+All Wikipedia articles written in British English with Oxford spelling	5	878	0.6
+Use dmy dates from June 2020	5	878	0.6
+Use dmy dates from May 2018	5	878	0.6
+Use American English from August 2026	5	878	0.6
+Articles with unsourced statements from April 2025	5	878	0.6
+Articles with unsourced statements from August 2024	5	878	0.6
+Use mdy dates from March 2025	5	878	0.6
+Use dmy dates from June 2025	5	878	0.6
+Use dmy dates from August 2021	5	878	0.6
+Use Indian English from April 2017	5	878	0.6
+Articles containing Persian-language text	5	878	0.6
+Use dmy dates from September 2020	5	878	0.6
+All articles that may contain original research	5	878	0.6
+Articles with LibriVox links	5	878	0.6
+Articles containing Malay (macrolanguage)-language text	5	878	0.6
+Rotten Tomatoes ID same as Wikidata	5	878	0.6
+Use dmy dates from January 2021	5	878	0.6
+Pages with German IPA	5	878	0.6
+Articles containing Hindi-language text	5	878	0.6
+Use dmy dates from October 2022	4	878	0.5
+Use dmy dates from December 2018	4	878	0.5
+Use Indian English from December 2018	4	878	0.5
+Articles with unsourced statements from August 2026	4	878	0.5
+Use dmy dates from December 2023	4	878	0.5
+Articles with unsourced statements from June 2022	4	878	0.5
+Use dmy dates from September 2022	4	878	0.5
+Chembox image size set	4	878	0.5
+Use dmy dates from October 2025	4	878	0.5
+CS1 Korean-language sources (ko)	4	878	0.5
+IMDb ID (Cite Mojo) different from Wikidata	4	878	0.5
+Pages using embedded infobox templates with the title parameter	4	878	0.5
+Articles with unsourced statements from September 2025	4	878	0.5
+Pages with reference errors	4	878	0.5
+Coordinates not on Wikidata	4	878	0.5
+Use dmy dates from August 2025	4	878	0.5
+Use British English from February 2026	4	878	0.5
+Wikipedia semi-protected pages	4	878	0.5
+Webarchive template archiveis links	4	878	0.5
+Use Indian English from September 2019	4	878	0.5
+All Wikipedia articles written in Canadian English	4	878	0.5
+Articles with hRecipes	4	878	0.5
+Articles with hProducts	4	878	0.5
+Use dmy dates from August 2022	4	878	0.5
+All Wikipedia articles written in New Zealand English	4	878	0.5
+Use dmy dates from December 2021	4	878	0.5
+Articles with unsourced statements from August 2022	4	878	0.5
+Articles containing Vietnamese-language text	4	878	0.5
+Use dmy dates from February 2021	4	878	0.5
+Articles needing additional references from July 2026	4	878	0.5
+Commons link is locally defined	4	878	0.5
+Articles with unsourced statements from May 2026	4	878	0.5
+Articles containing Dari-language text	4	878	0.5
+CS1 Persian-language sources (fa)	4	878	0.5
+Articles with unsourced statements from July 2023	4	878	0.5
+Articles with unsourced statements from July 2010	4	878	0.5
+Pages using infobox settlement with no coordinates	4	878	0.5
+Pages using infobox university with the affiliations parameter	4	878	0.5
+CS1 errors: redundant parameter	4	878	0.5
+Articles with dead external links from September 2025	4	878	0.5
+Articles with unsourced statements from November 2023	4	878	0.5
+Articles with unsourced statements from May 2025	4	878	0.5
+Articles using infobox templates with no data rows	4	878	0.5
+Use dmy dates from December 2022	4	878	0.5
+Articles without InChI source	4	878	0.5
+CS1 Hungarian-language sources (hu)	4	878	0.5
+Articles containing Tamil-language text	4	878	0.5
+Articles with unsourced statements from March 2021	4	878	0.5
+CS1 European Spanish-language sources (es-es)	4	878	0.5
+Use mdy dates from August 2026	4	878	0.5
+Use Indian English from December 2015	4	878	0.5
+All orphaned articles	4	878	0.5
+Use dmy dates from May 2023	4	878	0.5
+Articles containing explicitly cited English-language text	4	878	0.5
+Pages with plain IPA	4	878	0.5
+Articles with unsourced statements from June 2020	4	878	0.5
+Pages using Sister project links with default search	4	878	0.5
+Articles containing Burmese-language text	4	878	0.5
+Articles using KML from Wikidata	4	878	0.5
+Articles with unsourced statements from December 2024	4	878	0.5
+Use dmy dates from April 2025	4	878	0.5
+Use Indian English from June 2019	4	878	0.5
+CS1 errors: url suppressed	4	878	0.5
+Use dmy dates from May 2026	4	878	0.5
+Articles with unsourced statements from September 2024	4	878	0.5
+Use mdy dates from November 2026	4	878	0.5
+Pages with missing ISBNs	4	878	0.5
+Articles with dead external links from February 2026	4	878	0.5
+Use dmy dates from November 2023	4	878	0.5
+Pages with Dutch IPA	4	878	0.5
+Articles containing Czech-language text	4	878	0.5
+Articles containing Bulgarian-language text	4	878	0.5
+Articles containing Ukrainian-language text	4	878	0.5
+Articles using won with an unnamed parameter	4	878	0.5
+Pages using infobox person with multiple spouses	3	878	0.3
+Possibly living people	3	878	0.3
+"Related ethnic groups" needing confirmation	3	878	0.3
+Articles lacking reliable references from November 2026	3	878	0.3
+Use dmy dates from May 2024	3	878	0.3
+Use American English from March 2026	3	878	0.3
+Use mdy dates from February 2025	3	878	0.3
+Use Australian English from September 2012	3	878	0.3
+Use dmy dates from March 2020	3	878	0.3
+Articles with unsourced statements from April 2021	3	878	0.3
+Use Indian English from April 2015	3	878	0.3
+CS1:Vancouver names with accept markup	3	878	0.3
+Pages using gadget OWIDPopup	3	878	0.3
+CS1 Serbian-language sources (sr)	3	878	0.3
+CS1 Marathi-language sources (mr)	3	878	0.3
+Use dmy dates from April 2023	3	878	0.3
+Articles without EBI source	3	878	0.3
+Use dmy dates from December 2017	3	878	0.3
+Articles using Infobox station with images inside system	3	878	0.3
+Use dmy dates from March 2019	3	878	0.3
+Use Indian English from March 2019	3	878	0.3
+Use dmy dates from July 2017	3	878	0.3
+Articles containing Lithuanian-language text	3	878	0.3
+All articles with topics of unclear notability	3	878	0.3
+Use mdy dates from June 2026	3	878	0.3
+Use dmy dates from August 2018	3	878	0.3
+Use mdy dates from March 2020	3	878	0.3
+Articles with Japanese-language sources (ja)	3	878	0.3
+Use dmy dates from January 2016	3	878	0.3
+Use dmy dates from June 2021	3	878	0.3
+All articles needing rewrite	3	878	0.3
+Articles with unsourced statements from December 2020	3	878	0.3
+Use dmy dates from December 2024	3	878	0.3
+Articles with Italian-language sources (it)	3	878	0.3
+Use New Zealand English from June 2013	3	878	0.3
+CS1 uses Thai-language script (th)	3	878	0.3
+Use dmy dates from February 2016	3	878	0.3
+Pages using infobox person with multiple parents	3	878	0.3
+Use dmy dates from March 2024	3	878	0.3
+Use dmy dates from May 2022	3	878	0.3
+Pages using the EasyTimeline extension	3	878	0.3
+Chembox having GHS data	3	878	0.3
+Use Indian English from July 2017	3	878	0.3
+Articles with dead external links from July 2018	3	878	0.3
+Articles containing Assamese-language text	3	878	0.3
+Articles containing Hawaiian-language text	3	878	0.3
+Taxonbars with 25–29 taxon IDs	3	878	0.3
+Use dmy dates from January 2020	3	878	0.3
+CS1 Thai-language sources (th)	3	878	0.3
+CS1 Slovenian-language sources (sl)	3	878	0.3
+Use dmy dates from August 2020	3	878	0.3
+Use dmy dates from January 2022	3	878	0.3
+Articles containing Greek-language text	3	878	0.3
+No local image but image on Wikidata	3	878	0.3
+Articles containing Serbian-language text	3	878	0.3
+CS1 Greek-language sources (el)	3	878	0.3
+Articles using Infobox station with markup inside name	3	878	0.3
+Articles using Infobox station with links or images inside name	3	878	0.3
+Articles with unsourced statements from September 2026	3	878	0.3
+Articles with unsourced statements from August 2020	3	878	0.3
+Use Indian English from May 2018	3	878	0.3
+Use dmy dates from October 2026	3	878	0.3
+Use American English from November 2025	3	878	0.3
+Use mdy dates from November 2025	3	878	0.3
+Articles with unsourced statements from August 2025	3	878	0.3
+Use dmy dates from September 2016	3	878	0.3
+Use Indian English from September 2016	3	878	0.3
+Year of death missing	3	878	0.3
+Use dmy dates from December 2019	3	878	0.3
+Use dmy dates from July 2025	3	878	0.3
+Use dmy dates from March 2021	3	878	0.3
+Use Indian English from June 2024	3	878	0.3
+Use dmy dates from November 2026	3	878	0.3
+Articles with dead external links from March 2026	3	878	0.3
+Articles containing Catalan-language text	3	878	0.3
+Articles with unsourced statements from April 2022	3	878	0.3
+CS1 errors: dates	3	878	0.3
+Use dmy dates from January 2025	3	878	0.3
+Articles containing Swedish-language text	3	878	0.3
+Wikipedia indefinitely semi-protected biographies of living people	3	878	0.3
+Articles with dead external links from April 2025	3	878	0.3
+Use American English from June 2025	3	878	0.3
+Use British English from June 2025	3	878	0.3
+Use dmy dates from May 2021	3	878	0.3
+Articles with unsourced statements from December 2023	3	878	0.3
+Articles with dead external links from May 2026	3	878	0.3
+All articles containing suspected AI-generated texts	3	878	0.3
+Use British English from September 2014	3	878	0.3
+Wikipedia articles incorporating text from the 1911 Encyclopædia Britannica	3	878	0.3
+Use mdy dates from December 2026	3	878	0.3
+Use American English from May 2025	3	878	0.3
+Use mdy dates from January 2025	3	878	0.3
+Articles with unsourced statements from December 2025	3	878	0.3
+CS1 maint: postscript	3	878	0.3
+Use dmy dates from June 2026	3	878	0.3
+Articles with Turkish-language sources (tr)	3	878	0.3
+Articles containing Polish-language text	3	878	0.3
+Articles using infobox body of water without image bathymetry	3	878	0.3
+Articles needing additional references from November 2014	3	878	0.3
+CS1 Finnish-language sources (fi)	3	878	0.3
+Articles containing potentially dated statements from 2011	3	878	0.3
+Use dmy dates from August 2023	3	878	0.3
+Articles needing additional references from December 2024	3	878	0.3
+Articles with unsourced statements from March 2023	3	878	0.3
+Articles with dead external links from February 2022	3	878	0.3
+CS1 uses Chinese-language script (zh)	3	878	0.3
+Articles with unsourced statements from July 2020	3	878	0.3
+Articles with unsourced statements from April 2019	3	878	0.3
+Use mdy dates from March 2011	3	878	0.3
+Use dmy dates from January 2018	3	878	0.3
+CS1 uses Arabic-language script (ar)	3	878	0.3
+Articles containing Portuguese-language text	3	878	0.3
+Articles containing Dutch-language text	3	878	0.3
+Articles containing Norwegian-language text	3	878	0.3
+Articles containing Indonesian-language text	3	878	0.3
+Articles containing Kannada-language text	3	878	0.3
+Articles containing Tagalog-language text	3	878	0.3
+Articles containing Azerbaijani-language text	3	878	0.3
+Articles containing Khmer-language text	3	878	0.3
+Articles containing Meitei-language text	3	878	0.3
+Articles with unsourced statements from November 2020	3	878	0.3
+Use dmy dates from March 2026	3	878	0.3
+Articles with unsourced statements from March 2026	3	878	0.3
+CS1 Azerbaijani-language sources (az)	3	878	0.3
+Pages with Russian IPA	3	878	0.3
+Use American English from July 2026	3	878	0.3
+Articles with unsourced statements from April 2024	3	878	0.3
+Articles linking to deprecated archival repositories	3	878	0.3
+Languages without Glottolog code	3	878	0.3
+CS1 Telugu-language sources (te)	3	878	0.3
+Use dmy dates from July 2023	3	878	0.3
+Pages with Thai IPA	3	878	0.3
+Articles with dead external links from September 2024	2	878	0.2
+Use Pakistani English from September 2024	2	878	0.2
+Bangladesh articles missing geocoordinate data	2	878	0.2
+Use Indian English from October 2022	2	878	0.2
+Articles with unsourced statements from March 2018	2	878	0.2
+Use American English from December 2025	2	878	0.2
+Wikipedia articles needing factual verification from August 2026	2	878	0.2
+Articles with dead external links from May 2023	2	878	0.2
+CS1 Urdu-language sources (ur)	2	878	0.2
+CS1 interwiki-linked names	2	878	0.2
+Wikipedia articles in need of updating from June 2026	2	878	0.2
+Use Indian English from June 2022	2	878	0.2
+CS1 maint: others	2	878	0.2
+Articles needing additional references from November 2016	2	878	0.2
+CS1 errors: periodical ignored	2	878	0.2
+Use dmy dates from June 2018	2	878	0.2
+Use Indian English from June 2018	2	878	0.2
+Articles needing additional references from July 2013	2	878	0.2
+Use dmy dates from February 2017	2	878	0.2
+Use Indian English from February 2017	2	878	0.2
+Articles intentionally citing retracted publications	2	878	0.2
+Use British English from September 2018	2	878	0.2
+Use Indian English from September 2022	2	878	0.2
+Articles with dead external links from August 2026	2	878	0.2
+Pages with Bengali IPA	2	878	0.2
+Pages that use sub-references	2	878	0.2
+Use Indian English from December 2017	2	878	0.2
+Use dmy dates from December 2020	2	878	0.2
+CS1 uses Korean-language script (ko)	2	878	0.2
+Use dmy dates from October 2023	2	878	0.2
+CS1 Lithuanian-language sources (lt)	2	878	0.2
+Articles with unsourced statements from October 2014	2	878	0.2
+Use dmy dates from August 2024	2	878	0.2
+Articles containing traditional Chinese-language text	2	878	0.2
+Taxonbars with automatically added original combinations	2	878	0.2
+Taxonbars with 30–34 taxon IDs	2	878	0.2
+Articles needing additional references from March 2018	2	878	0.2
+IBDB name template using Wikidata	2	878	0.2
+Articles with dead external links from September 2026	2	878	0.2
+Articles with dead external links from November 2019	2	878	0.2
+Use Indian English from August 2018	2	878	0.2
+All set index articles	2	878	0.2
+Wikipedia articles needing clarification from May 2022	2	878	0.2
+Wikipedia articles needing clarification from October 2024	2	878	0.2
+Use dmy dates from September 2021	2	878	0.2
+Wikipedia articles needing clarification from February 2025	2	878	0.2
+Articles with unsourced statements from June 2024	2	878	0.2
+Use American English from December 2026	2	878	0.2
+All articles needing references cleanup	2	878	0.2
+Infobox holiday (other)	2	878	0.2
+Articles with dead external links from April 2023	2	878	0.2
+All Wikipedia articles needing context	2	878	0.2
+Articles needing additional references from January 2026	2	878	0.2
+Use American English from June 2026	2	878	0.2
+Wikipedia articles needing clarification from June 2026	2	878	0.2
+Articles needing additional references from August 2026	2	878	0.2
+Use dmy dates from March 2016	2	878	0.2
+Use Indian English from July 2016	2	878	0.2
+Use dmy dates from March 2022	2	878	0.2
+Articles containing Ottoman Turkish (1500-1928)-language text	2	878	0.2
+Use British English from August 2019	2	878	0.2
+Pages using infobox river with mapframe	2	878	0.2
+Use dmy dates from February 2019	2	878	0.2
+Articles containing Standard Moroccan Tamazight-language text	2	878	0.2
+Pages using infobox settlement with no map	2	878	0.2
+Use American English from October 2026	2	878	0.2
+Use mdy dates from May 2021	2	878	0.2
+Articles with unsourced statements from February 2025	2	878	0.2
+CS1 errors: requires URL	2	878	0.2
+Wikisource templates with missing id	2	878	0.2
+Multiple chemicals in an infobox that need indexing	2	878	0.2
+Pages using gadget owidslider	2	878	0.2
+Pages using div col with small parameter	2	878	0.2
+Articles needing additional references from July 2019	2	878	0.2
+Pages with Spanish IPA	2	878	0.2
+Articles containing potentially dated statements from 2023	2	878	0.2
+CS1 maint: miscellaneous url	2	878	0.2
+Articles with unsourced statements from January 2026	2	878	0.2
+Wikipedia articles needing factual verification from July 2026	2	878	0.2
+Articles incorporating a citation from the 1913 Catholic Encyclopedia with Wikisource reference	2	878	0.2
+Articles containing Uzbek-language text	2	878	0.2
+Articles with unsourced statements from January 2022	2	878	0.2
+Articles with unsourced statements from January 2019	2	878	0.2
+Articles lacking in-text citations from April 2020	2	878	0.2
+Use mdy dates from October 2025	2	878	0.2
+Use dmy dates from January 2019	2	878	0.2
+Use dmy dates from November 2020	2	878	0.2
+Articles containing potentially dated statements from 2020	2	878	0.2
+Articles with unsourced statements from July 2024	2	878	0.2
+Articles with unsourced statements from April 2017	2	878	0.2
+Articles containing Maithili-language text	2	878	0.2
+Use dmy dates from March 2015	2	878	0.2
+Use Indian English from March 2015	2	878	0.2
+Articles with unsourced statements from December 2021	2	878	0.2
+Articles using infobox ethnic group with image parameters	2	878	0.2
+Articles needing additional references from January 2009	2	878	0.2
+Use Indian English from September 2015	2	878	0.2
+Drugs with non-standard legal status	2	878	0.2
+Chemical pages without ChemSpiderID	2	878	0.2
+Drugs that are a vaccine	2	878	0.2
+Use mdy dates from April 2025	2	878	0.2
+Use British English from February 2016	2	878	0.2
+Year of death unknown	2	878	0.2
+All Wikipedia articles written in Nigerian English	2	878	0.2
+Use dmy dates from July 2021	2	878	0.2
+CS1 maint: date and year	2	878	0.2
+Use dmy dates from May 2019	2	878	0.2
+Pages using infobox settlement with image map1 but not image map	2	878	0.2
+All articles that may be too long	2	878	0.2
+Articles containing potentially dated statements from 2026	2	878	0.2
+Articles with dead external links from February 2023	2	878	0.2
+Wikipedia articles needing factual verification from November 2020	2	878	0.2
+CS1 Malay-language sources (ms)	2	878	0.2
+Wikipedia medicine articles ready to translate	2	878	0.2
+Year of death uncertain	2	878	0.2
+Articles containing Inuktitut-language text	2	878	0.2
+Articles with unsourced statements from August 2016	2	878	0.2
+Pages with Hindustani IPA	2	878	0.2
+Articles with dead external links from January 2026	2	878	0.2
+Use American English from March 2025	2	878	0.2
+Articles with text in Nahuatl languages	2	878	0.2
+Use dmy dates from May 2017	2	878	0.2
+Use Indian English from May 2017	2	878	0.2
+Articles with dead external links from March 2025	2	878	0.2
+Use dmy dates from December 2026	2	878	0.2
+Articles using infobox body of water without pushpin map	2	878	0.2
+Articles containing Estonian-language text	2	878	0.2
+Articles containing Finnish-language text	2	878	0.2
+Wikipedia articles incorporating a citation from The American Cyclopaedia with a Wikisource reference	2	878	0.2
+Use dmy dates from December 2025	2	878	0.2
+Articles containing Kurdish-language text	2	878	0.2
+Pages using the Graph extension	2	878	0.2
+Pages with disabled graphs	2	878	0.2
+Use mdy dates from February 2011	2	878	0.2
+Use Indian English from January 2016	2	878	0.2
+Use Indian English from August 2021	2	878	0.2
+Articles with Bengali-language sources (bn)	2	878	0.2
+Articles with dead external links from May 2021	2	878	0.2
+Articles with unsourced statements from March 2013	2	878	0.2
+Articles with unsourced statements from November 2026	2	878	0.2
+Articles containing Egyptian Arabic-language text	2	878	0.2
+Use dmy dates from February 2020	2	878	0.2
+Articles containing Mon-language text	2	878	0.2
+Use mdy dates from March 2026	2	878	0.2
+Guardian topic template using Wikidata	2	878	0.2
+Use mdy dates from September 2019	2	878	0.2
+CS1 Icelandic-language sources (is)	2	878	0.2
+CS1 Netherlands Dutch-language sources (nl-nl)	2	878	0.2
+Use British English from April 2017	2	878	0.2
+Use dmy dates from May 2020	2	878	0.2
+CS1 errors: unsupported parameter	2	878	0.2
+Articles with unsourced statements from October 2024	2	878	0.2
+Use dmy dates from November 2025	2	878	0.2
+All Wikipedia neutral point of view disputes	2	878	0.2
+Articles needing additional references from April 2008	2	878	0.2
+Use Indian English from August 2026	2	878	0.2
+Use dmy dates from October 2020	2	878	0.2
+Use dmy dates from October 2017	2	878	0.2
+Articles containing potentially dated statements from 2018	2	878	0.2
+Use American English from September 2025	2	878	0.2
+Pages with login required references or sources	2	878	0.2
+Articles containing Georgian-language text	2	878	0.2
+Use mdy dates from December 2023	2	878	0.2
+Use Indian English from May 2022	2	878	0.2
+Articles with unsourced statements from June 2019	2	878	0.2
+Use mdy dates from September 2020	2	878	0.2
+Pages with no open date in Infobox station	2	878	0.2
+Use American English from July 2022	2	878	0.2
+Articles with unsourced statements from November 2025	2	878	0.2
+CS1 errors: access-date without URL	2	878	0.2
+Facebook ID not in Wikidata	2	878	0.2
+Use dmy dates from September 2017	2	878	0.2
+Use mdy dates from November 2023	2	878	0.2
+Pages with Turkish IPA	2	878	0.2
+Articles containing Occitan (post 1500)-language text	2	878	0.2
+Articles needing additional references from May 2024	2	878	0.2
+Articles containing Tok Pisin-language text	2	878	0.2
+Articles containing Māori-language text	2	878	0.2
+Inconsistent wikidata for Commons category	2	878	0.2
+Use British English from October 2019	2	878	0.2
+Articles needing additional references from September 2025	2	878	0.2
+Articles with dead external links from February 2024	2	878	0.2
+Use British English from July 2013	2	878	0.2
+Use dmy dates from December 2016	2	878	0.2
+Wikipedia articles incorporating a citation from the 1922 Encyclopaedia Britannica with Wikisource reference	2	878	0.2
+Year of birth uncertain	2	878	0.2
+All articles using infobox lighthouse	2	878	0.2
+Use Oxford spelling from August 2022	2	878	0.2
+Articles that may contain original research from May 2026	2	878	0.2
+Use dmy dates from March 2017	2	878	0.2
+Use dmy dates from November 2022	2	878	0.2
+Use Indian English from January 2018	2	878	0.2
+Use dmy dates from April 2018	2	878	0.2
+Use Indian English from April 2018	2	878	0.2
+Wikipedia articles needing clarification from May 2024	2	878	0.2
+Use dmy dates from January 2017	2	878	0.2
+Use British English from January 2017	2	878	0.2
+Use British English from October 2026	2	878	0.2
+Articles containing Old English (ca. 450-1100)-language text	2	878	0.2
+Color articles with suppressed CMYK data	2	878	0.2
+Articles containing Serbo-Croatian-language text	2	878	0.2
+Articles containing Slovene-language text	2	878	0.2
+Articles containing Odia-language text	2	878	0.2
+Articles containing Malayalam-language text	2	878	0.2
+Articles containing Croatian-language text	2	878	0.2
+Articles containing Latvian-language text	2	878	0.2
+Articles containing Marathi-language text	2	878	0.2
+Articles containing Hungarian-language text	2	878	0.2
+Articles containing Slovak-language text	2	878	0.2
+Articles containing Telugu-language text	2	878	0.2
+Articles containing Mongolian-language text	2	878	0.2
+Articles containing Kashmiri-language text	2	878	0.2
+Articles containing Cherokee-language text	2	878	0.2
+Articles containing Gujarati-language text	2	878	0.2
+Articles containing Lao-language text	2	878	0.2
+Articles containing Pali-language text	2	878	0.2
+Articles containing Sinhala-language text	2	878	0.2
+Articles containing Norman-language text	2	878	0.2
+Articles containing Shan-language text	2	878	0.2
+Articles containing Balinese-language text	2	878	0.2
+Articles containing Tai Nüa-language text	2	878	0.2
+Wikipedia articles needing clarification from November 2026	2	878	0.2
+Use Indian English from July 2015	2	878	0.2
+Articles using Infobox station with markup inside system	2	878	0.2
+Use British English from January 2018	2	878	0.2
+Pages using Sister project links with wikidata namespace mismatch	2	878	0.2
+Wikipedia pages semi-protected from banned users	2	878	0.2
+Articles needing additional references from December 2026	2	878	0.2
+Use mdy dates from July 2025	2	878	0.2
+Articles with dead external links from October 2025	2	878	0.2
+Articles containing potentially dated statements from 2024	2	878	0.2
+Use dmy dates from December 2015	2	878	0.2
+All Wikipedia articles with plot summary needing attention	2	878	0.2
+CS1 Czech-language sources (cs)	2	878	0.2
+Use Indian English from December 2023	2	878	0.2
+Use Indian English from August 2025	2	878	0.2
+Articles with unsourced statements from January 2023	2	878	0.2
+Webarchive template other archives	2	878	0.2
+Use mdy dates from April 2023	2	878	0.2
+Books with missing cover	2	878	0.2
+Use dmy dates from September 2026	2	878	0.2
+CS1 Chinese (China)-language sources (zh-cn)	2	878	0.2
+Articles with unsourced statements from September 2020	2	878	0.2
+Use Indian English from January 2020	2	878	0.2
+Articles with unsourced statements from March 2015	2	878	0.2
+Use British English from January 2021	2	878	0.2
+Articles with dead external links from August 2017	2	878	0.2
+Use mdy dates from July 2026	2	878	0.2
+Pages with Hindi IPA	2	878	0.2
+Articles needing additional references from October 2025	2	878	0.2
+Articles with unsourced statements from September 2018	2	878	0.2
+Dialects of languages with ISO 639-3 code	2	878	0.2
+Use mdy dates from February 2026	2	878	0.2
+Articles with unsourced statements from January 2021	2	878	0.2
+Articles needing additional references from June 2022	2	878	0.2
+Use dmy dates from October 2019	2	878	0.2
+Language articles with Linguasphere code	2	878	0.2
+Articles with dead external links from April 2026	2	878	0.2
+Use Indian English from July 2020	2	878	0.2
+Articles with Dutch-language sources (nl)	2	878	0.2
+CS1 Ukrainian-language sources (uk)	2	878	0.2
+Use British English from December 2012	2	878	0.2
+Articles needing additional references from October 2026	2	878	0.2
+All articles with empty sections	2	878	0.2
+Articles with unsourced statements from October 2025	2	878	0.2
+Articles with unsourced statements from June 2021	2	878	0.2
+All Wikipedia articles written in Hiberno-English	2	878	0.2
+Use Indian English from November 2015	2	878	0.2
+Pages with Sanskrit IPA	2	878	0.2
+Articles using infobox body of water without alt	2	878	0.2
+Articles with specifically marked weasel-worded phrases from October 2025	2	878	0.2
+Use mdy dates from February 2020	1	878	0.1
+Use Indian English from October 2013	1	878	0.1
+Vague or ambiguous time from June 2012	1	878	0.1
+Articles with unsourced statements from June 2012	1	878	0.1
+Use mdy dates from June 2023	1	878	0.1
+Articles with failed verification from May 2025	1	878	0.1
+Wikipedia articles needing page number citations from August 2026	1	878	0.1
+Articles with incomplete citations from August 2026	1	878	0.1
+Use dmy dates from June 2017	1	878	0.1
+Articles needing additional references from August 2025	1	878	0.1
+Use Indian English from February 2015	1	878	0.1
+Use dmy dates from February 2015	1	878	0.1
+Articles with specifically marked weasel-worded phrases from August 2025	1	878	0.1
+Use British English from March 2020	1	878	0.1
+Articles needing additional references from March 2024	1	878	0.1
+Articles containing potentially dated statements from 2022	1	878	0.1
+Articles with dead external links from October 2019	1	878	0.1
+BLP articles lacking sources from January 2020	1	878	0.1
+Articles with incomplete citations from December 2022	1	878	0.1
+Tunisia articles missing geocoordinate data	1	878	0.1
+Articles missing coordinates with coordinates on Wikidata	1	878	0.1
+CS1 Mongolian-language sources (mn)	1	878	0.1
+BLP articles lacking sources from March 2010	1	878	0.1
+Use British English from May 2013	1	878	0.1
+Use dmy dates from November 2016	1	878	0.1
+Articles with changed ChemSpider identifier	1	878	0.1
+Articles with changed InChI identifier	1	878	0.1
+Pages using BSto, BSsplit, BSsrws or BScvt with br tags	1	878	0.1
+Use British English from July 2017	1	878	0.1
+Articles with trivia sections from June 2024	1	878	0.1
+Taxonbars with 20–24 taxon IDs	1	878	0.1
+Articles needing additional references from May 2018	1	878	0.1
+Wikipedia articles with style issues from September 2024	1	878	0.1
+Use British English from November 2020	1	878	0.1
+Articles with unsourced statements from January 2020	1	878	0.1
+Use Australian English from December 2025	1	878	0.1
+Articles lacking reliable references from September 2026	1	878	0.1
+Use Indian English from August 2017	1	878	0.1
+Articles with topics of unclear notability from February 2016	1	878	0.1
+Organization articles with topics of unclear notability	1	878	0.1
+Articles needing additional references from February 2016	1	878	0.1
+Use American English from January 2026	1	878	0.1
+Articles with unsourced statements from August 2012	1	878	0.1
+Use American English from January 2017	1	878	0.1
+Use mdy dates from November 2022	1	878	0.1
+Wikipedia articles in need of updating from September 2021	1	878	0.1
+Wikipedia list cleanup from April 2026	1	878	0.1
+Articles with unsourced statements from August 2011	1	878	0.1
+Articles with unsourced statements from November 2018	1	878	0.1
+Articles with dead external links from June 2020	1	878	0.1
+CS1 maint: work parameter with ISBN	1	878	0.1
+Use American English from September 2013	1	878	0.1
+Use mdy dates from May 2022	1	878	0.1
+Articles with unsourced statements from December 2026	1	878	0.1
+Use British English from March 2014	1	878	0.1
+Use dmy dates from July 2015	1	878	0.1
+Use dmy dates from July 2022	1	878	0.1
+Wikipedia articles needing page number citations from November 2011	1	878	0.1
+Use mdy dates from December 2025	1	878	0.1
+Use British English from February 2019	1	878	0.1
+Vague or ambiguous time from February 2025	1	878	0.1
+Articles lacking reliable references from February 2025	1	878	0.1
+Wikipedia articles with possible conflicts of interest from June 2024	1	878	0.1
+BLP articles lacking sources from June 2024	1	878	0.1
+Articles with a promotional tone from July 2024	1	878	0.1
+Articles needing additional references from October 2019	1	878	0.1
+Articles with dead external links from June 2018	1	878	0.1
+Wikipedia references cleanup from January 2025	1	878	0.1
+Articles covered by WikiProject Wikify from January 2025	1	878	0.1
+Articles lacking in-text citations from April 2023	1	878	0.1
+Articles with unsourced statements from March 2014	1	878	0.1
+Use American English from June 2021	1	878	0.1
+Wikipedia articles needing context from June 2015	1	878	0.1
+Infobox road temporary tracking category 1	1	878	0.1
+Infobox road instances in Nepal	1	878	0.1
+Articles with self-published sources from December 2017	1	878	0.1
+Accuracy disputes from December 2017	1	878	0.1
+Articles needing additional references from February 2026	1	878	0.1
+Dynamic lists	1	878	0.1
+Articles with incomplete citations from August 2019	1	878	0.1
+Use British English from August 2025	1	878	0.1
+Use mdy dates from September 2026	1	878	0.1
+Wikipedia articles needing rewrite from August 2026	1	878	0.1
+Wikipedia articles needing clarification from August 2026	1	878	0.1
+All Wikipedia articles needing clarification	1	878	0.1
+Wikipedia articles lacking focus from August 2026	1	878	0.1
+All Wikipedia articles lacking focus	1	878	0.1
+Use British English from March 2016	1	878	0.1
+Articles lacking in-text citations from March 2022	1	878	0.1
+Pages using multiple image with manual scaled images	1	878	0.1
+Use mdy dates from May 2025	1	878	0.1
+Articles containing potentially dated statements from July 2026	1	878	0.1
+Use British English from December 2024	1	878	0.1
+Use British English from January 2023	1	878	0.1
+Taxonomy articles created by Polbot	1	878	0.1
+Use Canadian English from June 2026	1	878	0.1
+Use dmy dates from August 2015	1	878	0.1
+HDS not on Wikidata	1	878	0.1
+Use dmy dates from February 2024	1	878	0.1
+Articles with dead external links from February 2020	1	878	0.1
+BLP articles lacking sources from August 2017	1	878	0.1
+Use Australian English from February 2018	1	878	0.1
+Template:Succession box: 'after' parameter includes the word 'incumbent'	1	878	0.1
+S-aft: 'after' parameter includes the word 'incumbent'	1	878	0.1
+Articles needing additional references from July 2020	1	878	0.1
+Use Indian English from March 2016	1	878	0.1
+Articles with unsourced statements from October 2009	1	878	0.1
+Kuwait articles missing geocoordinate data	1	878	0.1
+Articles needing additional references from January 2023	1	878	0.1
+MusicBrainz artist same as Wikidata	1	878	0.1
+Articles with MusicBrainz artist links	1	878	0.1
+Articles which contain graphical timelines	1	878	0.1
+Use British English from January 2025	1	878	0.1
+Articles with dead external links from July 2022	1	878	0.1
+Wikipedia articles needing clarification from June 2020	1	878	0.1
+Use British English from December 2018	1	878	0.1
+Chemical articles with multiple compound IDs	1	878	0.1
+Articles with changed EBI identifier	1	878	0.1
+Articles with changed DrugBank identifier	1	878	0.1
+E number from Wikidata	1	878	0.1
+Wikipedia articles needing clarification from April 2011	1	878	0.1
+Wikipedia articles needing page number citations from July 2026	1	878	0.1
+Articles with unsourced statements from July 2008	1	878	0.1
+Articles with unsourced statements from September 2017	1	878	0.1
+Biography articles needing translation from Russian Wikipedia	1	878	0.1
+Articles to be expanded from April 2024	1	878	0.1
+Wikipedia articles needing clarification from April 2023	1	878	0.1
+Wikipedia articles needing clarification from May 2023	1	878	0.1
+Use British English from September 2025	1	878	0.1
+WorldFootball.net template using new ID	1	878	0.1
+Use Indian English from March 2018	1	878	0.1
+Articles containing potentially dated statements from August 2022	1	878	0.1
+Wikipedia articles needing factual verification from February 2025	1	878	0.1
+Pages using multiple image with one image	1	878	0.1
+Use American English from February 2023	1	878	0.1
+Use British English from June 2017	1	878	0.1
+Use dmy dates from April 2019	1	878	0.1
+Use American English from June 2019	1	878	0.1
+Articles needing more detailed references	1	878	0.1
+Wikipedia articles needing page number citations from June 2023	1	878	0.1
+Articles lacking reliable references from May 2023	1	878	0.1
+Articles containing Ojibwe-language text	1	878	0.1
+Articles with unsourced statements from September 2009	1	878	0.1
+Articles with obsolete information from August 2023	1	878	0.1
+Articles needing additional references from May 2016	1	878	0.1
+Wikipedia articles needing clarification from February 2022	1	878	0.1
+Encyclopedia of Life ID same as Wikidata	1	878	0.1
+Articles needing cleanup from November 2022	1	878	0.1
+Wikipedia pages needing cleanup from November 2022	1	878	0.1
+Articles with unsourced statements from April 2015	1	878	0.1
+Articles with unsourced statements from February 2017	1	878	0.1
+Use Indian English from September 2013	1	878	0.1
+Wikipedia articles in need of updating from March 2025	1	878	0.1
+Pages with non-English text lacking appropriate markup and no ISO hint	1	878	0.1
+Pages with non-English text lacking appropriate markup from November 2026	1	878	0.1
+Pages using infobox country or infobox former country with the symbol caption or type parameters	1	878	0.1
+Articles containing Ahom-language text	1	878	0.1
+Use British English from May 2012	1	878	0.1
+Use Indian English from January 2019	1	878	0.1
+Use British English from January 2022	1	878	0.1
+WorldFootball.net template using Wikidata property P2020	1	878	0.1
+DFB template using numeric ID	1	878	0.1
+Use Oxford spelling from September 2016	1	878	0.1
+Use mdy dates from August 2017	1	878	0.1
+Pages with ISBN errors	1	878	0.1
+Wikipedia articles needing page number citations from March 2011	1	878	0.1
+Use mdy dates from February 2024	1	878	0.1
+Use American English from October 2024	1	878	0.1
+Articles with unsourced statements from June 2013	1	878	0.1
+Articles with unsourced statements from November 2017	1	878	0.1
+Articles with unsourced statements from April 2012	1	878	0.1
+Articles containing Jewish Babylonian Aramaic (ca. 200-1200 CE)-language text	1	878	0.1
+CS1 uses Serbian-language script (sr)	1	878	0.1
+Pages using Lang-xx templates	1	878	0.1
+Articles containing Morisyen-language text	1	878	0.1
+Articles needing additional references from January 2012	1	878	0.1
+Articles needing additional references from December 2017	1	878	0.1
+CS1 Nepali-language sources (ne)	1	878	0.1
+Articles lacking reliable references from November 2015	1	878	0.1
+Articles containing Gulf Arabic-language text	1	878	0.1
+Wikipedia articles needing rewrite from July 2026	1	878	0.1
+Articles needing additional references from July 2012	1	878	0.1
+Articles using Template:IAFD studio	1	878	0.1
+Use American English from May 2021	1	878	0.1
+Use Indian English from July 2013	1	878	0.1
+Use British English from May 2015	1	878	0.1
+Use dmy dates from May 2015	1	878	0.1
+Use Indian English from July 2019	1	878	0.1
+Wikipedia articles with style issues from January 2017	1	878	0.1
+Use Indian English from June 2015	1	878	0.1
+Pages using interlanguage link with the wikidata parameter	1	878	0.1
+Articles with unsourced statements from January 2013	1	878	0.1
+Articles needing additional references from December 2010	1	878	0.1
+Articles needing additional references from April 2012	1	878	0.1
+Articles with self-published sources from April 2012	1	878	0.1
+Use Indian English from August 2015	1	878	0.1
+Articles with unsourced statements from May 2010	1	878	0.1
+Articles needing additional medical references from November 2021	1	878	0.1
+Articles requiring reliable medical sources	1	878	0.1
+Articles with dead external links from August 2022	1	878	0.1
+Multiple chemicals in Infobox drug	1	878	0.1
+Chemical articles with multiple CAS registry numbers	1	878	0.1
+Vague or ambiguous time from July 2026	1	878	0.1
+Articles containing potentially dated statements from April 2021	1	878	0.1
+All articles with minor POV problems	1	878	0.1
+Articles with minor POV problems from August 2021	1	878	0.1
+Articles with criticism or controversy sections from December 2020	1	878	0.1
+All articles with criticism or controversy sections	1	878	0.1
+All articles with unidentified words	1	878	0.1
+Articles with unidentified words from August 2020	1	878	0.1
+Articles needing additional references from April 2021	1	878	0.1
+Articles with unsourced statements from January 2015	1	878	0.1
+IMDb title ID not in Wikidata	1	878	0.1
+Place of death unknown	1	878	0.1
+Wikipedia articles in need of updating from June 2025	1	878	0.1
+Monthly journals (infobox)	1	878	0.1
+Hybrid open access journals (infobox)	1	878	0.1
+Articles with outdated impact factors from 2024	1	878	0.1
+Use Nigerian English from August 2022	1	878	0.1
+Use dmy dates from November 2021	1	878	0.1
+Articles needing additional references from April 2011	1	878	0.1
+Articles with dead external links from November 2023	1	878	0.1
+Articles that may be too long from November 2025	1	878	0.1
+Wikipedia articles needing factual verification from October 2026	1	878	0.1
+Articles to be expanded from January 2023	1	878	0.1
+Articles with dead external links from June 2021	1	878	0.1
+Articles needing additional references from September 2017	1	878	0.1
+Wikipedia articles needing factual verification from September 2017	1	878	0.1
+Articles lacking reliable references from March 2023	1	878	0.1
+All articles containing circular references	1	878	0.1
+Articles containing potentially dated statements from August 2021	1	878	0.1
+Articles with failed verification from February 2023	1	878	0.1
+Biography articles needing translation from Arabic Wikipedia	1	878	0.1
+Saudi Arabia articles missing geocoordinate data	1	878	0.1
+Magazines with year of disestablishment missing	1	878	0.1
+Articles with dead external links from June 2019	1	878	0.1
+Bollywood Hungama person template using non-numeric ID	1	878	0.1
+Use American English from July 2025	1	878	0.1
+Articles using NRISref without a reference number	1	878	0.1
+Wikipedia articles in need of updating from April 2025	1	878	0.1
+Articles with unsourced statements from December 2007	1	878	0.1
+Articles needing additional references from December 2009	1	878	0.1
+Articles with dead external links from March 2024	1	878	0.1
+Articles with unsourced statements from April 2018	1	878	0.1
+CS1 maint: untitled periodical	1	878	0.1
+Use British English from October 2022	1	878	0.1
+Articles needing additional references from April 2022	1	878	0.1
+Pages with Pashto IPA	1	878	0.1
+Pages with Dari IPA	1	878	0.1
+Articles needing additional references from March 2025	1	878	0.1
+Articles with unsourced statements from May 2021	1	878	0.1
+Pages using the Chart extension	1	878	0.1
+Wikipedia articles with style issues from October 2024	1	878	0.1
+Orphaned articles from February 2026	1	878	0.1
+Articles using infobox body of water without image	1	878	0.1
+Articles using infobox body of water without alt bathymetry	1	878	0.1
+CS1 Kurdish-language sources (ku)	1	878	0.1
+CS1 foreign language sources (ISO 639-2)	1	878	0.1
+S-aft: 'after' parameter includes the word 'vacant'	1	878	0.1
+Use mdy dates from April 2021	1	878	0.1
+Articles needing additional references from April 2019	1	878	0.1
+Pages with Brazilian Portuguese IPA	1	878	0.1
+Articles with unsourced statements from July 2017	1	878	0.1
+Wikipedia articles needing clarification from July 2017	1	878	0.1
+Articles lacking in-text citations from December 2023	1	878	0.1
+Use dmy dates from November 2018	1	878	0.1
+Use Indian English from November 2018	1	878	0.1
+Orphaned articles from February 2021	1	878	0.1
+Use Indian English from January 2023	1	878	0.1
+Articles with Bambara-language sources (bm)	1	878	0.1
+BLP articles lacking sources from February 2026	1	878	0.1
+Articles lacking in-text citations from October 2018	1	878	0.1
+Use Indian English from March 2022	1	878	0.1
+Articles with unsourced statements from September 2021	1	878	0.1
+Articles with specifically marked weasel-worded phrases from September 2021	1	878	0.1
+Use American English from July 2020	1	878	0.1
+Wikipedia articles needing factual verification from December 2023	1	878	0.1
+BLP articles lacking sources from December 2023	1	878	0.1
+Use Indian English from February 2020	1	878	0.1
+Articles with dead external links from August 2012	1	878	0.1
+Wikipedia articles needing page number citations from March 2025	1	878	0.1
+Articles with unsourced statements from August 2019	1	878	0.1
+Pages with Burmese IPA	1	878	0.1
+Articles with unsourced statements from December 2014	1	878	0.1
+Articles with unsourced statements from April 2008	1	878	0.1
+Articles needing additional references from March 2011	1	878	0.1
+Use American English from July 2023	1	878	0.1
+Articles needing translation from Bangla Wikipedia	1	878	0.1
+Articles needing additional references from November 2020	1	878	0.1
+Articles that may contain original research from March 2021	1	878	0.1
+Articles that may contain original research from July 2021	1	878	0.1
+Articles with Swedish-language sources (sv)	1	878	0.1
+Articles needing additional references from June 2020	1	878	0.1
+Use British English from July 2024	1	878	0.1
+Pages with timeline metadata	1	878	0.1
+Pages using cite ODNB with id parameter	1	878	0.1
+Pages using Sister project links with wikidata mismatch	1	878	0.1
+National Portrait Gallery (London) person ID same as Wikidata	1	878	0.1
+Use list-defined references from May 2021	1	878	0.1
+Use American English from September 2019	1	878	0.1
+Wikipedia articles with style issues from October 2019	1	878	0.1
+Articles containing links to copyright violations	1	878	0.1
+Articles containing suspected AI-generated texts from December 2026	1	878	0.1
+Use mdy dates from November 2016	1	878	0.1
+Articles prone to spam from September 2011	1	878	0.1
+Wikipedia articles needing factual verification from September 2023	1	878	0.1
+Wikipedia articles needing clarification from December 2023	1	878	0.1
+Use Pakistani English from October 2015	1	878	0.1
+Articles with specifically marked weasel-worded phrases from March 2023	1	878	0.1
+Articles with dead external links from May 2022	1	878	0.1
+Articles needing additional references from March 2022	1	878	0.1
+Infobox road maps tracking category	1	878	0.1
+Infobox road instances in Ontario	1	878	0.1
+Use Indian English from December 2020	1	878	0.1
+Articles with unsourced statements from November 2022	1	878	0.1
+Use mdy dates from March 2016	1	878	0.1
+Use American English from December 2022	1	878	0.1
+Pages using IMDb title with no id set	1	878	0.1
+Articles containing potentially dated statements from September 2017	1	878	0.1
+Articles containing potentially dated statements from 2013	1	878	0.1
+Wikipedia neutral point of view disputes from January 2025	1	878	0.1
+Articles containing potentially dated statements from May 2012	1	878	0.1
+Infobox road instances in New York (state)	1	878	0.1
+Articles with unsourced statements from November 2009	1	878	0.1
+Biography articles needing translation from French Wikipedia	1	878	0.1
+Articles needing additional references from November 2024	1	878	0.1
+Use dmy dates from November 2017	1	878	0.1
+Use Indian English from November 2017	1	878	0.1
+Articles with hatnote templates targeting a nonexistent page	1	878	0.1
+Articles containing Ancient Egyptian-language text	1	878	0.1
+Wikipedia articles in need of updating from April 2023	1	878	0.1
+Articles that may be too long from April 2024	1	878	0.1
+Use British English from December 2010	1	878	0.1
+Use American English from April 2026	1	878	0.1
+Use mdy dates from June 2021	1	878	0.1
+CS1 errors: ISBN	1	878	0.1
+Articles needing additional references from February 2020	1	878	0.1
+Use dmy dates from March 2018	1	878	0.1
+Articles with unsourced statements from February 2022	1	878	0.1
+CS1 Catalan-language sources (ca)	1	878	0.1
+Articles with disputed statements from June 2016	1	878	0.1
+Articles needing cleanup from October 2026	1	878	0.1
+Wikipedia pages needing cleanup from October 2026	1	878	0.1
+Use American English from March 2021	1	878	0.1
+Articles with dead external links from August 2024	1	878	0.1
+Wikipedia articles needing clarification from November 2024	1	878	0.1
+Incomplete lists from January 2018	1	878	0.1
+Use British English from December 2019	1	878	0.1
+Articles lacking reliable references from January 2026	1	878	0.1
+Use mdy dates from May 2020	1	878	0.1
+Wikipedia articles needing rewrite from January 2021	1	878	0.1
+Articles needing additional references from July 2018	1	878	0.1
+Articles with unsourced statements from February 2020	1	878	0.1
+Pages using gallery without a media namespace prefix	1	878	0.1
+Vague or ambiguous time from May 2024	1	878	0.1
+Accuracy disputes from February 2026	1	878	0.1
+Articles lacking in-text citations from May 2022	1	878	0.1
+BLP articles lacking sources from March 2025	1	878	0.1
+Articles needing additional categories from March 2025	1	878	0.1
+Use American English from September 2020	1	878	0.1
+Articles lacking reliable references from July 2015	1	878	0.1
+Wikipedia articles in need of updating from April 2022	1	878	0.1
+Pages using Indian Railways adjacent stations with unknown termini	1	878	0.1
+Infobox road instances in Delaware	1	878	0.1
+Articles to be expanded from December 2020	1	878	0.1
+Use British English from March 2019	1	878	0.1
+Use British English from June 2016	1	878	0.1
+Use Pakistani English from December 2020	1	878	0.1
+Articles with specifically marked weasel-worded phrases from August 2026	1	878	0.1
+LepIndex ID same as Wikidata	1	878	0.1
+Module:Interwiki extra: additional interwiki links	1	878	0.1
+Use Australian English from April 2017	1	878	0.1
+Articles with dead external links from May 2025	1	878	0.1
+Articles using Template:IAFD name	1	878	0.1
+Articles using Template:Adult Film Database name	1	878	0.1
+Articles with dead external links from November 2017	1	878	0.1
+Use mdy dates from September 2024	1	878	0.1
+Use Indian English from September 2024	1	878	0.1
+Use Indian English from May 2024	1	878	0.1
+Articles lacking reliable references from December 2024	1	878	0.1
+Wikipedia references cleanup from December 2024	1	878	0.1
+Articles covered by WikiProject Wikify from December 2024	1	878	0.1
+Use Indian English from October 2015	1	878	0.1
+Use British English from September 2017	1	878	0.1
+Chembox articles without image	1	878	0.1
+Use British English from November 2024	1	878	0.1
+Articles containing potentially dated statements from October 2026	1	878	0.1
+CS1 errors: missing title	1	878	0.1
+CS1 errors: bare URL	1	878	0.1
+Wikipedia articles needing page number citations from November 2023	1	878	0.1
+Use mdy dates from December 2022	1	878	0.1
+Articles with failed verification from September 2019	1	878	0.1
+Use dmy dates from October 2021	1	878	0.1
+Use Indian English from October 2021	1	878	0.1
+Use dmy dates from April 2015	1	878	0.1
+Articles to be expanded from March 2023	1	878	0.1
+Articles with topics of unclear notability from July 2019	1	878	0.1
+Biography articles with topics of unclear notability	1	878	0.1
+Articles with unsourced statements from October 2013	1	878	0.1
+Articles with a promotional tone from November 2023	1	878	0.1
+Use British English from July 2016	1	878	0.1
+Use dmy dates from July 2016	1	878	0.1
+Use Philippine English from November 2026	1	878	0.1
+All Wikipedia articles written in Philippine English	1	878	0.1
+Use Indian English from December 2025	1	878	0.1
+Use British English from September 2019	1	878	0.1
+Orphaned articles from July 2026	1	878	0.1
+Use mdy dates from December 2024	1	878	0.1
+Wikipedia articles scheduled for update tagging	1	878	0.1
+Articles needing additional references from September 2014	1	878	0.1
+Articles needing cleanup from July 2025	1	878	0.1
+Wikipedia pages needing cleanup from July 2025	1	878	0.1
+All articles with deprecated sources	1	878	0.1
+Articles with deprecated sources from November 2024	1	878	0.1
+Articles with unsourced statements from September 2014	1	878	0.1
+Pages displaying short descriptions with no spaces via Module:Annotated link	1	878	0.1
+Use Indian English from December 2014	1	878	0.1
+Articles with failed verification from January 2025	1	878	0.1
+Use British English from January 2013	1	878	0.1
+Articles using Template:ASIN with an all-numeric value	1	878	0.1
+Articles with dead external links from July 2021	1	878	0.1
+BLP articles lacking sources from July 2011	1	878	0.1
+Incomplete lists from November 2026	1	878	0.1
+Use Pakistani English from September 2026	1	878	0.1
+Wikipedia list cleanup from January 2011	1	878	0.1
+Accuracy disputes from June 2024	1	878	0.1
+Articles needing additional references from June 2024	1	878	0.1
+Use British English from February 2014	1	878	0.1
+Use dmy dates from February 2014	1	878	0.1
+Articles with unsourced statements from July 2025	1	878	0.1
+Companies with year of disestablishment missing	1	878	0.1
+Companies with year of establishment missing	1	878	0.1
+Use dmy dates from October 2024	1	878	0.1
+Articles with specifically marked weasel-worded phrases from September 2018	1	878	0.1
+Articles containing potentially dated statements from 2025	1	878	0.1
+Articles containing Cook Islands Māori-language text	1	878	0.1
+Articles with dead external links from September 2017	1	878	0.1
+Use mdy dates from October 2019	1	878	0.1
+Soccerway template with old ID different from Wikidata	1	878	0.1
+Use Pakistani English from April 2025	1	878	0.1
+Vague or ambiguous time from July 2012	1	878	0.1
+Pages using infobox medical intervention with specialty parameter	1	878	0.1
+Wikipedia articles needing clarification from December 2018	1	878	0.1
+Wikipedia articles needing page number citations from October 2022	1	878	0.1
+Articles needing additional references from May 2017	1	878	0.1
+Articles with a promotional tone from September 2023	1	878	0.1
+Articles with topics of unclear notability from November 2026	1	878	0.1
+Articles with Persian-language sources (fa)	1	878	0.1
+Use mdy dates from August 2020	1	878	0.1
+CS1 maint: overridden setting	1	878	0.1
+Wikipedia articles needing factual verification from June 2026	1	878	0.1
+CS1 maint: DOI inactive as of July 2026	1	878	0.1
+Articles citing publications with expressions of concern	1	878	0.1
+Wikipedia emergency medicine articles ready to translate	1	878	0.1
+Wikipedia articles incorporating a citation from the Encyclopedia Americana with a Wikisource reference	1	878	0.1
+Articles with dead external links from March 2023	1	878	0.1
+Use Australian English from April 2024	1	878	0.1
+Wikipedia articles in need of updating from September 2026	1	878	0.1
+Use Indian English from October 2023	1	878	0.1
+CS1 Korean (South Korea)-language sources (ko-kr)	1	878	0.1
+Articles needing additional references from June 2019	1	878	0.1
+Articles lacking reliable references from November 2024	1	878	0.1
+Articles containing suspected AI-generated texts from September 2026	1	878	0.1
+Pages with Hebrew IPA	1	878	0.1
+CS1 uses Hebrew-language script (he)	1	878	0.1
+Wikipedia articles needing clarification from September 2026	1	878	0.1
+Articles with unsourced statements from July 2015	1	878	0.1
+Use American English from June 2023	1	878	0.1
+Use mdy dates from October 2022	1	878	0.1
+Articles with dead external links from June 2024	1	878	0.1
+Use British English from March 2017	1	878	0.1
+Articles needing additional references from June 2011	1	878	0.1
+Articles that may contain original research from November 2016	1	878	0.1
+Pages using contains special characters for widely supported languages	1	878	0.1
+Use British English from April 2023	1	878	0.1
+Articles using Mw magnitude scale	1	878	0.1
+CS1 uses Greek-language script (el)	1	878	0.1
+Articles needing additional references from January 2021	1	878	0.1
+Royal Belgian Football Association player template using numeric ID	1	878	0.1
+Wikipedia articles in need of updating from July 2013	1	878	0.1
+Articles containing potentially dated statements from April 2026	1	878	0.1
+Articles containing potentially dated statements from August 2025	1	878	0.1
+Wikipedia articles that may have off-topic sections from May 2012	1	878	0.1
+All articles that may have off-topic sections	1	878	0.1
+Pages using infobox person with multiple partners	1	878	0.1
+Pages with Hejazi Arabic IPA	1	878	0.1
+Pages with Arabic IPA	1	878	0.1
+Use British English from November 2016	1	878	0.1
+Articles containing uncoded-language text	1	878	0.1
+Articles containing Old Frisian-language text	1	878	0.1
+Articles containing Old Saxon-language text	1	878	0.1
+Articles containing Old Dutch-language text	1	878	0.1
+Articles containing Old High German (ca. 750-1050)-language text	1	878	0.1
+Articles containing Old Norse-language text	1	878	0.1
+Wikipedia articles needing page number citations from July 2023	1	878	0.1
+Use British English from January 2026	1	878	0.1
+Use dmy dates from January 2026	1	878	0.1
+Articles with unsourced statements from December 2017	1	878	0.1
+Articles needing additional references from August 2014	1	878	0.1
+Pages using infobox settlement with potentially too many maps	1	878	0.1
+Articles with text in Sorbian languages	1	878	0.1
+Articles containing potentially dated statements from December 2022	1	878	0.1
+Wikipedia articles in need of updating from December 2025	1	878	0.1
+Articles containing Esperanto-language text	1	878	0.1
+Articles containing Afrikaans-language text	1	878	0.1
+Articles containing Basque-language text	1	878	0.1
+Articles containing Danish-language text	1	878	0.1
+Articles containing Interlingua (IALA)-language text	1	878	0.1
+Articles containing Kazakh-language text	1	878	0.1
+Articles containing Kyrgyz-language text	1	878	0.1
+Articles containing Punjabi-language text	1	878	0.1
+Articles containing West Frisian-language text	1	878	0.1
+Articles containing Amharic-language text	1	878	0.1
+Articles containing Bosnian-language text	1	878	0.1
+Articles containing Zulu-language text	1	878	0.1
+Articles containing Quechua-language text	1	878	0.1
+Articles with text in Bihari languages	1	878	0.1
+Lang and langx using deprecated ISO 639 codes	1	878	0.1
+Articles containing Galician-language text	1	878	0.1
+Articles containing Swahili (macrolanguage)-language text	1	878	0.1
+Articles containing Welsh-language text	1	878	0.1
+Articles containing Romanian-language text	1	878	0.1
+Articles containing Walloon-language text	1	878	0.1
+Articles containing Macedonian-language text	1	878	0.1
+Articles containing Manx-language text	1	878	0.1
+Articles containing Scottish Gaelic-language text	1	878	0.1
+Articles containing Tatar-language text	1	878	0.1
+Articles containing Irish-language text	1	878	0.1
+Articles containing Albanian-language text	1	878	0.1
+Articles containing Alemannic German-language text	1	878	0.1
+Articles containing Icelandic-language text	1	878	0.1
+Articles containing Corsican-language text	1	878	0.1
+Articles containing Aromanian-language text	1	878	0.1
+Articles containing Ido-language text	1	878	0.1
+Articles containing Tongan-language text	1	878	0.1
+Articles containing Tajik-language text	1	878	0.1
+Articles containing Volapük-language text	1	878	0.1
+Articles containing Turkmen-language text	1	878	0.1
+Articles containing Sotho-language text	1	878	0.1
+Articles containing Yiddish-language text	1	878	0.1
+Articles containing Javanese-language text	1	878	0.1
+Articles containing Sundanese-language text	1	878	0.1
+Articles containing Kashubian-language text	1	878	0.1
+Articles containing Malagasy-language text	1	878	0.1
+Articles containing Sardinian-language text	1	878	0.1
+Articles containing Toki Pona-language text	1	878	0.1
+Articles containing Romansh-language text	1	878	0.1
+Articles containing Min Nan Chinese-language text	1	878	0.1
+Articles containing Faroese-language text	1	878	0.1
+Articles containing Breton-language text	1	878	0.1
+Articles containing Bislama-language text	1	878	0.1
+Articles containing Oromo-language text	1	878	0.1
+Articles containing Imperial Aramaic (700-300 BCE)-language text	1	878	0.1
+Articles containing Asturian-language text	1	878	0.1
+Articles containing Northern Sami-language text	1	878	0.1
+Articles containing Aragonese-language text	1	878	0.1
+Articles containing Luxembourgish-language text	1	878	0.1
+Articles containing Nynorsk-language text	1	878	0.1
+Articles containing Komi-language text	1	878	0.1
+Articles containing Limburgish-language text	1	878	0.1
+Articles containing Xhosa-language text	1	878	0.1
+Articles containing Uyghur-language text	1	878	0.1
+Articles containing Chamorro-language text	1	878	0.1
+Articles containing Interlingue-language text	1	878	0.1
+Articles containing Lojban-language text	1	878	0.1
+Articles containing Tsonga-language text	1	878	0.1
+Articles containing Belarusian-language text	1	878	0.1
+Articles containing Dhivehi-language text	1	878	0.1
+Articles containing Twi-language text	1	878	0.1
+Articles containing Aymara-language text	1	878	0.1
+Articles containing Tswana-language text	1	878	0.1
+Articles containing Navajo-language text	1	878	0.1
+Articles containing Somali-language text	1	878	0.1
+Articles containing Inupiaq-language text	1	878	0.1
+Articles containing Fijian-language text	1	878	0.1
+Articles containing Maltese-language text	1	878	0.1
+Articles containing Swazi-language text	1	878	0.1
+Articles containing Gothic-language text	1	878	0.1
+Articles containing Lingala-language text	1	878	0.1
+Articles containing Avar-language text	1	878	0.1
+Articles containing Sicilian-language text	1	878	0.1
+Articles containing Samoan-language text	1	878	0.1
+Articles containing Venda-language text	1	878	0.1
+Articles containing Abkhaz-language text	1	878	0.1
+Articles containing Kinyarwanda-language text	1	878	0.1
+Articles containing Chuvash-language text	1	878	0.1
+Articles containing Tumbuka-language text	1	878	0.1
+Articles containing Hausa-language text	1	878	0.1
+Articles containing Bambara-language text	1	878	0.1
+Articles containing Guarani-language text	1	878	0.1
+Articles containing Ilocano-language text	1	878	0.1
+Articles containing Kapampangan-language text	1	878	0.1
+Articles containing Venetian-language text	1	878	0.1
+Articles containing Võro-language text	1	878	0.1
+Articles containing Wolof-language text	1	878	0.1
+Articles containing Tahitian-language text	1	878	0.1
+Articles containing Friulian-language text	1	878	0.1
+Articles containing Chechen-language text	1	878	0.1
+Articles containing Iron Ossetic-language text	1	878	0.1
+Articles containing Ewe-language text	1	878	0.1
+Articles containing Bashkir-language text	1	878	0.1
+Articles containing Cheyenne-language text	1	878	0.1
+Articles containing Zhuang-language text	1	878	0.1
+Articles containing Fula-language text	1	878	0.1
+Articles containing Cebuano-language text	1	878	0.1
+Articles containing Scots-language text	1	878	0.1
+Articles containing Kölsch-language text	1	878	0.1
+Articles containing Haitian Creole-language text	1	878	0.1
+Articles containing Tigrinya-language text	1	878	0.1
+Articles containing Gikuyu-language text	1	878	0.1
+Articles containing Waray (Philippines)-language text	1	878	0.1
+Articles containing Lombard-language text	1	878	0.1
+Articles containing Chichewa-language text	1	878	0.1
+Articles containing Ladino-language text	1	878	0.1
+Articles containing Udmurt-language text	1	878	0.1
+Articles containing Kirundi-language text	1	878	0.1
+Articles containing Buginese-language text	1	878	0.1
+Articles containing Vlax Romani-language text	1	878	0.1
+Articles containing Gilaki-language text	1	878	0.1
+Articles containing Sindhi-language text	1	878	0.1
+Articles containing Pennsylvania German-language text	1	878	0.1
+Articles containing Luganda-language text	1	878	0.1
+Articles containing West Flemish-language text	1	878	0.1
+Articles containing Kongo-language text	1	878	0.1
+Articles containing Dutch Low Saxon-language text	1	878	0.1
+Articles containing Arpitan-language text	1	878	0.1
+Articles containing Oirat-language text	1	878	0.1
+Articles containing Yue Chinese-language text	1	878	0.1
+Articles containing Samogitian-language text	1	878	0.1
+Articles containing Papiamento-language text	1	878	0.1
+Articles containing Piedmontese-language text	1	878	0.1
+Articles containing Low German-language text	1	878	0.1
+Articles containing Tetun-language text	1	878	0.1
+Articles containing Ligurian-language text	1	878	0.1
+Articles containing Bavarian-language text	1	878	0.1
+Articles containing Newar-language text	1	878	0.1
+Articles containing Literary Chinese-language text	1	878	0.1
+Articles containing Bishnupriya Manipuri-language text	1	878	0.1
+Articles containing Russian Buryat-language text	1	878	0.1
+Articles containing Min Dong Chinese-language text	1	878	0.1
+Articles containing Emilian-language text	1	878	0.1
+Articles containing Mazanderani-language text	1	878	0.1
+Articles containing Novial-language text	1	878	0.1
+Articles containing Church Slavonic-language text	1	878	0.1
+Articles containing Pangasinan-language text	1	878	0.1
+Articles containing Neapolitan-language text	1	878	0.1
+Articles containing Zazaki-language text	1	878	0.1
+Articles containing Zeeuws-language text	1	878	0.1
+Articles containing Chavacano-language text	1	878	0.1
+Articles containing Wu Chinese-language text	1	878	0.1
+Articles containing Upper Sorbian-language text	1	878	0.1
+Articles containing Lak-language text	1	878	0.1
+Articles containing Extremaduran-language text	1	878	0.1
+Articles containing Hakka-language text	1	878	0.1
+Articles containing Kabyle-language text	1	878	0.1
+Articles containing Central Bikol-language text	1	878	0.1
+Articles containing Yoruba-language text	1	878	0.1
+Articles containing Crimean Tatar-language text	1	878	0.1
+Articles containing Erzya-language text	1	878	0.1
+Articles containing Moksha-language text	1	878	0.1
+Articles containing Silesian-language text	1	878	0.1
+Articles containing Yakut-language text	1	878	0.1
+Articles containing Gan Chinese-language text	1	878	0.1
+Articles containing Punjabi (Western)-language text	1	878	0.1
+Articles containing Fiji Hindi-language text	1	878	0.1
+Articles containing Karakalpak-language text	1	878	0.1
+Articles containing Lower Sorbian-language text	1	878	0.1
+Articles containing Saterland Frisian-language text	1	878	0.1
+Articles containing Sranan Tongo-language text	1	878	0.1
+Articles containing Pontic-language text	1	878	0.1
+Articles containing Picard-language text	1	878	0.1
+Articles containing Meadow Mari-language text	1	878	0.1
+Articles containing Acehnese-language text	1	878	0.1
+Articles containing Mirandese-language text	1	878	0.1
+Articles containing Sorani Kurdish-language text	1	878	0.1
+Articles containing Karachay-Balkar-language text	1	878	0.1
+Articles containing North Frisian-language text	1	878	0.1
+Articles containing Banjar-language text	1	878	0.1
+Articles containing Hill Mari-language text	1	878	0.1
+Articles containing Komi-Permyak-language text	1	878	0.1
+Articles containing Gagauz-language text	1	878	0.1
+Articles containing Palatine German-language text	1	878	0.1
+Articles containing Rusyn-language text	1	878	0.1
+Articles containing Kabardian-language text	1	878	0.1
+Articles containing Latgalian-language text	1	878	0.1
+Articles containing Mingrelian-language text	1	878	0.1
+Articles containing Sango-language text	1	878	0.1
+Articles containing Northern Sotho-language text	1	878	0.1
+Articles containing Veps-language text	1	878	0.1
+Articles containing Lezgian-language text	1	878	0.1
+Articles containing Cornish-language text	1	878	0.1
+Articles containing Minangkabau-language text	1	878	0.1
+Articles containing Tuvan-language text	1	878	0.1
+Articles containing Goan Konkani-language text	1	878	0.1
+Articles containing South Azerbaijani-language text	1	878	0.1
+Articles containing Jamaican Patois-language text	1	878	0.1
+Articles containing Tulu-language text	1	878	0.1
+Articles containing Livvi-language text	1	878	0.1
+Articles containing Adyghe-language text	1	878	0.1
+Articles containing Dotyali-language text	1	878	0.1
+Articles containing Atikamekw-language text	1	878	0.1
+Articles containing Kabiyè-language text	1	878	0.1
+Articles containing Dinka-language text	1	878	0.1
+Articles containing Gorontalo-language text	1	878	0.1
+Articles containing Ingush-language text	1	878	0.1
+Articles containing Lingua Franca Nova-language text	1	878	0.1
+Articles containing Igbo-language text	1	878	0.1
+Articles containing Santali-language text	1	878	0.1
+Articles containing Western Armenian-language text	1	878	0.1
+Articles containing N'Ko-language text	1	878	0.1
+Articles containing Guianese Creole French-language text	1	878	0.1
+Articles containing Sakizaya-language text	1	878	0.1
+Articles containing Awadhi-language text	1	878	0.1
+Articles containing Moroccan Arabic-language text	1	878	0.1
+Articles containing Ladin-language text	1	878	0.1
+Articles containing Inari Sami-language text	1	878	0.1
+Articles containing Saraiki-language text	1	878	0.1
+Articles containing Madurese-language text	1	878	0.1
+Articles containing Kotava-language text	1	878	0.1
+Articles containing Nias-language text	1	878	0.1
+Articles containing Altay-language text	1	878	0.1
+Articles containing Atayal-language text	1	878	0.1
+Articles containing Sediq-language text	1	878	0.1
+Articles containing Dagbani-language text	1	878	0.1
+Articles containing Tachelhit-language text	1	878	0.1
+Articles containing Amis-language text	1	878	0.1
+Articles containing Paiwan-language text	1	878	0.1
+Articles containing Gun-language text	1	878	0.1
+Articles containing Tyap-language text	1	878	0.1
+Articles containing Pa'o Karen-language text	1	878	0.1
+Articles containing Nigerian Pidgin-language text	1	878	0.1
+Articles containing Farefare-language text	1	878	0.1
+Articles containing Wayuu-language text	1	878	0.1
+Articles containing Angika-language text	1	878	0.1
+Articles containing Fanti-language text	1	878	0.1
+Articles containing Ghanaian Pidgin English-language text	1	878	0.1
+Articles containing Talysh-language text	1	878	0.1
+Articles containing Fon-language text	1	878	0.1
+Articles containing Southern Dagaare-language text	1	878	0.1
+Articles containing Batak Toba-language text	1	878	0.1
+Articles containing Betawi-language text	1	878	0.1
+Articles containing Igala-language text	1	878	0.1
+Articles containing Kadazan Dusun-language text	1	878	0.1
+Articles containing Batak Mandailing-language text	1	878	0.1
+Articles containing Dzongkha-language text	1	878	0.1
+Articles containing West Coast Bajau-language text	1	878	0.1
+Articles containing Komering-language text	1	878	0.1
+Articles containing Mossi-language text	1	878	0.1
+Articles containing Iban-language text	1	878	0.1
+Articles containing Obolo-language text	1	878	0.1
+Articles containing Pannonian Rusyn-language text	1	878	0.1
+Articles containing Southern Ndebele-language text	1	878	0.1
+Articles containing Tigre-language text	1	878	0.1
+Articles containing Central Kanuri-language text	1	878	0.1
+Articles containing Sylheti-language text	1	878	0.1
+Articles containing Nupe-Nupe-Tako-language text	1	878	0.1
+Articles containing Rakhine-language text	1	878	0.1
+Articles containing Jju-language text	1	878	0.1
+Articles containing Pipil-language text	1	878	0.1
+Articles containing Karekare-language text	1	878	0.1
+Articles containing Magahi-language text	1	878	0.1
+Articles containing Interslavic-language text	1	878	0.1
+Articles containing Bole-language text	1	878	0.1
+Articles containing Kanuri-language text	1	878	0.1
+Articles containing Choctaw-language text	1	878	0.1
+Articles containing Hiri Motu-language text	1	878	0.1
+Articles containing Kuanyama-language text	1	878	0.1
+Articles containing Creek-language text	1	878	0.1
+Articles containing Otjiherero-language text	1	878	0.1
+Articles containing Yi-language text	1	878	0.1
+Articles containing Marshallese-language text	1	878	0.1
+Articles containing Afar-language text	1	878	0.1
+Articles containing Ndonga-language text	1	878	0.1
+Articles containing Northern Luri-language text	1	878	0.1
+Articles containing Akan-language text	1	878	0.1
+Articles containing Nauruan-language text	1	878	0.1
+Articles containing Pitcairn-Norfolk-language text	1	878	0.1
+Articles containing Greenlandic-language text	1	878	0.1
+Articles containing Cree-language text	1	878	0.1
+Articles containing Klingon-language text	1	878	0.1
+Premier League player template using new ID	1	878	0.1
+Articles needing additional references from June 2016	1	878	0.1
+Use Indian English from July 2025	1	878	0.1
+Use Indian English from March 2020	1	878	0.1
+Articles needing additional references from January 2010	1	878	0.1
+Pages using BSsplit instead of BSsrws	1	878	0.1
+Wikipedia articles in need of updating from May 2021	1	878	0.1
+Vague or ambiguous time from June 2021	1	878	0.1
+Articles with dead external links from February 2018	1	878	0.1
+Use American English from September 2026	1	878	0.1
+Use mdy dates from May 2019	1	878	0.1
+Leicestershire articles missing geocoordinate data	1	878	0.1
+Year of establishment missing	1	878	0.1
+Pages with Norwegian IPA	1	878	0.1
+Wikipedia articles needing clarification from November 2023	1	878	0.1
+CS1 Norwegian Nynorsk-language sources (nn)	1	878	0.1
+CS1 Norwegian Bokmål-language sources (nb)	1	878	0.1
+Pages using multiple image with zero images	1	878	0.1
+Articles with incomplete citations from September 2018	1	878	0.1
+Articles needing additional references from January 2017	1	878	0.1
+Articles needing cleanup from March 2023	1	878	0.1
+Wikipedia articles needing context from March 2023	1	878	0.1
+Incomplete lists from April 2015	1	878	0.1
+Use American English from August 2025	1	878	0.1
+Use Indian English from November 2019	1	878	0.1
+Articles with dead external links from November 2018	1	878	0.1
+Rajasthan articles missing geocoordinate data	1	878	0.1
+Use British English from October 2021	1	878	0.1
+Use Canadian English from January 2021	1	878	0.1
+Infobox drug articles with non-default infobox title	1	878	0.1
+Chemical articles without CAS registry number	1	878	0.1
+Chemical pages without DrugBank identifier	1	878	0.1
+Articles without UNII source	1	878	0.1
+Drugs missing an ATC code	1	878	0.1
+Drugs with no legal status	1	878	0.1
+Use mdy dates from January 2021	1	878	0.1
+Articles with dead external links from January 2024	1	878	0.1
+Articles with a promotional tone from November 2020	1	878	0.1
+Wikipedia articles with style issues from November 2020	1	878	0.1
+BLP articles lacking sources from November 2020	1	878	0.1
+Articles with limited geographic scope from October 2016	1	878	0.1
+Articles with specifically marked weasel-worded phrases from September 2019	1	878	0.1
+Wikipedia articles incorporating text from PlanetMath	1	878	0.1
+Use mdy dates from September 2022	1	878	0.1
+Use British English from March 2026	1	878	0.1
+Use Australian English from August 2015	1	878	0.1
+Articles containing suspected AI-generated texts from April 2026	1	878	0.1
+Use Indian English from January 2025	1	878	0.1
+Uttar Pradesh articles missing geocoordinate data	1	878	0.1
+Wikipedia introduction cleanup from May 2022	1	878	0.1
+Articles covered by WikiProject Wikify from May 2022	1	878	0.1
+CS1 Gujarati-language sources (gu)	1	878	0.1
+Articles needing additional references from August 2016	1	878	0.1
+Wikipedia articles needing clarification from March 2019	1	878	0.1
+Vague or ambiguous geographic scope from March 2026	1	878	0.1
+Articles with unsourced statements from September 2013	1	878	0.1
+Articles to be expanded from March 2019	1	878	0.1
+Articles to be expanded from September 2013	1	878	0.1
+Articles with unsourced statements from November 2010	1	878	0.1
+Taxonbars with multiple manual Wikidata items	1	878	0.1
+Use mdy dates from April 2026	1	878	0.1
+Use American English from April 2025	1	878	0.1
+Articles with failed verification from October 2020	1	878	0.1
+Wikipedia articles with plot summary needing attention from February 2022	1	878	0.1
+Ignored ISBN errors	1	878	0.1
+CS1 Burmese-language sources (my)	1	878	0.1
+Episode list using the default LineColor	1	878	0.1
+Use Indian English from August 2020	1	878	0.1
+Articles needing translation from Azerbaijani Wikipedia	1	878	0.1
+Wikipedia articles needing clarification from October 2022	1	878	0.1
+Articles with specifically marked weasel-worded phrases from November 2024	1	878	0.1
+Articles needing additional references from October 2023	1	878	0.1
+Articles needing cleanup from May 2026	1	878	0.1
+Wikipedia list cleanup from May 2026	1	878	0.1
+Use British English from March 2013	1	878	0.1
+TCMDb name template using non-numeric ID from Wikidata	1	878	0.1
+Use mdy dates from June 2020	1	878	0.1
+Pages using infobox sportsperson with textcolor	1	878	0.1
+Use British English from September 2012	1	878	0.1
+Use British English from June 2022	1	878	0.1
+Articles with specifically marked weasel-worded phrases from May 2023	1	878	0.1
+Articles needing additional references from February 2024	1	878	0.1
+Articles to be expanded from February 2024	1	878	0.1
+Articles with example ALGOL 60 code	1	878	0.1
+Articles needing additional references from July 2015	1	878	0.1
+Articles with self-published sources from July 2015	1	878	0.1
+Articles needing translation from Arabic Wikipedia	1	878	0.1
+Wikipedia articles incorporating text from public domain works of the United States Government	1	878	0.1
+Articles needing additional references from October 2013	1	878	0.1
+Articles with unsourced statements from July 2021	1	878	0.1
+Articles with incomplete citations from August 2022	1	878	0.1
+Use British English from April 2020	1	878	0.1
+Articles with unsourced statements from October 2020	1	878	0.1
+CS1 Chinese (Hong Kong)-language sources (zh-hk)	1	878	0.1
+Pages using infobox food with conflicting parameters	1	878	0.1
+Use Pakistani English from April 2022	1	878	0.1
+Articles needing more viewpoints from July 2025	1	878	0.1
+Articles with specifically marked weasel-worded phrases from November 2018	1	878	0.1
+Articles needing expert attention from August 2024	1	878	0.1
+All articles needing expert attention	1	878	0.1
+Religion articles needing expert attention	1	878	0.1
+Articles with Russian-language sources (ru)	1	878	0.1
+Articles needing additional references from August 2022	1	878	0.1
+Use mdy dates from May 2011	1	878	0.1
+Wikipedia introduction cleanup from June 2018	1	878	0.1
+Articles covered by WikiProject Wikify from June 2018	1	878	0.1
+Articles needing additional references from August 2018	1	878	0.1
+Use mdy dates from September 2017	1	878	0.1
+Articles containing potentially dated statements from 2015	1	878	0.1
+Articles with limited geographic scope from July 2018	1	878	0.1
+United States-centric	1	878	0.1
+Wikipedia articles needing clarification from June 2019	1	878	0.1
+Pages with broken anchors	1	878	0.1
+Wikipedia articles needing factual verification from October 2021	1	878	0.1
+Track listings with input errors	1	878	0.1
+Articles with dead external links from November 2020	1	878	0.1
+Articles with dead external links from August 2021	1	878	0.1
+Articles with dead external links from October 2022	1	878	0.1
+Use mdy dates from October 2018	1	878	0.1
+Infobox road instances in Florida	1	878	0.1
+Articles with dead external links from April 2012	1	878	0.1
+Articles with dead external links from January 2017	1	878	0.1
+Use Indian English from November 2026	1	878	0.1
+CS1 Kannada-language sources (kn)	1	878	0.1
+Articles containing Akkadian-language text	1	878	0.1
+Use British English from May 2019	1	878	0.1
+Articles using Infobox video game using locally defined parameters	1	878	0.1
+Articles using Wikidata infoboxes with locally defined images	1	878	0.1
+Articles using Video game reviews template in single platform mode	1	878	0.1
+Articles needing additional references from December 2023	1	878	0.1
+Pages using infobox football biography with irregular position	1	878	0.1
+Pages using Template:Post-nominals with customized linking	1	878	0.1
+Articles with unsourced statements from September 2022	1	878	0.1
+S-bef: 'before' parameter begins with the word 'new'	1	878	0.1
+Template:Succession box: 'before' parameter begins with the word 'new'	1	878	0.1
+Pages using navbox columns without the first column	1	878	0.1
+Use American English from February 2019	1	878	0.1
+Articles containing potentially dated statements from March 2024	1	878	0.1
+Use dmy dates from September 2023	1	878	0.1
+Articles with unsourced statements from September 2023	1	878	0.1
+Articles with dead external links from November 2016	1	878	0.1
+Articles with failed verification from January 2020	1	878	0.1
+X profile username not in Wikidata	1	878	0.1
+Articles needing additional references from September 2011	1	878	0.1
+Use British English from February 2012	1	878	0.1
+Use British English from July 2019	1	878	0.1
+Biweekly journals (infobox)	1	878	0.1
+ISSN needed	1	878	0.1
+Pages calling infobox journal with no website parameter	1	878	0.1
+Use dmy dates from March 2023	1	878	0.1
+Use Indian English from March 2023	1	878	0.1
+Use Indian English from October 2017	1	878	0.1
+Use mdy dates from September 2011	1	878	0.1
+Articles containing potentially dated statements from November 2023	1	878	0.1
+Articles lacking in-text citations from May 2014	1	878	0.1
+Articles with dead external links from July 2026	1	878	0.1
+Pages using Template:Post-nominals with missing parameters	1	878	0.1
+Articles with a promotional tone from October 2025	1	878	0.1
+Wikipedia articles in need of updating from October 2025	1	878	0.1
+Use Australian English from December 2017	1	878	0.1
+Articles containing potentially dated statements from January 2022	1	878	0.1
+Articles needing cleanup from October 2025	1	878	0.1
+Wikipedia pages needing cleanup from October 2025	1	878	0.1
+Use Oxford spelling from July 2022	1	878	0.1
+Pages using infobox organization with conflicting parameters	1	878	0.1
+Articles with unsourced statements from August 2023	1	878	0.1
+Articles with specifically marked weasel-worded phrases from January 2010	1	878	0.1
+Articles with minor POV problems from May 2022	1	878	0.1
+Articles lacking reliable references from July 2011	1	878	0.1
+Wikipedia articles needing page number citations from December 2025	1	878	0.1
+Articles lacking reliable references from April 2023	1	878	0.1
+Use Australian English from May 2023	1	878	0.1
+Articles needing additional references from September 2020	1	878	0.1
+Wikipedia articles needing clarification from September 2024	1	878	0.1
+Articles needing additional references from March 2026	1	878	0.1
+Wikipedia articles needing clarification from March 2026	1	878	0.1
+Articles with disputed statements from March 2026	1	878	0.1
+Articles with incomplete citations from March 2026	1	878	0.1
+Articles needing additional references from December 2011	1	878	0.1
+Articles with unsourced statements from March 2020	1	878	0.1
+Language articles with IETF language tag	1	878	0.1
+Articles with unsourced statements from April 2010	1	878	0.1
+Articles lacking reliable references from August 2020	1	878	0.1
+Articles with incomplete citations from March 2025	1	878	0.1
+CS1 Interlingua-language sources (ia)	1	878	0.1
+Articles with incomplete citations from December 2024	1	878	0.1
+Articles with unsourced statements from May 2015	1	878	0.1
+Articles needing additional references from July 2016	1	878	0.1
+Articles needing translation from Spanish Wikipedia	1	878	0.1
+Articles with unsourced statements from August 2018	1	878	0.1
+Use Canadian English from February 2026	1	878	0.1
+Use Nigerian English from May 2026	1	878	0.1
+Use British English from August 2026	1	878	0.1
+Wikipedia articles in need of updating from February 2026	1	878	0.1
+Articles containing potentially dated statements from January 2026	1	878	0.1
+CS1 Faroese-language sources (fo)	1	878	0.1
+Use Indian English from May 2025	1	878	0.1
+CS1 Assamese-language sources (as)	1	878	0.1
+Use Indian English from July 2021	1	878	0.1
+Historical forms of languages with ISO codes	1	878	0.1
+Language articles with unreferenced extinction date	1	878	0.1
+BLP articles lacking sources from October 2013	1	878	0.1
+Articles lacking in-text citations from March 2012	1	878	0.1
+Wikipedia articles needing time reference citations from January 2023	1	878	0.1
+BLP articles lacking sources from March 2023	1	878	0.1
+Incomplete lists from January 2025	1	878	0.1
+Use list-defined references from November 2023	1	878	0.1
+Languages without ISO 639-3 code but with Linguasphere code	1	878	0.1
+Infobox holiday with missing field	1	878	0.1
+Infobox holiday fixed day (2)	1	878	0.1
+Orphaned articles from January 2021	1	878	0.1
+Pages using infobox settlement with possible demonym list	1	878	0.1
+Region topic template using suffix	1	878	0.1
+Accuracy disputes from November 2025	1	878	0.1
+CS1 Chinese (Taiwan)-language sources (zh-tw)	1	878	0.1
+Articles needing additional references from February 2025	1	878	0.1
+Articles with dead external links from April 2020	1	878	0.1
+Articles with unsourced statements from May 2018	1	878	0.1
+Wikipedia articles needing factual verification from January 2026	1	878	0.1
+Articles with dead external links from December 2017	1	878	0.1
+Articles with unsourced statements from July 2019	1	878	0.1
+Wikipedia external links cleanup from May 2024	1	878	0.1
+Use British English from August 2018	1	878	0.1
+Use Indian English from September 2018	1	878	0.1
+Articles with unsourced statements from March 2022	1	878	0.1
+Use American English from May 2023	1	878	0.1
+Use mdy dates from May 2023	1	878	0.1
+Articles with dead external links from September 2019	1	878	0.1
+BLP articles lacking sources from May 2017	1	878	0.1
+Articles with dead external links from February 2021	1	878	0.1
+Pages in non-existent country centric categories	1	878	0.1
+Articles with limited geographic scope from May 2026	1	878	0.1
+Use New Zealand English from August 2014	1	878	0.1
+Use dmy dates from September 2014	1	878	0.1
+Articles prone to spam from December 2016	1	878	0.1
+Articles needing additional references from January 2025	1	878	0.1
+Articles with Czech-language sources (cs)	1	878	0.1
+Articles needing additional references from March 2017	1	878	0.1
+Use dmy dates from January 2014	1	878	0.1
+Articles needing additional references from May 2020	1	878	0.1
+Use Indian English from February 2019	1	878	0.1
+Articles with unsourced statements from October 2021	1	878	0.1
+Articles with dead external links from October 2026	1	878	0.1
+Articles with dead external links from January 2025	1	878	0.1
+Pages using infobox settlement with bad settlement type	1	878	0.1
+Articles with unsourced statements from October 2018	1	878	0.1
+Wikipedia articles needing factual verification from October 2024	1	878	0.1
+Articles with incomplete citations from November 2024	1	878	0.1
+Articles needing additional references from November 2021	1	878	0.1
+Articles with incomplete citations from May 2024	1	878	0.1
+Articles with incomplete citations from July 2024	1	878	0.1
+Articles with incomplete citations from January 2017	1	878	0.1
+Articles with unsourced statements from January 2017	1	878	0.1
+Pages with invalid birth or death dates	1	878	0.1
+Wikipedia articles needing page number citations from January 2022	1	878	0.1
+Articles lacking reliable references from January 2022	1	878	0.1
+CS1 maint: unflagged free DOI	1	878	0.1
+Use mdy dates from November 2018	1	878	0.1
+Articles lacking reliable references from July 2023	1	878	0.1
+Articles with dead external links from September 2010	1	878	0.1
+CS1 maint: location	1	878	0.1
+Articles with failed verification from July 2021	1	878	0.1
+Articles that may contain original research from November 2026	1	878	0.1
+Wikipedia articles needing page number citations from September 2022	1	878	0.1
+Articles with specifically marked weasel-worded phrases from November 2026	1	878	0.1
+Articles with self-published sources from February 2020	1	878	0.1
+Wikipedia articles in need of updating from October 2018	1	878	0.1
+Use Indian English from December 2022	1	878	0.1
+Use British English from May 2014	1	878	0.1
+Articles with specifically marked weasel-worded phrases from December 2013	1	878	0.1
+Pages using bar box without float left or float right	1	878	0.1
+Articles to be expanded from February 2021	1	878	0.1
+Articles with empty sections from February 2021	1	878	0.1
+Articles with unsourced statements from November 2019	1	878	0.1
+CS1 Basque-language sources (eu)	1	878	0.1
+Articles with unsourced statements from June 2023	1	878	0.1
+Maharashtra articles missing geocoordinate data	1	878	0.1
+Wikipedia articles needing factual verification from September 2019	1	878	0.1
+Wikipedia introduction cleanup from November 2026	1	878	0.1
+Articles covered by WikiProject Wikify from November 2026	1	878	0.1
+Use Indian English from January 2021	1	878	0.1
+Articles with dead external links from December 2013	1	878	0.1
+Use Hiberno-English from June 2019	1	878	0.1
+Articles needing additional references from June 2021	1	878	0.1
+Articles with specifically marked weasel-worded phrases from June 2021	1	878	0.1
+Articles needing additional references from April 2025	1	878	0.1
+Articles with disputed statements from July 2016	1	878	0.1
+Use Hiberno-English from January 2017	1	878	0.1
+Articles containing potentially dated statements from September 2026	1	878	0.1
+Use dmy dates from April 2021	1	878	0.1
+Articles with dead external links from July 2020	1	878	0.1
+CS1 uses Ukrainian-language script (uk)	1	878	0.1
+Use Oxford spelling from January 2014	1	878	0.1
+Articles with incomplete citations from May 2016	1	878	0.1
+Articles with unsourced statements from April 2007	1	878	0.1
+Articles needing additional references from February 2019	1	878	0.1
+Wikipedia articles needing page number citations from July 2018	1	878	0.1
+Articles with unsourced statements from February 2019	1	878	0.1
+Articles with incomplete citations from October 2012	1	878	0.1
+Articles with unsourced statements from May 2013	1	878	0.1
+Wikipedia articles in need of updating from January 2025	1	878	0.1
+Articles with unsourced statements from December 2013	1	878	0.1
+Articles containing potentially dated statements from April 2018	1	878	0.1
+Articles needing additional references from August 2017	1	878	0.1
+Articles containing potentially dated statements from 2014	1	878	0.1
+CS1 Vietnamese-language sources (vi)	1	878	0.1
+Articles with unsourced statements from January 2012	1	878	0.1
+Articles containing potentially dated statements from June 2018	1	878	0.1
+Pages with Croatian IPA	1	878	0.1
+CS1 Latvian-language sources (lv)	1	878	0.1
+Articles to be expanded from May 2023	1	878	0.1
+Articles with incomplete citations from July 2018	1	878	0.1
+CS1 Romanian-language sources (ro)	1	878	0.1
+Wikipedia articles in need of updating from May 2023	1	878	0.1
+CS1 Simplified Chinese-language sources (zh-hans)	1	878	0.1
+Articles with imported Creative Commons Attribution 4.0 text	1	878	0.1
+Taxonbars desynced from Wikidata	1	878	0.1
+Use Indian English from February 2023	1	878	0.1
+BLP articles lacking sources from April 2022	1	878	0.1
+Use American English from March 2020	1	878	0.1
+Articles lacking reliable references from January 2025	1	878	0.1
+Use dmy dates from January 2015	1	878	0.1
+Use Indian English from May 2016	1	878	0.1
+Pages using sports table with possibly ignored parameters	1	878	0.1
+Pages using a team bracket with deprecated syntax	1	878	0.1
+Use Indian English from May 2021	1	878	0.1
+Use American English from June 2024	1	878	0.1
+Use mdy dates from June 2024	1	878	0.1
+Articles with unsourced statements from February 2023	1	878	0.1
+Articles containing Northeastern Thai-language text	1	878	0.1
+Pages with Isan IPA	1	878	0.1
+Use mdy dates from August 2018	1	878	0.1
+Use Canadian English from December 2022	1	878	0.1
+Khyber Pakhtunkhwa articles missing geocoordinate data	1	878	0.1
+Use Indian English from August 2024	1	878	0.1
+Articles with changed CASNo identifier	1	878	0.1
+Wikipedia articles with plot summary needing attention from June 2015	1	878	0.1
+Use Indian English from July 2024	1	878	0.1
+Articles lacking reliable references from October 2019	1	878	0.1
+Use dmy dates from June 2023	1	878	0.1
+Use Pakistani English from June 2023	1	878	0.1
+Transport articles needing translation from Italian Wikipedia	1	878	0.1
+Articles needing additional references from May 2023	1	878	0.1
+Articles to be expanded from July 2025	1	878	0.1
+Articles with empty sections from July 2025	1	878	0.1
+Articles with Indonesian-language sources (id)	1	878	0.1
+Use American English from March 2023	1	878	0.1
+Wikipedia articles needing page number citations from March 2018	1	878	0.1
+Vague or ambiguous time from March 2015	1	878	0.1
+Pages with Khmer IPA	1	878	0.1
+Use American English from March 2019	1	878	0.1
+Infobox legislature with background color	1	878	0.1
+Articles lacking reliable references from July 2026	1	878	0.1
+Pages with Lao IPA	1	878	0.1
+Pages with Shan IPA	1	878	0.1
+Articles containing Tai Lü-language text	1	878	0.1
+Articles lacking reliable references from March 2020	1	878	0.1
+Articles lacking reliable references from July 2017	1	878	0.1
+Use mdy dates from March 2015	1	878	0.1
+Use British English from December 2011	1	878	0.1
+Articles with unsourced statements from September 2008	1	878	0.1
+Rotten Tomatoes template using name parameter	1	878	0.1
+Articles with unsourced statements from July 2018	1	878	0.1
+Language articles citing Ethnologue 18	1	878	0.1
+Articles with disputed statements from March 2015	1	878	0.1
+Ill-formatted infobox-language images	1	878	0.1
+Wikipedia articles needing clarification from September 2025	1	878	0.1
+Use mdy dates from October 2026	1	878	0.1
+Use British English from September 2016	1	878	0.1
+Meitei name template needing maintenance	1	878	0.1
+Pages with Italian IPA	1	878	0.1
+Pages with Portuguese IPA	1	878	0.1
+Articles containing Brazilian Portuguese-language text	1	878	0.1
+Articles containing Tagoi-language text	1	878	0.1
+Articles containing potentially dated statements from May 2019	1	878	0.1
+Articles needing additional references from February 2008	1	878	0.1
+Use dmy dates from September 2025	1	878	0.1
+Articles with consensus to merge from December 2026	1	878	0.1
+All articles with consensus to merge	1	878	0.1
+Use British English from February 2025	1	878	0.1
+Use British English from March 2018	1	878	0.1
+Pages using infobox person with multiple organizations	1	878	0.1
+Articles needing additional references from March 2014	1	878	0.1
+Articles needing additional references from November 2017	1	878	0.1
+Use Indian English from March 2013	1	878	0.1
+Featured lists	1	878	0.1
+Use mdy dates from February 2022	1	878	0.1
+Team USA template using new ID	1	878	0.1
+Infobox road instances in India	1	878	0.1
+Wikipedia articles needing a junction list from November 2021	1	878	0.1
+Use mdy dates from August 2025	1	878	0.1
+Articles to be expanded from April 2015	1	878	0.1
+Wikipedia neutral point of view disputes from November 2021	1	878	0.1
+Articles that may contain original research from June 2022	1	878	0.1
+Articles using infobox body of water with mapframe	1	878	0.1
+Articles to be expanded from September 2010	1	878	0.1
+Wikipedia articles needing clarification from May 2011	1	878	0.1
+Articles with unsourced statements from September 2010	1	878	0.1
+Articles with a promotional tone from March 2022	1	878	0.1
+Articles with self-published sources from May 2023	1	878	0.1
+Articles with failed verification from November 2018	1	878	0.1
+Use American English from November 2020	1	878	0.1
+Use dmy dates from November 2024	1	878	0.1
+Articles with limited geographic scope from August 2024	1	878	0.1
+Articles lacking in-text citations from March 2015	1	878	0.1
+Use dmy dates from October 2015	1	878	0.1
+Wikipedia articles incorporating an LRPP-MP template with two unnamed parameters	1	878	0.1
